@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Structural validator for the renovated Sarangsho Plus edition archive.
+"""Structural validator for the renovated Nirjas edition archive.
 
 This checks JSON shape, coverage, answer keys, source-link presence, and the
 Bangla no-English-fallback contract. It does NOT certify factual accuracy,

@@ -1,7 +1,7 @@
 # Existing edition renovation: audit and completion report
 
 **Revision date:** 16 November 2026  
-**Repository:** `Amiroudro/sarangsho-plus-editions`  
+**Repository:** `Amiroudro/nirjas-editions`  
 **Scope:** Published edition pairs dated 1–15 November 2026
 
 ## Renovation completed and merged
