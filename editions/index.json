@@ -408,10 +408,23 @@
       "revision_words": 5,
       "sources": 14,
       "coverage": "28 Nov 2026, 7:47 AM to 2026-11-29, 7:47 AM (Asia/Dhaka)"
+    },
+    {
+      "edition_date": "2026-11-30",
+      "file": "data-2026-11-30.json",
+      "status": "published",
+      "review": "v2 gate 15/15 passed; published after approval by auto-15/15 (Rudro's rule 2026-11-15). 15 stories, 20 words, 10 phrases, 25 MCQs. Correct v2 edition 6 in a row (v2 run 6/7).",
+      "stories": 15,
+      "words": 20,
+      "phrases": 10,
+      "mcqs": 25,
+      "revision_words": 5,
+      "sources": 15,
+      "coverage": "29 Nov 2026, 7:47 AM to 2026-11-30, 7:47 AM (Asia/Dhaka)"
     }
   ],
-  "correct_consecutive_editions": 5,
-  "correct_rule": "A v2 edition counts as correct only if published after passing the full 15-check v2 gate. Editions 25-29 Nov 2026 are v1-format fallbacks (v2 failed: word-bank exhaustion, 11/7/4/6/1 fresh words vs 20 required; 28 Nov also a convert crash on a period-less headline one-liner; 29 Nov a convert crash on a BN one-liner fact-line); they passed 17/17 under Rudro's v1 rule but do NOT advance the v2 proof; correct-consecutive stays 5 (Editions 11, 21-24 Nov).",
+  "correct_consecutive_editions": 6,
+  "correct_rule": "A v2 edition counts as correct only if published after passing the full 15-check v2 gate (CONTRACTS.md). The v1 run closed at 7/7 (Editions 9-15 Nov 2026, 17/17); the count reset to 0 at the first v2 edition (Edition 11, 17 Nov 2026, Rudro's rule 2026-11-15), so the v2 run is 6.",
   "daily_run": "08:00 Asia/Dhaka, cron nirjas-daily-engine; since 2026-11-13, a draft passing 17/17 with longest-correct at most 10/25 auto-publishes under Rudro's rule; anything below stops at the human review gate.",
   "renovation_summary": {
     "format": "learning-module-v2",

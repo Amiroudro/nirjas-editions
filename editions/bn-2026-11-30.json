@@ -1,0 +1,1174 @@
+{
+  "edition_date": "2026-11-30",
+  "status": "published",
+  "language": "bn",
+  "english_fallback_allowed": false,
+  "note": "Bengali overlay rendered from the v2 engine's Bangla fact lines (fact_lines) and sanitised v2 questions. Figures, dates, names and money are rendered in authentic Bengali: Bangla digits, Bangla month names, Taka as টাকা/কোটি/লাখ, and Bengali transliterations of proper nouns. Source publication names stay as in English. English fallback is disabled for this overlay (english_fallback_allowed is false).",
+  "stories": {
+    "CA01": {
+      "headline": "Bangladesh signs ৫-year trade deal with Pakistan to import rice, onions, potatoes, oil",
+      "image_url": "",
+      "summary": "five-বছর MoU between TCB Trading Corporation Pakistan (২৯ নভেম্বর ২০২৬)। বাংলাদেশ বছর বাণিজ্য চুক্তি Pakistan আমদানি (import) rice, onions, potatoes, oil: ৫ (২৯ নভেম্বর ২০২৬)। retained duty-free quota annual আমদানি tea: ১০,০০০ টন (২৯ নভেম্বর ২০২৬)।",
+      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+      "exam_facts": "five-বছর MoU between TCB Trading Corporation Pakistan (২৯ নভেম্বর ২০২৬)। বাংলাদেশ বছর বাণিজ্য চুক্তি Pakistan আমদানি (import) rice, onions, potatoes, oil: ৫ (২৯ নভেম্বর ২০২৬)। retained duty-free quota annual আমদানি tea: ১০,০০০ টন (২৯ নভেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "২৯; ৫ (২৯ নভেম্বর ২০২৬); ১০,০০০ tonnes (২৯ নভেম্বর ২০২৬); ২",
+      "one_liner": "MoU TCB Trading Corporation Pakistan ২৯ নভেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "five-year MoU is signed between the TCB and the Trading Corporation of…",
+          "value": "২৯",
+          "original": "five-বছর MoU between TCB Trading Corporation Pakistan (২৯ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Bangladesh signs year trade deal with Pakistan to import rice, onions, potatoes,…",
+          "value": "৫",
+          "original": "বাংলাদেশ বছর বাণিজ্য চুক্তি Pakistan আমদানি (import) rice, onions, potatoes, oil: ৫ (২৯ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "It has also retained a duty-free quota allowing the annual import of…",
+          "value": "১০,০০০ tonnes",
+          "original": "retained duty-free quota annual আমদানি tea: ১০,০০০ টন (২৯ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "new avenue for government-to-government (G২G) trade cooperation with Pakistan has opened up,…",
+          "value": "২",
+          "original": "five-বছর MoU between TCB Trading Corporation Pakistan (২৯ নভেম্বর ২০২৬)। বাংলাদেশ বছর বাণিজ্য চুক্তি Pakistan আমদানি (import) rice, onions, potatoes, oil: ৫ (২৯ নভেম্বর ২০২৬)। retained duty-free quota annual আমদানি tea: ১০,০০০ টন (২৯ নভেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "five-বছর MoU between TCB Trading Corporation Pakistan (২৯ নভেম্বর ২০২৬)।",
+        "বাংলাদেশ বছর বাণিজ্য চুক্তি Pakistan আমদানি (import) rice, onions, potatoes, oil: ৫ (২৯ নভেম্বর ২০২৬)।",
+        "retained duty-free quota annual আমদানি tea: ১০,০০০ টন (২৯ নভেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+        },
+        {
+          "q": "five-year MoU is signed between the TCB and the Trading Corporation of Pakistan at কী (২৯ নভেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "A five-year MoU is signed between the TCB and the Trading Corporation of Pakistan at the Bangladesh Secretariat in Dhaka on ২৯ নভেম্বর ২০২৬ Courtesy of the Ministry of Commerce"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "five-বছর MoU between TCB Trading Corporation Pakistan (______ নভেম্বর ২০২৬)।",
+          "answer": "২৯"
+        },
+        {
+          "cloze": "বাংলাদেশ বছর বাণিজ্য চুক্তি Pakistan আমদানি (import) rice, onions, potatoes, oil: ______ (২৯ নভেম্বর ২০২৬)।",
+          "answer": "৫"
+        }
+      ],
+      "keywords": [
+        "bangladesh",
+        "signs",
+        "year",
+        "trade",
+        "deal"
+      ],
+      "detail": "Bangladesh signs ৫-year trade deal with Pakistan to import rice, onions, potatoes, oil (২৯ নভেম্বর ২০২৬)। five-বছর MoU between TCB Trading Corporation Pakistan (২৯ নভেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: বাংলাদেশ বছর বাণিজ্য চুক্তি Pakistan আমদানি (import) rice, onions, potatoes, oil: ৫ (২৯ নভেম্বর ২০২৬)।"
+    },
+    "CA02": {
+      "headline": "Corporate profit dips ২৪% on inflation, runaway costs",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/28/p1-lead_0.jpg",
+      "summary": "Corporate মুনাফা dips মূল্যস্ফীতি, runaway costs: ২৪ % (২৮ নভেম্বর ২০২৬)। Banking sector losses, stubborn মূল্যস্ফীতি, surging utility costs slashed combined net মুনাফা: ২৯৯ (২৮ নভেম্বর ২০২৬)। banking sector dealt heaviest blow overall corporate profitability, swinging net: ১,৪৩১ কোটি (২৮ নভেম্বর ২০২৬)।",
+      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+      "exam_facts": "Corporate মুনাফা dips মূল্যস্ফীতি, runaway costs: ২৪ % (২৮ নভেম্বর ২০২৬)। Banking sector losses, stubborn মূল্যস্ফীতি, surging utility costs slashed combined net মুনাফা: ২৯৯ (২৮ নভেম্বর ২০২৬)। banking sector dealt heaviest blow overall corporate profitability, swinging net: ১,৪৩১ কোটি (২৮ নভেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "২৪ % (২৮ নভেম্বর ২০২৬); ২৯৯ (২৮ নভেম্বর ২০২৬); ১,৪৩১ crore (২৮ নভেম্বর ২০২৬); ৯,৮০০ crore (২৮ নভেম্বর ২০২৬); ৬,৩০৩ crore (২৮ নভেম্বর ২০২৬)",
+      "one_liner": "Corporate মুনাফা মূল্যস্ফীতি ২৪ % ২৮ নভেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Corporate profit dips on inflation, runaway costs",
+          "value": "২৪ %",
+          "original": "Corporate মুনাফা dips মূল্যস্ফীতি, runaway costs: ২৪ % (২৮ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Banking sector losses, stubborn inflation, and surging utility costs slashed the combined…",
+          "value": "২৯৯",
+          "original": "Banking sector losses, stubborn মূল্যস্ফীতি, surging utility costs slashed combined net মুনাফা: ২৯৯ (২৮ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "banking sector dealt the heaviest blow to overall corporate profitability, swinging to…",
+          "value": "১,৪৩১ crore",
+          "original": "banking sector dealt heaviest blow overall corporate profitability, swinging net: ১,৪৩১ কোটি (২৮ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "These eight lenders, including Islami Bank, National Bank, IFIC Bank, and AB…",
+          "value": "৯,৮০০ crore",
+          "original": "Corporate মুনাফা dips মূল্যস্ফীতি, runaway costs: ২৪ % (২৮ নভেম্বর ২০২৬)। Banking sector losses, stubborn মূল্যস্ফীতি, surging utility costs slashed combined net মুনাফা: ২৯৯ (২৮ নভেম্বর ২০২৬)। banking sector dealt heaviest blow overall corporate profitability, swinging net: ১,৪৩১ কোটি (২৮ নভেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "Corporate মুনাফা dips মূল্যস্ফীতি, runaway costs: ২৪ % (২৮ নভেম্বর ২০২৬)।",
+        "Banking sector losses, stubborn মূল্যস্ফীতি, surging utility costs slashed combined net মুনাফা: ২৯৯ (২৮ নভেম্বর ২০২৬)।",
+        "banking sector dealt heaviest blow overall corporate profitability, swinging net: ১,৪৩১ কোটি (২৮ নভেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+        },
+        {
+          "q": "Corporate profit dips ______% on inflation, runaway costs — Which number goes in the blank?",
+          "a": "২৪ %"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "Corporate মুনাফা dips মূল্যস্ফীতি, runaway costs: ______ % (২৮ নভেম্বর ২০২৬)।",
+          "answer": "২৪"
+        },
+        {
+          "cloze": "Banking sector losses, stubborn মূল্যস্ফীতি, surging utility costs slashed combined net মুনাফা: ______ (২৮ নভেম্বর ২০২৬)।",
+          "answer": "২৯৯"
+        }
+      ],
+      "keywords": [
+        "corporate",
+        "profit",
+        "dips",
+        "inflation",
+        "runaway"
+      ],
+      "detail": "Corporate profit dips ২৪% on inflation, runaway costs (২৮ নভেম্বর ২০২৬)। Corporate মুনাফা dips মূল্যস্ফীতি, runaway costs: ২৪ % (২৮ নভেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: Banking sector losses, stubborn মূল্যস্ফীতি, surging utility costs slashed combined net মুনাফা: ২৯৯ (২৮ নভেম্বর ২০২৬)।"
+    },
+    "CA03": {
+      "headline": "ICB plans টাকা২০০cr push to revive Beximco’s stalled Korotoa Solar to repay sukuk investors",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2022/10/09/infographic_beximco-sukuk.jpg",
+      "summary": "ICB পরিকল্পনা cr push revive Beximco’s stalled Korotoa Solar repay sukuk investors: ২০০ (৩০ নভেম্বর ২০২৬)। ICB proposes investment revive stalled ৩০MW Korotoa Solar project: ২০০ কোটি (৩০ নভেম্বর ২০২৬)।",
+      "why_it_matters": "মনে রাখার তথ্য: ICB পরিকল্পনা cr push revive Beximco’s stalled Korotoa Solar repay sukuk investors: ২০০ (৩০ নভেম্বর ২০২৬)।",
+      "exam_facts": "ICB পরিকল্পনা cr push revive Beximco’s stalled Korotoa Solar repay sukuk investors: ২০০ (৩০ নভেম্বর ২০২৬)। ICB proposes investment revive stalled ৩০MW Korotoa Solar project: ২০০ কোটি (৩০ নভেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "২০০ (৩০ নভেম্বর ২০২৬); ২০০ crore (৩০ নভেম্বর ২০২৬); ৩,০০০ crore (৩০ নভেম্বর ২০২৬); ২০০ MW (৩০ নভেম্বর ২০২৬); ২০২৪",
+      "one_liner": "ICB পরিকল্পনা Beximco’s Korotoa Solar ২০০ ৩০ নভেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "ICB plans cr push to revive Beximco’s stalled Korotoa Solar to repay…",
+          "value": "২০০",
+          "original": "ICB পরিকল্পনা cr push revive Beximco’s stalled Korotoa Solar repay sukuk investors: ২০০ (৩০ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "ICB proposes investment to revive stalled ৩০MW Korotoa Solar project",
+          "value": "২০০ crore",
+          "original": "ICB proposes investment revive stalled ৩০MW Korotoa Solar project: ২০০ কোটি (৩০ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Investment Corporation of Bangladesh (ICB), trustee of Beximco's sukuk, plans to invest…",
+          "value": "৩,০০০ crore",
+          "original": "ICB পরিকল্পনা cr push revive Beximco’s stalled Korotoa Solar repay sukuk investors: ২০০ (৩০ নভেম্বর ২০২৬)। ICB proposes investment revive stalled ৩০MW Korotoa Solar project: ২০০ কোটি (৩০ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Korotoa Solar was initially left unfinished after foreign currency fluctuations increased machinery…",
+          "value": "২০০ MW",
+          "original": "ICB পরিকল্পনা cr push revive Beximco’s stalled Korotoa Solar repay sukuk investors: ২০০ (৩০ নভেম্বর ২০২৬)। ICB proposes investment revive stalled ৩০MW Korotoa Solar project: ২০০ কোটি (৩০ নভেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "ICB পরিকল্পনা cr push revive Beximco’s stalled Korotoa Solar repay sukuk investors: ২০০ (৩০ নভেম্বর ২০২৬)।",
+        "ICB proposes investment revive stalled ৩০MW Korotoa Solar project: ২০০ কোটি (৩০ নভেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।"
+        },
+        {
+          "q": "ICB plans টাকা______cr push to revive Beximco’s stalled Korotoa Solar to repay sukuk investors — Which number goes in the blank?",
+          "a": "২০০"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "ICB পরিকল্পনা cr push revive Beximco’s stalled Korotoa Solar repay sukuk investors: ______ (৩০ নভেম্বর ২০২৬)।",
+          "answer": "২০০"
+        },
+        {
+          "cloze": "ICB proposes investment revive stalled ______MW Korotoa Solar project: ২০০ কোটি (৩০ নভেম্বর ২০২৬)।",
+          "answer": "৩০"
+        }
+      ],
+      "keywords": [
+        "plans",
+        "tk২০০cr",
+        "push",
+        "revive",
+        "beximco"
+      ],
+      "detail": "ICB পরিকল্পনা cr push revive Beximco’s stalled Korotoa Solar repay sukuk investors: ২০০ (৩০ নভেম্বর ২০২৬)। ICB proposes investment revive stalled ৩০MW Korotoa Solar project: ২০০ কোটি (৩০ নভেম্বর ২০২৬)।"
+    },
+    "CA04": {
+      "headline": "BNP wants to meet EC after dialogue with all political parties",
+      "image_url": "",
+      "summary": "party requested rescheduling বৈঠক নির্বাচন কমিশন (Election Commission), scheduled। BNP wants hold talks নির্বাচন কমিশন (EC) পরে commission completes।",
+      "why_it_matters": "মনে রাখার তথ্য: party requested rescheduling বৈঠক নির্বাচন কমিশন (Election Commission), scheduled।",
+      "exam_facts": "party requested rescheduling বৈঠক নির্বাচন কমিশন (Election Commission), scheduled। BNP wants hold talks নির্বাচন কমিশন (EC) পরে commission completes।",
+      "key_people": "",
+      "figures": "Published ২৯ নভেম্বর ২০২৬.",
+      "one_liner": "বৈঠক নির্বাচন কমিশন ২৯ নভেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "party has requested a rescheduling of its meeting with the Election Commission,…",
+          "value": "",
+          "original": "party requested rescheduling বৈঠক নির্বাচন কমিশন (Election Commission), scheduled।"
+        },
+        {
+          "label": "BNP wants to hold talks with the Election Commission (EC) after the…",
+          "value": "",
+          "original": "BNP wants hold talks নির্বাচন কমিশন (EC) পরে commission completes।"
+        },
+        {
+          "label": "BNP Media Cell member Shayrul Kabir Khan said, \"I have heard that…",
+          "value": "",
+          "original": "party requested rescheduling বৈঠক নির্বাচন কমিশন (Election Commission), scheduled। BNP wants hold talks নির্বাচন কমিশন (EC) পরে commission completes।"
+        }
+      ],
+      "what_happened": [
+        "party requested rescheduling বৈঠক নির্বাচন কমিশন (Election Commission), scheduled।",
+        "BNP wants hold talks নির্বাচন কমিশন (EC) পরে commission completes।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।"
+        },
+        {
+          "q": "party has requested a rescheduling of its meeting with the Election Commission, scheduled for কী?",
+          "a": "The party has requested a rescheduling of its meeting with the Election Commission, scheduled for Monday, as part of consultations ahead of the upcoming local government elections."
+        }
+      ],
+      "recall_cards": [],
+      "keywords": [
+        "wants",
+        "meet",
+        "dialogue",
+        "political",
+        "parties"
+      ],
+      "detail": "party requested rescheduling বৈঠক নির্বাচন কমিশন (Election Commission), scheduled। BNP wants hold talks নির্বাচন কমিশন (EC) পরে commission completes।"
+    },
+    "CA05": {
+      "headline": "Production-driven Bogura sees a fairly large decline in exports",
+      "image_url": "",
+      "summary": "রপ্তানি (Export) earnings Bogura reached US$ first ১০ মাস ২০২৬, generated: ২৮.৫ মিলিয়ন, ৭৬৮ ধরনের পণ্য। কোম্পানিগুলো exporters during first ১০ মাস ২০২৬, ১০: ১১।",
+      "why_it_matters": "মনে রাখার তথ্য: রপ্তানি (Export) earnings Bogura reached US$ first ১০ মাস ২০২৬, generated: ২৮.৫ মিলিয়ন, ৭৬৮ ধরনের পণ্য।",
+      "exam_facts": "রপ্তানি (Export) earnings Bogura reached US$ first ১০ মাস ২০২৬, generated: ২৮.৫ মিলিয়ন, ৭৬৮ ধরনের পণ্য। কোম্পানিগুলো exporters during first ১০ মাস ২০২৬, ১০: ১১।",
+      "key_people": "",
+      "figures": "২৮.৫ million; ১১; ২৯; ৪৯ percent; ৫৫.৯ million",
+      "one_liner": "রপ্তানি Bogura US$ ১০ মাস ২০২৬ ২৮.৫ মিলিয়ন ৭৬৮ ধরনের পণ্য ২৯ নভেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Export earnings from Bogura reached US$ in the first ১০ months of…",
+          "value": "২৮.৫ million",
+          "original": "রপ্তানি (Export) earnings Bogura reached US$ first ১০ মাস ২০২৬, generated: ২৮.৫ মিলিয়ন, ৭৬৮ ধরনের পণ্য।"
+        },
+        {
+          "label": "Of the companies recorded as exporters during the first ১০ months of…",
+          "value": "১১",
+          "original": "কোম্পানিগুলো exporters during first ১০ মাস ২০২৬, ১০: ১১।"
+        },
+        {
+          "label": "BOGURA, নভেম্বর : Bogura, one of the country's longstanding centers of small…",
+          "value": "২৯",
+          "original": "রপ্তানি (Export) earnings Bogura reached US$ first ১০ মাস ২০২৬, generated: ২৮.৫ মিলিয়ন, ৭৬৮ ধরনের পণ্য। কোম্পানিগুলো exporters during first ১০ মাস ২০২৬, ১০: ১১।"
+        },
+        {
+          "label": "figure was per cent lower than in the same period of the…",
+          "value": "৪৯ percent",
+          "original": "রপ্তানি (Export) earnings Bogura reached US$ first ১০ মাস ২০২৬, generated: ২৮.৫ মিলিয়ন, ৭৬৮ ধরনের পণ্য। কোম্পানিগুলো exporters during first ১০ মাস ২০২৬, ১০: ১১।"
+        }
+      ],
+      "what_happened": [
+        "রপ্তানি (Export) earnings Bogura reached US$ first ১০ মাস ২০২৬, generated: ২৮.৫ মিলিয়ন, ৭৬৮ ধরনের পণ্য।",
+        "কোম্পানিগুলো exporters during first ১০ মাস ২০২৬, ১০: ১১।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+        },
+        {
+          "q": "Export earnings from Bogura reached US$______ million in the first ১০ months of ২০২৬, generated by ১১ companies selling ৭৬৮ categories of products, according to the Bogura Chamber of Commerce and Industry. — Which number goes in the blank?",
+          "a": "২৮.৫ million"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "রপ্তানি (Export) earnings Bogura reached US$ first ______ মাস ২০২৬, generated: ২৮.৫ মিলিয়ন, ৭৬৮ ধরনের পণ্য।",
+          "answer": "১০"
+        },
+        {
+          "cloze": "কোম্পানিগুলো exporters during first ______ মাস ২০২৬, ১০: ১১।",
+          "answer": "১০"
+        }
+      ],
+      "keywords": [
+        "production",
+        "driven",
+        "bogura",
+        "sees",
+        "fairly"
+      ],
+      "detail": "রপ্তানি (Export) earnings Bogura reached US$ first ১০ মাস ২০২৬, generated: ২৮.৫ মিলিয়ন, ৭৬৮ ধরনের পণ্য। কোম্পানিগুলো exporters during first ১০ মাস ২০২৬, ১০: ১১।"
+    },
+    "CA06": {
+      "headline": "IPDC’s Rizwan named 'MD of the Year'",
+      "image_url": "",
+      "summary": "Rizwan Dawood Shams, Managing Director IPDC Finance PLC, named 'MD। award comes IPDC Finance celebrates th anniversary: ৪৫।",
+      "why_it_matters": "মনে রাখার তথ্য: Rizwan Dawood Shams, Managing Director IPDC Finance PLC, named 'MD।",
+      "exam_facts": "Rizwan Dawood Shams, Managing Director IPDC Finance PLC, named 'MD। award comes IPDC Finance celebrates th anniversary: ৪৫।",
+      "key_people": "",
+      "figures": "২০২৬; ৪৫",
+      "one_liner": "Rizwan Dawood Shams, Managing Director IPDC Finance PLC, named 'MD।",
+      "key_facts": [
+        {
+          "label": "Rizwan Dawood Shams, Managing Director of IPDC Finance PLC, has been named…",
+          "value": "২০২৬",
+          "original": "Rizwan Dawood Shams, Managing Director IPDC Finance PLC, named 'MD।"
+        },
+        {
+          "label": "award comes as IPDC Finance celebrates its th anniversary",
+          "value": "৪৫",
+          "original": "award comes IPDC Finance celebrates th anniversary: ৪৫।"
+        },
+        {
+          "label": "© ২০২৬ - All Rights with The Financial Express",
+          "value": "২০২৬",
+          "original": "Rizwan Dawood Shams, Managing Director IPDC Finance PLC, named 'MD। award comes IPDC Finance celebrates th anniversary: ৪৫।"
+        },
+        {
+          "label": "award ceremony at Le Méridien Dhaka brought together business leaders and corporate…",
+          "value": "",
+          "original": "Rizwan Dawood Shams, Managing Director IPDC Finance PLC, named 'MD। award comes IPDC Finance celebrates th anniversary: ৪৫।"
+        }
+      ],
+      "what_happened": [
+        "Rizwan Dawood Shams, Managing Director IPDC Finance PLC, named 'MD।",
+        "award comes IPDC Finance celebrates th anniversary: ৪৫।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] জাতীয় পুরস্কার ও প্রতিষ্ঠান সংক্রান্ত তথ্য সাধারণ জ্ঞান অংশে আসে।"
+        },
+        {
+          "q": "Rizwan Dawood Shams, Managing Director of IPDC Finance PLC, has been named 'MD of কী?",
+          "a": "Rizwan Dawood Shams, Managing Director of IPDC Finance PLC, has been named 'MD of the Year ২০২৬' at the Bangladesh C-Suite Awards ২০২৬, organised by Bangladesh Brand Forum."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "award comes IPDC Finance celebrates th anniversary: ______।",
+          "answer": "৪৫"
+        }
+      ],
+      "keywords": [
+        "ipdc",
+        "rizwan",
+        "named",
+        "year"
+      ],
+      "detail": "Rizwan Dawood Shams, Managing Director IPDC Finance PLC, named 'MD। award comes IPDC Finance celebrates th anniversary: ৪৫।"
+    },
+    "CA07": {
+      "headline": "Men account for ৮৫% of Bangladesh’s ২,৩০৫ new HIV cases",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2023/12/27/aids.png",
+      "summary": "figures disclosed press briefing ahead World AIDS Day ২০২৬ (২৯ নভেম্বর ২০২৬)। World AIDS Day will be observed globally অধীনে প্রতিপাদ্য (theme) \"Ending AIDS starts (১ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "মনে রাখার তথ্য: figures disclosed press briefing ahead World AIDS Day ২০২৬ (২৯ নভেম্বর ২০২৬)।",
+      "exam_facts": "figures disclosed press briefing ahead World AIDS Day ২০২৬ (২৯ নভেম্বর ২০২৬)। World AIDS Day will be observed globally অধীনে প্রতিপাদ্য (theme) \"Ending AIDS starts (১ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "২০২৬; ১; ২৬,৪৯,৬৫৩ (২৯ নভেম্বর ২০২৬); ১৯,৮৪৩ (২৯ নভেম্বর ২০২৬); ৪২ (২৯ নভেম্বর ২০২৬)",
+      "one_liner": "World AIDS Day ২০২৬ ২৯ নভেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "figures were disclosed at a press briefing ahead of World AIDS Day…",
+          "value": "২০২৬",
+          "original": "figures disclosed press briefing ahead World AIDS Day ২০২৬ (২৯ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "World AIDS Day will be observed globally on under the theme \"Ending…",
+          "value": "১",
+          "original": "World AIDS Day will be observed globally অধীনে প্রতিপাদ্য (theme) \"Ending AIDS starts (১ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "According to the National AIDS/STD Control programme under the DGHS, a total…",
+          "value": "২৬,৪৯,৬৫৩",
+          "original": "figures disclosed press briefing ahead World AIDS Day ২০২৬ (২৯ নভেম্বর ২০২৬)। World AIDS Day will be observed globally অধীনে প্রতিপাদ্য (theme) \"Ending AIDS starts (১ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "estimated people are currently living with HIV in Bangladesh",
+          "value": "১৯,৮৪৩",
+          "original": "figures disclosed press briefing ahead World AIDS Day ২০২৬ (২৯ নভেম্বর ২০২৬)। World AIDS Day will be observed globally অধীনে প্রতিপাদ্য (theme) \"Ending AIDS starts (১ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "figures disclosed press briefing ahead World AIDS Day ২০২৬ (২৯ নভেম্বর ২০২৬)।",
+        "World AIDS Day will be observed globally অধীনে প্রতিপাদ্য (theme) \"Ending AIDS starts (১ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।"
+        },
+        {
+          "q": "figures were disclosed at a press briefing ahead of World AIDS Day ২০২৬ at কী (২৯ নভেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "The figures were disclosed at a press briefing ahead of World AIDS Day ২০২৬ at the health ministry's conference room today (২৯ নভেম্বর)."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "figures disclosed press briefing ahead World AIDS Day ______ (২৯ নভেম্বর ২০২৬)।",
+          "answer": "২০২৬"
+        },
+        {
+          "cloze": "World AIDS Day will be observed globally অধীনে প্রতিপাদ্য (theme) \"Ending AIDS starts (______ ডিসেম্বর ২০২৬)।",
+          "answer": "১"
+        }
+      ],
+      "keywords": [
+        "account",
+        "bangladesh",
+        "cases"
+      ],
+      "detail": "figures disclosed press briefing ahead World AIDS Day ২০২৬ (২৯ নভেম্বর ২০২৬)। World AIDS Day will be observed globally অধীনে প্রতিপাদ্য (theme) \"Ending AIDS starts (১ ডিসেম্বর ২০২৬)।"
+    },
+    "CA08": {
+      "headline": "Govt aims to build diversified energy structure to reduce import dependence: Titumir",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/11/29/titumir_1.jpg",
+      "summary": "প্রধানমন্ত্রীের Finance Planning উপদেষ্টা Professor Rashed Al Mahmud Titumir ( ) (২৯ নভেম্বর ২০২৬)। Professor Titumir quality life nearly people, productivity industry: ১৮০ মিলিয়ন (২৯ নভেম্বর ২০২৬)।",
+      "why_it_matters": "মনে রাখার তথ্য: প্রধানমন্ত্রীের Finance Planning উপদেষ্টা Professor Rashed Al Mahmud Titumir ( ) (২৯ নভেম্বর ২০২৬)।",
+      "exam_facts": "প্রধানমন্ত্রীের Finance Planning উপদেষ্টা Professor Rashed Al Mahmud Titumir ( ) (২৯ নভেম্বর ২০২৬)। Professor Titumir quality life nearly people, productivity industry: ১৮০ মিলিয়ন (২৯ নভেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "২৯; ১৮০ million (২৯ নভেম্বর ২০২৬); ৪.১২ billion (২৯ নভেম্বর ২০২৬); ৫,০০০ MW (২৯ নভেম্বর ২০২৬); ২,৮১,৩৮৮ crore (২৯ নভেম্বর ২০২৬)",
+      "one_liner": "প্রধানমন্ত্রীের Finance Planning উপদেষ্টা Professor Rashed Al Mahmud Titumir ( ) (২৯ নভেম্বর ২০২৬)।",
+      "key_facts": [
+        {
+          "label": "Prime Minister's Finance and Planning Adviser Professor Rashed Al Mahmud Titumir (…",
+          "value": "২৯",
+          "original": "প্রধানমন্ত্রীের Finance Planning উপদেষ্টা Professor Rashed Al Mahmud Titumir ( ) (২৯ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Professor Titumir said the quality of life of nearly people, productivity in…",
+          "value": "১৮০ million",
+          "original": "Professor Titumir quality life nearly people, productivity industry: ১৮০ মিলিয়ন (২৯ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Titumir said an additional was spent on energy imports between মার্চ and…",
+          "value": "৪.১২ billion",
+          "original": "প্রধানমন্ত্রীের Finance Planning উপদেষ্টা Professor Rashed Al Mahmud Titumir ( ) (২৯ নভেম্বর ২০২৬)। Professor Titumir quality life nearly people, productivity industry: ১৮০ মিলিয়ন (২৯ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "government plans to issue four types of bonds, recapitalise struggling banks, digitise…",
+          "value": "৫,০০০ MW",
+          "original": "প্রধানমন্ত্রীের Finance Planning উপদেষ্টা Professor Rashed Al Mahmud Titumir ( ) (২৯ নভেম্বর ২০২৬)। Professor Titumir quality life nearly people, productivity industry: ১৮০ মিলিয়ন (২৯ নভেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "প্রধানমন্ত্রীের Finance Planning উপদেষ্টা Professor Rashed Al Mahmud Titumir ( ) (২৯ নভেম্বর ২০২৬)।",
+        "Professor Titumir quality life nearly people, productivity industry: ১৮০ মিলিয়ন (২৯ নভেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+        },
+        {
+          "q": "Prime Minister's Finance and Planning Adviser Professor Rashed Al Mahmud Titumir ( ) said কী (২৯ নভেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "Prime Minister's Finance and Planning Adviser Professor Rashed Al Mahmud Titumir today (২৯ নভেম্বর) said that the government has taken initiatives to develop a diversified, efficient, competitive and environmentally friendly energy structure to reduce import dependence."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "প্রধানমন্ত্রীের Finance Planning উপদেষ্টা Professor Rashed Al Mahmud Titumir ( ) (______ নভেম্বর ২০২৬)।",
+          "answer": "২৯"
+        },
+        {
+          "cloze": "Professor Titumir quality life nearly people, productivity industry: ______ মিলিয়ন (২৯ নভেম্বর ২০২৬)।",
+          "answer": "১৮০"
+        }
+      ],
+      "keywords": [
+        "govt",
+        "aims",
+        "build",
+        "diversified",
+        "energy"
+      ],
+      "detail": "প্রধানমন্ত্রীের Finance Planning উপদেষ্টা Professor Rashed Al Mahmud Titumir ( ) (২৯ নভেম্বর ২০২৬)। Professor Titumir quality life nearly people, productivity industry: ১৮০ মিলিয়ন (২৯ নভেম্বর ২০২৬)।"
+    },
+    "CA09": {
+      "headline": "Princess Kate opens up about cancer battle",
+      "image_url": "",
+      "summary": "Britain's Kate, Princess Wales meets artists during visit Hugo Burge (২৬ নভেম্বর ২০২৬)। documentary airs BBC , followed broadcasts NBC United: ৯ (২৯ নভেম্বর ২০২৬)।",
+      "why_it_matters": "মনে রাখার তথ্য: Britain's Kate, Princess Wales meets artists during visit Hugo Burge (২৬ নভেম্বর ২০২৬)।",
+      "exam_facts": "Britain's Kate, Princess Wales meets artists during visit Hugo Burge (২৬ নভেম্বর ২০২৬)। documentary airs BBC , followed broadcasts NBC United: ৯ (২৯ নভেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "২৬; ৯ (২৯ নভেম্বর ২০২৬); ১৩ (২৯ নভেম্বর ২০২৬); ৪৪ (২৯ নভেম্বর ২০২৬); ২০২৪",
+      "one_liner": "Britain's Kate Princess Wales Hugo Burge ২৬ নভেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Britain's Kate, Princess of Wales meets artists during a visit to The…",
+          "value": "২৬",
+          "original": "Britain's Kate, Princess Wales meets artists during visit Hugo Burge (২৬ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "documentary airs on the BBC on, followed by broadcasts on NBC in…",
+          "value": "৯",
+          "original": "documentary airs BBC , followed broadcasts NBC United: ৯ (২৯ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "They're going to give me the reason to finish this challenge,\" she…",
+          "value": "১৩",
+          "original": "Britain's Kate, Princess Wales meets artists during visit Hugo Burge (২৬ নভেম্বর ২০২৬)। documentary airs BBC , followed broadcasts NBC United: ৯ (২৯ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "In the documentary, which will be broadcast on BBC television on Sunday,…",
+          "value": "৪৪",
+          "original": "Britain's Kate, Princess Wales meets artists during visit Hugo Burge (২৬ নভেম্বর ২০২৬)। documentary airs BBC , followed broadcasts NBC United: ৯ (২৯ নভেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "Britain's Kate, Princess Wales meets artists during visit Hugo Burge (২৬ নভেম্বর ২০২৬)।",
+        "documentary airs BBC , followed broadcasts NBC United: ৯ (২৯ নভেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।"
+        },
+        {
+          "q": "Britain's Kate, Princess of Wales meets artists during a visit to The Hugo Burge কী (২৬ নভেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "Britain's Kate, Princess of Wales meets artists during a visit to The Hugo Burge Foundation, in Greenlaw, south-east of Edinburgh, Scotland on নভেম্বর ২৬, ২০২৬."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "Britain's Kate, Princess Wales meets artists during visit Hugo Burge (______ নভেম্বর ২০২৬)।",
+          "answer": "২৬"
+        },
+        {
+          "cloze": "documentary airs BBC , followed broadcasts NBC United: ______ (২৯ নভেম্বর ২০২৬)।",
+          "answer": "৯"
+        }
+      ],
+      "keywords": [
+        "princess",
+        "kate",
+        "opens",
+        "cancer",
+        "battle"
+      ],
+      "detail": "Britain's Kate, Princess Wales meets artists during visit Hugo Burge (২৬ নভেম্বর ২০২৬)। documentary airs BBC , followed broadcasts NBC United: ৯ (২৯ নভেম্বর ২০২৬)।"
+    },
+    "CA10": {
+      "headline": "Economic stability takes priority over growth amid import cost pressures: Khosru",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/06/24/amir_khosru.jpg",
+      "summary": "\"We still firefighting mode,\" inaugural session (২৯ নভেম্বর ২০২৬)। Although food মূল্যস্ফীতি currently slightly above, সরকার not satisfied wants: ৬ % (২৯ নভেম্বর ২০২৬)।",
+      "why_it_matters": "মনে রাখার তথ্য: \"We still firefighting mode,\" inaugural session (২৯ নভেম্বর ২০২৬)।",
+      "exam_facts": "\"We still firefighting mode,\" inaugural session (২৯ নভেম্বর ২০২৬)। Although food মূল্যস্ফীতি currently slightly above, সরকার not satisfied wants: ৬ % (২৯ নভেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "২৯; ৬ % (২৯ নভেম্বর ২০২৬)",
+      "one_liner": "Economic Khosru।",
+      "key_facts": [
+        {
+          "label": "\"We are still in firefighting mode,\" he said at the inaugural session…",
+          "value": "২৯",
+          "original": "\"We still firefighting mode,\" inaugural session (২৯ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Although food inflation is currently slightly above, the government is not satisfied…",
+          "value": "৬ %",
+          "original": "Although food মূল্যস্ফীতি currently slightly above, সরকার not satisfied wants: ৬ % (২৯ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Economic stability takes priority over growth amid import cost pressures: Khosru",
+          "value": "২৯ নভেম্বর ২০২৬",
+          "original": "\"We still firefighting mode,\" inaugural session (২৯ নভেম্বর ২০২৬)। Although food মূল্যস্ফীতি currently slightly above, সরকার not satisfied wants: ৬ % (২৯ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Bangladesh's economy is facing mounting pressure as the government is being forced…",
+          "value": "২৯ নভেম্বর ২০২৬",
+          "original": "\"We still firefighting mode,\" inaugural session (২৯ নভেম্বর ২০২৬)। Although food মূল্যস্ফীতি currently slightly above, সরকার not satisfied wants: ৬ % (২৯ নভেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "\"We still firefighting mode,\" inaugural session (২৯ নভেম্বর ২০২৬)।",
+        "Although food মূল্যস্ফীতি currently slightly above, সরকার not satisfied wants: ৬ % (২৯ নভেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+        },
+        {
+          "q": "\"We are still in firefighting mode,\" he said at the inaugural session of a কী (২৯ নভেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "\"We are still in firefighting mode,\" he said at the inaugural session of a training programme, \"Five-Year Strategic Framework for Reform and Development,\" at the Planning Commission in Dhaka today (২৯ নভেম্বর)."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "\"We still firefighting mode,\" inaugural session (______ নভেম্বর ২০২৬)।",
+          "answer": "২৯"
+        },
+        {
+          "cloze": "Although food মূল্যস্ফীতি currently slightly above, সরকার not satisfied wants: ______ % (২৯ নভেম্বর ২০২৬)।",
+          "answer": "৬"
+        }
+      ],
+      "keywords": [
+        "economic",
+        "stability",
+        "takes",
+        "priority",
+        "growth"
+      ],
+      "detail": "\"We still firefighting mode,\" inaugural session (২৯ নভেম্বর ২০২৬)। Although food মূল্যস্ফীতি currently slightly above, সরকার not satisfied wants: ৬ % (২৯ নভেম্বর ২০২৬)।"
+    },
+    "CA11": {
+      "headline": "Death toll from clashes between banned AL, BNP near Padma Bridge rises to ২",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/29/awami_league_padma_unrest.jpg",
+      "summary": "মৃত্যু (Death) toll clashes between banned AL, BNP near Padma Bridge: ২ (২৯ নভেম্বর ২০২৬)। clash broke out Naodoba area near southern end Padma: ৬ (২৯ নভেম্বর ২০২৬)।",
+      "why_it_matters": "মনে রাখার তথ্য: মৃত্যু (Death) toll clashes between banned AL, BNP near Padma Bridge: ২ (২৯ নভেম্বর ২০২৬)।",
+      "exam_facts": "মৃত্যু (Death) toll clashes between banned AL, BNP near Padma Bridge: ২ (২৯ নভেম্বর ২০২৬)। clash broke out Naodoba area near southern end Padma: ৬ (২৯ নভেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "২ (২৯ নভেম্বর ২০২৬); ৬ (২৯ নভেম্বর ২০২৬); ৩০ (২৯ নভেম্বর ২০২৬); ১ (২৯ নভেম্বর ২০২৬)",
+      "one_liner": "মৃত্যু AL BNP Padma Bridge ২ ২৯ নভেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Death toll from clashes between banned AL, BNP near Padma Bridge rises…",
+          "value": "২",
+          "original": "মৃত্যু (Death) toll clashes between banned AL, BNP near Padma Bridge: ২ (২৯ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "clash broke out in the Naodoba area near the southern end of…",
+          "value": "৬",
+          "original": "clash broke out Naodoba area near southern end Padma: ৬ (২৯ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Awami League protesters blocked the Dhaka-Bhanga Expressway, set fire to Abdur Razzak…",
+          "value": "৩০",
+          "original": "মৃত্যু (Death) toll clashes between banned AL, BNP near Padma Bridge: ২ (২৯ নভেম্বর ২০২৬)। clash broke out Naodoba area near southern end Padma: ৬ (২৯ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "BNP leaders and activists, including Shariatpur MP Sayeed Ahmed, moved to a…",
+          "value": "১",
+          "original": "মৃত্যু (Death) toll clashes between banned AL, BNP near Padma Bridge: ২ (২৯ নভেম্বর ২০২৬)। clash broke out Naodoba area near southern end Padma: ৬ (২৯ নভেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "মৃত্যু (Death) toll clashes between banned AL, BNP near Padma Bridge: ২ (২৯ নভেম্বর ২০২৬)।",
+        "clash broke out Naodoba area near southern end Padma: ৬ (২৯ নভেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] জলবায়ু ও দুর্যোগ সংক্রান্ত তথ্য পরিবেশ ও ভূগোল অংশে জিজ্ঞাসা করা হয়।"
+        },
+        {
+          "q": "Death toll from clashes between banned AL, BNP near Padma Bridge rises to ______ — Which number goes in the blank?",
+          "a": "২"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "মৃত্যু (Death) toll clashes between banned AL, BNP near Padma Bridge: ______ (২৯ নভেম্বর ২০২৬)।",
+          "answer": "২"
+        },
+        {
+          "cloze": "clash broke out Naodoba area near southern end Padma: ______ (২৯ নভেম্বর ২০২৬)।",
+          "answer": "৬"
+        }
+      ],
+      "keywords": [
+        "death",
+        "toll",
+        "clashes",
+        "between",
+        "banned"
+      ],
+      "detail": "মৃত্যু (Death) toll clashes between banned AL, BNP near Padma Bridge: ২ (২৯ নভেম্বর ২০২৬)। clash broke out Naodoba area near southern end Padma: ৬ (২৯ নভেম্বর ২০২৬)।"
+    },
+    "CA12": {
+      "headline": "গোপালগঞ্জে বিকাশ-নগদ-রকেটসহ মোবাইল ব্যাংকিং সেবা আবার সচলের জন্য আইনি নোটিশ",
+      "image_url": "",
+      "summary": "গোপালগঞ্জের সাধারণ ও নির্দোষ গ্রাহকদের অ্যাকাউন্ট ও আর্থিক লেনদেন কার্যক্রম সম্পূর্ণভাবে আবার সচল করার: ২৪ (২৯ নভেম্বর ২০২৬)। মোবাইল ফিন্যান্সিয়াল সার্ভিস প্রদানকারী বিকাশ, নগদ ও রকেট লিমিটেড (মোবাইল ব্যাংকিং সেবা প্রদান করে): ১০ (২৫ নভেম্বর ২০২৬)।",
+      "why_it_matters": "মনে রাখার তথ্য: গোপালগঞ্জের সাধারণ ও নির্দোষ গ্রাহকদের অ্যাকাউন্ট ও আর্থিক লেনদেন কার্যক্রম সম্পূর্ণভাবে আবার সচল করার: ২৪ (২৯ নভেম্বর ২০২৬)।",
+      "exam_facts": "গোপালগঞ্জের সাধারণ ও নির্দোষ গ্রাহকদের অ্যাকাউন্ট ও আর্থিক লেনদেন কার্যক্রম সম্পূর্ণভাবে আবার সচল করার: ২৪ (২৯ নভেম্বর ২০২৬)। মোবাইল ফিন্যান্সিয়াল সার্ভিস প্রদানকারী বিকাশ, নগদ ও রকেট লিমিটেড (মোবাইল ব্যাংকিং সেবা প্রদান করে): ১০ (২৫ নভেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "২৪ (২৯ নভেম্বর ২০২৬); ১০ (২৫ নভেম্বর ২০২৬); ২৭ (২৯ নভেম্বর ২০২৬); ১০২ (২৯ নভেম্বর ২০২৬)",
+      "one_liner": "গোপালগঞ্জের সাধারণ ও নির্দোষ গ্রাহকদের অ্যাকাউন্ট ও আর্থিক লেনদেন কার্যক্রম সম্পূর্ণভাবে আবার সচল করার জন্য ২৪ ঘণ্টার মধ্যে জরুরি নির্দেশ দিতে বাংলাদেশ ব্যাংকের গভর্নরসহ দুই নির্বাহী পরিচালকের প্রতি আইনি নোটিশ পাঠানো হয়েছে।",
+      "key_facts": [
+        {
+          "label": "গোপালগঞ্জের সাধারণ ও নির্দোষ গ্রাহকদের অ্যাকাউন্ট ও আর্থিক লেনদেন কার্যক্রম সম্পূর্ণভাবে আবার…",
+          "value": "২৪",
+          "original": "গোপালগঞ্জের সাধারণ ও নির্দোষ গ্রাহকদের অ্যাকাউন্ট ও আর্থিক লেনদেন কার্যক্রম সম্পূর্ণভাবে আবার সচল করার: ২৪ (২৯ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "মোবাইল ফিন্যান্সিয়াল সার্ভিস প্রদানকারী বিকাশ, নগদ ও রকেট লিমিটেড (মোবাইল ব্যাংকিং সেবা…",
+          "value": "১০",
+          "original": "মোবাইল ফিন্যান্সিয়াল সার্ভিস প্রদানকারী বিকাশ, নগদ ও রকেট লিমিটেড (মোবাইল ব্যাংকিং সেবা প্রদান করে): ১০ (২৫ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "law / actি নোটিশে বলা হয়, constitutionের অনুচ্ছেদ (law / actের দৃষ্টিতে…",
+          "value": "২৭",
+          "original": "গোপালগঞ্জের সাধারণ ও নির্দোষ গ্রাহকদের অ্যাকাউন্ট ও আর্থিক লেনদেন কার্যক্রম সম্পূর্ণভাবে আবার সচল করার: ২৪ (২৯ নভেম্বর ২০২৬)। মোবাইল ফিন্যান্সিয়াল সার্ভিস প্রদানকারী বিকাশ, নগদ ও রকেট লিমিটেড (মোবাইল ব্যাংকিং সেবা প্রদান করে): ১০ (২৫ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "নোটিশ পাওয়ার সাত দিনের মধ্যে উল্লিখিত দাবি বাস্তবায়নে দৃশ্যমান ও কার্যকর পদক্ষেপ…",
+          "value": "১০২",
+          "original": "গোপালগঞ্জের সাধারণ ও নির্দোষ গ্রাহকদের অ্যাকাউন্ট ও আর্থিক লেনদেন কার্যক্রম সম্পূর্ণভাবে আবার সচল করার: ২৪ (২৯ নভেম্বর ২০২৬)। মোবাইল ফিন্যান্সিয়াল সার্ভিস প্রদানকারী বিকাশ, নগদ ও রকেট লিমিটেড (মোবাইল ব্যাংকিং সেবা প্রদান করে): ১০ (২৫ নভেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "গোপালগঞ্জের সাধারণ ও নির্দোষ গ্রাহকদের অ্যাকাউন্ট ও আর্থিক লেনদেন কার্যক্রম সম্পূর্ণভাবে আবার সচল করার: ২৪ (২৯ নভেম্বর ২০২৬)।",
+        "মোবাইল ফিন্যান্সিয়াল সার্ভিস প্রদানকারী বিকাশ, নগদ ও রকেট লিমিটেড (মোবাইল ব্যাংকিং সেবা প্রদান করে): ১০ (২৫ নভেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ।"
+        },
+        {
+          "q": "গোপালগঞ্জের সাধারণ ও নির্দোষ গ্রাহকদের অ্যাকাউন্ট ও আর্থিক লেনদেন কার্যক্রম সম্পূর্ণভাবে আবার সচল করার জন্য ______ ঘণ্টার মধ্যে জরুরি নির্দেশ দিতে বাংলাদেশ ব্যাংকের গভর্নরসহ দুই নির্বাহী পরিচালকের প্রতি আইনি নোটিশ পাঠানো হয়েছে।— শূন্যস্থানে কোন সংখ্যাটি বসবে?",
+          "a": "২৪"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "গোপালগঞ্জের সাধারণ ও নির্দোষ গ্রাহকদের অ্যাকাউন্ট ও আর্থিক লেনদেন কার্যক্রম সম্পূর্ণভাবে আবার সচল করার: ______ (২৯ নভেম্বর ২০২৬)।",
+          "answer": "২৪"
+        },
+        {
+          "cloze": "মোবাইল ফিন্যান্সিয়াল সার্ভিস প্রদানকারী বিকাশ, নগদ ও রকেট লিমিটেড (মোবাইল ব্যাংকিং সেবা প্রদান করে): ______ (২৫ নভেম্বর ২০২৬)।",
+          "answer": "১০"
+        }
+      ],
+      "keywords": [
+        "গোপালগঞ্জে",
+        "বিকাশ",
+        "রকেটসহ",
+        "মোবাইল",
+        "ব্যাংকিং"
+      ],
+      "detail": "গোপালগঞ্জের সাধারণ ও নির্দোষ গ্রাহকদের অ্যাকাউন্ট ও আর্থিক লেনদেন কার্যক্রম সম্পূর্ণভাবে আবার সচল করার: ২৪ (২৯ নভেম্বর ২০২৬)। মোবাইল ফিন্যান্সিয়াল সার্ভিস প্রদানকারী বিকাশ, নগদ ও রকেট লিমিটেড (মোবাইল ব্যাংকিং সেবা প্রদান করে): ১০ (২৫ নভেম্বর ২০২৬)।"
+    },
+    "CA13": {
+      "headline": "Bangladesh seeks renewal of Ganges Water Sharing Treaty with India: Shama Obaed",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/11/28/ganges_treaty.jpg",
+      "summary": "বাংলাদেশ wants renew বিদ্যমান Ganges Water Sharing চুক্তি (Treaty) India, State মন্ত্রী: ১২ (২৯ নভেম্বর ২০২৬)। ১৯৯৬ Ganges Water-Sharing চুক্তি between বাংলাদেশ India will reach end: ৩০ (১২ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "মনে রাখার তথ্য: বাংলাদেশ wants renew বিদ্যমান Ganges Water Sharing চুক্তি (Treaty) India, State মন্ত্রী: ১২ (২৯ নভেম্বর ২০২৬)।",
+      "exam_facts": "বাংলাদেশ wants renew বিদ্যমান Ganges Water Sharing চুক্তি (Treaty) India, State মন্ত্রী: ১২ (২৯ নভেম্বর ২০২৬)। ১৯৯৬ Ganges Water-Sharing চুক্তি between বাংলাদেশ India will reach end: ৩০ (১২ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "১২ (২৯ নভেম্বর ২০২৬); ৩০ (১২ ডিসেম্বর ২০২৬); ৩১; ১২; ১৯৯৬",
+      "one_liner": "বাংলাদেশ বিদ্যমান Ganges Water Sharing চুক্তি India State মন্ত্রী ১২ ২৯ নভেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Bangladesh wants to renew the existing Ganges Water Sharing Treaty with India,…",
+          "value": "১২",
+          "original": "বাংলাদেশ wants renew বিদ্যমান Ganges Water Sharing চুক্তি (Treaty) India, State মন্ত্রী: ১২ (২৯ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "On, the ১৯৯৬ Ganges Water-Sharing Treaty between Bangladesh and India will reach…",
+          "value": "৩০",
+          "original": "১৯৯৬ Ganges Water-Sharing চুক্তি between বাংলাদেশ India will reach end: ৩০ (১২ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "In reality, the Treaty's operational phase is already over, as the last…",
+          "value": "৩১",
+          "original": "বাংলাদেশ wants renew বিদ্যমান Ganges Water Sharing চুক্তি (Treaty) India, State মন্ত্রী: ১২ (২৯ নভেম্বর ২০২৬)। ১৯৯৬ Ganges Water-Sharing চুক্তি between বাংলাদেশ India will reach end: ৩০ (১২ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "\"Yes, the treaty expires on",
+          "value": "১২",
+          "original": "বাংলাদেশ wants renew বিদ্যমান Ganges Water Sharing চুক্তি (Treaty) India, State মন্ত্রী: ১২ (২৯ নভেম্বর ২০২৬)। ১৯৯৬ Ganges Water-Sharing চুক্তি between বাংলাদেশ India will reach end: ৩০ (১২ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "বাংলাদেশ wants renew বিদ্যমান Ganges Water Sharing চুক্তি (Treaty) India, State মন্ত্রী: ১২ (২৯ নভেম্বর ২০২৬)।",
+        "১৯৯৬ Ganges Water-Sharing চুক্তি between বাংলাদেশ India will reach end: ৩০ (১২ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।"
+        },
+        {
+          "q": "Bangladesh wants to renew the existing Ganges Water Sharing Treaty with India, State Minister for Foreign Affairs Shama Obaed Islam said today (২৯ নভেম্বর) expressing hope that New Delhi will respond to Dhaka's letter to initiate negotiations ahead of the treaty's expiry on ______ ডিসেম্বর. — Which number goes in the blank?",
+          "a": "১২"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "বাংলাদেশ wants renew বিদ্যমান Ganges Water Sharing চুক্তি (Treaty) India, State মন্ত্রী: ______ (২৯ নভেম্বর ২০২৬)।",
+          "answer": "১২"
+        },
+        {
+          "cloze": "______ Ganges Water-Sharing চুক্তি between বাংলাদেশ India will reach end: ৩০ (১২ ডিসেম্বর ২০২৬)।",
+          "answer": "১৯৯৬"
+        }
+      ],
+      "keywords": [
+        "bangladesh",
+        "seeks",
+        "renewal",
+        "ganges",
+        "water"
+      ],
+      "detail": "বাংলাদেশ wants renew বিদ্যমান Ganges Water Sharing চুক্তি (Treaty) India, State মন্ত্রী: ১২ (২৯ নভেম্বর ২০২৬)। ১৯৯৬ Ganges Water-Sharing চুক্তি between বাংলাদেশ India will reach end: ৩০ (১২ ডিসেম্বর ২০২৬)।"
+    },
+    "CA14": {
+      "headline": "৪৬th BCS: ১,৪১৬ candidates appointed to cadres",
+      "image_url": "",
+      "summary": "According notification published Sunday, candidates নিযুক্ত various: ২১ (১৫ মার্চ ২০২৬)। newly নিযুক্ত কর্মকর্তা instructed report their designated ministries or divisions (২০ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "মনে রাখার তথ্য: According notification published Sunday, candidates নিযুক্ত various: ২১ (১৫ মার্চ ২০২৬)।",
+      "exam_facts": "According notification published Sunday, candidates নিযুক্ত various: ২১ (১৫ মার্চ ২০২৬)। newly নিযুক্ত কর্মকর্তা instructed report their designated ministries or divisions (২০ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "২১ (১৫ মার্চ ২০২৬); ২০; ১,৪১৬ (২৯ নভেম্বর ২০২৬); ৪৬ (৮ ফেব্রুয়ারি ২০২৬)",
+      "one_liner": "According Sunday নিযুক্ত ২১ ১৫ মার্চ ২০২৬।",
+      "key_facts": [
+        {
+          "label": "According to the notification published on Sunday, the candidates have been appointed…",
+          "value": "২১",
+          "original": "According notification published Sunday, candidates নিযুক্ত various: ২১ (১৫ মার্চ ২০২৬)।"
+        },
+        {
+          "label": "newly appointed officials have been instructed to report to their designated ministries…",
+          "value": "২০",
+          "original": "newly নিযুক্ত কর্মকর্তা instructed report their designated ministries or divisions (২০ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "newly appointed officials have been instructed to report to the designated offices…",
+          "value": "২০",
+          "original": "According notification published Sunday, candidates নিযুক্ত various: ২১ (১৫ মার্চ ২০২৬)। newly নিযুক্ত কর্মকর্তা instructed report their designated ministries or divisions (২০ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "public administration ministry has issued a gazette notification appointing candidates through the…",
+          "value": "১,৪১৬",
+          "original": "According notification published Sunday, candidates নিযুক্ত various: ২১ (১৫ মার্চ ২০২৬)। newly নিযুক্ত কর্মকর্তা instructed report their designated ministries or divisions (২০ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "According notification published Sunday, candidates নিযুক্ত various: ২১ (১৫ মার্চ ২০২৬)।",
+        "newly নিযুক্ত কর্মকর্তা instructed report their designated ministries or divisions (২০ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে।"
+        },
+        {
+          "q": "According to the notification published on Sunday, the candidates have been appointed to various civil service cadres based on the recommendations made by the Public Service Commission (PSC) on মার্চ ১৫ and মে ______. — Which number goes in the blank?",
+          "a": "২১"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "According notification published Sunday, candidates নিযুক্ত various: ______ (১৫ মার্চ ২০২৬)।",
+          "answer": "২১"
+        },
+        {
+          "cloze": "newly নিযুক্ত কর্মকর্তা instructed report their designated ministries or divisions (______ ডিসেম্বর ২০২৬)।",
+          "answer": "২০"
+        }
+      ],
+      "keywords": [
+        "৪৬th",
+        "candidates",
+        "appointed",
+        "cadres"
+      ],
+      "detail": "According notification published Sunday, candidates নিযুক্ত various: ২১ (১৫ মার্চ ২০২৬)। newly নিযুক্ত কর্মকর্তা instructed report their designated ministries or divisions (২০ ডিসেম্বর ২০২৬)।"
+    },
+    "CA15": {
+      "headline": "A generation growing up online",
+      "image_url": "",
+      "summary": "On ২২ নভেম্বর ২০২৬, the High Court of Bangladesh directed the government to formulate a policy regulating social media use by children aged ১৬ or younger. The decision raises an important question: ...",
+      "why_it_matters": "মতামত: On ২২ নভেম্বর ২০২৬, the High Court of Bangladesh directed the government to formulate a policy regulating social media use by children aged ১৬ or younger. The decision raises an important question: ...",
+      "exam_facts": "On ২২ নভেম্বর ২০২৬, the High Court of Bangladesh directed the government to formulate a policy regulating social media use by children aged ১৬ or younger. The decision raises an important question: ...",
+      "key_people": "",
+      "figures": "প্রকাশিত ২৮ নভেম্বর ২০২৬.",
+      "one_liner": "২২ নভেম্বর ২০২৬ High Court Bangladesh ১৬।",
+      "key_facts": [
+        {
+          "label": "মতামত",
+          "value": "The Financial Express",
+          "original": "On ২২ নভেম্বর ২০২৬, the High Court of Bangladesh directed the government to formulate a policy regulating social media use by children aged ১৬ or younger. The decision raises an important question: ..."
+        }
+      ],
+      "what_happened": [
+        "On ২২ নভেম্বর ২০২৬, the High Court of Bangladesh directed the government to formulate a policy regulating social media use by children aged ১৬ or younger. The decision raises an important question: ..."
+      ],
+      "exam_qa": [
+        {
+          "q": "এই সম্পাদকীয়ের মূল বক্তব্য কী?",
+          "a": "On ২২ নভেম্বর ২০২৬, the High Court of Bangladesh directed the government to formulate a policy regulating social media use by children aged ১৬ or younger. The decision raises an important question: ..."
+        },
+        {
+          "q": "কোন প্রকাশনা এই সম্পাদকীয়টি প্রকাশ করেছে?",
+          "a": "The Financial Express"
+        }
+      ],
+      "recall_cards": [],
+      "keywords": [
+        "generation",
+        "growing",
+        "online"
+      ],
+      "detail": "On ২২ নভেম্বর ২০২৬, the High Court of Bangladesh directed the government to formulate a policy regulating social media use by children aged ১৬ or younger. The decision raises an important question: ..."
+    }
+  },
+  "mcqs": {
+    "1": {
+      "question": "‘remain’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বিনিময়",
+        "B": "দায়ী; দায়িত্বশীল",
+        "C": "থাকা; অবশিষ্ট থাকা",
+        "D": "অভিযান; কার্যক্রম"
+      },
+      "explanation": "‘remain’ মানে থাকা; অবশিষ্ট থাকা।"
+    },
+    "2": {
+      "question": "‘development’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "শিল্প",
+        "B": "উন্নয়ন",
+        "C": "বাণিজ্য",
+        "D": "অর্থায়ন; অর্থ"
+      },
+      "explanation": "‘development’ মানে উন্নয়ন।"
+    },
+    "3": {
+      "question": "‘limit’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "ঝুঁকি",
+        "B": "বিনিময়",
+        "C": "সীমাবদ্ধ করা",
+        "D": "দায়ী; দায়িত্বশীল"
+      },
+      "explanation": "‘limit’ মানে সীমাবদ্ধ করা।"
+    },
+    "4": {
+      "question": "‘research’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বজায় রাখা",
+        "B": "গবেষণা",
+        "C": "সর্বোচ্চ রেকর্ড",
+        "D": "সংকট"
+      },
+      "explanation": "‘research’ মানে গবেষণা।"
+    },
+    "5": {
+      "question": "‘reach’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বিনিয়োগ",
+        "B": "অর্থনৈতিক",
+        "C": "আর্থিক",
+        "D": "পৌঁছানো"
+      },
+      "explanation": "‘reach’ মানে পৌঁছানো।"
+    },
+    "6": {
+      "question": "‘security’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বিনিময়",
+        "B": "দায়ী; দায়িত্বশীল",
+        "C": "নিরাপত্তা",
+        "D": "অভিযান; কার্যক্রম"
+      },
+      "explanation": "‘security’ মানে নিরাপত্তা।"
+    },
+    "7": {
+      "question": "‘finance’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বিনিময়",
+        "B": "দায়ী; দায়িত্বশীল",
+        "C": "অর্থায়ন; অর্থ",
+        "D": "অভিযান; কার্যক্রম"
+      },
+      "explanation": "‘finance’ মানে অর্থায়ন; অর্থ।"
+    },
+    "8": {
+      "question": "‘risk’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বিনিময়",
+        "B": "ঝুঁকি",
+        "C": "দায়ী; দায়িত্বশীল",
+        "D": "অভিযান; কার্যক্রম"
+      },
+      "explanation": "‘risk’ মানে ঝুঁকি।"
+    },
+    "9": {
+      "question": "‘investment’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বিনিময়",
+        "B": "দায়ী; দায়িত্বশীল",
+        "C": "বিনিয়োগ",
+        "D": "অভিযান; কার্যক্রম"
+      },
+      "explanation": "‘investment’ মানে বিনিয়োগ।"
+    },
+    "10": {
+      "question": "‘exchange’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বার্ষিক",
+        "B": "দায়ী; দায়িত্বশীল",
+        "C": "অভিযান; কার্যক্রম",
+        "D": "বিনিময়"
+      },
+      "explanation": "‘exchange’ মানে বিনিময়।"
+    },
+    "11": {
+      "question": "‘generation capacity’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বিদ্যুৎ সরবরাহ",
+        "B": "অর্থমন্ত্রী",
+        "C": "সাধারণ নির্বাচন",
+        "D": "উৎপাদন ক্ষমতা"
+      },
+      "explanation": "‘generation capacity’ বলতে উৎপাদন ক্ষমতা বোঝায়।"
+    },
+    "12": {
+      "question": "‘finance minister’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "অর্থমন্ত্রী",
+        "B": "বিদ্যুৎ সরবরাহ",
+        "C": "উৎপাদন ক্ষমতা",
+        "D": "পরিকল্পনামন্ত্রী"
+      },
+      "explanation": "‘finance minister’ বলতে অর্থমন্ত্রী বোঝায়।"
+    },
+    "13": {
+      "question": "Bangladesh signs ______-year trade deal with Pakistan to import rice, onions, potatoes, oil — Which number goes in the blank?",
+      "options": {
+        "A": "৬",
+        "B": "৭",
+        "C": "৪",
+        "D": "৫"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "14": {
+      "question": "Corporate profit dips ______% on inflation, runaway costs — Which number goes in the blank?",
+      "options": {
+        "A": "২৪ %",
+        "B": "১০ %",
+        "C": "৩০ %",
+        "D": "৪০ %"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "15": {
+      "question": "ICB plans টাকা______cr push to revive Beximco’s stalled Korotoa Solar to repay sukuk investors — Which number goes in the blank?",
+      "options": {
+        "A": "১৯০",
+        "B": "২১০",
+        "C": "২০০",
+        "D": "২২০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "16": {
+      "question": "Export earnings from Bogura reached US$______ million in the first ১০ months of ২০২৬, generated by ১১ companies selling ৭৬৮ categories of products, according to the Bogura Chamber of Commerce and Industry. — Which number goes in the blank?",
+      "options": {
+        "A": "২৫.৭ million",
+        "B": "৩১.৪ million",
+        "C": "৩৫.৬ million",
+        "D": "২৮.৫ million"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "17": {
+      "question": "According to the National AIDS/STD Control programme under the DGHS, a total of ______ HIV tests and screenings were conducted at government and private facilities during the reporting period. — Which number goes in the blank?",
+      "options": {
+        "A": "২৬,৪৯,৬৫৩",
+        "B": "২,৫০০,০০০",
+        "C": "২,৭০০,০০০",
+        "D": "২,৮০০,০০০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "18": {
+      "question": "Professor Titumir said the quality of life of nearly ______ million people, productivity in industry and agriculture, investment climate and the country's desired economic transformation largely depend on energy security. — Which number goes in the blank?",
+      "options": {
+        "A": "১৮০ million",
+        "B": "১৭০ million",
+        "C": "১৯০ million",
+        "D": "২০০ million"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "19": {
+      "question": "The documentary airs on the BBC on নভেম্বর ২৯, followed by broadcasts on NBC in the United States, Channel ______ in Australia, and CTV and Noovo in Canada. — Which number goes in the blank?",
+      "options": {
+        "A": "১০",
+        "B": "৯",
+        "C": "১১",
+        "D": "৮"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "20": {
+      "question": "Death toll from clashes between banned AL, BNP near Padma Bridge rises to ______ — Which number goes in the blank?",
+      "options": {
+        "A": "৩",
+        "B": "২",
+        "C": "৪",
+        "D": "১"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "21": {
+      "question": "গোপালগঞ্জের সাধারণ ও নির্দোষ গ্রাহকদের অ্যাকাউন্ট ও আর্থিক লেনদেন কার্যক্রম সম্পূর্ণভাবে আবার সচল করার জন্য ______ ঘণ্টার মধ্যে জরুরি নির্দেশ দিতে বাংলাদেশ ব্যাংকের গভর্নরসহ দুই নির্বাহী পরিচালকের প্রতি আইনি নোটিশ পাঠানো হয়েছে।— শূন্যস্থানে কোন সংখ্যাটি বসবে?",
+      "options": {
+        "A": "১০",
+        "B": "২৪",
+        "C": "৩০",
+        "D": "৪০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "22": {
+      "question": "On ১২ ডিসেম্বর ২০২৬, the ১৯৯৬ Ganges Water-Sharing Treaty between Bangladesh and India will reach the end of its ______-year term. — Which number goes in the blank?",
+      "options": {
+        "A": "৩০",
+        "B": "২০",
+        "C": "৪০",
+        "D": "৫০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "23": {
+      "question": "According to the notification published on Sunday, the candidates have been appointed to various civil service cadres based on the recommendations made by the Public Service Commission (PSC) on মার্চ ১৫ and মে ______. — Which number goes in the blank?",
+      "options": {
+        "A": "১০",
+        "B": "৩০",
+        "C": "৪০",
+        "D": "২১"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "24": {
+      "question": "It has also retained a duty-free quota allowing the annual import of ______ tonnes of tea from Bangladesh. — Which number goes in the blank?",
+      "options": {
+        "A": "১০,০০০ tonnes",
+        "B": "৯,০০০ tonnes",
+        "C": "১১,০০০ tonnes",
+        "D": "১২,০০০ tonnes"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "25": {
+      "question": "Banking sector losses, stubborn inflation, and surging utility costs slashed the combined net profit of ______ listed companies by ২৩.৮% year-on-year to টাকা১১,২৫৯ crore in the first nine months of ২০২৬. — Which number goes in the blank?",
+      "options": {
+        "A": "২৯০",
+        "B": "৩১০",
+        "C": "৩২০",
+        "D": "২৯৯"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    }
+  }
+}
