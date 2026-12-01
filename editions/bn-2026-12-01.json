@@ -1,0 +1,1188 @@
+{
+  "edition_date": "2026-12-01",
+  "status": "published",
+  "language": "bn",
+  "english_fallback_allowed": false,
+  "note": "Bengali overlay rendered from the v2 engine's Bangla fact lines (fact_lines) and sanitised v2 questions. Figures, dates, names and money are rendered in authentic Bengali: Bangla digits, Bangla month names, Taka as টাকা/কোটি/লাখ, and Bengali transliterations of proper nouns. Source publication names stay as in English. English fallback is disabled for this overlay (english_fallback_allowed is false).",
+  "stories": {
+    "CA01": {
+      "headline": "Govt offices to run ৯am-৫pm from Tuesday; Cabinet approves speedy trial ordinance amendment",
+      "image_url": "",
+      "summary": "Govt offices run am-৫pm Tuesday; মন্ত্রিসভা speedy trial অধ্যাদেশ amendment: ৯। মন্ত্রিসভা gave final অনুমোদন draft “Speedy Trial Tribunal (Amendment) (২০২৬)। proposed amendment Speedy Trial Tribunal আইন (Act), ২০০২, aims ensure speedy।",
+      "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
+      "exam_facts": "Govt offices run am-৫pm Tuesday; মন্ত্রিসভা speedy trial অধ্যাদেশ amendment: ৯। মন্ত্রিসভা gave final অনুমোদন draft “Speedy Trial Tribunal (Amendment) (২০২৬)। proposed amendment Speedy Trial Tribunal আইন (Act), ২০০২, aims ensure speedy।",
+      "key_people": "",
+      "figures": "৯; ২০২৬; ২০০২; ৮",
+      "one_liner": "Govt Tuesday মন্ত্রিসভা অধ্যাদেশ ৯ ৩০ নভেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Govt offices to run am-৫pm from Tuesday; Cabinet approves speedy trial ordinance…",
+          "value": "৯",
+          "original": "Govt offices run am-৫pm Tuesday; মন্ত্রিসভা speedy trial অধ্যাদেশ amendment: ৯।"
+        },
+        {
+          "label": "Cabinet also gave final approval to the draft of the “Speedy Trial…",
+          "value": "২০২৬",
+          "original": "মন্ত্রিসভা gave final অনুমোদন draft “Speedy Trial Tribunal (Amendment) (২০২৬)।"
+        },
+        {
+          "label": "proposed amendment to the Speedy Trial Tribunal Act, ২০০২, aims to ensure…",
+          "value": "২০০২",
+          "original": "proposed amendment Speedy Trial Tribunal আইন (Act), ২০০২, aims ensure speedy।"
+        },
+        {
+          "label": "Cabinet also approved a proposal to revise income tax rates for textile…",
+          "value": "২০২৬",
+          "original": "Govt offices run am-৫pm Tuesday; মন্ত্রিসভা speedy trial অধ্যাদেশ amendment: ৯। মন্ত্রিসভা gave final অনুমোদন draft “Speedy Trial Tribunal (Amendment) (২০২৬)। proposed amendment Speedy Trial Tribunal আইন (Act), ২০০২, aims ensure speedy।"
+        }
+      ],
+      "what_happened": [
+        "Govt offices run am-৫pm Tuesday; মন্ত্রিসভা speedy trial অধ্যাদেশ amendment: ৯।",
+        "মন্ত্রিসভা gave final অনুমোদন draft “Speedy Trial Tribunal (Amendment) (২০২৬)।",
+        "proposed amendment Speedy Trial Tribunal আইন (Act), ২০০২, aims ensure speedy।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।"
+        },
+        {
+          "q": "Govt offices to run ______am-৫pm from Tuesday; Cabinet approves speedy trial ordinance amendment — Which number goes in the blank?",
+          "a": "৯"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "Govt offices run am-______pm Tuesday; মন্ত্রিসভা speedy trial অধ্যাদেশ amendment: ৯।",
+          "answer": "৫"
+        },
+        {
+          "cloze": "মন্ত্রিসভা gave final অনুমোদন draft “Speedy Trial Tribunal (Amendment) (______)।",
+          "answer": "২০২৬"
+        }
+      ],
+      "keywords": [
+        "govt",
+        "offices",
+        "tuesday",
+        "cabinet",
+        "approves"
+      ],
+      "detail": "Govt offices to run ৯am-৫pm from Tuesday; Cabinet approves speedy trial ordinance amendment (৩০ নভেম্বর ২০২৬)। Govt offices run am-৫pm Tuesday; মন্ত্রিসভা speedy trial অধ্যাদেশ amendment: ৯। [পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়। মনে রাখুন: মন্ত্রিসভা gave final অনুমোদন draft “Speedy Trial Tribunal (Amendment) (২০২৬)।"
+    },
+    "CA02": {
+      "headline": "Spain's conservatives win election, expected to rule with far right",
+      "image_url": "",
+      "summary": "Spain's opposition People's Party leader Alberto Nunez Feijoo waves supporters party's (২৯ নভেম্বর ২০২৬)। centre-right People's Party won Spain's নির্বাচন Sunday form: ২০ (৩০ নভেম্বর ২০২৬)। প্রধানমন্ত্রী Pedro Sanchez, who governed fragile minority coalitions since ২০১৮ (৩০ নভেম্বর ২০২৬)।",
+      "why_it_matters": "প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।",
+      "exam_facts": "Spain's opposition People's Party leader Alberto Nunez Feijoo waves supporters party's (২৯ নভেম্বর ২০২৬)। centre-right People's Party won Spain's নির্বাচন Sunday form: ২০ (৩০ নভেম্বর ২০২৬)। প্রধানমন্ত্রী Pedro Sanchez, who governed fragile minority coalitions since ২০১৮ (৩০ নভেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "২৯; ২০ (৩০ নভেম্বর ২০২৬); ২০১৮; ৯৯.৭ percent (৩০ নভেম্বর ২০২৬); ১১৬ (৩০ নভেম্বর ২০২৬)",
+      "one_liner": "Spain's People's Party Alberto Nunez Feijoo ২৯ নভেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Spain's opposition People's Party leader Alberto Nunez Feijoo waves to supporters at…",
+          "value": "২৯",
+          "original": "Spain's opposition People's Party leader Alberto Nunez Feijoo waves supporters party's (২৯ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "centre-right People's Party won Spain's election on Sunday and is expected to…",
+          "value": "২০",
+          "original": "centre-right People's Party won Spain's নির্বাচন Sunday form: ২০ (৩০ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Prime Minister Pedro Sanchez, who has governed with fragile minority coalitions since…",
+          "value": "২০১৮",
+          "original": "প্রধানমন্ত্রী Pedro Sanchez, who governed fragile minority coalitions since ২০১৮ (৩০ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "With per cent of votes counted, the People's Party was projected to…",
+          "value": "৯৯.৭ percent",
+          "original": "Spain's opposition People's Party leader Alberto Nunez Feijoo waves supporters party's (২৯ নভেম্বর ২০২৬)। centre-right People's Party won Spain's নির্বাচন Sunday form: ২০ (৩০ নভেম্বর ২০২৬)। প্রধানমন্ত্রী Pedro Sanchez, who governed fragile minority coalitions since ২০১৮ (৩০ নভেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "Spain's opposition People's Party leader Alberto Nunez Feijoo waves supporters party's (২৯ নভেম্বর ২০২৬)।",
+        "centre-right People's Party won Spain's নির্বাচন Sunday form: ২০ (৩০ নভেম্বর ২০২৬)।",
+        "প্রধানমন্ত্রী Pedro Sanchez, who governed fragile minority coalitions since ২০১৮ (৩০ নভেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।"
+        },
+        {
+          "q": "Spain's opposition People's Party leader Alberto Nunez Feijoo waves to supporters at the party's কী (২৯ নভেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "Spain's opposition People's Party leader Alberto Nunez Feijoo waves to supporters at the party's headquarters following exit poll results, on the day of the general election, in Madrid, Spain, ২৯ নভেম্বর, ২০২৬."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "Spain's opposition People's Party leader Alberto Nunez Feijoo waves supporters party's (______ নভেম্বর ২০২৬)।",
+          "answer": "২৯"
+        },
+        {
+          "cloze": "centre-right People's Party won Spain's নির্বাচন Sunday form: ______ (৩০ নভেম্বর ২০২৬)।",
+          "answer": "২০"
+        }
+      ],
+      "keywords": [
+        "spain's",
+        "conservatives",
+        "election",
+        "expected",
+        "rule"
+      ],
+      "detail": "Spain's conservatives win election, expected to rule with far right (৩০ নভেম্বর ২০২৬)। Spain's opposition People's Party leader Alberto Nunez Feijoo waves supporters party's (২৯ নভেম্বর ২০২৬)। [পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ। মনে রাখুন: centre-right People's Party won Spain's নির্বাচন Sunday form: ২০ (৩০ নভেম্বর ২০২৬)।"
+    },
+    "CA03": {
+      "headline": "Bangladesh secures $৬২.৯mn COP৩১ climate grants",
+      "image_url": "",
+      "summary": "People cross flooded street tricycle following torrential rain Dhaka, বাংলাদেশ (১২ জুলাই ২০২৬)। According বিশ্বব্যাংক (World Bank) estimates, বাংলাদেশ, one দেশগুলো that contributed least: ১৫.২ বিলিয়ন (৩০ নভেম্বর ২০২৬)। বাংলাদেশ will receive grant euros ($৩২.৯ million) Global Shield: ৩০ মিলিয়ন (৩০ নভেম্বর ২০২৬)।",
+      "why_it_matters": "আন্তর্জাতিক সংস্থার সিদ্ধান্ত বাংলাদেশের অর্থনীতি ও কূটনীতির সঙ্গে যুক্ত বলে পরীক্ষায় আসে।",
+      "exam_facts": "People cross flooded street tricycle following torrential rain Dhaka, বাংলাদেশ (১২ জুলাই ২০২৬)। According বিশ্বব্যাংক (World Bank) estimates, বাংলাদেশ, one দেশগুলো that contributed least: ১৫.২ বিলিয়ন (৩০ নভেম্বর ২০২৬)। বাংলাদেশ will receive grant euros ($৩২.৯ million) Global Shield: ৩০ মিলিয়ন (৩০ নভেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "১২; ১৫.২ billion (৩০ নভেম্বর ২০২৬); ৩০ million (৩০ নভেম্বর ২০২৬); ২০ million (৩০ নভেম্বর ২০২৬); ৬২.৯ USD (৩০ নভেম্বর ২০২৬)",
+      "one_liner": "People Dhaka বাংলাদেশ ১২ জুলাই ২০২৬।",
+      "key_facts": [
+        {
+          "label": "People cross a flooded street on tricycle following torrential rain in Dhaka,…",
+          "value": "১২",
+          "original": "People cross flooded street tricycle following torrential rain Dhaka, বাংলাদেশ (১২ জুলাই ২০২৬)।"
+        },
+        {
+          "label": "According to World Bank estimates, Bangladesh, one of the countries that has…",
+          "value": "১৫.২ billion",
+          "original": "According বিশ্বব্যাংক (World Bank) estimates, বাংলাদেশ, one দেশগুলো that contributed least: ১৫.২ বিলিয়ন (৩০ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Bangladesh will also receive a grant of euros ($৩২.৯ million) from the…",
+          "value": "৩০ million",
+          "original": "বাংলাদেশ will receive grant euros ($৩২.৯ million) Global Shield: ৩০ মিলিয়ন (৩০ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Mintoo said Bangladesh could receive a further euros, taking total funding to…",
+          "value": "২০ million",
+          "original": "People cross flooded street tricycle following torrential rain Dhaka, বাংলাদেশ (১২ জুলাই ২০২৬)। According বিশ্বব্যাংক (World Bank) estimates, বাংলাদেশ, one দেশগুলো that contributed least: ১৫.২ বিলিয়ন (৩০ নভেম্বর ২০২৬)। বাংলাদেশ will receive grant euros ($৩২.৯ million) Global Shield: ৩০ মিলিয়ন (৩০ নভেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "People cross flooded street tricycle following torrential rain Dhaka, বাংলাদেশ (১২ জুলাই ২০২৬)।",
+        "According বিশ্বব্যাংক (World Bank) estimates, বাংলাদেশ, one দেশগুলো that contributed least: ১৫.২ বিলিয়ন (৩০ নভেম্বর ২০২৬)।",
+        "বাংলাদেশ will receive grant euros ($৩২.৯ million) Global Shield: ৩০ মিলিয়ন (৩০ নভেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] আন্তর্জাতিক সংস্থার সিদ্ধান্ত বাংলাদেশের অর্থনীতি ও কূটনীতির সঙ্গে যুক্ত বলে পরীক্ষায় আসে।"
+        },
+        {
+          "q": "People cross a flooded street on tricycle following torrential rain in Dhaka, Bangladesh কী (১২ জুলাই ২০২৬ অনুযায়ী)?",
+          "a": "People cross a flooded street on tricycle following torrential rain in Dhaka, Bangladesh, জুলাই ১২, ২০২৬."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "People cross flooded street tricycle following torrential rain Dhaka, বাংলাদেশ (______ জুলাই ২০২৬)।",
+          "answer": "১২"
+        },
+        {
+          "cloze": "According বিশ্বব্যাংক (World Bank) estimates, বাংলাদেশ, one দেশগুলো that contributed least: ______ বিলিয়ন (৩০ নভেম্বর ২০২৬)।",
+          "answer": "১৫.২"
+        }
+      ],
+      "keywords": [
+        "bangladesh",
+        "secures",
+        "cop৩১",
+        "climate",
+        "grants"
+      ],
+      "detail": "Bangladesh secures $৬২.৯mn COP৩১ climate grants (৩০ নভেম্বর ২০২৬)। People cross flooded street tricycle following torrential rain Dhaka, বাংলাদেশ (১২ জুলাই ২০২৬)। [পটভূমি] আন্তর্জাতিক সংস্থার সিদ্ধান্ত বাংলাদেশের অর্থনীতি ও কূটনীতির সঙ্গে যুক্ত বলে পরীক্ষায় আসে। মনে রাখুন: According বিশ্বব্যাংক (World Bank) estimates, বাংলাদেশ, one দেশগুলো that contributed least: ১৫.২ বিলিয়ন (৩০ নভেম্বর ২০২৬)।"
+    },
+    "CA04": {
+      "headline": "No one will be elected without votes, vows EC's Sanaullah",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/30/received_1373855391368651.jpeg",
+      "summary": "commission will show no leniency towards electoral malpractice or partisan conduct, ( (৩০ নভেম্বর ২০২৬)। Referring নির্বাচন-related legal disputes, Sanaullah petitions filed: ৫০ (৩০ নভেম্বর ২০২৬) (২৭)। দেশগুলো allowed expatriates ভোট national elections, only ২৩: ৯৮ (৩০ নভেম্বর ২০২৬)।",
+      "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
+      "exam_facts": "commission will show no leniency towards electoral malpractice or partisan conduct, ( (৩০ নভেম্বর ২০২৬)। Referring নির্বাচন-related legal disputes, Sanaullah petitions filed: ৫০ (৩০ নভেম্বর ২০২৬) (২৭)। দেশগুলো allowed expatriates ভোট national elections, only ২৩: ৯৮ (৩০ নভেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৩০; ৫০ (৩০ নভেম্বর ২০২৬); ৯৮ (৩০ নভেম্বর ২০২৬)",
+      "one_liner": "EC's Sanaullah।",
+      "key_facts": [
+        {
+          "label": "commission will show no leniency towards electoral malpractice or partisan conduct, he…",
+          "value": "৩০",
+          "original": "commission will show no leniency towards electoral malpractice or partisan conduct, ( (৩০ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Referring to election-related legal disputes, Sanaullah said around petitions had been filed…",
+          "value": "৫০",
+          "original": "Referring নির্বাচন-related legal disputes, Sanaullah petitions filed: ৫০ (৩০ নভেম্বর ২০২৬) (২৭)।"
+        },
+        {
+          "label": "He said around countries allowed expatriates to vote in national elections, while…",
+          "value": "৯৮",
+          "original": "দেশগুলো allowed expatriates ভোট national elections, only ২৩: ৯৮ (৩০ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Election Commissioner Brigadier General (retd) Abul Fazal Md Sanaullah has pledged that…",
+          "value": "৩০ নভেম্বর ২০২৬",
+          "original": "commission will show no leniency towards electoral malpractice or partisan conduct, ( (৩০ নভেম্বর ২০২৬)। Referring নির্বাচন-related legal disputes, Sanaullah petitions filed: ৫০ (৩০ নভেম্বর ২০২৬) (২৭)। দেশগুলো allowed expatriates ভোট national elections, only ২৩: ৯৮ (৩০ নভেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "commission will show no leniency towards electoral malpractice or partisan conduct, ( (৩০ নভেম্বর ২০২৬)।",
+        "Referring নির্বাচন-related legal disputes, Sanaullah petitions filed: ৫০ (৩০ নভেম্বর ২০২৬) (২৭)।",
+        "দেশগুলো allowed expatriates ভোট national elections, only ২৩: ৯৮ (৩০ নভেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।"
+        },
+        {
+          "q": "commission will show no leniency towards electoral malpractice or partisan conduct, he said ( কী (৩০ নভেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "The commission will show no leniency towards electoral malpractice or partisan conduct, he said today (৩০ নভেম্বর) at a meeting with political parties at the Election Commission building in Agargaon, Dhaka."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "commission will show no leniency towards electoral malpractice or partisan conduct, ( (______ নভেম্বর ২০২৬)।",
+          "answer": "৩০"
+        },
+        {
+          "cloze": "Referring নির্বাচন-related legal disputes, Sanaullah petitions filed: ______ (৩০ নভেম্বর ২০২৬) (২৭)।",
+          "answer": "৫০"
+        }
+      ],
+      "keywords": [
+        "elected",
+        "without",
+        "votes",
+        "vows",
+        "ec's"
+      ],
+      "detail": "No one will be elected without votes, vows EC's Sanaullah (৩০ নভেম্বর ২০২৬)। commission will show no leniency towards electoral malpractice or partisan conduct, ( (৩০ নভেম্বর ২০২৬)। [পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়। মনে রাখুন: Referring নির্বাচন-related legal disputes, Sanaullah petitions filed: ৫০ (৩০ নভেম্বর ২০২৬) (২৭)।"
+    },
+    "CA05": {
+      "headline": "Bangladesh's biggest merchandise import sources in FY২৬",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/30/import.png",
+      "summary": "Meanwhile, আমদানি United States surged $৩.৫৯ billion FY২৬, up: ৩২ % (৩০ নভেম্বর ২০২৬) (২.৭১)। merchandise আমদানি (import) / আমদানি FY২৬ / আমদানি / বাংলাদেশ’s আমদানি / বাংলাদেশ / TBS (৩০ নভেম্বর ২০২৬)।",
+      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+      "exam_facts": "Meanwhile, আমদানি United States surged $৩.৫৯ billion FY২৬, up: ৩২ % (৩০ নভেম্বর ২০২৬) (২.৭১)। merchandise আমদানি (import) / আমদানি FY২৬ / আমদানি / বাংলাদেশ’s আমদানি / বাংলাদেশ / TBS (৩০ নভেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৩২ % (৩০ নভেম্বর ২০২৬); ২৬",
+      "one_liner": "Meanwhile আমদানি United States $৩.৫৯ FY২৬ ৩২ % (৩০ নভেম্বর ২০২৬) ২.৭১।",
+      "key_facts": [
+        {
+          "label": "Meanwhile, imports from the United States surged to $৩.৫৯ billion in FY২৬,…",
+          "value": "৩২ %",
+          "original": "Meanwhile, আমদানি United States surged $৩.৫৯ billion FY২৬, up: ৩২ % (৩০ নভেম্বর ২০২৬) (২.৭১)।"
+        },
+        {
+          "label": "merchandise import / import FY২৬ / Import / Bangladesh’s import / Bangladesh…",
+          "value": "২৬",
+          "original": "merchandise আমদানি (import) / আমদানি FY২৬ / আমদানি / বাংলাদেশ’s আমদানি / বাংলাদেশ / TBS (৩০ নভেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "Meanwhile, আমদানি United States surged $৩.৫৯ billion FY২৬, up: ৩২ % (৩০ নভেম্বর ২০২৬) (২.৭১)।",
+        "merchandise আমদানি (import) / আমদানি FY২৬ / আমদানি / বাংলাদেশ’s আমদানি / বাংলাদেশ / TBS (৩০ নভেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+        },
+        {
+          "q": "Meanwhile, imports from the United States surged ______% to $৩.৫৯ billion in FY২৬, up from $২.৭১ billion a year earlier, pushing it up from fifth to fourth among Bangladesh's largest import partners and overtaking Singapore, which slipped to fifth place. — Which number goes in the blank?",
+          "a": "৩২ %"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "Meanwhile, আমদানি United States surged $______ billion FY২৬, up: ৩২ % (৩০ নভেম্বর ২০২৬) (২.৭১)।",
+          "answer": "৩.৫৯"
+        },
+        {
+          "cloze": "merchandise আমদানি (import) / আমদানি FY______ / আমদানি / বাংলাদেশ’s আমদানি / বাংলাদেশ / TBS (৩০ নভেম্বর ২০২৬)।",
+          "answer": "২৬"
+        }
+      ],
+      "keywords": [
+        "bangladesh's",
+        "biggest",
+        "merchandise",
+        "import",
+        "sources"
+      ],
+      "detail": "Bangladesh's biggest merchandise import sources in FY২৬ (৩০ নভেম্বর ২০২৬)। Meanwhile, আমদানি United States surged $৩.৫৯ billion FY২৬, up: ৩২ % (৩০ নভেম্বর ২০২৬) (২.৭১)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: merchandise আমদানি (import) / আমদানি FY২৬ / আমদানি / বাংলাদেশ’s আমদানি / বাংলাদেশ / TBS (৩০ নভেম্বর ২০২৬)।"
+    },
+    "CA06": {
+      "headline": "Bangladesh signs ৫-year trade deal with Pakistan to import rice, onions, potatoes, oil",
+      "image_url": "",
+      "summary": "five-বছর MoU between TCB Trading Corporation Pakistan (২৯ নভেম্বর ২০২৬)। বাংলাদেশ ৫-বছর বাণিজ্য চুক্তি Pakistan আমদানি (import) rice, onions, potatoes, oil (২৯ নভেম্বর ২০২৬)। retained duty-free quota annual আমদানি tea: ১০,০০০ টন (২৯ নভেম্বর ২০২৬)।",
+      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+      "exam_facts": "five-বছর MoU between TCB Trading Corporation Pakistan (২৯ নভেম্বর ২০২৬)। বাংলাদেশ ৫-বছর বাণিজ্য চুক্তি Pakistan আমদানি (import) rice, onions, potatoes, oil (২৯ নভেম্বর ২০২৬)। retained duty-free quota annual আমদানি tea: ১০,০০০ টন (২৯ নভেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "২৯; ৫; ১০,০০০ tonnes (২৯ নভেম্বর ২০২৬); ২",
+      "one_liner": "MoU TCB Trading Corporation Pakistan ২৯ নভেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "five-year MoU is signed between the TCB and the Trading Corporation of…",
+          "value": "২৯",
+          "original": "five-বছর MoU between TCB Trading Corporation Pakistan (২৯ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Bangladesh signs ৫-year trade deal with Pakistan to import rice, onions, potatoes,…",
+          "value": "৫",
+          "original": "বাংলাদেশ ৫-বছর বাণিজ্য চুক্তি Pakistan আমদানি (import) rice, onions, potatoes, oil (২৯ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "It has also retained a duty-free quota allowing the annual import of…",
+          "value": "১০,০০০ tonnes",
+          "original": "retained duty-free quota annual আমদানি tea: ১০,০০০ টন (২৯ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "new avenue for government-to-government (G২G) trade cooperation with Pakistan has opened up,…",
+          "value": "২",
+          "original": "five-বছর MoU between TCB Trading Corporation Pakistan (২৯ নভেম্বর ২০২৬)। বাংলাদেশ ৫-বছর বাণিজ্য চুক্তি Pakistan আমদানি (import) rice, onions, potatoes, oil (২৯ নভেম্বর ২০২৬)। retained duty-free quota annual আমদানি tea: ১০,০০০ টন (২৯ নভেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "five-বছর MoU between TCB Trading Corporation Pakistan (২৯ নভেম্বর ২০২৬)।",
+        "বাংলাদেশ ৫-বছর বাণিজ্য চুক্তি Pakistan আমদানি (import) rice, onions, potatoes, oil (২৯ নভেম্বর ২০২৬)।",
+        "retained duty-free quota annual আমদানি tea: ১০,০০০ টন (২৯ নভেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+        },
+        {
+          "q": "five-year MoU is signed between the TCB and the Trading Corporation of Pakistan at কী (২৯ নভেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "A five-year MoU is signed between the TCB and the Trading Corporation of Pakistan at the Bangladesh Secretariat in Dhaka on ২৯ নভেম্বর ২০২৬ Courtesy of the Ministry of Commerce"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "five-বছর MoU between TCB Trading Corporation Pakistan (______ নভেম্বর ২০২৬)।",
+          "answer": "২৯"
+        },
+        {
+          "cloze": "বাংলাদেশ ______-বছর বাণিজ্য চুক্তি Pakistan আমদানি (import) rice, onions, potatoes, oil (২৯ নভেম্বর ২০২৬)।",
+          "answer": "৫"
+        }
+      ],
+      "keywords": [
+        "bangladesh",
+        "signs",
+        "year",
+        "trade",
+        "deal"
+      ],
+      "detail": "Bangladesh signs ৫-year trade deal with Pakistan to import rice, onions, potatoes, oil (২৯ নভেম্বর ২০২৬)। five-বছর MoU between TCB Trading Corporation Pakistan (২৯ নভেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: বাংলাদেশ ৫-বছর বাণিজ্য চুক্তি Pakistan আমদানি (import) rice, onions, potatoes, oil (২৯ নভেম্বর ২০২৬)।"
+    },
+    "CA07": {
+      "headline": "Record heatwaves trigger unprecedented drop in global river, reservoir levels: Study",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/30/image-451630-1796006774.jpeg",
+      "summary": "grim picture emerged comprehensive study titled \"Abrupt surface water decline during: ৩৯৪ (২৬ নভেম্বর ২০২৬) (২০২৩; ২০২৪)। idea study originated during preparation World Meteorological Organization's (WMO) (৩০ নভেম্বর ২০২৬) (২০২৪)। study found that South America alone accounted total global reduction: ৭০.৪ % (৩০ নভেম্বর ২০২৬)।",
+      "why_it_matters": "বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।",
+      "exam_facts": "grim picture emerged comprehensive study titled \"Abrupt surface water decline during: ৩৯৪ (২৬ নভেম্বর ২০২৬) (২০২৩; ২০২৪)। idea study originated during preparation World Meteorological Organization's (WMO) (৩০ নভেম্বর ২০২৬) (২০২৪)। study found that South America alone accounted total global reduction: ৭০.৪ % (৩০ নভেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৩৯৪ (২৬ নভেম্বর ২০২৬); ২০২৪; ৭০.৪ % (৩০ নভেম্বর ২০২৬); ৪০ (৩০ নভেম্বর ২০২৬); ২০২৩",
+      "one_liner": "\"Abrupt ৩৯৪ (২৬ নভেম্বর ২০২৬) ২০২৩; ২০২৪।",
+      "key_facts": [
+        {
+          "label": "This grim picture emerged in a comprehensive study titled \"Abrupt surface water…",
+          "value": "৩৯৪",
+          "original": "grim picture emerged comprehensive study titled \"Abrupt surface water decline during: ৩৯৪ (২৬ নভেম্বর ২০২৬) (২০২৩; ২০২৪)।"
+        },
+        {
+          "label": "idea for the study originated during the preparation of the World Meteorological…",
+          "value": "২০২৪",
+          "original": "idea study originated during preparation World Meteorological Organization's (WMO) (৩০ নভেম্বর ২০২৬) (২০২৪)।"
+        },
+        {
+          "label": "study found that South America alone accounted for of the total global…",
+          "value": "৭০.৪ %",
+          "original": "study found that South America alone accounted total global reduction: ৭০.৪ % (৩০ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Due to severe drought in the autumn of ২০২৩, water levels in…",
+          "value": "৪০",
+          "original": "grim picture emerged comprehensive study titled \"Abrupt surface water decline during: ৩৯৪ (২৬ নভেম্বর ২০২৬) (২০২৩; ২০২৪)। idea study originated during preparation World Meteorological Organization's (WMO) (৩০ নভেম্বর ২০২৬) (২০২৪)। study found that South America alone accounted total global reduction: ৭০.৪ % (৩০ নভেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "grim picture emerged comprehensive study titled \"Abrupt surface water decline during: ৩৯৪ (২৬ নভেম্বর ২০২৬) (২০২৩; ২০২৪)।",
+        "idea study originated during preparation World Meteorological Organization's (WMO) (৩০ নভেম্বর ২০২৬) (২০২৪)।",
+        "study found that South America alone accounted total global reduction: ৭০.৪ % (৩০ নভেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।"
+        },
+        {
+          "q": "This grim picture emerged in a comprehensive study titled \"Abrupt surface water decline during ২০২৩–২০২৪ record warming\", published on ২৬ নভেম্বর in Volume ______ of the international scientific journal Science. — Which number goes in the blank?",
+          "a": "৩৯৪"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "grim picture emerged comprehensive study titled \"Abrupt surface water decline during: ______ (২৬ নভেম্বর ২০২৬) (২০২৩; ২০২৪)।",
+          "answer": "৩৯৪"
+        },
+        {
+          "cloze": "idea study originated during preparation World Meteorological Organization's (WMO) (______ নভেম্বর ২০২৬) (২০২৪)।",
+          "answer": "৩০"
+        }
+      ],
+      "keywords": [
+        "record",
+        "heatwaves",
+        "trigger",
+        "unprecedented",
+        "drop"
+      ],
+      "detail": "Record heatwaves trigger unprecedented drop in global river, reservoir levels: Study (৩০ নভেম্বর ২০২৬)। grim picture emerged comprehensive study titled \"Abrupt surface water decline during: ৩৯৪ (২৬ নভেম্বর ২০২৬) (২০২৩; ২০২৪)। [পটভূমি] বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে। মনে রাখুন: idea study originated during preparation World Meteorological Organization's (WMO) (৩০ নভেম্বর ২০২৬) (২০২৪)।"
+    },
+    "CA08": {
+      "headline": "UCB receives $১bn in remittances in first ১১ months of ২০২৬",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/30/pr_photo_ucb_receives_usd_1_billion_in_remittances_in_11_months_16x9_0.png",
+      "summary": "UCB receiving remittances reflected collective efforts employees, contributions: ১ বিলিয়ন (৩০ নভেম্বর ২০২৬)। UCB receives bn remittances first ১১ মাস ২০২৬: ১ মার্কিন ডলার (৩০ নভেম্বর ২০২৬)। highlighted role remittances supporting বৈদেশিক মুদ্রা inflows, strengthening বিদেশি (৩০ নভেম্বর ২০২৬)।",
+      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+      "exam_facts": "UCB receiving remittances reflected collective efforts employees, contributions: ১ বিলিয়ন (৩০ নভেম্বর ২০২৬)। UCB receives bn remittances first ১১ মাস ২০২৬: ১ মার্কিন ডলার (৩০ নভেম্বর ২০২৬)। highlighted role remittances supporting বৈদেশিক মুদ্রা inflows, strengthening বিদেশি (৩০ নভেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "১ billion (৩০ নভেম্বর ২০২৬); ১ USD (৩০ নভেম্বর ২০২৬)",
+      "one_liner": "UCB ১ বিলিয়ন ৩০ নভেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "UCB said receiving in remittances reflected the collective efforts of its employees,…",
+          "value": "১ billion",
+          "original": "UCB receiving remittances reflected collective efforts employees, contributions: ১ বিলিয়ন (৩০ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "UCB receives bn in remittances in first ১১ months of ২০২৬",
+          "value": "১ USD",
+          "original": "UCB receives bn remittances first ১১ মাস ২০২৬: ১ মার্কিন ডলার (৩০ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "It also highlighted the role of remittances in supporting foreign exchange inflows,…",
+          "value": "৩০ নভেম্বর ২০২৬",
+          "original": "highlighted role remittances supporting বৈদেশিক মুদ্রা inflows, strengthening বিদেশি (৩০ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "To mark the milestone, the bank organised a special programme attended by…",
+          "value": "৩০ নভেম্বর ২০২৬",
+          "original": "UCB receiving remittances reflected collective efforts employees, contributions: ১ বিলিয়ন (৩০ নভেম্বর ২০২৬)। UCB receives bn remittances first ১১ মাস ২০২৬: ১ মার্কিন ডলার (৩০ নভেম্বর ২০২৬)। highlighted role remittances supporting বৈদেশিক মুদ্রা inflows, strengthening বিদেশি (৩০ নভেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "UCB receiving remittances reflected collective efforts employees, contributions: ১ বিলিয়ন (৩০ নভেম্বর ২০২৬)।",
+        "UCB receives bn remittances first ১১ মাস ২০২৬: ১ মার্কিন ডলার (৩০ নভেম্বর ২০২৬)।",
+        "highlighted role remittances supporting বৈদেশিক মুদ্রা inflows, strengthening বিদেশি (৩০ নভেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+        },
+        {
+          "q": "UCB said receiving $______ billion in remittances reflected the collective efforts of its employees, the contributions of its global remittance partners and the continued trust of Bangladeshi expatriates. — Which number goes in the blank?",
+          "a": "১ billion"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "UCB receiving remittances reflected collective efforts employees, contributions: ______ বিলিয়ন (৩০ নভেম্বর ২০২৬)।",
+          "answer": "১"
+        },
+        {
+          "cloze": "UCB receives bn remittances first ______ মাস ২০২৬: ১ মার্কিন ডলার (৩০ নভেম্বর ২০২৬)।",
+          "answer": "১১"
+        }
+      ],
+      "keywords": [
+        "receives",
+        "remittances",
+        "first",
+        "months",
+        "২০২৬"
+      ],
+      "detail": "UCB receives $১bn in remittances in first ১১ months of ২০২৬ (৩০ নভেম্বর ২০২৬)। UCB receiving remittances reflected collective efforts employees, contributions: ১ বিলিয়ন (৩০ নভেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: UCB receives bn remittances first ১১ মাস ২০২৬: ১ মার্কিন ডলার (৩০ নভেম্বর ২০২৬)।"
+    },
+    "CA09": {
+      "headline": "তাইওয়ানে স্থানীয় নির্বাচনে ক্ষমতাসীন দলের জয়জয়কার, চীনের হুমকি",
+      "image_url": "",
+      "summary": "নজর এখন ২০২৮ সালের প্রেসিডেন্ট নির্বাচনে (২৯ নভেম্বর ২০২৬) (২০২৮)। ২০২৮ সালের শুরুর দিকে তাইওয়ানে প্রেসিডেন্ট নির্বাচন (২৯ নভেম্বর ২০২৬) (২০২৮)।",
+      "why_it_matters": "প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।",
+      "exam_facts": "নজর এখন ২০২৮ সালের প্রেসিডেন্ট নির্বাচনে (২৯ নভেম্বর ২০২৬) (২০২৮)। ২০২৮ সালের শুরুর দিকে তাইওয়ানে প্রেসিডেন্ট নির্বাচন (২৯ নভেম্বর ২০২৬) (২০২৮)।",
+      "key_people": "",
+      "figures": "২০২৮",
+      "one_liner": "নজর এখন ২০২৮ সালের প্রেসিডেন্ট নির্বাচনে (২৯ নভেম্বর ২০২৬) (২০২৮)।",
+      "key_facts": [
+        {
+          "label": "নজর এখন ২০২৮ সালের প্রেসিডেন্ট নির্বাচনে",
+          "value": "২০২৮",
+          "original": "নজর এখন ২০২৮ সালের প্রেসিডেন্ট নির্বাচনে (২৯ নভেম্বর ২০২৬) (২০২৮)।"
+        },
+        {
+          "label": "২০২৮ সালের শুরুর দিকে তাইওয়ানে প্রেসিডেন্ট নির্বাচন",
+          "value": "২০২৮",
+          "original": "২০২৮ সালের শুরুর দিকে তাইওয়ানে প্রেসিডেন্ট নির্বাচন (২৯ নভেম্বর ২০২৬) (২০২৮)।"
+        }
+      ],
+      "what_happened": [
+        "নজর এখন ২০২৮ সালের প্রেসিডেন্ট নির্বাচনে (২৯ নভেম্বর ২০২৬) (২০২৮)।",
+        "২০২৮ সালের শুরুর দিকে তাইওয়ানে প্রেসিডেন্ট নির্বাচন (২৯ নভেম্বর ২০২৬) (২০২৮)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।"
+        },
+        {
+          "q": "নজর এখন ২০২৮ সালের প্রেসিডেন্ট নির্বাচনে কী (২৯ নভেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "নজর এখন ২০২৮ সালের প্রেসিডেন্ট নির্বাচনে"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "নজর এখন ______ সালের প্রেসিডেন্ট নির্বাচনে (২৯ নভেম্বর ২০২৬) (২০২৮)।",
+          "answer": "২০২৮"
+        },
+        {
+          "cloze": "______ সালের শুরুর দিকে তাইওয়ানে প্রেসিডেন্ট নির্বাচন (২৯ নভেম্বর ২০২৬) (২০২৮)।",
+          "answer": "২০২৮"
+        }
+      ],
+      "keywords": [
+        "তাইওয়ানে",
+        "স্থানীয়",
+        "নির্বাচনে",
+        "ক্ষমতাসীন",
+        "দলের"
+      ],
+      "detail": "তাইওয়ানে স্থানীয় নির্বাচনে ক্ষমতাসীন দলের জয়জয়কার, চীনের হুমকি (২৯ নভেম্বর ২০২৬)। নজর এখন ২০২৮ সালের প্রেসিডেন্ট নির্বাচনে (২৯ নভেম্বর ২০২৬) (২০২৮)। [পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ। মনে রাখুন: ২০২৮ সালের শুরুর দিকে তাইওয়ানে প্রেসিডেন্ট নির্বাচন (২৯ নভেম্বর ২০২৬) (২০২৮)।"
+    },
+    "CA10": {
+      "headline": "Court orders freezing of টাকা৫৫cr assets linked to Kazi Zafarullah, family",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/01/05/kazi_zafarullah.jpeg",
+      "summary": "Dhaka Metropolitan Senior Special Judge Mohammad Shahjahan Kabir passed order ( ) following (৩০ নভেম্বর ২০২৬)। আদালত ordered freezing those assets following application filed অধীনে: ৫৬৩ (৫ অক্টোবর ২০২৬)। According ACC's findings, assets worth found হিসাব Kazi: ১২.০৩ কোটি (১ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
+      "exam_facts": "Dhaka Metropolitan Senior Special Judge Mohammad Shahjahan Kabir passed order ( ) following (৩০ নভেম্বর ২০২৬)। আদালত ordered freezing those assets following application filed অধীনে: ৫৬৩ (৫ অক্টোবর ২০২৬)। According ACC's findings, assets worth found হিসাব Kazi: ১২.০৩ কোটি (১ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৩০; ৫৬৩ (৫ অক্টোবর ২০২৬); ১২.০৩ crore (১ ডিসেম্বর ২০২৬); ১২.২০ crore (১ ডিসেম্বর ২০২৬)",
+      "one_liner": "Dhaka Metropolitan Senior Special Judge Mohammad Shahjahan Kabir ৩০ নভেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Dhaka Metropolitan Senior Special Judge Mohammad Shahjahan Kabir passed the order (…",
+          "value": "৩০",
+          "original": "Dhaka Metropolitan Senior Special Judge Mohammad Shahjahan Kabir passed order ( ) following (৩০ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "On, the court ordered the freezing of those assets following an application…",
+          "value": "৫৬৩",
+          "original": "আদালত ordered freezing those assets following application filed অধীনে: ৫৬৩ (৫ অক্টোবর ২০২৬)।"
+        },
+        {
+          "label": "According to the ACC's findings, assets worth were found in accounts held…",
+          "value": "১২.০৩ crore",
+          "original": "According ACC's findings, assets worth found হিসাব Kazi: ১২.০৩ কোটি (১ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Their eldest son, Kazi Omar Zafar, has assets worth, while their younger…",
+          "value": "১২.২০ crore",
+          "original": "Dhaka Metropolitan Senior Special Judge Mohammad Shahjahan Kabir passed order ( ) following (৩০ নভেম্বর ২০২৬)। আদালত ordered freezing those assets following application filed অধীনে: ৫৬৩ (৫ অক্টোবর ২০২৬)। According ACC's findings, assets worth found হিসাব Kazi: ১২.০৩ কোটি (১ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "Dhaka Metropolitan Senior Special Judge Mohammad Shahjahan Kabir passed order ( ) following (৩০ নভেম্বর ২০২৬)।",
+        "আদালত ordered freezing those assets following application filed অধীনে: ৫৬৩ (৫ অক্টোবর ২০২৬)।",
+        "According ACC's findings, assets worth found হিসাব Kazi: ১২.০৩ কোটি (১ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।"
+        },
+        {
+          "q": "Dhaka Metropolitan Senior Special Judge Mohammad Shahjahan Kabir passed the order ( ) following কী (৩০ নভেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "Dhaka Metropolitan Senior Special Judge Mohammad Shahjahan Kabir passed the order yesterday (৩০ নভেম্বর) following an application filed by the Anti-Corruption Commission (ACC)."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "Dhaka Metropolitan Senior Special Judge Mohammad Shahjahan Kabir passed order ( ) following (______ নভেম্বর ২০২৬)।",
+          "answer": "৩০"
+        },
+        {
+          "cloze": "আদালত ordered freezing those assets following application filed অধীনে: ______ (৫ অক্টোবর ২০২৬)।",
+          "answer": "৫৬৩"
+        }
+      ],
+      "keywords": [
+        "court",
+        "orders",
+        "freezing",
+        "tk৫৫cr",
+        "assets"
+      ],
+      "detail": "Court orders freezing of টাকা৫৫cr assets linked to Kazi Zafarullah, family (১ ডিসেম্বর ২০২৬)। Dhaka Metropolitan Senior Special Judge Mohammad Shahjahan Kabir passed order ( ) following (৩০ নভেম্বর ২০২৬)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: আদালত ordered freezing those assets following application filed অধীনে: ৫৬৩ (৫ অক্টোবর ২০২৬)।"
+    },
+    "CA11": {
+      "headline": "Bangladesh targets ৫,০০০MW solar power by মার্চ ২০২৭: Energy minister",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/30/30th_nov_pr_16.jpg",
+      "summary": "Hasan Mehedi, member secretary বাংলাদেশ Group Ecology Development (BWGED): ৩৩৭ (৩০ নভেম্বর ২০২৬)। বাংলাদেশ targets solar বিদ্যুৎ মার্চ ২০২৭: জ্বালানি মন্ত্রী: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)। বাংলাদেশ aims add solar electricity national grid মার্চ ২০২৭: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)।",
+      "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
+      "exam_facts": "Hasan Mehedi, member secretary বাংলাদেশ Group Ecology Development (BWGED): ৩৩৭ (৩০ নভেম্বর ২০২৬)। বাংলাদেশ targets solar বিদ্যুৎ মার্চ ২০২৭: জ্বালানি মন্ত্রী: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)। বাংলাদেশ aims add solar electricity national grid মার্চ ২০২৭: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৩৩৭ (৩০ নভেম্বর ২০২৬); ৫,০০০ MW (৩০ নভেম্বর ২০২৬); ২৫ % (৩০ নভেম্বর ২০২৬); ৪০ % (৩০ নভেম্বর ২০২৬)",
+      "one_liner": "Hasan Mehedi বাংলাদেশ Group Ecology Development ৩৩৭ ৩০ নভেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Hasan Mehedi, member secretary of the Bangladesh Working Group on Ecology and…",
+          "value": "৩৩৭",
+          "original": "Hasan Mehedi, member secretary বাংলাদেশ Group Ecology Development (BWGED): ৩৩৭ (৩০ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Bangladesh targets solar power by মার্চ ২০২৭: Energy minister",
+          "value": "৫,০০০ MW",
+          "original": "বাংলাদেশ targets solar বিদ্যুৎ মার্চ ২০২৭: জ্বালানি মন্ত্রী: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Bangladesh aims to add of solar electricity to the national grid by…",
+          "value": "৫,০০০ MW",
+          "original": "বাংলাদেশ aims add solar electricity national grid মার্চ ২০২৭: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Hasan Mehedi said financing even of that target through public funds would…",
+          "value": "২৫ %",
+          "original": "Hasan Mehedi, member secretary বাংলাদেশ Group Ecology Development (BWGED): ৩৩৭ (৩০ নভেম্বর ২০২৬)। বাংলাদেশ targets solar বিদ্যুৎ মার্চ ২০২৭: জ্বালানি মন্ত্রী: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)। বাংলাদেশ aims add solar electricity national grid মার্চ ২০২৭: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "Hasan Mehedi, member secretary বাংলাদেশ Group Ecology Development (BWGED): ৩৩৭ (৩০ নভেম্বর ২০২৬)।",
+        "বাংলাদেশ targets solar বিদ্যুৎ মার্চ ২০২৭: জ্বালানি মন্ত্রী: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)।",
+        "বাংলাদেশ aims add solar electricity national grid মার্চ ২০২৭: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।"
+        },
+        {
+          "q": "Hasan Mehedi, member secretary of the Bangladesh Working Group on Ecology and Development (BWGED), presented the declaration on behalf of ______ delegates at the closing session in Dhaka on Monday (৩০ নভেম্বর). — Which number goes in the blank?",
+          "a": "৩৩৭"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "Hasan Mehedi, member secretary বাংলাদেশ Group Ecology Development (BWGED): ______ (৩০ নভেম্বর ২০২৬)।",
+          "answer": "৩৩৭"
+        },
+        {
+          "cloze": "বাংলাদেশ targets solar বিদ্যুৎ মার্চ ______: জ্বালানি মন্ত্রী: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)।",
+          "answer": "২০২৭"
+        }
+      ],
+      "keywords": [
+        "bangladesh",
+        "targets",
+        "০০০mw",
+        "solar",
+        "power"
+      ],
+      "detail": "Bangladesh targets ৫,০০০MW solar power by মার্চ ২০২৭: Energy minister (৩০ নভেম্বর ২০২৬)। Hasan Mehedi, member secretary বাংলাদেশ Group Ecology Development (BWGED): ৩৩৭ (৩০ নভেম্বর ২০২৬)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: বাংলাদেশ targets solar বিদ্যুৎ মার্চ ২০২৭: জ্বালানি মন্ত্রী: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)।"
+    },
+    "CA12": {
+      "headline": "HC stays ২% quota for education ministry employees' children in govt school admissions",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/26/highcourt.jpg",
+      "summary": "হাইকোর্ট (High Court) ( ) stayed provision reserving seats সরকার secondary school: ২ % (৩০ নভেম্বর ২০২৬)। সুপ্রিম কোর্ট (Supreme Court) lawyer Md Shahidul Islam sent legal notice সরকার (১৮ অক্টোবর ২০২৬)। পরে receiving no response, filed writ petition হাইকোর্ট (২৩ নভেম্বর ২০২৬)।",
+      "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
+      "exam_facts": "হাইকোর্ট (High Court) ( ) stayed provision reserving seats সরকার secondary school: ২ % (৩০ নভেম্বর ২০২৬)। সুপ্রিম কোর্ট (Supreme Court) lawyer Md Shahidul Islam sent legal notice সরকার (১৮ অক্টোবর ২০২৬)। পরে receiving no response, filed writ petition হাইকোর্ট (২৩ নভেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "২ % (৩০ নভেম্বর ২০২৬); ১৮; ২৩; ১৩; ২৮ (৩০ নভেম্বর ২০২৬)",
+      "one_liner": "হাইকোর্ট সরকার ২ % ৩০ নভেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "High Court ( ) stayed a provision reserving of seats in government…",
+          "value": "২ %",
+          "original": "হাইকোর্ট (High Court) ( ) stayed provision reserving seats সরকার secondary school: ২ % (৩০ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Supreme Court lawyer Md Shahidul Islam sent a legal notice to the…",
+          "value": "১৮",
+          "original": "সুপ্রিম কোর্ট (Supreme Court) lawyer Md Shahidul Islam sent legal notice সরকার (১৮ অক্টোবর ২০২৬)।"
+        },
+        {
+          "label": "After receiving no response, he filed a writ petition with the High…",
+          "value": "২৩",
+          "original": "পরে receiving no response, filed writ petition হাইকোর্ট (২৩ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "admission policy was published on",
+          "value": "১৩",
+          "original": "হাইকোর্ট (High Court) ( ) stayed provision reserving seats সরকার secondary school: ২ % (৩০ নভেম্বর ২০২৬)। সুপ্রিম কোর্ট (Supreme Court) lawyer Md Shahidul Islam sent legal notice সরকার (১৮ অক্টোবর ২০২৬)। পরে receiving no response, filed writ petition হাইকোর্ট (২৩ নভেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "হাইকোর্ট (High Court) ( ) stayed provision reserving seats সরকার secondary school: ২ % (৩০ নভেম্বর ২০২৬)।",
+        "সুপ্রিম কোর্ট (Supreme Court) lawyer Md Shahidul Islam sent legal notice সরকার (১৮ অক্টোবর ২০২৬)।",
+        "পরে receiving no response, filed writ petition হাইকোর্ট (২৩ নভেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।"
+        },
+        {
+          "q": "The High Court today (৩০ নভেম্বর) stayed a provision reserving ______% of seats in government secondary school admissions for the children of officials and employees of the Ministry of Education and its subordinate offices and agencies. — Which number goes in the blank?",
+          "a": "২ %"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "হাইকোর্ট (High Court) ( ) stayed provision reserving seats সরকার secondary school: ______ % (৩০ নভেম্বর ২০২৬)।",
+          "answer": "২"
+        },
+        {
+          "cloze": "সুপ্রিম কোর্ট (Supreme Court) lawyer Md Shahidul Islam sent legal notice সরকার (______ অক্টোবর ২০২৬)।",
+          "answer": "১৮"
+        }
+      ],
+      "keywords": [
+        "stays",
+        "quota",
+        "education",
+        "ministry",
+        "employees"
+      ],
+      "detail": "HC stays ২% quota for education ministry employees' children in govt school admissions (৩০ নভেম্বর ২০২৬)। হাইকোর্ট (High Court) ( ) stayed provision reserving seats সরকার secondary school: ২ % (৩০ নভেম্বর ২০২৬)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: সুপ্রিম কোর্ট (Supreme Court) lawyer Md Shahidul Islam sent legal notice সরকার (১৮ অক্টোবর ২০২৬)।"
+    },
+    "CA13": {
+      "headline": "HC issues rule over protection of Shaheed Dhirendranath Datta's ancestral home",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2023/02/01/court._photo_reuters.jpg",
+      "summary": "newspaper report published Aroma Datta recently put up signboard (৭ নভেম্বর ২০২৬)। Barrister Jyotirmoy Barua sent legal notice behalf Aroma Datta (১৬ নভেম্বর ২০২৬)। পরে Rahul Datta died বছর, Aroma Datta mutated property her (১৩ মে ২০২৬)।",
+      "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
+      "exam_facts": "newspaper report published Aroma Datta recently put up signboard (৭ নভেম্বর ২০২৬)। Barrister Jyotirmoy Barua sent legal notice behalf Aroma Datta (১৬ নভেম্বর ২০২৬)। পরে Rahul Datta died বছর, Aroma Datta mutated property her (১৩ মে ২০২৬)।",
+      "key_people": "",
+      "figures": "৭; ১৬; ১৩; ৩০; ৯",
+      "one_liner": "Aroma Datta ৭ নভেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "newspaper report published on said Aroma Datta had recently put up a…",
+          "value": "৭",
+          "original": "newspaper report published Aroma Datta recently put up signboard (৭ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "On, Barrister Jyotirmoy Barua sent a legal notice on behalf of Aroma…",
+          "value": "১৬",
+          "original": "Barrister Jyotirmoy Barua sent legal notice behalf Aroma Datta (১৬ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "After Rahul Datta died on this year, Aroma Datta mutated the property…",
+          "value": "১৩",
+          "original": "পরে Rahul Datta died বছর, Aroma Datta mutated property her (১৩ মে ২০২৬)।"
+        },
+        {
+          "label": "rule was issued ( ) following the preliminary hearing of a writ…",
+          "value": "৩০",
+          "original": "newspaper report published Aroma Datta recently put up signboard (৭ নভেম্বর ২০২৬)। Barrister Jyotirmoy Barua sent legal notice behalf Aroma Datta (১৬ নভেম্বর ২০২৬)। পরে Rahul Datta died বছর, Aroma Datta mutated property her (১৩ মে ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "newspaper report published Aroma Datta recently put up signboard (৭ নভেম্বর ২০২৬)।",
+        "Barrister Jyotirmoy Barua sent legal notice behalf Aroma Datta (১৬ নভেম্বর ২০২৬)।",
+        "পরে Rahul Datta died বছর, Aroma Datta mutated property her (১৩ মে ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।"
+        },
+        {
+          "q": "newspaper report published on said Aroma Datta had recently put up a signboard at কী (৭ নভেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "A newspaper report published on ৭ নভেম্বর said Aroma Datta had recently put up a signboard at the house claiming ownership through inheritance."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "newspaper report published Aroma Datta recently put up signboard (______ নভেম্বর ২০২৬)।",
+          "answer": "৭"
+        },
+        {
+          "cloze": "Barrister Jyotirmoy Barua sent legal notice behalf Aroma Datta (______ নভেম্বর ২০২৬)।",
+          "answer": "১৬"
+        }
+      ],
+      "keywords": [
+        "issues",
+        "rule",
+        "protection",
+        "shaheed",
+        "dhirendranath"
+      ],
+      "detail": "HC issues rule over protection of Shaheed Dhirendranath Datta's ancestral home (৩০ নভেম্বর ২০২৬)। newspaper report published Aroma Datta recently put up signboard (৭ নভেম্বর ২০২৬)। [পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়। মনে রাখুন: Barrister Jyotirmoy Barua sent legal notice behalf Aroma Datta (১৬ নভেম্বর ২০২৬)।"
+    },
+    "CA14": {
+      "headline": "Bangladesh hosts ৭২-member military delegation in Maldives to strengthen defence ties",
+      "image_url": "",
+      "summary": "Recalling বাংলাদেশের support Maldivian people during ২০০৪ tsunami, water সংকট (১৯)। কর্মসূচি, বড় General (Retd) Wais Waheed, first Maldivian officer graduate (২০০৩)। delegation, বৃহত্তম বাংলাদেশ visit Maldives history bilateral: ২৮ (৩)।",
+      "why_it_matters": "পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে।",
+      "exam_facts": "Recalling বাংলাদেশের support Maldivian people during ২০০৪ tsunami, water সংকট (১৯)। কর্মসূচি, বড় General (Retd) Wais Waheed, first Maldivian officer graduate (২০০৩)। delegation, বৃহত্তম বাংলাদেশ visit Maldives history bilateral: ২৮ (৩)।",
+      "key_people": "",
+      "figures": "২০০৪; ২০০৩; ২৮; ৭২; ৩০",
+      "one_liner": "Recalling বাংলাদেশের Maldivian ২০০৪ সংকট ১৯।",
+      "key_facts": [
+        {
+          "label": "Recalling Bangladesh's support for the Maldivian people during the ২০০৪ tsunami, the…",
+          "value": "২০০৪",
+          "original": "Recalling বাংলাদেশের support Maldivian people during ২০০৪ tsunami, water সংকট (১৯)।"
+        },
+        {
+          "label": "At the programme, Major General (Retd) Wais Waheed, the first Maldivian officer…",
+          "value": "২০০৩",
+          "original": "কর্মসূচি, বড় General (Retd) Wais Waheed, first Maldivian officer graduate (২০০৩)।"
+        },
+        {
+          "label": "delegation, the largest from Bangladesh to visit the Maldives in the history…",
+          "value": "২৮",
+          "original": "delegation, বৃহত্তম বাংলাদেশ visit Maldives history bilateral: ২৮ (৩)।"
+        },
+        {
+          "label": "Bangladesh High Commission in the Maldives has hosted a reception for a…",
+          "value": "৭২",
+          "original": "Recalling বাংলাদেশের support Maldivian people during ২০০৪ tsunami, water সংকট (১৯)। কর্মসূচি, বড় General (Retd) Wais Waheed, first Maldivian officer graduate (২০০৩)। delegation, বৃহত্তম বাংলাদেশ visit Maldives history bilateral: ২৮ (৩)।"
+        }
+      ],
+      "what_happened": [
+        "Recalling বাংলাদেশের support Maldivian people during ২০০৪ tsunami, water সংকট (১৯)।",
+        "কর্মসূচি, বড় General (Retd) Wais Waheed, first Maldivian officer graduate (২০০৩)।",
+        "delegation, বৃহত্তম বাংলাদেশ visit Maldives history bilateral: ২৮ (৩)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে।"
+        },
+        {
+          "q": "Recalling Bangladesh's support for the Maldivian people during the ২০০৪ tsunami, the water crisis কী?",
+          "a": "Recalling Bangladesh's support for the Maldivian people during the ২০০৪ tsunami, the water crisis in Malé and the Covid-১৯ pandemic, he said Bangladesh had provided food supplies, medicines, medical materials and other essential assistance during times of need."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "Recalling বাংলাদেশের support Maldivian people during ______ tsunami, water সংকট (১৯)।",
+          "answer": "২০০৪"
+        },
+        {
+          "cloze": "কর্মসূচি, বড় General (Retd) Wais Waheed, first Maldivian officer graduate (______)।",
+          "answer": "২০০৩"
+        }
+      ],
+      "keywords": [
+        "bangladesh",
+        "hosts",
+        "member",
+        "military",
+        "delegation"
+      ],
+      "detail": "Bangladesh hosts ৭২-member military delegation in Maldives to strengthen defence ties (৩০ নভেম্বর ২০২৬)। Recalling বাংলাদেশের support Maldivian people during ২০০৪ tsunami, water সংকট (১৯)। [পটভূমি] পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে। মনে রাখুন: কর্মসূচি, বড় General (Retd) Wais Waheed, first Maldivian officer graduate (২০০৩)।"
+    },
+    "CA15": {
+      "headline": "Rising fiscal strain: Time for austerity",
+      "image_url": "",
+      "summary": "The national budget dynamics paint an increasingly uneasy picture as the government faces mounting fiscal pressure. The country's fiscal balance has historically remained in deficit, hovering around ৪ ...",
+      "why_it_matters": "মতামত: The national budget dynamics paint an increasingly uneasy picture as the government faces mounting fiscal pressure. The country's fiscal balance has historically remained in deficit, hovering around ৪ ...",
+      "exam_facts": "The national budget dynamics paint an increasingly uneasy picture as the government faces mounting fiscal pressure. The country's fiscal balance has historically remained in deficit, hovering around ৪ ...",
+      "key_people": "",
+      "figures": "প্রকাশিত ২৯ নভেম্বর ২০২৬.",
+      "one_liner": "Rising Time।",
+      "key_facts": [
+        {
+          "label": "মতামত",
+          "value": "The Financial Express",
+          "original": "The national budget dynamics paint an increasingly uneasy picture as the government faces mounting fiscal pressure. The country's fiscal balance has historically remained in deficit, hovering around ৪ ..."
+        }
+      ],
+      "what_happened": [
+        "The national budget dynamics paint an increasingly uneasy picture as the government faces mounting fiscal pressure. The country's fiscal balance has historically remained in deficit, hovering around ৪ ..."
+      ],
+      "exam_qa": [
+        {
+          "q": "এই সম্পাদকীয়ের মূল বক্তব্য কী?",
+          "a": "The national budget dynamics paint an increasingly uneasy picture as the government faces mounting fiscal pressure. The country's fiscal balance has historically remained in deficit, hovering around ৪ ..."
+        },
+        {
+          "q": "কোন প্রকাশনা এই সম্পাদকীয়টি প্রকাশ করেছে?",
+          "a": "The Financial Express"
+        }
+      ],
+      "recall_cards": [],
+      "keywords": [
+        "rising",
+        "fiscal",
+        "strain",
+        "time",
+        "austerity"
+      ],
+      "detail": "The national budget dynamics paint an increasingly uneasy picture as the government faces mounting fiscal pressure. The country's fiscal balance has historically remained in deficit, hovering around ৪ ..."
+    }
+  },
+  "mcqs": {
+    "1": {
+      "question": "‘chief’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বুদ্ধিমত্তা",
+        "B": "কমিশন",
+        "C": "প্রধান; সর্বোচ্চ কর্মকর্তা",
+        "D": "নির্বাচন"
+      },
+      "explanation": "‘chief’ মানে প্রধান; সর্বোচ্চ কর্মকর্তা।"
+    },
+    "2": {
+      "question": "‘attend’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "প্রকাশ করা",
+        "B": "উপস্থিত থাকা; যোগ দেওয়া",
+        "C": "কৃত্রিম",
+        "D": "উদ্যোগ"
+      },
+      "explanation": "‘attend’ মানে উপস্থিত থাকা; যোগ দেওয়া।"
+    },
+    "3": {
+      "question": "‘international’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "আন্তর্জাতিক",
+        "B": "আলোচনা",
+        "C": "নেতা",
+        "D": "বক্তব্য দেওয়া; সম্বোধন করা"
+      },
+      "explanation": "‘international’ মানে আন্তর্জাতিক।"
+    },
+    "4": {
+      "question": "‘plan’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বুদ্ধিমত্তা",
+        "B": "কমিশন",
+        "C": "পরিকল্পনা",
+        "D": "নির্বাচন"
+      },
+      "explanation": "‘plan’ মানে পরিকল্পনা।"
+    },
+    "5": {
+      "question": "‘address’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বুদ্ধিমত্তা",
+        "B": "কমিশন",
+        "C": "বক্তব্য দেওয়া; সম্বোধন করা",
+        "D": "নির্বাচন"
+      },
+      "explanation": "‘address’ মানে বক্তব্য দেওয়া; সম্বোধন করা।"
+    },
+    "6": {
+      "question": "‘initiative’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বুদ্ধিমত্তা",
+        "B": "উদ্যোগ",
+        "C": "কমিশন",
+        "D": "নির্বাচন"
+      },
+      "explanation": "‘initiative’ মানে উদ্যোগ।"
+    },
+    "7": {
+      "question": "‘leader’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বুদ্ধিমত্তা",
+        "B": "কমিশন",
+        "C": "নির্বাচন",
+        "D": "নেতা"
+      },
+      "explanation": "‘leader’ মানে নেতা।"
+    },
+    "8": {
+      "question": "‘discussion’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বুদ্ধিমত্তা",
+        "B": "আলোচনা",
+        "C": "কমিশন",
+        "D": "নির্বাচন"
+      },
+      "explanation": "‘discussion’ মানে আলোচনা।"
+    },
+    "9": {
+      "question": "‘strengthen’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "চূড়ান্ত; শেষ",
+        "B": "বুদ্ধিমত্তা",
+        "C": "শক্তিশালী করা; জোরদার করা",
+        "D": "কমিশন"
+      },
+      "explanation": "‘strengthen’ মানে শক্তিশালী করা; জোরদার করা।"
+    },
+    "10": {
+      "question": "‘commission’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "কমিশন",
+        "B": "বুদ্ধিমত্তা",
+        "C": "বিচার; মামলার শুনানি",
+        "D": "খসড়া"
+      },
+      "explanation": "‘commission’ মানে কমিশন।"
+    },
+    "11": {
+      "question": "‘medical college’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "ঝুঁকি ব্যবস্থাপনা",
+        "B": "মেডিকেল কলেজ",
+        "C": "জলবায়ু বিনিয়োগ",
+        "D": "সরকারি কর্ম কমিশন"
+      },
+      "explanation": "‘medical college’ বলতে মেডিকেল কলেজ বোঝায়।"
+    },
+    "12": {
+      "question": "‘public administration’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "মানবিক সহায়তা",
+        "B": "ব্যাংক খাত",
+        "C": "জনপ্রশাসন",
+        "D": "সিকিউরিটিজ অ্যান্ড এক্সচেঞ্জ কমিশন"
+      },
+      "explanation": "‘public administration’ বলতে জনপ্রশাসন বোঝায়।"
+    },
+    "13": {
+      "question": "Govt offices to run ______am-৫pm from Tuesday; Cabinet approves speedy trial ordinance amendment — Which number goes in the blank?",
+      "options": {
+        "A": "১০",
+        "B": "১১",
+        "C": "৯",
+        "D": "৮"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "14": {
+      "question": "The centre-right People's Party won Spain's election on Sunday and is expected to form a majority coalition with hard-right Vox, bringing the far right into central government for the first time since ______th-century dictator Francisco Franco. — Which number goes in the blank?",
+      "options": {
+        "A": "২০",
+        "B": "১০",
+        "C": "৩০",
+        "D": "৪০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "15": {
+      "question": "According to World Bank estimates, Bangladesh, one of the countries that has contributed least to the rise in carbon emissions driving global warming, suffers annual economic losses of about $______ billion from climate impacts. — Which number goes in the blank?",
+      "options": {
+        "A": "১৩.৭ billion",
+        "B": "১৬.৭ billion",
+        "C": "১৯.০ billion",
+        "D": "১৫.২ billion"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "16": {
+      "question": "Referring to election-related legal disputes, Sanaullah said around ______ petitions had been filed with the courts over the election, ২৭ of them by the ruling party. — Which number goes in the blank?",
+      "options": {
+        "A": "৪০",
+        "B": "৬০",
+        "C": "৭০",
+        "D": "৫০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "17": {
+      "question": "Meanwhile, imports from the United States surged ______% to $৩.৫৯ billion in FY২৬, up from $২.৭১ billion a year earlier, pushing it up from fifth to fourth among Bangladesh's largest import partners and overtaking Singapore, which slipped to fifth place. — Which number goes in the blank?",
+      "options": {
+        "A": "২০ %",
+        "B": "৪০ %",
+        "C": "৫০ %",
+        "D": "৩২ %"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "18": {
+      "question": "It has also retained a duty-free quota allowing the annual import of ______ tonnes of tea from Bangladesh. — Which number goes in the blank?",
+      "options": {
+        "A": "৯,০০০ tonnes",
+        "B": "১১,০০০ tonnes",
+        "C": "১২,০০০ tonnes",
+        "D": "১০,০০০ tonnes"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "19": {
+      "question": "This grim picture emerged in a comprehensive study titled \"Abrupt surface water decline during ২০২৩–২০২৪ record warming\", published on ২৬ নভেম্বর in Volume ______ of the international scientific journal Science. — Which number goes in the blank?",
+      "options": {
+        "A": "৩৯৪",
+        "B": "৩৮০",
+        "C": "৪০০",
+        "D": "৪১০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "20": {
+      "question": "UCB said receiving $______ billion in remittances reflected the collective efforts of its employees, the contributions of its global remittance partners and the continued trust of Bangladeshi expatriates. — Which number goes in the blank?",
+      "options": {
+        "A": "১ billion",
+        "B": "২ billion",
+        "C": "৩ billion",
+        "D": "৪ billion"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "21": {
+      "question": "On অক্টোবর ৫, the court ordered the freezing of those assets following an application filed under Permission Petition No. ______/২০২৬. — Which number goes in the blank?",
+      "options": {
+        "A": "৫৫০",
+        "B": "৫৬৩",
+        "C": "৫৭০",
+        "D": "৫৮০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "22": {
+      "question": "Hasan Mehedi, member secretary of the Bangladesh Working Group on Ecology and Development (BWGED), presented the declaration on behalf of ______ delegates at the closing session in Dhaka on Monday (৩০ নভেম্বর). — Which number goes in the blank?",
+      "options": {
+        "A": "৩৩০",
+        "B": "৩৫০",
+        "C": "৩৬০",
+        "D": "৩৩৭"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "23": {
+      "question": "The High Court today (৩০ নভেম্বর) stayed a provision reserving ______% of seats in government secondary school admissions for the children of officials and employees of the Ministry of Education and its subordinate offices and agencies. — Which number goes in the blank?",
+      "options": {
+        "A": "৩ %",
+        "B": "৪ %",
+        "C": "১ %",
+        "D": "২ %"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "24": {
+      "question": "The delegation, the largest from Bangladesh to visit the Maldives in the history of bilateral defence relations, is on a study tour from ______ নভেম্বর to ৩ ডিসেম্বর. — Which number goes in the blank?",
+      "options": {
+        "A": "২০",
+        "B": "২৮",
+        "C": "৪০",
+        "D": "৫০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "25": {
+      "question": "According to the decision, the Power Division had requested the Ministry of Environment, Forest and Climate Change on সেপ্টেম্বর ______ to allow the use of the forestland in Kabirpur mouza of Savar for the project. — Which number goes in the blank?",
+      "options": {
+        "A": "৮",
+        "B": "৯",
+        "C": "১০",
+        "D": "৭"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    }
+  }
+}
