@@ -1,0 +1,1208 @@
+{
+  "edition_date": "2026-12-03",
+  "status": "published",
+  "language": "bn",
+  "english_fallback_allowed": false,
+  "note": "Bengali overlay rendered from the v2 engine's Bangla fact lines (fact_lines) and sanitised v2 questions. Figures, dates, names and money are rendered in authentic Bengali: Bangla digits, Bangla month names, Taka as টাকা/কোটি/লাখ, and Bengali transliterations of proper nouns. Source publication names stay as in English. English fallback is disabled for this overlay (english_fallback_allowed is false).",
+  "stories": {
+    "CA01": {
+      "headline": "RMG exports see slight decline amid unrest; overall নভেম্বর exports rise ৩%",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/24/bangladesh-export.jpg",
+      "summary": "figures released রপ্তানি (Export) Promotion Bureau (EPB) ( ) (১ ডিসেম্বর ২০২৬)। Mahmud Hasan Khan, রাষ্ট্রপতি বাংলাদেশ Garment Manufacturers Exporters Association (BGMEA), told: ৯০০ (২ ডিসেম্বর ২০২৬) (১; ২৮)। According EPB, বাংলাদেশ exported garment products worth global বাজার: ৩.১৩ বিলিয়ন (২ ডিসেম্বর ২০২৬) (৩.১৪)।",
+      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+      "exam_facts": "figures released রপ্তানি (Export) Promotion Bureau (EPB) ( ) (১ ডিসেম্বর ২০২৬)। Mahmud Hasan Khan, রাষ্ট্রপতি বাংলাদেশ Garment Manufacturers Exporters Association (BGMEA), told: ৯০০ (২ ডিসেম্বর ২০২৬) (১; ২৮)। According EPB, বাংলাদেশ exported garment products worth global বাজার: ৩.১৩ বিলিয়ন (২ ডিসেম্বর ২০২৬) (৩.১৪)।",
+      "key_people": "",
+      "figures": "১; ৯০০ (২ ডিসেম্বর ২০২৬); ৩.১৩ billion (২ ডিসেম্বর ২০২৬); ৩ % (২ ডিসেম্বর ২০২৬); ০.৪০ % (২ ডিসেম্বর ২০২৬)",
+      "one_liner": "রপ্তানি Promotion Bureau ১ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "figures were released by the Export Promotion Bureau (EPB) ( )",
+          "value": "১",
+          "original": "figures released রপ্তানি (Export) Promotion Bureau (EPB) ( ) (১ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Mahmud Hasan Khan, president of the Bangladesh Garment Manufacturers and Exporters Association…",
+          "value": "৯০০",
+          "original": "Mahmud Hasan Khan, রাষ্ট্রপতি বাংলাদেশ Garment Manufacturers Exporters Association (BGMEA), told: ৯০০ (২ ডিসেম্বর ২০২৬) (১; ২৮)।"
+        },
+        {
+          "label": "According to the EPB, Bangladesh exported garment products worth to the global…",
+          "value": "৩.১৩ billion",
+          "original": "According EPB, বাংলাদেশ exported garment products worth global বাজার: ৩.১৩ বিলিয়ন (২ ডিসেম্বর ২০২৬) (৩.১৪)।"
+        },
+        {
+          "label": "RMG exports see slight decline amid unrest; overall নভেম্বর exports rise",
+          "value": "৩ %",
+          "original": "figures released রপ্তানি (Export) Promotion Bureau (EPB) ( ) (১ ডিসেম্বর ২০২৬)। Mahmud Hasan Khan, রাষ্ট্রপতি বাংলাদেশ Garment Manufacturers Exporters Association (BGMEA), told: ৯০০ (২ ডিসেম্বর ২০২৬) (১; ২৮)। According EPB, বাংলাদেশ exported garment products worth global বাজার: ৩.১৩ বিলিয়ন (২ ডিসেম্বর ২০২৬) (৩.১৪)।"
+        }
+      ],
+      "what_happened": [
+        "figures released রপ্তানি (Export) Promotion Bureau (EPB) ( ) (১ ডিসেম্বর ২০২৬)।",
+        "Mahmud Hasan Khan, রাষ্ট্রপতি বাংলাদেশ Garment Manufacturers Exporters Association (BGMEA), told: ৯০০ (২ ডিসেম্বর ২০২৬) (১; ২৮)।",
+        "According EPB, বাংলাদেশ exported garment products worth global বাজার: ৩.১৩ বিলিয়ন (২ ডিসেম্বর ২০২৬) (৩.১৪)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+        },
+        {
+          "q": "figures were released by the Export Promotion Bureau (EPB) ( ) কী (১ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "The figures were released by the Export Promotion Bureau (EPB) today (১ ডিসেম্বর)."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "figures released রপ্তানি (Export) Promotion Bureau (EPB) ( ) (______ ডিসেম্বর ২০২৬)।",
+          "answer": "১"
+        },
+        {
+          "cloze": "Mahmud Hasan Khan, রাষ্ট্রপতি বাংলাদেশ Garment Manufacturers Exporters Association (BGMEA), told: ______ (২ ডিসেম্বর ২০২৬) (১; ২৮)।",
+          "answer": "৯০০"
+        }
+      ],
+      "keywords": [
+        "exports",
+        "slight",
+        "decline",
+        "amid",
+        "unrest"
+      ],
+      "detail": "RMG exports see slight decline amid unrest; overall নভেম্বর exports rise ৩% (২ ডিসেম্বর ২০২৬)। figures released রপ্তানি (Export) Promotion Bureau (EPB) ( ) (১ ডিসেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: Mahmud Hasan Khan, রাষ্ট্রপতি বাংলাদেশ Garment Manufacturers Exporters Association (BGMEA), told: ৯০০ (২ ডিসেম্বর ২০২৬) (১; ২৮)।"
+    },
+    "CA02": {
+      "headline": "Govt approves টাকা ৩৫৫bn fuel imports",
+      "image_url": "",
+      "summary": "সরকার greenlighted জ্বালানি আমদানি worth more than secure supplies ২০২৭, including: ৩৫৫.৮ বিলিয়ন (২ ডিসেম্বর ২০২৬) (১.৪)। সরকার two packages gas oil containing sulphur Jet -১: ০.০০৫ শতাংশ (২ ডিসেম্বর ২০২৬)। Separately, committee cleared তিন fertiliser আমদানি: urea Saudi Arabia’s SABIC: ৪০,০০০ টন (২ ডিসেম্বর ২০২৬) (২.১; ৪৫০০০)।",
+      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+      "exam_facts": "সরকার greenlighted জ্বালানি আমদানি worth more than secure supplies ২০২৭, including: ৩৫৫.৮ বিলিয়ন (২ ডিসেম্বর ২০২৬) (১.৪)। সরকার two packages gas oil containing sulphur Jet -১: ০.০০৫ শতাংশ (২ ডিসেম্বর ২০২৬)। Separately, committee cleared তিন fertiliser আমদানি: urea Saudi Arabia’s SABIC: ৪০,০০০ টন (২ ডিসেম্বর ২০২৬) (২.১; ৪৫০০০)।",
+      "key_people": "",
+      "figures": "৩৫৫.৮ billion (২ ডিসেম্বর ২০২৬); ০.০০৫ percent (২ ডিসেম্বর ২০২৬); ৪০,০০০ tonnes (২ ডিসেম্বর ২০২৬); ৩৫৫ (২ ডিসেম্বর ২০২৬); ৭০০,০০০ tonnes (২ ডিসেম্বর ২০২৬)",
+      "one_liner": "সরকার জ্বালানি আমদানি ২০২৭ ৩৫৫.৮ বিলিয়ন (২ ডিসেম্বর ২০২৬) ১.৪।",
+      "key_facts": [
+        {
+          "label": "government has greenlighted fuel imports worth more than to secure supplies for…",
+          "value": "৩৫৫.৮ billion",
+          "original": "সরকার greenlighted জ্বালানি আমদানি worth more than secure supplies ২০২৭, including: ৩৫৫.৮ বিলিয়ন (২ ডিসেম্বর ২০২৬) (১.৪)।"
+        },
+        {
+          "label": "government approved two packages for gas oil containing sulphur and Jet A-১",
+          "value": "০.০০৫ percent",
+          "original": "সরকার two packages gas oil containing sulphur Jet -১: ০.০০৫ শতাংশ (২ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Separately, the committee cleared three fertiliser imports: of urea from Saudi Arabia’s…",
+          "value": "৪০,০০০ tonnes",
+          "original": "Separately, committee cleared তিন fertiliser আমদানি: urea Saudi Arabia’s SABIC: ৪০,০০০ টন (২ ডিসেম্বর ২০২৬) (২.১; ৪৫০০০)।"
+        },
+        {
+          "label": "Government approves bn fuel imports, including ১.৪mn tonnes of crude oil for…",
+          "value": "৩৫৫",
+          "original": "সরকার greenlighted জ্বালানি আমদানি worth more than secure supplies ২০২৭, including: ৩৫৫.৮ বিলিয়ন (২ ডিসেম্বর ২০২৬) (১.৪)। সরকার two packages gas oil containing sulphur Jet -১: ০.০০৫ শতাংশ (২ ডিসেম্বর ২০২৬)। Separately, committee cleared তিন fertiliser আমদানি: urea Saudi Arabia’s SABIC: ৪০,০০০ টন (২ ডিসেম্বর ২০২৬) (২.১; ৪৫০০০)।"
+        }
+      ],
+      "what_happened": [
+        "সরকার greenlighted জ্বালানি আমদানি worth more than secure supplies ২০২৭, including: ৩৫৫.৮ বিলিয়ন (২ ডিসেম্বর ২০২৬) (১.৪)।",
+        "সরকার two packages gas oil containing sulphur Jet -১: ০.০০৫ শতাংশ (২ ডিসেম্বর ২০২৬)।",
+        "Separately, committee cleared তিন fertiliser আমদানি: urea Saudi Arabia’s SABIC: ৪০,০০০ টন (২ ডিসেম্বর ২০২৬) (২.১; ৪৫০০০)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+        },
+        {
+          "q": "The government has greenlighted fuel imports worth more than টাকা ______ billion to secure supplies for ২০২৭, including ১.৪ million tonnes of crude oil from Saudi Arabia and the United Arab Emirates. — Which number goes in the blank?",
+          "a": "৩৫৫.৮ billion"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "সরকার greenlighted জ্বালানি আমদানি worth more than secure supplies ______ including: ৩৫৫.৮ বিলিয়ন (২ ডিসেম্বর ২০২৬) (১.৪)।",
+          "answer": "২০২৭,"
+        },
+        {
+          "cloze": "সরকার two packages gas oil containing sulphur Jet -______: ০.০০৫ শতাংশ (২ ডিসেম্বর ২০২৬)।",
+          "answer": "১"
+        }
+      ],
+      "keywords": [
+        "govt",
+        "approves",
+        "৩৫৫bn",
+        "fuel",
+        "imports"
+      ],
+      "detail": "Govt approves টাকা ৩৫৫bn fuel imports (২ ডিসেম্বর ২০২৬)। সরকার greenlighted জ্বালানি আমদানি worth more than secure supplies ২০২৭, including: ৩৫৫.৮ বিলিয়ন (২ ডিসেম্বর ২০২৬) (১.৪)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: সরকার two packages gas oil containing sulphur Jet -১: ০.০০৫ শতাংশ (২ ডিসেম্বর ২০২৬)।"
+    },
+    "CA03": {
+      "headline": "Bangladesh Bank sells $১৪৪m from reserves to restrain rising dollar rate",
+      "image_url": "",
+      "summary": "বাংলাদেশ ব্যাংক (Bangladesh Bank) sells m রিজার্ভ restrain rising dollar হার: ১৪৪ মার্কিন ডলার। বাংলাদেশ ব্যাংক ( ডিসেম্বর) sold $১৪৪ million বৈদেশিক মুদ্রা রিজার্ভ contain: ২ (১২৬)। Monday, বাংলাদেশ ব্যাংক sold dollars commercial ব্যাংকগুলো মাধ্যমে auction: ১২৪.৪৯।",
+      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+      "exam_facts": "বাংলাদেশ ব্যাংক (Bangladesh Bank) sells m রিজার্ভ restrain rising dollar হার: ১৪৪ মার্কিন ডলার। বাংলাদেশ ব্যাংক ( ডিসেম্বর) sold $১৪৪ million বৈদেশিক মুদ্রা রিজার্ভ contain: ২ (১২৬)। Monday, বাংলাদেশ ব্যাংক sold dollars commercial ব্যাংকগুলো মাধ্যমে auction: ১২৪.৪৯।",
+      "key_people": "",
+      "figures": "১৪৪ USD; ২; ১২৪.৪৯; ১; ২৯.১২ billion",
+      "one_liner": "বাংলাদেশ ব্যাংক m রিজার্ভ হার ১৪৪ মার্কিন ডলার ২ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Bangladesh Bank sells m from reserves to restrain rising dollar rate",
+          "value": "১৪৪ USD",
+          "original": "বাংলাদেশ ব্যাংক (Bangladesh Bank) sells m রিজার্ভ restrain rising dollar হার: ১৪৪ মার্কিন ডলার।"
+        },
+        {
+          "label": "Bangladesh Bank ( ডিসেম্বর) sold $১৪৪ million from its foreign exchange reserves…",
+          "value": "২",
+          "original": "বাংলাদেশ ব্যাংক ( ডিসেম্বর) sold $১৪৪ million বৈদেশিক মুদ্রা রিজার্ভ contain: ২ (১২৬)।"
+        },
+        {
+          "label": "On Monday, the Bangladesh Bank sold dollars to commercial banks through an…",
+          "value": "১২৪.৪৯",
+          "original": "Monday, বাংলাদেশ ব্যাংক sold dollars commercial ব্যাংকগুলো মাধ্যমে auction: ১২৪.৪৯।"
+        },
+        {
+          "label": "dollar rate rose by in a week, prompting Bangladesh Bank to discuss…",
+          "value": "১",
+          "original": "বাংলাদেশ ব্যাংক (Bangladesh Bank) sells m রিজার্ভ restrain rising dollar হার: ১৪৪ মার্কিন ডলার। বাংলাদেশ ব্যাংক ( ডিসেম্বর) sold $১৪৪ million বৈদেশিক মুদ্রা রিজার্ভ contain: ২ (১২৬)। Monday, বাংলাদেশ ব্যাংক sold dollars commercial ব্যাংকগুলো মাধ্যমে auction: ১২৪.৪৯।"
+        }
+      ],
+      "what_happened": [
+        "বাংলাদেশ ব্যাংক (Bangladesh Bank) sells m রিজার্ভ restrain rising dollar হার: ১৪৪ মার্কিন ডলার।",
+        "বাংলাদেশ ব্যাংক ( ডিসেম্বর) sold $১৪৪ million বৈদেশিক মুদ্রা রিজার্ভ contain: ২ (১২৬)।",
+        "Monday, বাংলাদেশ ব্যাংক sold dollars commercial ব্যাংকগুলো মাধ্যমে auction: ১২৪.৪৯।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+        },
+        {
+          "q": "Bangladesh Bank sells $______m from reserves to restrain rising dollar rate — Which number goes in the blank?",
+          "a": "১৪৪ USD"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "বাংলাদেশ ব্যাংক (Bangladesh Bank) sells m রিজার্ভ restrain rising dollar হার: ______ মার্কিন ডলার।",
+          "answer": "১৪৪"
+        },
+        {
+          "cloze": "বাংলাদেশ ব্যাংক ( ডিসেম্বর) sold $______ million বৈদেশিক মুদ্রা রিজার্ভ contain: ২ (১২৬)।",
+          "answer": "১৪৪"
+        }
+      ],
+      "keywords": [
+        "bangladesh",
+        "bank",
+        "sells",
+        "১৪৪m",
+        "reserves"
+      ],
+      "detail": "Bangladesh Bank sells $১৪৪m from reserves to restrain rising dollar rate (২ ডিসেম্বর ২০২৬)। বাংলাদেশ ব্যাংক (Bangladesh Bank) sells m রিজার্ভ restrain rising dollar হার: ১৪৪ মার্কিন ডলার। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: বাংলাদেশ ব্যাংক ( ডিসেম্বর) sold $১৪৪ million বৈদেশিক মুদ্রা রিজার্ভ contain: ২ (১২৬)।"
+    },
+    "CA04": {
+      "headline": "ত্রিপুরার পৌর নির্বাচনে বিজেপির বড় জয়, সন্ত্রাসের অভিযোগ কংগ্রেসের",
+      "image_url": "",
+      "summary": "গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)। গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয় (২ ডিসেম্বর ২০২৬) (২)। ২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি (৩ ডিসেম্বর ২০২৬) (২০১৮)।",
+      "why_it_matters": "প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।",
+      "exam_facts": "গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)। গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয় (২ ডিসেম্বর ২০২৬) (২)। ২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি (৩ ডিসেম্বর ২০২৬) (২০১৮)।",
+      "key_people": "",
+      "figures": "২১ (২৭ নভেম্বর ২০২৬); ২; ২০১৮; ৫১ (৩ ডিসেম্বর ২০২৬); ২১ (৩ ডিসেম্বর ২০২৬)",
+      "one_liner": "গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)।",
+      "key_facts": [
+        {
+          "label": "গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়",
+          "value": "২১",
+          "original": "গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)।"
+        },
+        {
+          "label": "গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয়",
+          "value": "২",
+          "original": "গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয় (২ ডিসেম্বর ২০২৬) (২)।"
+        },
+        {
+          "label": "২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি",
+          "value": "২০১৮",
+          "original": "২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি (৩ ডিসেম্বর ২০২৬) (২০১৮)।"
+        },
+        {
+          "label": "রাজধানী আগরতলা পৌর নিগমের টি ওয়ার্ডের মধ্যে ৪৯টিতে জয় পেয়েছে বিজেপি",
+          "value": "৫১",
+          "original": "গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)। গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয় (২ ডিসেম্বর ২০২৬) (২)। ২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি (৩ ডিসেম্বর ২০২৬) (২০১৮)।"
+        }
+      ],
+      "what_happened": [
+        "গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)।",
+        "গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয় (২ ডিসেম্বর ২০২৬) (২)।",
+        "২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি (৩ ডিসেম্বর ২০২৬) (২০১৮)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।"
+        },
+        {
+          "q": "গত ২৭ নভেম্বর ত্রিপুরার ______টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়।— শূন্যস্থানে কোন সংখ্যাটি বসবে?",
+          "a": "২১"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "গত ত্রিপুরার টি পৌরসভার ______টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)।",
+          "answer": "৩৪৫"
+        },
+        {
+          "cloze": "গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয় (______ ডিসেম্বর ২০২৬) (২)।",
+          "answer": "২"
+        }
+      ],
+      "keywords": [
+        "ত্রিপুরার",
+        "নির্বাচনে",
+        "বিজেপির",
+        "সন্ত্রাসের",
+        "অভিযোগ"
+      ],
+      "detail": "ত্রিপুরার পৌর নির্বাচনে বিজেপির বড় জয়, সন্ত্রাসের অভিযোগ কংগ্রেসের (৩ ডিসেম্বর ২০২৬)। গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)। [পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ। মনে রাখুন: গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয় (২ ডিসেম্বর ২০২৬) (২)।"
+    },
+    "CA05": {
+      "headline": "Ctg records ১০৮ new HIV cases in a year",
+      "image_url": "",
+      "summary": "Anti-Retroviral Therapy Centre Chattogram Medical College Hospital tested people between নভেম্বর ২০২৫: ৩,০৩২ (১ ডিসেম্বর ২০২৬)। tally included men general population, ১৪ রোহিঙ্গা men, ১৫ male returnees: ২১ (১ ডিসেম্বর ২০২৬)। Twelve people - men two women -- died HIV-related causes Chattogram: ১০ (১ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।",
+      "exam_facts": "Anti-Retroviral Therapy Centre Chattogram Medical College Hospital tested people between নভেম্বর ২০২৫: ৩,০৩২ (১ ডিসেম্বর ২০২৬)। tally included men general population, ১৪ রোহিঙ্গা men, ১৫ male returnees: ২১ (১ ডিসেম্বর ২০২৬)। Twelve people - men two women -- died HIV-related causes Chattogram: ১০ (১ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৩,০৩২ (১ ডিসেম্বর ২০২৬); ২১ (১ ডিসেম্বর ২০২৬); ১০ (১ ডিসেম্বর ২০২৬); ১০৮ (১ ডিসেম্বর ২০২৬); ১৫ (১ ডিসেম্বর ২০২৬)",
+      "one_liner": "Anti-Retroviral Therapy Centre Chattogram Medical College Hospital নভেম্বর ২০২৫ ৩,০৩২ ১ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Anti-Retroviral Therapy Centre at Chattogram Medical College Hospital tested people between নভেম্বর…",
+          "value": "৩,০৩২",
+          "original": "Anti-Retroviral Therapy Centre Chattogram Medical College Hospital tested people between নভেম্বর ২০২৫: ৩,০৩২ (১ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "tally also included men from the general population, ১৪ Rohingya men, ১৫…",
+          "value": "২১",
+          "original": "tally included men general population, ১৪ রোহিঙ্গা men, ১৫ male returnees: ২১ (১ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Twelve people - men and two women -- died from HIV-related causes…",
+          "value": "১০",
+          "original": "Twelve people - men two women -- died HIV-related causes Chattogram: ১০ (১ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Chattogram has recorded a sharp rise in HIV diagnoses, with people testing…",
+          "value": "১০৮",
+          "original": "Anti-Retroviral Therapy Centre Chattogram Medical College Hospital tested people between নভেম্বর ২০২৫: ৩,০৩২ (১ ডিসেম্বর ২০২৬)। tally included men general population, ১৪ রোহিঙ্গা men, ১৫ male returnees: ২১ (১ ডিসেম্বর ২০২৬)। Twelve people - men two women -- died HIV-related causes Chattogram: ১০ (১ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "Anti-Retroviral Therapy Centre Chattogram Medical College Hospital tested people between নভেম্বর ২০২৫: ৩,০৩২ (১ ডিসেম্বর ২০২৬)।",
+        "tally included men general population, ১৪ রোহিঙ্গা men, ১৫ male returnees: ২১ (১ ডিসেম্বর ২০২৬)।",
+        "Twelve people - men two women -- died HIV-related causes Chattogram: ১০ (১ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।"
+        },
+        {
+          "q": "The Anti-Retroviral Therapy Centre at Chattogram Medical College Hospital tested ______ people between নভেম্বর ২০২৫ and অক্টোবর ২০২৬. — Which number goes in the blank?",
+          "a": "৩,০৩২"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "Anti-Retroviral Therapy Centre Chattogram Medical College Hospital tested people between নভেম্বর ______: ৩,০৩২ (১ ডিসেম্বর ২০২৬)।",
+          "answer": "২০২৫"
+        },
+        {
+          "cloze": "tally included men general population, ______ রোহিঙ্গা men, ১৫ male returnees: ২১ (১ ডিসেম্বর ২০২৬)।",
+          "answer": "১৪"
+        }
+      ],
+      "keywords": [
+        "records",
+        "cases",
+        "year"
+      ],
+      "detail": "Ctg records ১০৮ new HIV cases in a year (১ ডিসেম্বর ২০২৬)। Anti-Retroviral Therapy Centre Chattogram Medical College Hospital tested people between নভেম্বর ২০২৫: ৩,০৩২ (১ ডিসেম্বর ২০২৬)। [পটভূমি] বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস। মনে রাখুন: tally included men general population, ১৪ রোহিঙ্গা men, ১৫ male returnees: ২১ (১ ডিসেম্বর ২০২৬)।"
+    },
+    "CA06": {
+      "headline": "Coetze breaks ৪৮s barrier in ১০০m backstroke record",
+      "image_url": "",
+      "summary": "Commonwealth Games ২০২৬ - Swimming - Tollcross International Swimming Centre, Glasgow, Scotland, Britain -: ১০০ (২৯ জুলাই ২০২৬)। South Africa's Pieter Coetze smashed men's metres backstroke world রেকর্ড day two: ১০০ (২ ডিসেম্বর ২০২৬) (৪৮)। Coetze clocked seconds win gold, slicing ০.২৭ seconds off previous রেকর্ড: ৪৭.৮৯ (২ ডিসেম্বর ২০২৬) (৪৮.১৬; ২০২৫)।",
+      "why_it_matters": "বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।",
+      "exam_facts": "Commonwealth Games ২০২৬ - Swimming - Tollcross International Swimming Centre, Glasgow, Scotland, Britain -: ১০০ (২৯ জুলাই ২০২৬)। South Africa's Pieter Coetze smashed men's metres backstroke world রেকর্ড day two: ১০০ (২ ডিসেম্বর ২০২৬) (৪৮)। Coetze clocked seconds win gold, slicing ০.২৭ seconds off previous রেকর্ড: ৪৭.৮৯ (২ ডিসেম্বর ২০২৬) (৪৮.১৬; ২০২৫)।",
+      "key_people": "",
+      "figures": "১০০ (২৯ জুলাই ২০২৬); ১০০ (২ ডিসেম্বর ২০২৬); ৪৭.৮৯ (২ ডিসেম্বর ২০২৬); ৫০ (২ ডিসেম্বর ২০২৬)",
+      "one_liner": "Commonwealth Games ২০২৬ Swimming Tollcross International Swimming Centre Glasgow Scotland Britain ১০০ ২৯ জুলাই ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Commonwealth Games ২০২৬ - Swimming - Tollcross International Swimming Centre, Glasgow, Scotland,…",
+          "value": "১০০",
+          "original": "Commonwealth Games ২০২৬ - Swimming - Tollcross International Swimming Centre, Glasgow, Scotland, Britain -: ১০০ (২৯ জুলাই ২০২৬)।"
+        },
+        {
+          "label": "South Africa's Pieter Coetze smashed the men's metres backstroke world record on…",
+          "value": "১০০",
+          "original": "South Africa's Pieter Coetze smashed men's metres backstroke world রেকর্ড day two: ১০০ (২ ডিসেম্বর ২০২৬) (৪৮)।"
+        },
+        {
+          "label": "Coetze clocked seconds to win gold, slicing ০.২৭ seconds off the previous…",
+          "value": "৪৭.৮৯",
+          "original": "Coetze clocked seconds win gold, slicing ০.২৭ seconds off previous রেকর্ড: ৪৭.৮৯ (২ ডিসেম্বর ২০২৬) (৪৮.১৬; ২০২৫)।"
+        },
+        {
+          "label": "Coetze, who won six medals including three golds at this year's Commonwealth…",
+          "value": "৫০",
+          "original": "Commonwealth Games ২০২৬ - Swimming - Tollcross International Swimming Centre, Glasgow, Scotland, Britain -: ১০০ (২৯ জুলাই ২০২৬)। South Africa's Pieter Coetze smashed men's metres backstroke world রেকর্ড day two: ১০০ (২ ডিসেম্বর ২০২৬) (৪৮)। Coetze clocked seconds win gold, slicing ০.২৭ seconds off previous রেকর্ড: ৪৭.৮৯ (২ ডিসেম্বর ২০২৬) (৪৮.১৬; ২০২৫)।"
+        }
+      ],
+      "what_happened": [
+        "Commonwealth Games ২০২৬ - Swimming - Tollcross International Swimming Centre, Glasgow, Scotland, Britain -: ১০০ (২৯ জুলাই ২০২৬)।",
+        "South Africa's Pieter Coetze smashed men's metres backstroke world রেকর্ড day two: ১০০ (২ ডিসেম্বর ২০২৬) (৪৮)।",
+        "Coetze clocked seconds win gold, slicing ০.২৭ seconds off previous রেকর্ড: ৪৭.৮৯ (২ ডিসেম্বর ২০২৬) (৪৮.১৬; ২০২৫)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।"
+        },
+        {
+          "q": "Commonwealth Games ২০২৬ - Swimming - Tollcross International Swimming Centre, Glasgow, Scotland, Britain - জুলাই ২৯, ২০২৬ South Africa's Pieter Coetze in action during the men's ______m backstroke final. — Which number goes in the blank?",
+          "a": "১০০"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "Commonwealth Games ______ - Swimming - Tollcross International Swimming Centre, Glasgow, Scotland, Britain -: ১০০ (২৯ জুলাই ২০২৬)।",
+          "answer": "২০২৬"
+        },
+        {
+          "cloze": "South Africa's Pieter Coetze smashed men's metres backstroke world রেকর্ড day two: ______ (২ ডিসেম্বর ২০২৬) (৪৮)।",
+          "answer": "১০০"
+        }
+      ],
+      "keywords": [
+        "coetze",
+        "breaks",
+        "barrier",
+        "১০০m",
+        "backstroke"
+      ],
+      "detail": "Coetze breaks ৪৮s barrier in ১০০m backstroke record (২ ডিসেম্বর ২০২৬)। Commonwealth Games ২০২৬ - Swimming - Tollcross International Swimming Centre, Glasgow, Scotland, Britain -: ১০০ (২৯ জুলাই ২০২৬)। [পটভূমি] বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে। মনে রাখুন: South Africa's Pieter Coetze smashed men's metres backstroke world রেকর্ড day two: ১০০ (২ ডিসেম্বর ২০২৬) (৪৮)।"
+    },
+    "CA07": {
+      "headline": "National University publishes honours first-year results in record ৪৩ working days",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/02/2nd_dec_pr_18.jpg",
+      "summary": "results published ( ), marking university's দ্রুততম-ever publication honours-স্তর examination (২ ডিসেম্বর ২০২৬) (৪)। National University publishes honours first-বছর results রেকর্ড days: ৪৩ (২ ডিসেম্বর ২০২৬)। National University published results ২০২৫ honours first-বছর examinations মধ্যে: ৪৩ (২ ডিসেম্বর ২০২৬) (৮৬.১৯)।",
+      "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
+      "exam_facts": "results published ( ), marking university's দ্রুততম-ever publication honours-স্তর examination (২ ডিসেম্বর ২০২৬) (৪)। National University publishes honours first-বছর results রেকর্ড days: ৪৩ (২ ডিসেম্বর ২০২৬)। National University published results ২০২৫ honours first-বছর examinations মধ্যে: ৪৩ (২ ডিসেম্বর ২০২৬) (৮৬.১৯)।",
+      "key_people": "",
+      "figures": "৪; ৪৩ (২ ডিসেম্বর ২০২৬); ৪,২০,১৬৪ (২ ডিসেম্বর ২০২৬)",
+      "one_liner": "(২ ডিসেম্বর ২০২৬) ৪।",
+      "key_facts": [
+        {
+          "label": "results were published at ( ), marking the university's fastest-ever publication of…",
+          "value": "৪",
+          "original": "results published ( ), marking university's দ্রুততম-ever publication honours-স্তর examination (২ ডিসেম্বর ২০২৬) (৪)।"
+        },
+        {
+          "label": "National University publishes honours first-year results in record working days",
+          "value": "৪৩",
+          "original": "National University publishes honours first-বছর results রেকর্ড days: ৪৩ (২ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "National University has published the results of its ২০২৫ honours first-year examinations…",
+          "value": "৪৩",
+          "original": "National University published results ২০২৫ honours first-বছর examinations মধ্যে: ৪৩ (২ ডিসেম্বর ২০২৬) (৮৬.১৯)।"
+        },
+        {
+          "label": "Through collective efforts, we have been able to publish the results in…",
+          "value": "৪৩",
+          "original": "results published ( ), marking university's দ্রুততম-ever publication honours-স্তর examination (২ ডিসেম্বর ২০২৬) (৪)। National University publishes honours first-বছর results রেকর্ড days: ৪৩ (২ ডিসেম্বর ২০২৬)। National University published results ২০২৫ honours first-বছর examinations মধ্যে: ৪৩ (২ ডিসেম্বর ২০২৬) (৮৬.১৯)।"
+        }
+      ],
+      "what_happened": [
+        "results published ( ), marking university's দ্রুততম-ever publication honours-স্তর examination (২ ডিসেম্বর ২০২৬) (৪)।",
+        "National University publishes honours first-বছর results রেকর্ড days: ৪৩ (২ ডিসেম্বর ২০২৬)।",
+        "National University published results ২০২৫ honours first-বছর examinations মধ্যে: ৪৩ (২ ডিসেম্বর ২০২৬) (৮৬.১৯)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।"
+        },
+        {
+          "q": "results were published at ( ), marking the university's fastest-ever publication of honours-level examination কী (২ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "The results were published at ৪pm today (২ ডিসেম্বর), marking the university's fastest-ever publication of honours-level examination results, according to the press release."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "results published ( ), marking university's দ্রুততম-ever publication honours-স্তর examination (______ ডিসেম্বর ২০২৬) (৪)।",
+          "answer": "২"
+        },
+        {
+          "cloze": "National University publishes honours first-বছর results রেকর্ড days: ______ (২ ডিসেম্বর ২০২৬)।",
+          "answer": "৪৩"
+        }
+      ],
+      "keywords": [
+        "national",
+        "university",
+        "publishes",
+        "honours",
+        "first"
+      ],
+      "detail": "National University publishes honours first-year results in record ৪৩ working days (২ ডিসেম্বর ২০২৬)। results published ( ), marking university's দ্রুততম-ever publication honours-স্তর examination (২ ডিসেম্বর ২০২৬) (৪)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: National University publishes honours first-বছর results রেকর্ড days: ৪৩ (২ ডিসেম্বর ২০২৬)।"
+    },
+    "CA08": {
+      "headline": "Climate change makes record-breaking El Nino ৬ times more likely: study",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2023/09/29/oasis_1x.jpg",
+      "summary": "জলবায়ু পরিবর্তন makes রেকর্ড-breaking El Nino times more likely: study: ৬ (২ ডিসেম্বর ২০২৬)। Human-caused জলবায়ু পরিবর্তন made potentially রেকর্ড-breaking ২০২৬ El Niño about six times (২ ডিসেম্বর ২০২৬)। If current forecasts materialise, ২০২৬- event become strongest El Niño: ২৭ (২ ডিসেম্বর ২০২৬) (১৯৮২; ৮৩)।",
+      "why_it_matters": "জলবায়ু ও দুর্যোগ সংক্রান্ত তথ্য পরিবেশ ও ভূগোল অংশে জিজ্ঞাসা করা হয়।",
+      "exam_facts": "জলবায়ু পরিবর্তন makes রেকর্ড-breaking El Nino times more likely: study: ৬ (২ ডিসেম্বর ২০২৬)। Human-caused জলবায়ু পরিবর্তন made potentially রেকর্ড-breaking ২০২৬ El Niño about six times (২ ডিসেম্বর ২০২৬)। If current forecasts materialise, ২০২৬- event become strongest El Niño: ২৭ (২ ডিসেম্বর ২০২৬) (১৯৮২; ৮৩)।",
+      "key_people": "",
+      "figures": "৬ (২ ডিসেম্বর ২০২৬); ২০২৬; ২৭ (২ ডিসেম্বর ২০২৬); ২,০০০ (২ ডিসেম্বর ২০২৬)",
+      "one_liner": "জলবায়ু পরিবর্তন El Nino ৬ ২ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Climate change makes record-breaking El Nino times more likely: study",
+          "value": "৬",
+          "original": "জলবায়ু পরিবর্তন makes রেকর্ড-breaking El Nino times more likely: study: ৬ (২ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Human-caused climate change has made the potentially record-breaking ২০২৬ El Niño about…",
+          "value": "২০২৬",
+          "original": "Human-caused জলবায়ু পরিবর্তন made potentially রেকর্ড-breaking ২০২৬ El Niño about six times (২ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "If current forecasts materialise, the ২০২৬- event could become the strongest El…",
+          "value": "২৭",
+          "original": "If current forecasts materialise, ২০২৬- event become strongest El Niño: ২৭ (২ ডিসেম্বর ২০২৬) (১৯৮২; ৮৩)।"
+        },
+        {
+          "label": "study is the first to confidently attribute the strength of an individual…",
+          "value": "২ ডিসেম্বর ২০২৬",
+          "original": "জলবায়ু পরিবর্তন makes রেকর্ড-breaking El Nino times more likely: study: ৬ (২ ডিসেম্বর ২০২৬)। Human-caused জলবায়ু পরিবর্তন made potentially রেকর্ড-breaking ২০২৬ El Niño about six times (২ ডিসেম্বর ২০২৬)। If current forecasts materialise, ২০২৬- event become strongest El Niño: ২৭ (২ ডিসেম্বর ২০২৬) (১৯৮২; ৮৩)।"
+        }
+      ],
+      "what_happened": [
+        "জলবায়ু পরিবর্তন makes রেকর্ড-breaking El Nino times more likely: study: ৬ (২ ডিসেম্বর ২০২৬)।",
+        "Human-caused জলবায়ু পরিবর্তন made potentially রেকর্ড-breaking ২০২৬ El Niño about six times (২ ডিসেম্বর ২০২৬)।",
+        "If current forecasts materialise, ২০২৬- event become strongest El Niño: ২৭ (২ ডিসেম্বর ২০২৬) (১৯৮২; ৮৩)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] জলবায়ু ও দুর্যোগ সংক্রান্ত তথ্য পরিবেশ ও ভূগোল অংশে জিজ্ঞাসা করা হয়।"
+        },
+        {
+          "q": "Climate change makes record-breaking El Nino ______ times more likely: study — Which number goes in the blank?",
+          "a": "৬"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "জলবায়ু পরিবর্তন makes রেকর্ড-breaking El Nino times more likely: study: ______ (২ ডিসেম্বর ২০২৬)।",
+          "answer": "৬"
+        },
+        {
+          "cloze": "Human-caused জলবায়ু পরিবর্তন made potentially রেকর্ড-breaking ______ El Niño about six times (২ ডিসেম্বর ২০২৬)।",
+          "answer": "২০২৬"
+        }
+      ],
+      "keywords": [
+        "climate",
+        "change",
+        "makes",
+        "record",
+        "breaking"
+      ],
+      "detail": "Climate change makes record-breaking El Nino ৬ times more likely: study (২ ডিসেম্বর ২০২৬)। জলবায়ু পরিবর্তন makes রেকর্ড-breaking El Nino times more likely: study: ৬ (২ ডিসেম্বর ২০২৬)। [পটভূমি] জলবায়ু ও দুর্যোগ সংক্রান্ত তথ্য পরিবেশ ও ভূগোল অংশে জিজ্ঞাসা করা হয়। মনে রাখুন: Human-caused জলবায়ু পরিবর্তন made potentially রেকর্ড-breaking ২০২৬ El Niño about six times (২ ডিসেম্বর ২০২৬)।"
+    },
+    "CA09": {
+      "headline": "Nasdaq futures fall as AI rebound loses steam",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/02/69b72a8b-1290-44b5-869f-7694882af922.png",
+      "summary": "Futures Nasdaq led losses Wednesday ( ) recent recovery: ১০০ (২ ডিসেম্বর ২০২৬)। অন্যান্য movers, Rocket কোম্পানিগুলো gained পরে S&P Dow Jones Indices mortgage: ৬.৪ % (৪ ডিসেম্বর ২০২৬) (৫০০)। AI-linked stocks retreat Nasdaq futures fall ০.৭১%, investors reassessing Federal রিজার্ভ হার: ১০০ (২ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।",
+      "exam_facts": "Futures Nasdaq led losses Wednesday ( ) recent recovery: ১০০ (২ ডিসেম্বর ২০২৬)। অন্যান্য movers, Rocket কোম্পানিগুলো gained পরে S&P Dow Jones Indices mortgage: ৬.৪ % (৪ ডিসেম্বর ২০২৬) (৫০০)। AI-linked stocks retreat Nasdaq futures fall ০.৭১%, investors reassessing Federal রিজার্ভ হার: ১০০ (২ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "১০০ (২ ডিসেম্বর ২০২৬); ৬.৪ % (৪ ডিসেম্বর ২০২৬); ১০.৪ % (২ ডিসেম্বর ২০২৬); ৩.৫ % (২ ডিসেম্বর ২০২৬)",
+      "one_liner": "Futures Nasdaq Wednesday ১০০ ২ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Futures for the Nasdaq led losses on Wednesday ( ) as a…",
+          "value": "১০০",
+          "original": "Futures Nasdaq led losses Wednesday ( ) recent recovery: ১০০ (২ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Among other movers, Rocket Companies gained after S&P Dow Jones Indices said…",
+          "value": "৬.৪ %",
+          "original": "অন্যান্য movers, Rocket কোম্পানিগুলো gained পরে S&P Dow Jones Indices mortgage: ৬.৪ % (৪ ডিসেম্বর ২০২৬) (৫০০)।"
+        },
+        {
+          "label": "AI-linked stocks retreat as Nasdaq futures fall ০.৭১%, with investors reassessing Federal…",
+          "value": "১০০",
+          "original": "AI-linked stocks retreat Nasdaq futures fall ০.৭১%, investors reassessing Federal রিজার্ভ হার: ১০০ (২ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Connectivity solutions provider Credo Technology fell after the company reported second-quarter results",
+          "value": "১০.৪ %",
+          "original": "Futures Nasdaq led losses Wednesday ( ) recent recovery: ১০০ (২ ডিসেম্বর ২০২৬)। অন্যান্য movers, Rocket কোম্পানিগুলো gained পরে S&P Dow Jones Indices mortgage: ৬.৪ % (৪ ডিসেম্বর ২০২৬) (৫০০)। AI-linked stocks retreat Nasdaq futures fall ০.৭১%, investors reassessing Federal রিজার্ভ হার: ১০০ (২ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "Futures Nasdaq led losses Wednesday ( ) recent recovery: ১০০ (২ ডিসেম্বর ২০২৬)।",
+        "অন্যান্য movers, Rocket কোম্পানিগুলো gained পরে S&P Dow Jones Indices mortgage: ৬.৪ % (৪ ডিসেম্বর ২০২৬) (৫০০)।",
+        "AI-linked stocks retreat Nasdaq futures fall ০.৭১%, investors reassessing Federal রিজার্ভ হার: ১০০ (২ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।"
+        },
+        {
+          "q": "Futures for the Nasdaq ______ led losses on Wednesday (২ ডিসেম্বর) as a recent recovery in AI-related shares stalled and markets reassessed the odds of an outsized Federal Reserve interest rate hike next week. — Which number goes in the blank?",
+          "a": "১০০"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "Futures Nasdaq led losses Wednesday ( ) recent recovery: ______ (২ ডিসেম্বর ২০২৬)।",
+          "answer": "১০০"
+        },
+        {
+          "cloze": "অন্যান্য movers, Rocket কোম্পানিগুলো gained পরে S&P Dow Jones Indices mortgage: ______ % (৪ ডিসেম্বর ২০২৬) (৫০০)।",
+          "answer": "৬.৪"
+        }
+      ],
+      "keywords": [
+        "nasdaq",
+        "futures",
+        "fall",
+        "rebound",
+        "loses"
+      ],
+      "detail": "Nasdaq futures fall as AI rebound loses steam (২ ডিসেম্বর ২০২৬)। Futures Nasdaq led losses Wednesday ( ) recent recovery: ১০০ (২ ডিসেম্বর ২০২৬)। [পটভূমি] বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস। মনে রাখুন: অন্যান্য movers, Rocket কোম্পানিগুলো gained পরে S&P Dow Jones Indices mortgage: ৬.৪ % (৪ ডিসেম্বর ২০২৬) (৫০০)।"
+    },
+    "CA10": {
+      "headline": "Bangladesh slips to ১৩৪th on UN Human Development Index",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2023/01/25/2023-01-24t183514z_2_lynxmpej0n007_rtroptp_4_ukraine-crisis-russia-food-un.jpg",
+      "summary": "FILE PHOTO: জাতিসংঘ (United Nations) headquarters building pictured though window (১৫ আগস্ট ২০১৪)। Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development Shared Path: ০.৬৮১ (১ ডিসেম্বর ২০২৬) (০.০০৩; ০.৬৭৮)। বাংলাদেশের Human Development Index (HDI) score improved ২০২৫, but দেশ slipped one: ১৩৪ (২ ডিসেম্বর ২০২৬) (১৯৩)।",
+      "why_it_matters": "জাতীয় পুরস্কার ও প্রতিষ্ঠান সংক্রান্ত তথ্য সাধারণ জ্ঞান অংশে আসে।",
+      "exam_facts": "FILE PHOTO: জাতিসংঘ (United Nations) headquarters building pictured though window (১৫ আগস্ট ২০১৪)। Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development Shared Path: ০.৬৮১ (১ ডিসেম্বর ২০২৬) (০.০০৩; ০.৬৭৮)। বাংলাদেশের Human Development Index (HDI) score improved ২০২৫, but দেশ slipped one: ১৩৪ (২ ডিসেম্বর ২০২৬) (১৯৩)।",
+      "key_people": "",
+      "figures": "১৫; ০.৬৮১ (১ ডিসেম্বর ২০২৬); ১৩৪ (২ ডিসেম্বর ২০২৬); ০.৬৫১ (২ ডিসেম্বর ২০২৬); ০.৬৭৬ (২ ডিসেম্বর ২০২৬)",
+      "one_liner": "FILE PHOTO জাতিসংঘ ১৫ আগস্ট ২০১৪।",
+      "key_facts": [
+        {
+          "label": "FILE PHOTO: The United Nations headquarters building is pictured though a window…",
+          "value": "১৫",
+          "original": "FILE PHOTO: জাতিসংঘ (United Nations) headquarters building pictured though window (১৫ আগস্ট ২০১৪)।"
+        },
+        {
+          "label": "Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development on a…",
+          "value": "০.৬৮১",
+          "original": "Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development Shared Path: ০.৬৮১ (১ ডিসেম্বর ২০২৬) (০.০০৩; ০.৬৭৮)।"
+        },
+        {
+          "label": "Bangladesh's Human Development Index (HDI) score improved in ২০২৫, but the country…",
+          "value": "১৩৪",
+          "original": "বাংলাদেশের Human Development Index (HDI) score improved ২০২৫, but দেশ slipped one: ১৩৪ (২ ডিসেম্বর ২০২৬) (১৯৩)।"
+        },
+        {
+          "label": "Bangladesh and India had recorded identical HDI scores of in ২০১৯, after…",
+          "value": "০.৬৫১",
+          "original": "FILE PHOTO: জাতিসংঘ (United Nations) headquarters building pictured though window (১৫ আগস্ট ২০১৪)। Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development Shared Path: ০.৬৮১ (১ ডিসেম্বর ২০২৬) (০.০০৩; ০.৬৭৮)। বাংলাদেশের Human Development Index (HDI) score improved ২০২৫, but দেশ slipped one: ১৩৪ (২ ডিসেম্বর ২০২৬) (১৯৩)।"
+        }
+      ],
+      "what_happened": [
+        "FILE PHOTO: জাতিসংঘ (United Nations) headquarters building pictured though window (১৫ আগস্ট ২০১৪)।",
+        "Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development Shared Path: ০.৬৮১ (১ ডিসেম্বর ২০২৬) (০.০০৩; ০.৬৭৮)।",
+        "বাংলাদেশের Human Development Index (HDI) score improved ২০২৫, but দেশ slipped one: ১৩৪ (২ ডিসেম্বর ২০২৬) (১৯৩)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] জাতীয় পুরস্কার ও প্রতিষ্ঠান সংক্রান্ত তথ্য সাধারণ জ্ঞান অংশে আসে।"
+        },
+        {
+          "q": "FILE PHOTO: The United Nations headquarters building is pictured though a window with the কী (১৫ আগস্ট ২০১৪ অনুযায়ী)?",
+          "a": "FILE PHOTO: The United Nations headquarters building is pictured though a window with the UN logo in the foreground in the Manhattan borough of New York আগস্ট ১৫, ২০১৪."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "FILE PHOTO: জাতিসংঘ (United Nations) headquarters building pictured though window (______ আগস্ট ২০১৪)।",
+          "answer": "১৫"
+        },
+        {
+          "cloze": "Human Development Report ______ titled Thriving Together: Advancing Human Development Shared Path: ০.৬৮১ (১ ডিসেম্বর ২০২৬) (০.০০৩; ০.৬৭৮)।",
+          "answer": "২০২৬,"
+        }
+      ],
+      "keywords": [
+        "bangladesh",
+        "slips",
+        "১৩৪th",
+        "human",
+        "development"
+      ],
+      "detail": "Bangladesh slips to ১৩৪th on UN Human Development Index (২ ডিসেম্বর ২০২৬)। FILE PHOTO: জাতিসংঘ (United Nations) headquarters building pictured though window (১৫ আগস্ট ২০১৪)। [পটভূমি] জাতীয় পুরস্কার ও প্রতিষ্ঠান সংক্রান্ত তথ্য সাধারণ জ্ঞান অংশে আসে। মনে রাখুন: Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development Shared Path: ০.৬৮১ (১ ডিসেম্বর ২০২৬) (০.০০৩; ০.৬৭৮)।"
+    },
+    "CA11": {
+      "headline": "ADB approves $৩৫০ million financing package to modernise education",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/09/29/classroom.jpeg",
+      "summary": "Asian Development ব্যাংক (ADB) financing package help বাংলাদেশ provide more: ৩৫০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (২১)। কর্মসূচি will modernise teaching practices upgrade skills teachers, education leaders: ৮.৫২ লাখ (২ ডিসেম্বর ২০২৬)। package comprises results-based ঋণ $৫০ million grant Global Partnership: ৩০০ মিলিয়ন (৩ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
+      "exam_facts": "Asian Development ব্যাংক (ADB) financing package help বাংলাদেশ provide more: ৩৫০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (২১)। কর্মসূচি will modernise teaching practices upgrade skills teachers, education leaders: ৮.৫২ লাখ (২ ডিসেম্বর ২০২৬)। package comprises results-based ঋণ $৫০ million grant Global Partnership: ৩০০ মিলিয়ন (৩ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৩৫০ million (৩ ডিসেম্বর ২০২৬); ৮.৫২ lakh (২ ডিসেম্বর ২০২৬); ৩০০ million (৩ ডিসেম্বর ২০২৬); ৩৫,০০০ (৩ ডিসেম্বর ২০২৬); ১০ percent (৩ ডিসেম্বর ২০২৬)",
+      "one_liner": "Asian Development ব্যাংক বাংলাদেশ ৩৫০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) ২১।",
+      "key_facts": [
+        {
+          "label": "Asian Development Bank (ADB) has approved a financing package to help Bangladesh…",
+          "value": "৩৫০ million",
+          "original": "Asian Development ব্যাংক (ADB) financing package help বাংলাদেশ provide more: ৩৫০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (২১)।"
+        },
+        {
+          "label": "programme will also modernise teaching practices and upgrade the skills of teachers,…",
+          "value": "৮.৫২ lakh",
+          "original": "কর্মসূচি will modernise teaching practices upgrade skills teachers, education leaders: ৮.৫২ লাখ (২ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "package comprises a results-based loan and a $৫০ million grant from the…",
+          "value": "৩০০ million",
+          "original": "package comprises results-based ঋণ $৫০ million grant Global Partnership: ৩০০ মিলিয়ন (৩ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "At least secondary education teachers and ৬০,০০০ government primary school teachers will…",
+          "value": "৩৫,০০০",
+          "original": "Asian Development ব্যাংক (ADB) financing package help বাংলাদেশ provide more: ৩৫০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (২১)। কর্মসূচি will modernise teaching practices upgrade skills teachers, education leaders: ৮.৫২ লাখ (২ ডিসেম্বর ২০২৬)। package comprises results-based ঋণ $৫০ million grant Global Partnership: ৩০০ মিলিয়ন (৩ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "Asian Development ব্যাংক (ADB) financing package help বাংলাদেশ provide more: ৩৫০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (২১)।",
+        "কর্মসূচি will modernise teaching practices upgrade skills teachers, education leaders: ৮.৫২ লাখ (২ ডিসেম্বর ২০২৬)।",
+        "package comprises results-based ঋণ $৫০ million grant Global Partnership: ৩০০ মিলিয়ন (৩ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।"
+        },
+        {
+          "q": "The Asian Development Bank (ADB) has approved a $______ million financing package to help Bangladesh provide more than ২১ million students with equitable access to quality, modern and inclusive education. — Which number goes in the blank?",
+          "a": "৩৫০ million"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "Asian Development ব্যাংক (ADB) financing package help বাংলাদেশ provide more: ______ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (২১)।",
+          "answer": "৩৫০"
+        },
+        {
+          "cloze": "কর্মসূচি will modernise teaching practices upgrade skills teachers, education leaders: ______ লাখ (২ ডিসেম্বর ২০২৬)।",
+          "answer": "৮.৫২"
+        }
+      ],
+      "keywords": [
+        "approves",
+        "million",
+        "financing",
+        "package",
+        "modernise"
+      ],
+      "detail": "ADB approves $৩৫০ million financing package to modernise education (৩ ডিসেম্বর ২০২৬)। Asian Development ব্যাংক (ADB) financing package help বাংলাদেশ provide more: ৩৫০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (২১)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: কর্মসূচি will modernise teaching practices upgrade skills teachers, education leaders: ৮.৫২ লাখ (২ ডিসেম্বর ২০২৬)।"
+    },
+    "CA12": {
+      "headline": "Consensual sex followed by failure to marry is not a crime: High Court",
+      "image_url": "",
+      "summary": "হাইকোর্ট (High Court) made these observations verdict dismissing writ petition challenging (৯)। আদালত laid down principles ensure proper interpretation application Section: ১০ (৯)। result dismissal, Section ৯B আইন (law) remains valid।",
+      "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
+      "exam_facts": "হাইকোর্ট (High Court) made these observations verdict dismissing writ petition challenging (৯)। আদালত laid down principles ensure proper interpretation application Section: ১০ (৯)। result dismissal, Section ৯B আইন (law) remains valid।",
+      "key_people": "",
+      "figures": "৯; ১০; ১৬",
+      "one_liner": "হাইকোর্ট ৯।",
+      "key_facts": [
+        {
+          "label": "High Court made these observations in its verdict dismissing a writ petition…",
+          "value": "৯",
+          "original": "হাইকোর্ট (High Court) made these observations verdict dismissing writ petition challenging (৯)।"
+        },
+        {
+          "label": "court also laid down principles to ensure the proper interpretation and application…",
+          "value": "১০",
+          "original": "আদালত laid down principles ensure proper interpretation application Section: ১০ (৯)।"
+        },
+        {
+          "label": "As a result of the dismissal, Section ৯B of the law remains…",
+          "value": "৯",
+          "original": "result dismissal, Section ৯B আইন (law) remains valid।"
+        },
+        {
+          "label": "However, Ishrat Hasan, lawyer for the writ petitioner, told Prothom Alo that…",
+          "value": "১০",
+          "original": "হাইকোর্ট (High Court) made these observations verdict dismissing writ petition challenging (৯)। আদালত laid down principles ensure proper interpretation application Section: ১০ (৯)। result dismissal, Section ৯B আইন (law) remains valid।"
+        }
+      ],
+      "what_happened": [
+        "হাইকোর্ট (High Court) made these observations verdict dismissing writ petition challenging (৯)।",
+        "আদালত laid down principles ensure proper interpretation application Section: ১০ (৯)।",
+        "result dismissal, Section ৯B আইন (law) remains valid।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।"
+        },
+        {
+          "q": "High Court made these observations in its verdict dismissing a writ petition challenging the কী?",
+          "a": "The High Court made these observations in its verdict dismissing a writ petition challenging the validity of Section ৯B, incorporated into the Women and Children Repression Prevention (Amendment) Act, which provides for punishment for engaging in sexual relations by promising marriage."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "হাইকোর্ট (High Court) made these observations verdict dismissing writ petition challenging (______)।",
+          "answer": "৯"
+        },
+        {
+          "cloze": "আদালত laid down principles ensure proper interpretation application Section: ______ (৯)।",
+          "answer": "১০"
+        }
+      ],
+      "keywords": [
+        "consensual",
+        "followed",
+        "failure",
+        "marry",
+        "crime"
+      ],
+      "detail": "Consensual sex followed by failure to marry is not a crime: High Court (২ ডিসেম্বর ২০২৬)। হাইকোর্ট (High Court) made these observations verdict dismissing writ petition challenging (৯)। [পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়। মনে রাখুন: আদালত laid down principles ensure proper interpretation application Section: ১০ (৯)।"
+    },
+    "CA13": {
+      "headline": "Rooppur gets final uranium shipment, secures ২ years' fuel for both units",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/23/rooppur_1.jpg",
+      "summary": "latest consignment reached project site Pabna ( ), completing planned (১ ডিসেম্বর ২০২৬) (৬; ২)। Unit ১ supplied -৩২০ megawatts national grid ৩১ hours, starting: ৩০০ (২৩ নভেম্বর ২০২৬) (১০; ২০)। Rooppur পারমাণবিক বিদ্যুৎ Plant secured enough জ্বালানি both units operate: ১০ (২ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
+      "exam_facts": "latest consignment reached project site Pabna ( ), completing planned (১ ডিসেম্বর ২০২৬) (৬; ২)। Unit ১ supplied -৩২০ megawatts national grid ৩১ hours, starting: ৩০০ (২৩ নভেম্বর ২০২৬) (১০; ২০)। Rooppur পারমাণবিক বিদ্যুৎ Plant secured enough জ্বালানি both units operate: ১০ (২ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৬; ৩০০ (২৩ নভেম্বর ২০২৬); ১০ (২ ডিসেম্বর ২০২৬); ১; ৩৫০ MW (১৭ নভেম্বর ২০২৬)",
+      "one_liner": "Pabna (১ ডিসেম্বর ২০২৬) ৬; ২।",
+      "key_facts": [
+        {
+          "label": "latest consignment reached the project site in Pabna at ( ), completing…",
+          "value": "৬",
+          "original": "latest consignment reached project site Pabna ( ), completing planned (১ ডিসেম্বর ২০২৬) (৬; ২)।"
+        },
+        {
+          "label": "On, Unit ১ supplied -৩২০ megawatts to the national grid for ৩১…",
+          "value": "৩০০",
+          "original": "Unit ১ supplied -৩২০ megawatts national grid ৩১ hours, starting: ৩০০ (২৩ নভেম্বর ২০২৬) (১০; ২০)।"
+        },
+        {
+          "label": "Rooppur Nuclear Power Plant has secured enough fuel for both units to…",
+          "value": "১০",
+          "original": "Rooppur পারমাণবিক বিদ্যুৎ Plant secured enough জ্বালানি both units operate: ১০ (২ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Meanwhile, Unit ১ continues trial power generation and supplies electricity to the…",
+          "value": "১",
+          "original": "latest consignment reached project site Pabna ( ), completing planned (১ ডিসেম্বর ২০২৬) (৬; ২)। Unit ১ supplied -৩২০ megawatts national grid ৩১ hours, starting: ৩০০ (২৩ নভেম্বর ২০২৬) (১০; ২০)। Rooppur পারমাণবিক বিদ্যুৎ Plant secured enough জ্বালানি both units operate: ১০ (২ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "latest consignment reached project site Pabna ( ), completing planned (১ ডিসেম্বর ২০২৬) (৬; ২)।",
+        "Unit ১ supplied -৩২০ megawatts national grid ৩১ hours, starting: ৩০০ (২৩ নভেম্বর ২০২৬) (১০; ২০)।",
+        "Rooppur পারমাণবিক বিদ্যুৎ Plant secured enough জ্বালানি both units operate: ১০ (২ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।"
+        },
+        {
+          "q": "latest consignment reached the project site in Pabna at ( ), completing the planned কী (১ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "The latest consignment reached the project site in Pabna at ৬am today (১ ডিসেম্বর), completing the planned fuel imports for Unit ২'s initial loading and Unit ১'s first refuelling, according to a press release issued by the Bangladesh Atomic Energy Commission (BAEC)."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "latest consignment reached project site Pabna ( ), completing planned (______ ডিসেম্বর ২০২৬) (৬; ২)।",
+          "answer": "১"
+        },
+        {
+          "cloze": "Unit ______ supplied -৩২০ megawatts national grid ৩১ hours, starting: ৩০০ (২৩ নভেম্বর ২০২৬) (১০; ২০)।",
+          "answer": "১"
+        }
+      ],
+      "keywords": [
+        "rooppur",
+        "gets",
+        "final",
+        "uranium",
+        "shipment"
+      ],
+      "detail": "Rooppur gets final uranium shipment, secures ২ years' fuel for both units (২ ডিসেম্বর ২০২৬)। latest consignment reached project site Pabna ( ), completing planned (১ ডিসেম্বর ২০২৬) (৬; ২)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: Unit ১ supplied -৩২০ megawatts national grid ৩১ hours, starting: ৩০০ (২৩ নভেম্বর ২০২৬) (১০; ২০)।"
+    },
+    "CA14": {
+      "headline": "Expertise, coordination vital for trade, tariff management: Commerce secretary",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/03/image-452909-1796285059.jpg",
+      "summary": "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed importance expertise (৩ ডিসেম্বর ২০২৬)। Highlighting দেশের low tax- -জিডিপি (GDP) ratio, commerce secretary বাংলাদেশের ratio currently: ৭ (৩ ডিসেম্বর ২০২৬) (৮; ৪০)। secretary chief guest validation workshop integrated (৩ ডিসেম্বর ২০২৬) (২০২৩)।",
+      "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
+      "exam_facts": "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed importance expertise (৩ ডিসেম্বর ২০২৬)। Highlighting দেশের low tax- -জিডিপি (GDP) ratio, commerce secretary বাংলাদেশের ratio currently: ৭ (৩ ডিসেম্বর ২০২৬) (৮; ৪০)। secretary chief guest validation workshop integrated (৩ ডিসেম্বর ২০২৬) (২০২৩)।",
+      "key_people": "",
+      "figures": "৩; ৭ (৩ ডিসেম্বর ২০২৬); ২০২৩; ২০ % (৩ ডিসেম্বর ২০২৬); ৩০০ (৩ ডিসেম্বর ২০২৬)",
+      "one_liner": "Commerce Secretary Sharf Uddin Ahmed Choudhury ৩ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed the importance of…",
+          "value": "৩",
+          "original": "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed importance expertise (৩ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Highlighting the country's low tax-to-GDP ratio, the commerce secretary said Bangladesh's ratio…",
+          "value": "৭",
+          "original": "Highlighting দেশের low tax- -জিডিপি (GDP) ratio, commerce secretary বাংলাদেশের ratio currently: ৭ (৩ ডিসেম্বর ২০২৬) (৮; ৪০)।"
+        },
+        {
+          "label": "secretary was speaking as the chief guest at a validation workshop on…",
+          "value": "২০২৩",
+          "original": "secretary chief guest validation workshop integrated (৩ ডিসেম্বর ২০২৬) (২০২৩)।"
+        },
+        {
+          "label": "\"Raising it above in the context of Bangladesh is still a distant…",
+          "value": "২০ %",
+          "original": "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed importance expertise (৩ ডিসেম্বর ২০২৬)। Highlighting দেশের low tax- -জিডিপি (GDP) ratio, commerce secretary বাংলাদেশের ratio currently: ৭ (৩ ডিসেম্বর ২০২৬) (৮; ৪০)। secretary chief guest validation workshop integrated (৩ ডিসেম্বর ২০২৬) (২০২৩)।"
+        }
+      ],
+      "what_happened": [
+        "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed importance expertise (৩ ডিসেম্বর ২০২৬)।",
+        "Highlighting দেশের low tax- -জিডিপি (GDP) ratio, commerce secretary বাংলাদেশের ratio currently: ৭ (৩ ডিসেম্বর ২০২৬) (৮; ৪০)।",
+        "secretary chief guest validation workshop integrated (৩ ডিসেম্বর ২০২৬) (২০২৩)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।"
+        },
+        {
+          "q": "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed the importance of expertise and কী (৩ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "Commerce Secretary Sharf Uddin Ahmed Choudhury today (৩ ডিসেম্বর) stressed the importance of expertise and inter-agency coordination in trade and tariff management, describing the sector as highly dynamic and technical."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed importance expertise (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৩"
+        },
+        {
+          "cloze": "Highlighting দেশের low tax- -জিডিপি (GDP) ratio, commerce secretary বাংলাদেশের ratio currently: ______ (৩ ডিসেম্বর ২০২৬) (৮; ৪০)।",
+          "answer": "৭"
+        }
+      ],
+      "keywords": [
+        "expertise",
+        "coordination",
+        "vital",
+        "trade",
+        "tariff"
+      ],
+      "detail": "Expertise, coordination vital for trade, tariff management: Commerce secretary (৩ ডিসেম্বর ২০২৬)। Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed importance expertise (৩ ডিসেম্বর ২০২৬)। [পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়। মনে রাখুন: Highlighting দেশের low tax- -জিডিপি (GDP) ratio, commerce secretary বাংলাদেশের ratio currently: ৭ (৩ ডিসেম্বর ২০২৬) (৮; ৪০)।"
+    },
+    "CA15": {
+      "headline": "Putting Bangladesh trade interests first",
+      "image_url": "",
+      "summary": "It is safe to say that the present trade scenario with the US is less than ideal for Bangladesh. Despite surging imports from the United States by over ৩২% in the last fiscal year, committing to ...",
+      "why_it_matters": "মতামত: It is safe to say that the present trade scenario with the US is less than ideal for Bangladesh. Despite surging imports from the United States by over ৩২% in the last fiscal year, committing to ...",
+      "exam_facts": "It is safe to say that the present trade scenario with the US is less than ideal for Bangladesh. Despite surging imports from the United States by over ৩২% in the last fiscal year, committing to ...",
+      "key_people": "",
+      "figures": "প্রকাশিত ১ ডিসেম্বর ২০২৬.",
+      "one_liner": "US Bangladesh।",
+      "key_facts": [
+        {
+          "label": "মতামত",
+          "value": "Dhaka Tribune",
+          "original": "It is safe to say that the present trade scenario with the US is less than ideal for Bangladesh. Despite surging imports from the United States by over ৩২% in the last fiscal year, committing to ..."
+        }
+      ],
+      "what_happened": [
+        "It is safe to say that the present trade scenario with the US is less than ideal for Bangladesh. Despite surging imports from the United States by over ৩২% in the last fiscal year, committing to ..."
+      ],
+      "exam_qa": [
+        {
+          "q": "এই সম্পাদকীয়ের মূল বক্তব্য কী?",
+          "a": "It is safe to say that the present trade scenario with the US is less than ideal for Bangladesh. Despite surging imports from the United States by over ৩২% in the last fiscal year, committing to ..."
+        },
+        {
+          "q": "কোন প্রকাশনা এই সম্পাদকীয়টি প্রকাশ করেছে?",
+          "a": "Dhaka Tribune"
+        }
+      ],
+      "recall_cards": [],
+      "keywords": [
+        "putting",
+        "bangladesh",
+        "trade",
+        "interests",
+        "first"
+      ],
+      "detail": "It is safe to say that the present trade scenario with the US is less than ideal for Bangladesh. Despite surging imports from the United States by over ৩২% in the last fiscal year, committing to ..."
+    }
+  },
+  "mcqs": {
+    "1": {
+      "question": "‘national’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "জাতীয়",
+        "B": "বেসামরিক; নাগরিক",
+        "C": "প্রশাসন",
+        "D": "সরকারি; জনসাধারণের"
+      },
+      "explanation": "‘national’ মানে জাতীয়।"
+    },
+    "2": {
+      "question": "‘general’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "পেশাদার; পেশাগত",
+        "B": "ব্যক্তিগত; বেসরকারি",
+        "C": "বেসামরিক; নাগরিক",
+        "D": "সাধারণ"
+      },
+      "explanation": "‘general’ মানে সাধারণ।"
+    },
+    "3": {
+      "question": "‘public’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "সরকারি; জনসাধারণের",
+        "B": "বেসামরিক; নাগরিক",
+        "C": "প্রশাসন",
+        "D": "প্রধান; গুরুত্বপূর্ণ"
+      },
+      "explanation": "‘public’ মানে সরকারি; জনসাধারণের।"
+    },
+    "4": {
+      "question": "‘special’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "স্থানীয়",
+        "B": "সম্ভাব্য; সম্ভাবনাময়",
+        "C": "নিয়ম",
+        "D": "বিশেষ"
+      },
+      "explanation": "‘special’ মানে বিশেষ।"
+    },
+    "5": {
+      "question": "‘previous’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বেসামরিক; নাগরিক",
+        "B": "প্রশাসন",
+        "C": "আগের; পূর্ববর্তী",
+        "D": "সরকারি; জনসাধারণের"
+      },
+      "explanation": "‘previous’ মানে আগের; পূর্ববর্তী।"
+    },
+    "6": {
+      "question": "‘potential’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বেসামরিক; নাগরিক",
+        "B": "প্রশাসন",
+        "C": "সম্ভাব্য; সম্ভাবনাময়",
+        "D": "সরকারি; জনসাধারণের"
+      },
+      "explanation": "‘potential’ মানে সম্ভাব্য; সম্ভাবনাময়।"
+    },
+    "7": {
+      "question": "‘major’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বেসামরিক; নাগরিক",
+        "B": "প্রশাসন",
+        "C": "প্রধান; গুরুত্বপূর্ণ",
+        "D": "সরকারি; জনসাধারণের"
+      },
+      "explanation": "‘major’ মানে প্রধান; গুরুত্বপূর্ণ।"
+    },
+    "8": {
+      "question": "‘administration’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বেসামরিক; নাগরিক",
+        "B": "চিকিৎসা",
+        "C": "প্রশাসন",
+        "D": "পয়ঃনিষ্কাশন; স্বাস্থ্যবিধি"
+      },
+      "explanation": "‘administration’ মানে প্রশাসন।"
+    },
+    "9": {
+      "question": "‘prevent’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "খালাস",
+        "B": "পাঠ্যক্রম",
+        "C": "বাধা দেওয়া",
+        "D": "প্রতিরোধ করা; বাধা দেওয়া"
+      },
+      "explanation": "‘prevent’ মানে প্রতিরোধ করা; বাধা দেওয়া।"
+    },
+    "10": {
+      "question": "‘professional’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বেসামরিক; নাগরিক",
+        "B": "পেশাদার; পেশাগত",
+        "C": "প্রশাসন",
+        "D": "সরকারি; জনসাধারণের"
+      },
+      "explanation": "‘professional’ মানে পেশাদার; পেশাগত।"
+    },
+    "11": {
+      "question": "‘high commission’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "কনসেশন চুক্তি",
+        "B": "হাইকমিশন",
+        "C": "তথ্য কমিশন",
+        "D": "মন্ত্রিপরিষদ বিভাগ"
+      },
+      "explanation": "‘high commission’ বলতে হাইকমিশন বোঝায়।"
+    },
+    "12": {
+      "question": "‘social welfare’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বেসামরিক বিমান চলাচল কর্তৃপক্ষ",
+        "B": "প্রাণিসম্পদ খাত",
+        "C": "নিত্যপ্রয়োজনীয় পণ্য",
+        "D": "সমাজকল্যাণ"
+      },
+      "explanation": "‘social welfare’ বলতে সমাজকল্যাণ বোঝায়।"
+    },
+    "13": {
+      "question": "Mahmud Hasan Khan, president of the Bangladesh Garment Manufacturers and Exporters Association (BGMEA), told The Business Standard, \"The recent labour unrest in the industry crippled production at almost ______ factories for ১-২৮ days in নভেম্বর. — Which number goes in the blank?",
+      "options": {
+        "A": "৮৯০",
+        "B": "৯০০",
+        "C": "৯১০",
+        "D": "৯২০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "14": {
+      "question": "The government has greenlighted fuel imports worth more than টাকা ______ billion to secure supplies for ২০২৭, including ১.৪ million tonnes of crude oil from Saudi Arabia and the United Arab Emirates. — Which number goes in the blank?",
+      "options": {
+        "A": "৩২০.২ billion",
+        "B": "৩৯১.৪ billion",
+        "C": "৪৪৪.৮ billion",
+        "D": "৩৫৫.৮ billion"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "15": {
+      "question": "Bangladesh Bank sells $______m from reserves to restrain rising dollar rate — Which number goes in the blank?",
+      "options": {
+        "A": "১৩০ USD",
+        "B": "১৫০ USD",
+        "C": "১৪৪ USD",
+        "D": "১৬০ USD"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "16": {
+      "question": "গত ২৭ নভেম্বর ত্রিপুরার ______টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়।— শূন্যস্থানে কোন সংখ্যাটি বসবে?",
+      "options": {
+        "A": "১০",
+        "B": "৩০",
+        "C": "৪০",
+        "D": "২১"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "17": {
+      "question": "The Anti-Retroviral Therapy Centre at Chattogram Medical College Hospital tested ______ people between নভেম্বর ২০২৫ and অক্টোবর ২০২৬. — Which number goes in the blank?",
+      "options": {
+        "A": "২,৯০০",
+        "B": "৩,০৩২",
+        "C": "৩,১০০",
+        "D": "৩,২০০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "18": {
+      "question": "Commonwealth Games ২০২৬ - Swimming - Tollcross International Swimming Centre, Glasgow, Scotland, Britain - জুলাই ২৯, ২০২৬ South Africa's Pieter Coetze in action during the men's ______m backstroke final. — Which number goes in the blank?",
+      "options": {
+        "A": "৯০",
+        "B": "১১০",
+        "C": "১০০",
+        "D": "১২০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "19": {
+      "question": "National University publishes honours first-year results in record ______ working days — Which number goes in the blank?",
+      "options": {
+        "A": "৪৩",
+        "B": "৩০",
+        "C": "৫০",
+        "D": "৬০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "20": {
+      "question": "Climate change makes record-breaking El Nino ______ times more likely: study — Which number goes in the blank?",
+      "options": {
+        "A": "৭",
+        "B": "৮",
+        "C": "৫",
+        "D": "৬"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "21": {
+      "question": "Futures for the Nasdaq ______ led losses on Wednesday (২ ডিসেম্বর) as a recent recovery in AI-related shares stalled and markets reassessed the odds of an outsized Federal Reserve interest rate hike next week. — Which number goes in the blank?",
+      "options": {
+        "A": "৯০",
+        "B": "১০০",
+        "C": "১১০",
+        "D": "১২০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "22": {
+      "question": "The Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development on a Shared Path for People and Nature, released today (১ ডিসেম্বর), puts Bangladesh's HDI score at ______, up ০.০০৩ points from ০.৬৭৮ in ২০২৪. — Which number goes in the blank?",
+      "options": {
+        "A": "০.৬১৩",
+        "B": "০.৬৮১",
+        "C": "০.৭৪৯",
+        "D": "০.৮৫১"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "23": {
+      "question": "The Asian Development Bank (ADB) has approved a $______ million financing package to help Bangladesh provide more than ২১ million students with equitable access to quality, modern and inclusive education. — Which number goes in the blank?",
+      "options": {
+        "A": "৩৫০ million",
+        "B": "৩৪০ million",
+        "C": "৩৬০ million",
+        "D": "৩৭০ million"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "24": {
+      "question": "On ২৩ নভেম্বর, Unit ১ supplied ______-৩২০ megawatts to the national grid for ৩১ hours, starting at ১০:২০am. — Which number goes in the blank?",
+      "options": {
+        "A": "৩০০",
+        "B": "২৯০",
+        "C": "৩১০",
+        "D": "৩২০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "25": {
+      "question": "Highlighting the country's low tax-to-GDP ratio, the commerce secretary said Bangladesh's ratio currently stands at around ______-৮%, compared to more than ৪০% in countries like Denmark. — Which number goes in the blank?",
+      "options": {
+        "A": "৭",
+        "B": "৮",
+        "C": "৯",
+        "D": "৬"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    }
+  }
+}
