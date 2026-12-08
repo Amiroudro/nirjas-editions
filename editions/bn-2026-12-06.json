@@ -1,0 +1,1202 @@
+{
+  "edition_date": "2026-12-06",
+  "status": "published",
+  "language": "bn",
+  "english_fallback_allowed": false,
+  "note": "Bengali overlay rendered from the v2 engine's Bangla fact lines (fact_lines) and sanitised v2 questions. Figures, dates, names and money are rendered in authentic Bengali: Bangla digits, Bangla month names, Taka as টাকা/কোটি/লাখ, and Bengali transliterations of proper nouns. Source publication names stay as in English. English fallback is disabled for this overlay (english_fallback_allowed is false).",
+  "stories": {
+    "CA01": {
+      "headline": "'The Odyssey' breaks Critics Choice Awards record with ১৯ nominations",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/05/screenshot_2026-12-05_132632.png",
+      "summary": "' Odyssey' breaks Critics Choice Awards রেকর্ড nominations: ১৯ (৫ ডিসেম্বর ২০২৬)। Christopher Nolan's \" Odyssey\" set new রেকর্ড Critics Choice Awards: ১৯ (৫ ডিসেম্বর ২০২৬) (৩২)। film surpassed previous রেকর্ড nominations \"Barbie\", set তিন years ago: ১৮ (৫ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।",
+      "exam_facts": "' Odyssey' breaks Critics Choice Awards রেকর্ড nominations: ১৯ (৫ ডিসেম্বর ২০২৬)। Christopher Nolan's \" Odyssey\" set new রেকর্ড Critics Choice Awards: ১৯ (৫ ডিসেম্বর ২০২৬) (৩২)। film surpassed previous রেকর্ড nominations \"Barbie\", set তিন years ago: ১৮ (৫ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "১৯ (৫ ডিসেম্বর ২০২৬); ১৮ (৫ ডিসেম্বর ২০২৬); ১১ (৫ ডিসেম্বর ২০২৬); ১০ (৫ ডিসেম্বর ২০২৬)",
+      "one_liner": "Odyssey' Critics Choice Awards রেকর্ড ১৯ ৫ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "'The Odyssey' breaks Critics Choice Awards record with nominations",
+          "value": "১৯",
+          "original": "' Odyssey' breaks Critics Choice Awards রেকর্ড nominations: ১৯ (৫ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Christopher Nolan's \"The Odyssey\" has set a new record at the Critics…",
+          "value": "১৯",
+          "original": "Christopher Nolan's \" Odyssey\" set new রেকর্ড Critics Choice Awards: ১৯ (৫ ডিসেম্বর ২০২৬) (৩২)।"
+        },
+        {
+          "label": "film surpassed the previous record of nominations held by \"Barbie\", set three…",
+          "value": "১৮",
+          "original": "film surpassed previous রেকর্ড nominations \"Barbie\", set তিন years ago: ১৮ (৫ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "\"Dune: Part Three\" and \"La Bola Negra\" followed with nominations each, while…",
+          "value": "১১",
+          "original": "' Odyssey' breaks Critics Choice Awards রেকর্ড nominations: ১৯ (৫ ডিসেম্বর ২০২৬)। Christopher Nolan's \" Odyssey\" set new রেকর্ড Critics Choice Awards: ১৯ (৫ ডিসেম্বর ২০২৬) (৩২)। film surpassed previous রেকর্ড nominations \"Barbie\", set তিন years ago: ১৮ (৫ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "' Odyssey' breaks Critics Choice Awards রেকর্ড nominations: ১৯ (৫ ডিসেম্বর ২০২৬)।",
+        "Christopher Nolan's \" Odyssey\" set new রেকর্ড Critics Choice Awards: ১৯ (৫ ডিসেম্বর ২০২৬) (৩২)।",
+        "film surpassed previous রেকর্ড nominations \"Barbie\", set তিন years ago: ১৮ (৫ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।"
+        },
+        {
+          "q": "'The Odyssey' breaks Critics Choice Awards record with ______ nominations — Which number goes in the blank?",
+          "a": "১৯"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "' Odyssey' breaks Critics Choice Awards রেকর্ড nominations: ______ (৫ ডিসেম্বর ২০২৬)।",
+          "answer": "১৯"
+        },
+        {
+          "cloze": "Christopher Nolan's \" Odyssey\" set new রেকর্ড Critics Choice Awards: ______ (৫ ডিসেম্বর ২০২৬) (৩২)।",
+          "answer": "১৯"
+        }
+      ],
+      "keywords": [
+        "odyssey",
+        "breaks",
+        "critics",
+        "choice",
+        "awards"
+      ],
+      "detail": "'The Odyssey' breaks Critics Choice Awards record with ১৯ nominations (৫ ডিসেম্বর ২০২৬)। ' Odyssey' breaks Critics Choice Awards রেকর্ড nominations: ১৯ (৫ ডিসেম্বর ২০২৬)। [পটভূমি] বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে। মনে রাখুন: Christopher Nolan's \" Odyssey\" set new রেকর্ড Critics Choice Awards: ১৯ (৫ ডিসেম্বর ২০২৬) (৩২)।"
+    },
+    "CA02": {
+      "headline": "Marchand smashes ৪০০m medley world record, Douglass breaks ৫০m freestyle record twice",
+      "image_url": "",
+      "summary": "European Aquatics Championships - Paris Aquatic Centre, Paris, France - France's Leon Marchand: ২০০ (১৫ আগস্ট ২০২৬)। Marchand smashes m medley world রেকর্ড, Douglass breaks ৫০m freestyle রেকর্ড twice: ৪০০। Frenchman Leon Marchand shattered men's metres individual medley world রেকর্ড world: ৪০০ (৩; ৫২.২৩)।",
+      "why_it_matters": "বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।",
+      "exam_facts": "European Aquatics Championships - Paris Aquatic Centre, Paris, France - France's Leon Marchand: ২০০ (১৫ আগস্ট ২০২৬)। Marchand smashes m medley world রেকর্ড, Douglass breaks ৫০m freestyle রেকর্ড twice: ৪০০। Frenchman Leon Marchand shattered men's metres individual medley world রেকর্ড world: ৪০০ (৩; ৫২.২৩)।",
+      "key_people": "",
+      "figures": "২০০ (১৫ আগস্ট ২০২৬); ৪০০; ৫০; ২২.৬৯",
+      "one_liner": "European Aquatics Championships Paris Aquatic Centre Paris France France's Leon Marchand ২০০ ১৫ আগস্ট ২০২৬।",
+      "key_facts": [
+        {
+          "label": "European Aquatics Championships - Paris Aquatic Centre, Paris, France - France's Leon…",
+          "value": "২০০",
+          "original": "European Aquatics Championships - Paris Aquatic Centre, Paris, France - France's Leon Marchand: ২০০ (১৫ আগস্ট ২০২৬)।"
+        },
+        {
+          "label": "Marchand smashes m medley world record, Douglass breaks ৫০m freestyle record twice",
+          "value": "৪০০",
+          "original": "Marchand smashes m medley world রেকর্ড, Douglass breaks ৫০m freestyle রেকর্ড twice: ৪০০।"
+        },
+        {
+          "label": "Frenchman Leon Marchand shattered the men's metres individual medley world record at…",
+          "value": "৪০০",
+          "original": "Frenchman Leon Marchand shattered men's metres individual medley world রেকর্ড world: ৪০০ (৩; ৫২.২৩)।"
+        },
+        {
+          "label": "American Kate Douglass continued her remarkable week, breaking the women's m freestyle…",
+          "value": "৫০",
+          "original": "European Aquatics Championships - Paris Aquatic Centre, Paris, France - France's Leon Marchand: ২০০ (১৫ আগস্ট ২০২৬)। Marchand smashes m medley world রেকর্ড, Douglass breaks ৫০m freestyle রেকর্ড twice: ৪০০। Frenchman Leon Marchand shattered men's metres individual medley world রেকর্ড world: ৪০০ (৩; ৫২.২৩)।"
+        }
+      ],
+      "what_happened": [
+        "European Aquatics Championships - Paris Aquatic Centre, Paris, France - France's Leon Marchand: ২০০ (১৫ আগস্ট ২০২৬)।",
+        "Marchand smashes m medley world রেকর্ড, Douglass breaks ৫০m freestyle রেকর্ড twice: ৪০০।",
+        "Frenchman Leon Marchand shattered men's metres individual medley world রেকর্ড world: ৪০০ (৩; ৫২.২৩)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।"
+        },
+        {
+          "q": "European Aquatics Championships - Paris Aquatic Centre, Paris, France - আগস্ট ১৫, ২০২৬ France's Leon Marchand in action during the Men's ______m Butterfly Final REUTERS/Gonzalo Fuentes — Which number goes in the blank?",
+          "a": "২০০"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "European Aquatics Championships - Paris Aquatic Centre, Paris, France - France's Leon Marchand: ______ (১৫ আগস্ট ২০২৬)।",
+          "answer": "২০০"
+        },
+        {
+          "cloze": "Marchand smashes m medley world রেকর্ড, Douglass breaks ______m freestyle রেকর্ড twice: ৪০০।",
+          "answer": "৫০"
+        }
+      ],
+      "keywords": [
+        "marchand",
+        "smashes",
+        "৪০০m",
+        "medley",
+        "world"
+      ],
+      "detail": "Marchand smashes ৪০০m medley world record, Douglass breaks ৫০m freestyle record twice (৫ ডিসেম্বর ২০২৬)। European Aquatics Championships - Paris Aquatic Centre, Paris, France - France's Leon Marchand: ২০০ (১৫ আগস্ট ২০২৬)। [পটভূমি] বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে। মনে রাখুন: Marchand smashes m medley world রেকর্ড, Douglass breaks ৫০m freestyle রেকর্ড twice: ৪০০।"
+    },
+    "CA03": {
+      "headline": "Global buyers offer ৫-point plan to boost exports",
+      "image_url": "",
+      "summary": "minimum monthly wage garment workers টাকা ১৭,০০০, টাকা: ৪,৫০০ (৫ ডিসেম্বর ২০২৬) (১২৫০০)। Their recommendations covered preparations graduation least developed দেশ status, free (৫ ডিসেম্বর ২০২৬)। presented proposals বৈঠক Commerce মন্ত্রী Khandakar Abdul Muktadir (৫ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+      "exam_facts": "minimum monthly wage garment workers টাকা ১৭,০০০, টাকা: ৪,৫০০ (৫ ডিসেম্বর ২০২৬) (১২৫০০)। Their recommendations covered preparations graduation least developed দেশ status, free (৫ ডিসেম্বর ২০২৬)। presented proposals বৈঠক Commerce মন্ত্রী Khandakar Abdul Muktadir (৫ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৪,৫০০ (৫ ডিসেম্বর ২০২৬)",
+      "one_liner": "টাকা ১৭,০০০ টাকা ৪,৫০০ (৫ ডিসেম্বর ২০২৬) ১২৫০০।",
+      "key_facts": [
+        {
+          "label": "minimum monthly wage for garment workers was raised by to টাকা ১৭,০০০,…",
+          "value": "৪,৫০০",
+          "original": "minimum monthly wage garment workers টাকা ১৭,০০০, টাকা: ৪,৫০০ (৫ ডিসেম্বর ২০২৬) (১২৫০০)।"
+        },
+        {
+          "label": "Their recommendations also covered preparations for graduation from least developed country status,…",
+          "value": "৫ ডিসেম্বর ২০২৬",
+          "original": "Their recommendations covered preparations graduation least developed দেশ status, free (৫ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "They presented the proposals at a meeting with Commerce Minister Khandakar Abdul…",
+          "value": "৫ ডিসেম্বর ২০২৬",
+          "original": "presented proposals বৈঠক Commerce মন্ত্রী Khandakar Abdul Muktadir (৫ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "minimum monthly wage garment workers টাকা ১৭,০০০, টাকা: ৪,৫০০ (৫ ডিসেম্বর ২০২৬) (১২৫০০)।",
+        "Their recommendations covered preparations graduation least developed দেশ status, free (৫ ডিসেম্বর ২০২৬)।",
+        "presented proposals বৈঠক Commerce মন্ত্রী Khandakar Abdul Muktadir (৫ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+        },
+        {
+          "q": "The minimum monthly wage for garment workers was raised by টাকা ______ to টাকা ১৭,০০০, from টাকা ১২,৫০০ set three years ago. — Which number goes in the blank?",
+          "a": "৪,৫০০"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "minimum monthly wage garment workers টাকা ______ টাকা: ৪,৫০০ (৫ ডিসেম্বর ২০২৬) (১২৫০০)।",
+          "answer": "১৭,০০০,"
+        },
+        {
+          "cloze": "Their recommendations covered preparations graduation least developed দেশ status, free (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৫"
+        }
+      ],
+      "keywords": [
+        "global",
+        "buyers",
+        "offer",
+        "point",
+        "plan"
+      ],
+      "detail": "Global buyers offer ৫-point plan to boost exports (৫ ডিসেম্বর ২০২৬)। minimum monthly wage garment workers টাকা ১৭,০০০, টাকা: ৪,৫০০ (৫ ডিসেম্বর ২০২৬) (১২৫০০)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: Their recommendations covered preparations graduation least developed দেশ status, free (৫ ডিসেম্বর ২০২৬)।"
+    },
+    "CA04": {
+      "headline": "Consultant appointed ২ years after টাকা৮,৫৫৬cr Chattogram-Cox’s Bazar highway dev project approval",
+      "image_url": "",
+      "summary": "Executive Committee National অর্থনৈতিক Council (Ecnec) , project (৩১ অক্টোবর ২০২৩)। According RHD project documents, চুক্তি consortium led (১২ জানুয়ারি ২০২৬)। According Development Project Proposal (DPP), project scheduled completion (৩১ আগস্ট ২০২৯)।",
+      "why_it_matters": "পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে।",
+      "exam_facts": "Executive Committee National অর্থনৈতিক Council (Ecnec) , project (৩১ অক্টোবর ২০২৩)। According RHD project documents, চুক্তি consortium led (১২ জানুয়ারি ২০২৬)। According Development Project Proposal (DPP), project scheduled completion (৩১ আগস্ট ২০২৯)।",
+      "key_people": "",
+      "figures": "৩১; ১২; ২",
+      "one_liner": "Executive Committee National অর্থনৈতিক Council (Ecnec) , project (৩১ অক্টোবর ২০২৩)।",
+      "key_facts": [
+        {
+          "label": "Approved by the Executive Committee of the National Economic Council (Ecnec) on,…",
+          "value": "৩১",
+          "original": "Executive Committee National অর্থনৈতিক Council (Ecnec) , project (৩১ অক্টোবর ২০২৩)।"
+        },
+        {
+          "label": "According to RHD project documents, an agreement was signed on with a…",
+          "value": "১২",
+          "original": "According RHD project documents, চুক্তি consortium led (১২ জানুয়ারি ২০২৬)।"
+        },
+        {
+          "label": "According to the Development Project Proposal (DPP), the project is scheduled for…",
+          "value": "৩১",
+          "original": "According Development Project Proposal (DPP), project scheduled completion (৩১ আগস্ট ২০২৯)।"
+        },
+        {
+          "label": "Consultant appointed years after টাকা৮,৫৫৬cr Chattogram-Cox’s Bazar highway dev project approval",
+          "value": "২",
+          "original": "Executive Committee National অর্থনৈতিক Council (Ecnec) , project (৩১ অক্টোবর ২০২৩)। According RHD project documents, চুক্তি consortium led (১২ জানুয়ারি ২০২৬)। According Development Project Proposal (DPP), project scheduled completion (৩১ আগস্ট ২০২৯)।"
+        }
+      ],
+      "what_happened": [
+        "Executive Committee National অর্থনৈতিক Council (Ecnec) , project (৩১ অক্টোবর ২০২৩)।",
+        "According RHD project documents, চুক্তি consortium led (১২ জানুয়ারি ২০২৬)।",
+        "According Development Project Proposal (DPP), project scheduled completion (৩১ আগস্ট ২০২৯)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে।"
+        },
+        {
+          "q": "Approved by the Executive Committee of the National Economic Council (Ecnec) on, the project কী (৩১ অক্টোবর ২০২৩ অনুযায়ী)?",
+          "a": "Approved by the Executive Committee of the National Economic Council (Ecnec) on ৩১ অক্টোবর ২০২৩, the project gained fresh momentum following the appointment of a Japanese-led consultancy consortium in জানুয়ারি this year."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "Executive Committee National অর্থনৈতিক Council (Ecnec) , project (______ অক্টোবর ২০২৩)।",
+          "answer": "৩১"
+        },
+        {
+          "cloze": "According RHD project documents, চুক্তি consortium led (______ জানুয়ারি ২০২৬)।",
+          "answer": "১২"
+        }
+      ],
+      "keywords": [
+        "consultant",
+        "appointed",
+        "years",
+        "৫৫৬cr",
+        "chattogram"
+      ],
+      "detail": "Consultant appointed ২ years after টাকা৮,৫৫৬cr Chattogram-Cox’s Bazar highway dev project approval (৫ ডিসেম্বর ২০২৬)। Executive Committee National অর্থনৈতিক Council (Ecnec) , project (৩১ অক্টোবর ২০২৩)। [পটভূমি] পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে। মনে রাখুন: According RHD project documents, চুক্তি consortium led (১২ জানুয়ারি ২০২৬)।"
+    },
+    "CA05": {
+      "headline": "BNP picks Sumon for Kishoreganj-৩ by-election",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/04/sumon_bnp.jpg",
+      "summary": "According নির্বাচন কমিশন (Election Commission)'s schedule, deadline submitting nomination papers (৬ ডিসেম্বর ২০২৬)। Kabir elected member সংসদ (parliament) then Kishoreganj-৪ constituency (১৫ ফেব্রুয়ারি ১৯৯৬)। BNP nominated Saiful Islam Sumon, former youth affairs secretary party's Kishoreganj (৪ ডিসেম্বর ২০২৬) (৩)।",
+      "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
+      "exam_facts": "According নির্বাচন কমিশন (Election Commission)'s schedule, deadline submitting nomination papers (৬ ডিসেম্বর ২০২৬)। Kabir elected member সংসদ (parliament) then Kishoreganj-৪ constituency (১৫ ফেব্রুয়ারি ১৯৯৬)। BNP nominated Saiful Islam Sumon, former youth affairs secretary party's Kishoreganj (৪ ডিসেম্বর ২০২৬) (৩)।",
+      "key_people": "",
+      "figures": "৬; ৪; ৩; ১০",
+      "one_liner": "According নির্বাচন কমিশন 's ৬ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "According to the Election Commission's schedule, is the deadline for submitting nomination…",
+          "value": "৬",
+          "original": "According নির্বাচন কমিশন (Election Commission)'s schedule, deadline submitting nomination papers (৬ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Kabir was elected a member of parliament from the then Kishoreganj-৪ constituency…",
+          "value": "৪",
+          "original": "Kabir elected member সংসদ (parliament) then Kishoreganj-৪ constituency (১৫ ফেব্রুয়ারি ১৯৯৬)।"
+        },
+        {
+          "label": "BNP has nominated Saiful Islam Sumon, former youth affairs secretary of the…",
+          "value": "৩",
+          "original": "BNP nominated Saiful Islam Sumon, former youth affairs secretary party's Kishoreganj (৪ ডিসেম্বর ২০২৬) (৩)।"
+        },
+        {
+          "label": "Kishoreganj-৩ constituency, comprising Karimganj and Tarail upazilas, fell vacant following the resignation…",
+          "value": "৩",
+          "original": "According নির্বাচন কমিশন (Election Commission)'s schedule, deadline submitting nomination papers (৬ ডিসেম্বর ২০২৬)। Kabir elected member সংসদ (parliament) then Kishoreganj-৪ constituency (১৫ ফেব্রুয়ারি ১৯৯৬)। BNP nominated Saiful Islam Sumon, former youth affairs secretary party's Kishoreganj (৪ ডিসেম্বর ২০২৬) (৩)।"
+        }
+      ],
+      "what_happened": [
+        "According নির্বাচন কমিশন (Election Commission)'s schedule, deadline submitting nomination papers (৬ ডিসেম্বর ২০২৬)।",
+        "Kabir elected member সংসদ (parliament) then Kishoreganj-৪ constituency (১৫ ফেব্রুয়ারি ১৯৯৬)।",
+        "BNP nominated Saiful Islam Sumon, former youth affairs secretary party's Kishoreganj (৪ ডিসেম্বর ২০২৬) (৩)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।"
+        },
+        {
+          "q": "According to the Election Commission's schedule, is the deadline for submitting nomination papers to কী (৬ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "According to the Election Commission's schedule, ৬ ডিসেম্বর is the deadline for submitting nomination papers to the returning officer."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "According নির্বাচন কমিশন (Election Commission)'s schedule, deadline submitting nomination papers (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৬"
+        },
+        {
+          "cloze": "Kabir elected member সংসদ (parliament) then Kishoreganj-______ constituency (১৫ ফেব্রুয়ারি ১৯৯৬)।",
+          "answer": "৪"
+        }
+      ],
+      "keywords": [
+        "picks",
+        "sumon",
+        "kishoreganj",
+        "election"
+      ],
+      "detail": "BNP picks Sumon for Kishoreganj-৩ by-election (৪ ডিসেম্বর ২০২৬)। According নির্বাচন কমিশন (Election Commission)'s schedule, deadline submitting nomination papers (৬ ডিসেম্বর ২০২৬)। [পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়। মনে রাখুন: Kabir elected member সংসদ (parliament) then Kishoreganj-৪ constituency (১৫ ফেব্রুয়ারি ১৯৯৬)।"
+    },
+    "CA06": {
+      "headline": "SUST struggles to build industry links even after ৩ decades",
+      "image_url": "",
+      "summary": "৭, ৮ , correspondent spoke heads ২৭ departments: ৬ (১৭ নভেম্বর ২০২৬)। part initiative, আয়োজিত exchange views titled ‘SUST–Industry (৫ ডিসেম্বর ২০২৬)। Every বছর, students opportunity enrol undergraduate programmes across departments: ১,৬৪৩ (৪ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+      "exam_facts": "৭, ৮ , correspondent spoke heads ২৭ departments: ৬ (১৭ নভেম্বর ২০২৬)। part initiative, আয়োজিত exchange views titled ‘SUST–Industry (৫ ডিসেম্বর ২০২৬)। Every বছর, students opportunity enrol undergraduate programmes across departments: ১,৬৪৩ (৪ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৬ (১৭ নভেম্বর ২০২৬); ২০২৬; ১,৬৪৩ (৪ ডিসেম্বর ২০২৬); ৯,৪০০ (৪ ডিসেম্বর ২০২৬); ৭৫ percent (৪ ডিসেম্বর ২০২৬)",
+      "one_liner": "৭ ৮ ২৭ ৬ ১৭ নভেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "On, ৭, ৮ and, this correspondent spoke to the heads of ২৭…",
+          "value": "৬",
+          "original": "৭, ৮ , correspondent spoke heads ২৭ departments: ৬ (১৭ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "As part of the initiative, it has organised an exchange of views…",
+          "value": "২০২৬",
+          "original": "part initiative, আয়োজিত exchange views titled ‘SUST–Industry (৫ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Every year, students have the opportunity to enrol in undergraduate programmes across…",
+          "value": "১,৬৪৩",
+          "original": "Every বছর, students opportunity enrol undergraduate programmes across departments: ১,৬৪৩ (৪ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "university currently has students",
+          "value": "৯,৪০০",
+          "original": "৭, ৮ , correspondent spoke heads ২৭ departments: ৬ (১৭ নভেম্বর ২০২৬)। part initiative, আয়োজিত exchange views titled ‘SUST–Industry (৫ ডিসেম্বর ২০২৬)। Every বছর, students opportunity enrol undergraduate programmes across departments: ১,৬৪৩ (৪ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "৭, ৮ , correspondent spoke heads ২৭ departments: ৬ (১৭ নভেম্বর ২০২৬)।",
+        "part initiative, আয়োজিত exchange views titled ‘SUST–Industry (৫ ডিসেম্বর ২০২৬)।",
+        "Every বছর, students opportunity enrol undergraduate programmes across departments: ১,৬৪৩ (৪ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+        },
+        {
+          "q": "On ______ ৭, ৮ and ১৭ নভেম্বর, this correspondent spoke to the heads of ২৭ departments and two institutes at the university, as well as researchers and teachers. — Which number goes in the blank?",
+          "a": "৬"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "______ ৮ , correspondent spoke heads ২৭ departments: ৬ (১৭ নভেম্বর ২০২৬)।",
+          "answer": "৭,"
+        },
+        {
+          "cloze": "part initiative, আয়োজিত exchange views titled ‘SUST–Industry (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৫"
+        }
+      ],
+      "keywords": [
+        "sust",
+        "struggles",
+        "build",
+        "industry",
+        "links"
+      ],
+      "detail": "SUST struggles to build industry links even after ৩ decades (৪ ডিসেম্বর ২০২৬)। ৭, ৮ , correspondent spoke heads ২৭ departments: ৬ (১৭ নভেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: part initiative, আয়োজিত exchange views titled ‘SUST–Industry (৫ ডিসেম্বর ২০২৬)।"
+    },
+    "CA07": {
+      "headline": "Gagan Narang takes charge as India’s Olympic chief",
+      "image_url": "",
+      "summary": "Milano Cortina ২০২৬ Olympics - Figure Skating - Pair Skating - Short কর্মসূচি - (১৫ ফেব্রুয়ারি ২০২৬)। ৪৩-বছর-old, who won bronze ১০-metre air rifle ২০১২ London Games (৫ ডিসেম্বর ২০২৬)। \"Our ambition host ২০৩৬ Olympic Paralympic Games important part (৫ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।",
+      "exam_facts": "Milano Cortina ২০২৬ Olympics - Figure Skating - Pair Skating - Short কর্মসূচি - (১৫ ফেব্রুয়ারি ২০২৬)। ৪৩-বছর-old, who won bronze ১০-metre air rifle ২০১২ London Games (৫ ডিসেম্বর ২০২৬)। \"Our ambition host ২০৩৬ Olympic Paralympic Games important part (৫ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "২০২৬; ৪৩; ২০৩৬; ২০২৪",
+      "one_liner": "Milano Cortina ২০২৬ Olympics - Figure Skating - Pair Skating - Short কর্মসূচি - (১৫ ফেব্রুয়ারি ২০২৬)।",
+      "key_facts": [
+        {
+          "label": "Milano Cortina ২০২৬ Olympics - Figure Skating - Pair Skating - Short…",
+          "value": "২০২৬",
+          "original": "Milano Cortina ২০২৬ Olympics - Figure Skating - Pair Skating - Short কর্মসূচি - (১৫ ফেব্রুয়ারি ২০২৬)।"
+        },
+        {
+          "label": "৪৩-year-old, who won bronze in the ১০-metre air rifle at the ২০১২…",
+          "value": "৪৩",
+          "original": "৪৩-বছর-old, who won bronze ১০-metre air rifle ২০১২ London Games (৫ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "\"Our ambition to host the ২০৩৬ Olympic and Paralympic Games is an…",
+          "value": "২০৩৬",
+          "original": "\"Our ambition host ২০৩৬ Olympic Paralympic Games important part (৫ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "He was also India's chef de mission at the ২০২৪ Paris Olympics",
+          "value": "২০২৪",
+          "original": "Milano Cortina ২০২৬ Olympics - Figure Skating - Pair Skating - Short কর্মসূচি - (১৫ ফেব্রুয়ারি ২০২৬)। ৪৩-বছর-old, who won bronze ১০-metre air rifle ২০১২ London Games (৫ ডিসেম্বর ২০২৬)। \"Our ambition host ২০৩৬ Olympic Paralympic Games important part (৫ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "Milano Cortina ২০২৬ Olympics - Figure Skating - Pair Skating - Short কর্মসূচি - (১৫ ফেব্রুয়ারি ২০২৬)।",
+        "৪৩-বছর-old, who won bronze ১০-metre air rifle ২০১২ London Games (৫ ডিসেম্বর ২০২৬)।",
+        "\"Our ambition host ২০৩৬ Olympic Paralympic Games important part (৫ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।"
+        },
+        {
+          "q": "Milano Cortina ২০২৬ Olympics - Figure Skating - Pair Skating - Short Program - কী (১৫ ফেব্রুয়ারি ২০২৬ অনুযায়ী)?",
+          "a": "Milano Cortina ২০২৬ Olympics - Figure Skating - Pair Skating - Short Program - Milano Ice Skating Arena, Milan, Italy - ফেব্রুয়ারি ১৫, ২০২৬."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "Milano Cortina ______ Olympics - Figure Skating - Pair Skating - Short কর্মসূচি - (১৫ ফেব্রুয়ারি ২০২৬)।",
+          "answer": "২০২৬"
+        },
+        {
+          "cloze": "______-বছর-old, who won bronze ১০-metre air rifle ২০১২ London Games (৫ ডিসেম্বর ২০২৬)।",
+          "answer": "৪৩"
+        }
+      ],
+      "keywords": [
+        "gagan",
+        "narang",
+        "takes",
+        "charge",
+        "india"
+      ],
+      "detail": "Gagan Narang takes charge as India’s Olympic chief (৫ ডিসেম্বর ২০২৬)। Milano Cortina ২০২৬ Olympics - Figure Skating - Pair Skating - Short কর্মসূচি - (১৫ ফেব্রুয়ারি ২০২৬)। [পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ। মনে রাখুন: ৪৩-বছর-old, who won bronze ১০-metre air rifle ২০১২ London Games (৫ ডিসেম্বর ২০২৬)।"
+    },
+    "CA08": {
+      "headline": "BNP picks Saiful Islam for Kishoreganj-৩ by-polls",
+      "image_url": "",
+      "summary": "অধীনে নির্বাচন কমিশন (Election Commission) schedule, nomination papers must be filed (৬ ডিসেম্বর ২০২৬)। seat vacant when Osman Faruk resigned over ill health (১৫ নভেম্বর ২০২৬)। BNP nominates Saiful Islam Sumon Kishoreganj-৩ -নির্বাচন (৪ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
+      "exam_facts": "অধীনে নির্বাচন কমিশন (Election Commission) schedule, nomination papers must be filed (৬ ডিসেম্বর ২০২৬)। seat vacant when Osman Faruk resigned over ill health (১৫ নভেম্বর ২০২৬)। BNP nominates Saiful Islam Sumon Kishoreganj-৩ -নির্বাচন (৪ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৬; ১৫; ৩; ১০",
+      "one_liner": "অধীনে নির্বাচন কমিশন ৬ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Under the Election Commission schedule, nomination papers must be filed by",
+          "value": "৬",
+          "original": "অধীনে নির্বাচন কমিশন (Election Commission) schedule, nomination papers must be filed (৬ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "seat fell vacant on when Osman Faruk resigned over ill health",
+          "value": "১৫",
+          "original": "seat vacant when Osman Faruk resigned over ill health (১৫ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "BNP nominates Saiful Islam Sumon for Kishoreganj-৩ by-election",
+          "value": "৩",
+          "original": "BNP nominates Saiful Islam Sumon Kishoreganj-৩ -নির্বাচন (৪ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "BNP has chosen Saiful Islam Sumon as its candidate for the Kishoreganj-৩…",
+          "value": "৩",
+          "original": "অধীনে নির্বাচন কমিশন (Election Commission) schedule, nomination papers must be filed (৬ ডিসেম্বর ২০২৬)। seat vacant when Osman Faruk resigned over ill health (১৫ নভেম্বর ২০২৬)। BNP nominates Saiful Islam Sumon Kishoreganj-৩ -নির্বাচন (৪ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "অধীনে নির্বাচন কমিশন (Election Commission) schedule, nomination papers must be filed (৬ ডিসেম্বর ২০২৬)।",
+        "seat vacant when Osman Faruk resigned over ill health (১৫ নভেম্বর ২০২৬)।",
+        "BNP nominates Saiful Islam Sumon Kishoreganj-৩ -নির্বাচন (৪ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।"
+        },
+        {
+          "q": "Under the Election Commission schedule, nomination papers must be filed by কী (৬ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "Under the Election Commission schedule, nomination papers must be filed by ডিসেম্বর ৬."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "অধীনে নির্বাচন কমিশন (Election Commission) schedule, nomination papers must be filed (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৬"
+        },
+        {
+          "cloze": "seat vacant when Osman Faruk resigned over ill health (______ নভেম্বর ২০২৬)।",
+          "answer": "১৫"
+        }
+      ],
+      "keywords": [
+        "picks",
+        "saiful",
+        "islam",
+        "kishoreganj",
+        "polls"
+      ],
+      "detail": "BNP picks Saiful Islam for Kishoreganj-৩ by-polls (৪ ডিসেম্বর ২০২৬)। অধীনে নির্বাচন কমিশন (Election Commission) schedule, nomination papers must be filed (৬ ডিসেম্বর ২০২৬)। [পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়। মনে রাখুন: seat vacant when Osman Faruk resigned over ill health (১৫ নভেম্বর ২০২৬)।"
+    },
+    "CA09": {
+      "headline": "Digitisation of ৩.৬২m land records begins in Chattogram",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/05/helal_ctg.jpg",
+      "summary": "initiative formally inception workshop Primary Teachers Training Institute (৫ ডিসেম্বর ২০২৬)। মন্ত্রণালয় জমি UNDP চুক্তি digitise জমি: ৮৫.২ মিলিয়ন (২৩ নভেম্বর ২০২৬) (৬১; ১৯)। Digitisation m জমি records begins Chattogram: ৩.৬২ (৫ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "আন্তর্জাতিক সংস্থার সিদ্ধান্ত বাংলাদেশের অর্থনীতি ও কূটনীতির সঙ্গে যুক্ত বলে পরীক্ষায় আসে।",
+      "exam_facts": "initiative formally inception workshop Primary Teachers Training Institute (৫ ডিসেম্বর ২০২৬)। মন্ত্রণালয় জমি UNDP চুক্তি digitise জমি: ৮৫.২ মিলিয়ন (২৩ নভেম্বর ২০২৬) (৬১; ১৯)। Digitisation m জমি records begins Chattogram: ৩.৬২ (৫ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৫; ৮৫.২ million (২৩ নভেম্বর ২০২৬); ৩.৬২ (৫ ডিসেম্বর ২০২৬); ৩.৬২ million (৫ ডিসেম্বর ২০২৬); ২.০১ million (৫ ডিসেম্বর ২০২৬)",
+      "one_liner": "Primary Teachers Training Institute ৫ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "initiative was formally launched at an inception workshop at the Primary Teachers…",
+          "value": "৫",
+          "original": "initiative formally inception workshop Primary Teachers Training Institute (৫ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "On, the Ministry of Land and UNDP signed an agreement to digitise…",
+          "value": "৮৫.২ million",
+          "original": "মন্ত্রণালয় জমি UNDP চুক্তি digitise জমি: ৮৫.২ মিলিয়ন (২৩ নভেম্বর ২০২৬) (৬১; ১৯)।"
+        },
+        {
+          "label": "Digitisation of m land records begins in Chattogram",
+          "value": "৩.৬২",
+          "original": "Digitisation m জমি records begins Chattogram: ৩.৬২ (৫ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "digitisation of around land records has begun in Chattogram under a joint…",
+          "value": "৩.৬২ million",
+          "original": "initiative formally inception workshop Primary Teachers Training Institute (৫ ডিসেম্বর ২০২৬)। মন্ত্রণালয় জমি UNDP চুক্তি digitise জমি: ৮৫.২ মিলিয়ন (২৩ নভেম্বর ২০২৬) (৬১; ১৯)। Digitisation m জমি records begins Chattogram: ৩.৬২ (৫ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "initiative formally inception workshop Primary Teachers Training Institute (৫ ডিসেম্বর ২০২৬)।",
+        "মন্ত্রণালয় জমি UNDP চুক্তি digitise জমি: ৮৫.২ মিলিয়ন (২৩ নভেম্বর ২০২৬) (৬১; ১৯)।",
+        "Digitisation m জমি records begins Chattogram: ৩.৬২ (৫ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] আন্তর্জাতিক সংস্থার সিদ্ধান্ত বাংলাদেশের অর্থনীতি ও কূটনীতির সঙ্গে যুক্ত বলে পরীক্ষায় আসে।"
+        },
+        {
+          "q": "initiative was formally launched at an inception workshop at the Primary Teachers Training Institute কী (৫ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "The initiative was formally launched at an inception workshop at the Primary Teachers Training Institute in Chattogram today (৫ ডিসেম্বর), jointly organised by the ministry's Land Management Automation Project, the Chattogram district administration and UNDP."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "initiative formally inception workshop Primary Teachers Training Institute (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৫"
+        },
+        {
+          "cloze": "মন্ত্রণালয় জমি UNDP চুক্তি digitise জমি: ______ মিলিয়ন (২৩ নভেম্বর ২০২৬) (৬১; ১৯)।",
+          "answer": "৮৫.২"
+        }
+      ],
+      "keywords": [
+        "digitisation",
+        "land",
+        "records",
+        "begins",
+        "chattogram"
+      ],
+      "detail": "Digitisation of ৩.৬২m land records begins in Chattogram (৫ ডিসেম্বর ২০২৬)। initiative formally inception workshop Primary Teachers Training Institute (৫ ডিসেম্বর ২০২৬)। [পটভূমি] আন্তর্জাতিক সংস্থার সিদ্ধান্ত বাংলাদেশের অর্থনীতি ও কূটনীতির সঙ্গে যুক্ত বলে পরীক্ষায় আসে। মনে রাখুন: মন্ত্রণালয় জমি UNDP চুক্তি digitise জমি: ৮৫.২ মিলিয়ন (২৩ নভেম্বর ২০২৬) (৬১; ১৯)।"
+    },
+    "CA10": {
+      "headline": "PM announces second Jamuna Bridge to benefit eight Rangpur districts",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/05/prime_minister_jamuna_bridge.jpeg",
+      "summary": "প্রধানমন্ত্রী Tarique Rahman ( ) proposed second Jamuna Bridge would be (৫ ডিসেম্বর ২০২৬)। কর্মসূচি, প্রধানমন্ত্রী handed over Family Cards women, Farmers' Cards: ১০ (৫ ডিসেম্বর ২০২৬)। প্রধানমন্ত্রী seven state-owned mills factories already reopened, creating jobs: ৯,০০০ (৫ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
+      "exam_facts": "প্রধানমন্ত্রী Tarique Rahman ( ) proposed second Jamuna Bridge would be (৫ ডিসেম্বর ২০২৬)। কর্মসূচি, প্রধানমন্ত্রী handed over Family Cards women, Farmers' Cards: ১০ (৫ ডিসেম্বর ২০২৬)। প্রধানমন্ত্রী seven state-owned mills factories already reopened, creating jobs: ৯,০০০ (৫ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৫; ১০ (৫ ডিসেম্বর ২০২৬); ৯,০০০ (৫ ডিসেম্বর ২০২৬); ৪০ (৫ ডিসেম্বর ২০২৬); ১৫০,০০০ (৫ ডিসেম্বর ২০২৬)",
+      "one_liner": "প্রধানমন্ত্রী Tarique Rahman Jamuna Bridge ৫ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Prime Minister Tarique Rahman ( ) said the proposed second Jamuna Bridge…",
+          "value": "৫",
+          "original": "প্রধানমন্ত্রী Tarique Rahman ( ) proposed second Jamuna Bridge would be (৫ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "At the programme, the prime minister handed over Family Cards to women,…",
+          "value": "১০",
+          "original": "কর্মসূচি, প্রধানমন্ত্রী handed over Family Cards women, Farmers' Cards: ১০ (৫ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "prime minister said seven state-owned mills and factories had already been reopened,…",
+          "value": "৯,০০০",
+          "original": "প্রধানমন্ত্রী seven state-owned mills factories already reopened, creating jobs: ৯,০০০ (৫ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "He said the government planned to reopen another closed mills and factories…",
+          "value": "৪০",
+          "original": "প্রধানমন্ত্রী Tarique Rahman ( ) proposed second Jamuna Bridge would be (৫ ডিসেম্বর ২০২৬)। কর্মসূচি, প্রধানমন্ত্রী handed over Family Cards women, Farmers' Cards: ১০ (৫ ডিসেম্বর ২০২৬)। প্রধানমন্ত্রী seven state-owned mills factories already reopened, creating jobs: ৯,০০০ (৫ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "প্রধানমন্ত্রী Tarique Rahman ( ) proposed second Jamuna Bridge would be (৫ ডিসেম্বর ২০২৬)।",
+        "কর্মসূচি, প্রধানমন্ত্রী handed over Family Cards women, Farmers' Cards: ১০ (৫ ডিসেম্বর ২০২৬)।",
+        "প্রধানমন্ত্রী seven state-owned mills factories already reopened, creating jobs: ৯,০০০ (৫ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।"
+        },
+        {
+          "q": "Prime Minister Tarique Rahman ( ) said the proposed second Jamuna Bridge would be কী (৫ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "Prime Minister Tarique Rahman today (৫ ডিসেম্বর) said the proposed second Jamuna Bridge would be planned with priority given to the eight districts of Rangpur division to ensure people in the region benefit from the project."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "প্রধানমন্ত্রী Tarique Rahman ( ) proposed second Jamuna Bridge would be (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৫"
+        },
+        {
+          "cloze": "কর্মসূচি, প্রধানমন্ত্রী handed over Family Cards women, Farmers' Cards: ______ (৫ ডিসেম্বর ২০২৬)।",
+          "answer": "১০"
+        }
+      ],
+      "keywords": [
+        "announces",
+        "second",
+        "jamuna",
+        "bridge",
+        "benefit"
+      ],
+      "detail": "PM announces second Jamuna Bridge to benefit eight Rangpur districts (৫ ডিসেম্বর ২০২৬)। প্রধানমন্ত্রী Tarique Rahman ( ) proposed second Jamuna Bridge would be (৫ ডিসেম্বর ২০২৬)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: কর্মসূচি, প্রধানমন্ত্রী handed over Family Cards women, Farmers' Cards: ১০ (৫ ডিসেম্বর ২০২৬)।"
+    },
+    "CA11": {
+      "headline": "PM leaves for Bogura, Gaibandha on daylong visit",
+      "image_url": "",
+      "summary": "PM leaves Bogura, Gaibandha daylong visit (৫ ডিসেম্বর ২০২৬)। প্রধানমন্ত্রী Tarique Rahman left Dhaka , Saturday daylong visit Bogura (৫ ডিসেম্বর ২০২৬)। programmes include laying foundation stone বাংলাদেশ Air Force drone manufacturing plant (৫ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।",
+      "exam_facts": "PM leaves Bogura, Gaibandha daylong visit (৫ ডিসেম্বর ২০২৬)। প্রধানমন্ত্রী Tarique Rahman left Dhaka , Saturday daylong visit Bogura (৫ ডিসেম্বর ২০২৬)। programmes include laying foundation stone বাংলাদেশ Air Force drone manufacturing plant (৫ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৮",
+      "one_liner": "PM Bogura Gaibandha ৫ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "PM leaves for Bogura, Gaibandha on daylong visit",
+          "value": "৫ ডিসেম্বর ২০২৬",
+          "original": "PM leaves Bogura, Gaibandha daylong visit (৫ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Prime Minister Tarique Rahman left Dhaka , Saturday on a daylong visit…",
+          "value": "৫ ডিসেম্বর ২০২৬",
+          "original": "প্রধানমন্ত্রী Tarique Rahman left Dhaka , Saturday daylong visit Bogura (৫ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "programmes include laying the foundation stone of a Bangladesh Air Force drone…",
+          "value": "৫ ডিসেম্বর ২০২৬",
+          "original": "programmes include laying foundation stone বাংলাদেশ Air Force drone manufacturing plant (৫ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "He left his official residence for Tejgaon Airport at and boarded a…",
+          "value": "৮",
+          "original": "PM leaves Bogura, Gaibandha daylong visit (৫ ডিসেম্বর ২০২৬)। প্রধানমন্ত্রী Tarique Rahman left Dhaka , Saturday daylong visit Bogura (৫ ডিসেম্বর ২০২৬)। programmes include laying foundation stone বাংলাদেশ Air Force drone manufacturing plant (৫ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "PM leaves Bogura, Gaibandha daylong visit (৫ ডিসেম্বর ২০২৬)।",
+        "প্রধানমন্ত্রী Tarique Rahman left Dhaka , Saturday daylong visit Bogura (৫ ডিসেম্বর ২০২৬)।",
+        "programmes include laying foundation stone বাংলাদেশ Air Force drone manufacturing plant (৫ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।"
+        },
+        {
+          "q": "PM leaves for Bogura, Gaibandha on daylong visit কী (৫ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "PM leaves for Bogura, Gaibandha on daylong visit"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "PM leaves Bogura, Gaibandha daylong visit (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৫"
+        },
+        {
+          "cloze": "প্রধানমন্ত্রী Tarique Rahman left Dhaka , Saturday daylong visit Bogura (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৫"
+        }
+      ],
+      "keywords": [
+        "leaves",
+        "bogura",
+        "gaibandha",
+        "daylong",
+        "visit"
+      ],
+      "detail": "PM leaves for Bogura, Gaibandha on daylong visit (৫ ডিসেম্বর ২০২৬)। PM leaves Bogura, Gaibandha daylong visit (৫ ডিসেম্বর ২০২৬)। [পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ। মনে রাখুন: প্রধানমন্ত্রী Tarique Rahman left Dhaka , Saturday daylong visit Bogura (৫ ডিসেম্বর ২০২৬)।"
+    },
+    "CA12": {
+      "headline": "What is Russia's Sarov nuclear weapons research centre, where five staff were killed?",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/04/d1c5b040-efbc-11f1-a716-1bf9cf1a0445.jpg.jpg",
+      "summary": "Formerly known Arzamas-১৬, secretive facility developed Soviet Union's first atomic bomb (৪ ডিসেম্বর ২০২৬)। Five staff members killed serious incident পারমাণবিক weapons research: ৪০০ কিলোমিটার (৪ ডিসেম্বর ২০২৬) (২৫০)। Scientists Sarov developed first Soviet atomic bomb, known RDS-১, which (৪ ডিসেম্বর ২০২৬) (১৯৪৯)।",
+      "why_it_matters": "বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।",
+      "exam_facts": "Formerly known Arzamas-১৬, secretive facility developed Soviet Union's first atomic bomb (৪ ডিসেম্বর ২০২৬)। Five staff members killed serious incident পারমাণবিক weapons research: ৪০০ কিলোমিটার (৪ ডিসেম্বর ২০২৬) (২৫০)। Scientists Sarov developed first Soviet atomic bomb, known RDS-১, which (৪ ডিসেম্বর ২০২৬) (১৯৪৯)।",
+      "key_people": "",
+      "figures": "১৬; ৪০০ km (৪ ডিসেম্বর ২০২৬); ১; ৬; ৪৭ (৪ ডিসেম্বর ২০২৬)",
+      "one_liner": "Formerly Arzamas-১৬ Soviet Union's ৪ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Formerly known as Arzamas-১৬, the secretive facility developed the Soviet Union's first…",
+          "value": "১৬",
+          "original": "Formerly known Arzamas-১৬, secretive facility developed Soviet Union's first atomic bomb (৪ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Five staff members were killed in a serious incident at a nuclear…",
+          "value": "৪০০ km",
+          "original": "Five staff members killed serious incident পারমাণবিক weapons research: ৪০০ কিলোমিটার (৪ ডিসেম্বর ২০২৬) (২৫০)।"
+        },
+        {
+          "label": "Scientists at Sarov developed the first Soviet atomic bomb, known as RDS-১,…",
+          "value": "১",
+          "original": "Scientists Sarov developed first Soviet atomic bomb, known RDS-১, which (৪ ডিসেম্বর ২০২৬) (১৯৪৯)।"
+        },
+        {
+          "label": "centre later played a leading role in developing Soviet thermonuclear weapons, including…",
+          "value": "৬",
+          "original": "Formerly known Arzamas-১৬, secretive facility developed Soviet Union's first atomic bomb (৪ ডিসেম্বর ২০২৬)। Five staff members killed serious incident পারমাণবিক weapons research: ৪০০ কিলোমিটার (৪ ডিসেম্বর ২০২৬) (২৫০)। Scientists Sarov developed first Soviet atomic bomb, known RDS-১, which (৪ ডিসেম্বর ২০২৬) (১৯৪৯)।"
+        }
+      ],
+      "what_happened": [
+        "Formerly known Arzamas-১৬, secretive facility developed Soviet Union's first atomic bomb (৪ ডিসেম্বর ২০২৬)।",
+        "Five staff members killed serious incident পারমাণবিক weapons research: ৪০০ কিলোমিটার (৪ ডিসেম্বর ২০২৬) (২৫০)।",
+        "Scientists Sarov developed first Soviet atomic bomb, known RDS-১, which (৪ ডিসেম্বর ২০২৬) (১৯৪৯)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।"
+        },
+        {
+          "q": "Formerly known as Arzamas-১৬, the secretive facility developed the Soviet Union's first atomic bomb কী (৪ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "Formerly known as Arzamas-১৬, the secretive facility developed the Soviet Union's first atomic bomb and remains one of Russia's two principal nuclear weapons laboratories."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "Formerly known Arzamas-______ secretive facility developed Soviet Union's first atomic bomb (৪ ডিসেম্বর ২০২৬)।",
+          "answer": "১৬,"
+        },
+        {
+          "cloze": "Five staff members killed serious incident পারমাণবিক weapons research: ______ কিলোমিটার (৪ ডিসেম্বর ২০২৬) (২৫০)।",
+          "answer": "৪০০"
+        }
+      ],
+      "keywords": [
+        "russia's",
+        "sarov",
+        "nuclear",
+        "weapons",
+        "research"
+      ],
+      "detail": "What is Russia's Sarov nuclear weapons research centre, where five staff were killed? (৪ ডিসেম্বর ২০২৬)। Formerly known Arzamas-১৬, secretive facility developed Soviet Union's first atomic bomb (৪ ডিসেম্বর ২০২৬)। [পটভূমি] বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস। মনে রাখুন: Five staff members killed serious incident পারমাণবিক weapons research: ৪০০ কিলোমিটার (৪ ডিসেম্বর ২০২৬) (২৫০)।"
+    },
+    "CA13": {
+      "headline": "Trump links Nobel chair's ouster to his prize snub",
+      "image_url": "",
+      "summary": "US রাষ্ট্রপতি Donald Trump participates bilateral signing ceremony Azerbaijani রাষ্ট্রপতি Ilham (১ ডিসেম্বর ২০২৬)। \"Sources say that reason your favourite রাষ্ট্রপতি, ME(!), did not receive: ৮ (৪ ডিসেম্বর ২০২৬)। ২০২৫ laureate, Venezuelan opposition leader Maria Corina Machado, gave her Nobel Peace Prize gold (৪ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে।",
+      "exam_facts": "US রাষ্ট্রপতি Donald Trump participates bilateral signing ceremony Azerbaijani রাষ্ট্রপতি Ilham (১ ডিসেম্বর ২০২৬)। \"Sources say that reason your favourite রাষ্ট্রপতি, ME(!), did not receive: ৮ (৪ ডিসেম্বর ২০২৬)। ২০২৫ laureate, Venezuelan opposition leader Maria Corina Machado, gave her Nobel Peace Prize gold (৪ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "১; ৮ (৪ ডিসেম্বর ২০২৬); ২০২৫; ২০১০; ১৮৯৫ (৪ ডিসেম্বর ২০২৬)",
+      "one_liner": "US রাষ্ট্রপতি Donald Trump Azerbaijani রাষ্ট্রপতি Ilham ১ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "US President Donald Trump participates in a bilateral signing ceremony with Azerbaijani…",
+          "value": "১",
+          "original": "US রাষ্ট্রপতি Donald Trump participates bilateral signing ceremony Azerbaijani রাষ্ট্রপতি Ilham (১ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "\"Sources say that this is the reason your favourite President, ME(!), did…",
+          "value": "৮",
+          "original": "\"Sources say that reason your favourite রাষ্ট্রপতি, ME(!), did not receive: ৮ (৪ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "২০২৫ laureate, Venezuelan opposition leader Maria Corina Machado, gave her Nobel Peace…",
+          "value": "২০২৫",
+          "original": "২০২৫ laureate, Venezuelan opposition leader Maria Corina Machado, gave her Nobel Peace Prize gold (৪ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "In ২০১০, China froze diplomatic relations with Norway over the awarding of…",
+          "value": "২০১০",
+          "original": "US রাষ্ট্রপতি Donald Trump participates bilateral signing ceremony Azerbaijani রাষ্ট্রপতি Ilham (১ ডিসেম্বর ২০২৬)। \"Sources say that reason your favourite রাষ্ট্রপতি, ME(!), did not receive: ৮ (৪ ডিসেম্বর ২০২৬)। ২০২৫ laureate, Venezuelan opposition leader Maria Corina Machado, gave her Nobel Peace Prize gold (৪ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "US রাষ্ট্রপতি Donald Trump participates bilateral signing ceremony Azerbaijani রাষ্ট্রপতি Ilham (১ ডিসেম্বর ২০২৬)।",
+        "\"Sources say that reason your favourite রাষ্ট্রপতি, ME(!), did not receive: ৮ (৪ ডিসেম্বর ২০২৬)।",
+        "২০২৫ laureate, Venezuelan opposition leader Maria Corina Machado, gave her Nobel Peace Prize gold (৪ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে।"
+        },
+        {
+          "q": "US President Donald Trump participates in a bilateral signing ceremony with Azerbaijani President Ilham কী (১ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "US President Donald Trump participates in a bilateral signing ceremony with Azerbaijani President Ilham Aliyev at the White House in Washington, DC, US, ডিসেম্বর ১, ২০২৬."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "US রাষ্ট্রপতি Donald Trump participates bilateral signing ceremony Azerbaijani রাষ্ট্রপতি Ilham (______ ডিসেম্বর ২০২৬)।",
+          "answer": "১"
+        },
+        {
+          "cloze": "\"Sources say that reason your favourite রাষ্ট্রপতি, ME(!), did not receive: ______ (৪ ডিসেম্বর ২০২৬)।",
+          "answer": "৮"
+        }
+      ],
+      "keywords": [
+        "trump",
+        "links",
+        "nobel",
+        "chair's",
+        "ouster"
+      ],
+      "detail": "Trump links Nobel chair's ouster to his prize snub (৪ ডিসেম্বর ২০২৬)। US রাষ্ট্রপতি Donald Trump participates bilateral signing ceremony Azerbaijani রাষ্ট্রপতি Ilham (১ ডিসেম্বর ২০২৬)। [পটভূমি] পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে। মনে রাখুন: \"Sources say that reason your favourite রাষ্ট্রপতি, ME(!), did not receive: ৮ (৪ ডিসেম্বর ২০২৬)।"
+    },
+    "CA14": {
+      "headline": "Former FE editor Shah Husain Imam laid to rest",
+      "image_url": "",
+      "summary": "suffering illness some time passed way (১ ডিসেম্বর ২০২৬) (০১)। Shah Husain Imam first served Pre-১৯৭১ Pakistan সংসদ (Parliament) editor। পরে Daily Star early ১৯৯০s, joined newspaper: ২৫।",
+      "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
+      "exam_facts": "suffering illness some time passed way (১ ডিসেম্বর ২০২৬) (০১)। Shah Husain Imam first served Pre-১৯৭১ Pakistan সংসদ (Parliament) editor। পরে Daily Star early ১৯৯০s, joined newspaper: ২৫।",
+      "key_people": "",
+      "figures": "০১; ১৯৭১; ২৫",
+      "one_liner": "(১ ডিসেম্বর ২০২৬) ০১।",
+      "key_facts": [
+        {
+          "label": "He had been suffering from illness for some time and passed way…",
+          "value": "০১",
+          "original": "suffering illness some time passed way (১ ডিসেম্বর ২০২৬) (০১)।"
+        },
+        {
+          "label": "Shah Husain Imam first served in the Pre-১৯৭১ Pakistan Parliament as an…",
+          "value": "১৯৭১",
+          "original": "Shah Husain Imam first served Pre-১৯৭১ Pakistan সংসদ (Parliament) editor।"
+        },
+        {
+          "label": "After The Daily Star was launched in the early ১৯৯০s, he joined…",
+          "value": "২৫",
+          "original": "পরে Daily Star early ১৯৯০s, joined newspaper: ২৫।"
+        },
+        {
+          "label": "Former FE editor Shah Husain Imam laid to rest",
+          "value": "",
+          "original": "suffering illness some time passed way (১ ডিসেম্বর ২০২৬) (০১)। Shah Husain Imam first served Pre-১৯৭১ Pakistan সংসদ (Parliament) editor। পরে Daily Star early ১৯৯০s, joined newspaper: ২৫।"
+        }
+      ],
+      "what_happened": [
+        "suffering illness some time passed way (১ ডিসেম্বর ২০২৬) (০১)।",
+        "Shah Husain Imam first served Pre-১৯৭১ Pakistan সংসদ (Parliament) editor।",
+        "পরে Daily Star early ১৯৯০s, joined newspaper: ২৫।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।"
+        },
+        {
+          "q": "He had been suffering from illness for some time and passed way at a কী (১ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "He had been suffering from illness for some time and passed way at a city hospital on Tuesday (১ ডিসেম্বর ২০২৬) night."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "suffering illness some time passed way (______ ডিসেম্বর ২০২৬) (০১)।",
+          "answer": "১"
+        },
+        {
+          "cloze": "Shah Husain Imam first served Pre-______ Pakistan সংসদ (Parliament) editor।",
+          "answer": "১৯৭১"
+        }
+      ],
+      "keywords": [
+        "former",
+        "editor",
+        "shah",
+        "husain",
+        "imam"
+      ],
+      "detail": "Former FE editor Shah Husain Imam laid to rest (৫ ডিসেম্বর ২০২৬)। suffering illness some time passed way (১ ডিসেম্বর ২০২৬) (০১)। [পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়। মনে রাখুন: Shah Husain Imam first served Pre-১৯৭১ Pakistan সংসদ (Parliament) editor।"
+    },
+    "CA15": {
+      "headline": "Keeping the momentum in Mongla",
+      "image_url": "",
+      "summary": "We are pleasantly surprised by the numbers mentioned by the Mongla Port Authority with regard to its revenue, net profit, and cargo handling for FY ২৬. That the port earned টাকা৪০৭.০৬ crore in revenue - ...",
+      "why_it_matters": "মতামত: We are pleasantly surprised by the numbers mentioned by the Mongla Port Authority with regard to its revenue, net profit, and cargo handling for FY ২৬. That the port earned টাকা৪০৭.০৬ crore in revenue - ...",
+      "exam_facts": "We are pleasantly surprised by the numbers mentioned by the Mongla Port Authority with regard to its revenue, net profit, and cargo handling for FY ২৬. That the port earned টাকা৪০৭.০৬ crore in revenue - ...",
+      "key_people": "",
+      "figures": "প্রকাশিত ৪ ডিসেম্বর ২০২৬.",
+      "one_liner": "Mongla Port Authority FY ২৬।",
+      "key_facts": [
+        {
+          "label": "মতামত",
+          "value": "Dhaka Tribune",
+          "original": "We are pleasantly surprised by the numbers mentioned by the Mongla Port Authority with regard to its revenue, net profit, and cargo handling for FY ২৬. That the port earned টাকা৪০৭.০৬ crore in revenue - ..."
+        }
+      ],
+      "what_happened": [
+        "We are pleasantly surprised by the numbers mentioned by the Mongla Port Authority with regard to its revenue, net profit, and cargo handling for FY ২৬. That the port earned টাকা৪০৭.০৬ crore in revenue - ..."
+      ],
+      "exam_qa": [
+        {
+          "q": "এই সম্পাদকীয়ের মূল বক্তব্য কী?",
+          "a": "We are pleasantly surprised by the numbers mentioned by the Mongla Port Authority with regard to its revenue, net profit, and cargo handling for FY ২৬. That the port earned টাকা৪০৭.০৬ crore in revenue - ..."
+        },
+        {
+          "q": "কোন প্রকাশনা এই সম্পাদকীয়টি প্রকাশ করেছে?",
+          "a": "Dhaka Tribune"
+        }
+      ],
+      "recall_cards": [],
+      "keywords": [
+        "keeping",
+        "momentum",
+        "mongla"
+      ],
+      "detail": "We are pleasantly surprised by the numbers mentioned by the Mongla Port Authority with regard to its revenue, net profit, and cargo handling for FY ২৬. That the port earned টাকা৪০৭.০৬ crore in revenue - ..."
+    }
+  },
+  "mcqs": {
+    "1": {
+      "question": "‘welfare’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "পরিবেশ",
+        "B": "কল্যাণ; মঙ্গল",
+        "C": "কর্পোরেশন; নিগম",
+        "D": "আন্দোলন; চলাচল"
+      },
+      "explanation": "‘welfare’ মানে কল্যাণ; মঙ্গল।"
+    },
+    "2": {
+      "question": "‘production’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বিতরণ",
+        "B": "অভিজ্ঞতা",
+        "C": "ব্যবস্থা; আয়োজন",
+        "D": "উৎপাদন"
+      },
+      "explanation": "‘production’ মানে উৎপাদন।"
+    },
+    "3": {
+      "question": "‘practical’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "ব্যবহারিক; বাস্তব",
+        "B": "সুযোগ",
+        "C": "পৌরসভা",
+        "D": "দায়িত্ব"
+      },
+      "explanation": "‘practical’ মানে ব্যবহারিক; বাস্তব।"
+    },
+    "4": {
+      "question": "‘responsibility’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "পরিবেশ",
+        "B": "দায়িত্ব",
+        "C": "কর্পোরেশন; নিগম",
+        "D": "আন্দোলন; চলাচল"
+      },
+      "explanation": "‘responsibility’ মানে দায়িত্ব।"
+    },
+    "5": {
+      "question": "‘environment’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "সুবিধা; স্থাপনা",
+        "B": "শিল্প-সংক্রান্ত; শিল্পভিত্তিক",
+        "C": "অর্জন; সাফল্য",
+        "D": "পরিবেশ"
+      },
+      "explanation": "‘environment’ মানে পরিবেশ।"
+    },
+    "6": {
+      "question": "‘experience’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "অভিজ্ঞতা",
+        "B": "পরিবেশ",
+        "C": "কর্পোরেশন; নিগম",
+        "D": "আন্দোলন; চলাচল"
+      },
+      "explanation": "‘experience’ মানে অভিজ্ঞতা।"
+    },
+    "7": {
+      "question": "‘distribution’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "পরিবেশ",
+        "B": "কর্পোরেশন; নিগম",
+        "C": "আন্দোলন; চলাচল",
+        "D": "বিতরণ"
+      },
+      "explanation": "‘distribution’ মানে বিতরণ।"
+    },
+    "8": {
+      "question": "‘foundation’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "মনোনয়ন",
+        "B": "পরিবেশ",
+        "C": "কর্পোরেশন; নিগম",
+        "D": "ভিত্তি; প্রতিষ্ঠা"
+      },
+      "explanation": "‘foundation’ মানে ভিত্তি; প্রতিষ্ঠা।"
+    },
+    "9": {
+      "question": "‘industrial’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "শিল্প-সংক্রান্ত; শিল্পভিত্তিক",
+        "B": "পরিবেশ",
+        "C": "কর্পোরেশন; নিগম",
+        "D": "আন্দোলন; চলাচল"
+      },
+      "explanation": "‘industrial’ মানে শিল্প-সংক্রান্ত; শিল্পভিত্তিক।"
+    },
+    "10": {
+      "question": "‘municipality’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "পরিবেশ",
+        "B": "কর্পোরেশন; নিগম",
+        "C": "পৌরসভা",
+        "D": "আন্দোলন; চলাচল"
+      },
+      "explanation": "‘municipality’ মানে পৌরসভা।"
+    },
+    "11": {
+      "question": "‘air force’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "মাসিক ভাতা",
+        "B": "স্বাস্থ্যসেবা",
+        "C": "বিমান বাহিনী",
+        "D": "যৌথ উদ্যোগ"
+      },
+      "explanation": "‘air force’ বলতে বিমান বাহিনী বোঝায়।"
+    },
+    "12": {
+      "question": "‘joint initiative’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "মাসিক ভাতা",
+        "B": "স্বাস্থ্যসেবা",
+        "C": "যৌথ উদ্যোগ",
+        "D": "গবেষণা কেন্দ্র"
+      },
+      "explanation": "‘joint initiative’ বলতে যৌথ উদ্যোগ বোঝায়।"
+    },
+    "13": {
+      "question": "'The Odyssey' breaks Critics Choice Awards record with ______ nominations — Which number goes in the blank?",
+      "options": {
+        "A": "১৯",
+        "B": "১০",
+        "C": "৩০",
+        "D": "৪০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "14": {
+      "question": "European Aquatics Championships - Paris Aquatic Centre, Paris, France - আগস্ট ১৫, ২০২৬ France's Leon Marchand in action during the Men's ______m Butterfly Final REUTERS/Gonzalo Fuentes — Which number goes in the blank?",
+      "options": {
+        "A": "১৯০",
+        "B": "২১০",
+        "C": "২২০",
+        "D": "২০০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "15": {
+      "question": "The minimum monthly wage for garment workers was raised by টাকা ______ to টাকা ১৭,০০০, from টাকা ১২,৫০০ set three years ago. — Which number goes in the blank?",
+      "options": {
+        "A": "৪,৪০০",
+        "B": "৪,৬০০",
+        "C": "৪,৫০০",
+        "D": "৪,৭০০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "16": {
+      "question": "Consultant appointed ______ years after টাকা৮,৫৫৬cr Chattogram-Cox’s Bazar highway dev project approval — Which number goes in the blank?",
+      "options": {
+        "A": "২",
+        "B": "৩",
+        "C": "৪",
+        "D": "১"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "17": {
+      "question": "On ______ ৭, ৮ and ১৭ নভেম্বর, this correspondent spoke to the heads of ২৭ departments and two institutes at the university, as well as researchers and teachers. — Which number goes in the blank?",
+      "options": {
+        "A": "৭",
+        "B": "৬",
+        "C": "৮",
+        "D": "৫"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "18": {
+      "question": "On ২৩ নভেম্বর, the Ministry of Land and UNDP signed an agreement to digitise around ______ million land records across ৬১ districts over ১৯ months. — Which number goes in the blank?",
+      "options": {
+        "A": "৭৬.৭ million",
+        "B": "৯৩.৭ million",
+        "C": "৮৫.২ million",
+        "D": "১০৬.৫ million"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "19": {
+      "question": "The prime minister said seven state-owned mills and factories had already been reopened, creating jobs for around ______ workers. — Which number goes in the blank?",
+      "options": {
+        "A": "৮,৯০০",
+        "B": "৯,০০০",
+        "C": "৯,১০০",
+        "D": "৯,২০০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "20": {
+      "question": "Five staff members were killed in a serious incident at a nuclear weapons research centre in Sarov, about ______km (২৫০ miles) east of Moscow, Russian authorities said on Friday. — Which number goes in the blank?",
+      "options": {
+        "A": "৩৯০ km",
+        "B": "৪১০ km",
+        "C": "৪০০ km",
+        "D": "৪২০ km"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "21": {
+      "question": "The peace prize is awarded by a body consisting of five members, all appointed by the Norwegian parliament, following the wish expressed by Swedish industrialist Alfred Nobel in his ______ will. — Which number goes in the blank?",
+      "options": {
+        "A": "১৮০০",
+        "B": "১৮৯৫",
+        "C": "২০০০",
+        "D": "২১০০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "22": {
+      "question": "The film surpassed the previous record of ______ nominations held by \"Barbie\", set three years ago. — Which number goes in the blank?",
+      "options": {
+        "A": "১০",
+        "B": "৩০",
+        "C": "৪০",
+        "D": "১৮"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "23": {
+      "question": "Marchand smashes ______m medley world record, Douglass breaks ৫০m freestyle record twice — Which number goes in the blank?",
+      "options": {
+        "A": "৩৯০",
+        "B": "৪০০",
+        "C": "৪১০",
+        "D": "৪২০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "24": {
+      "question": "Every year, ______ students have the opportunity to enrol in undergraduate programmes across its departments. — Which number goes in the blank?",
+      "options": {
+        "A": "১,৬৪৩",
+        "B": "১,৫০০",
+        "C": "১,৭০০",
+        "D": "১,৮০০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "25": {
+      "question": "Digitisation of ______m land records begins in Chattogram — Which number goes in the blank?",
+      "options": {
+        "A": "৩.২৬",
+        "B": "৩.৯৮",
+        "C": "৪.৫৩",
+        "D": "৩.৬২"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    }
+  }
+}

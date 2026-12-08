@@ -1,0 +1,1208 @@
+{
+  "edition_date": "2026-12-07",
+  "status": "published",
+  "language": "bn",
+  "english_fallback_allowed": false,
+  "note": "Bengali overlay rendered from the v2 engine's Bangla fact lines (fact_lines) and sanitised v2 questions. Figures, dates, names and money are rendered in authentic Bengali: Bangla digits, Bangla month names, Taka as টাকা/কোটি/লাখ, and Bengali transliterations of proper nouns. Source publication names stay as in English. English fallback is disabled for this overlay (english_fallback_allowed is false).",
+  "stories": {
+    "CA01": {
+      "headline": "BIDS projects ৪.৪% GDP growth in FY২৭, above IMF, WB, ADB forecasts but below govt target",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/06/bids_gdp.jpeg",
+      "summary": "BIDS Director General Professor Dr AK Enamul Haque presented findings updated (৬ ডিসেম্বর ২০২৬)। International Monetary Fund projected প্রবৃদ্ধি FY২৭, বিশ্বব্যাংক (World Bank) forecast ৩.৪%: ৩.২ % (৭ ডিসেম্বর ২০২৬) (৪)। If Brent crude barrel $৯২, প্রবৃদ্ধি weaken slightly: ১১২ মার্কিন ডলার (৭ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+      "exam_facts": "BIDS Director General Professor Dr AK Enamul Haque presented findings updated (৬ ডিসেম্বর ২০২৬)। International Monetary Fund projected প্রবৃদ্ধি FY২৭, বিশ্বব্যাংক (World Bank) forecast ৩.৪%: ৩.২ % (৭ ডিসেম্বর ২০২৬) (৪)। If Brent crude barrel $৯২, প্রবৃদ্ধি weaken slightly: ১১২ মার্কিন ডলার (৭ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "২০২৬; ৩.২ % (৭ ডিসেম্বর ২০২৬); ১১২ USD (৭ ডিসেম্বর ২০২৬); ৪৫ (৭ ডিসেম্বর ২০২৬); ৪.৪ % (৭ ডিসেম্বর ২০২৬)",
+      "one_liner": "BIDS Director General Professor Dr AK Enamul Haque ৬ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "BIDS Director General Professor Dr AK Enamul Haque presented the findings of…",
+          "value": "২০২৬",
+          "original": "BIDS Director General Professor Dr AK Enamul Haque presented findings updated (৬ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "International Monetary Fund projected a growth for FY২৭, while the World Bank…",
+          "value": "৩.২ %",
+          "original": "International Monetary Fund projected প্রবৃদ্ধি FY২৭, বিশ্বব্যাংক (World Bank) forecast ৩.৪%: ৩.২ % (৭ ডিসেম্বর ২০২৬) (৪)।"
+        },
+        {
+          "label": "If Brent crude rises to per barrel from $৯২, growth could weaken…",
+          "value": "১১২ USD",
+          "original": "If Brent crude barrel $৯২, প্রবৃদ্ধি weaken slightly: ১১২ মার্কিন ডলার (৭ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Dr Zahid Hussain, former lead economist at the World Bank's Dhaka office,…",
+          "value": "৪৫",
+          "original": "BIDS Director General Professor Dr AK Enamul Haque presented findings updated (৬ ডিসেম্বর ২০২৬)। International Monetary Fund projected প্রবৃদ্ধি FY২৭, বিশ্বব্যাংক (World Bank) forecast ৩.৪%: ৩.২ % (৭ ডিসেম্বর ২০২৬) (৪)। If Brent crude barrel $৯২, প্রবৃদ্ধি weaken slightly: ১১২ মার্কিন ডলার (৭ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "BIDS Director General Professor Dr AK Enamul Haque presented findings updated (৬ ডিসেম্বর ২০২৬)।",
+        "International Monetary Fund projected প্রবৃদ্ধি FY২৭, বিশ্বব্যাংক (World Bank) forecast ৩.৪%: ৩.২ % (৭ ডিসেম্বর ২০২৬) (৪)।",
+        "If Brent crude barrel $৯২, প্রবৃদ্ধি weaken slightly: ১১২ মার্কিন ডলার (৭ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+        },
+        {
+          "q": "BIDS Director General Professor Dr AK Enamul Haque presented the findings of the updated কী (৬ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "BIDS Director General Professor Dr AK Enamul Haque presented the findings of the updated structural macroeconometric model, BANSIM III, at the first academic session of the BIDS Annual Development Conference ২০২৬ today (৬ ডিসেম্বর)."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "BIDS Director General Professor Dr AK Enamul Haque presented findings updated (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৬"
+        },
+        {
+          "cloze": "International Monetary Fund projected প্রবৃদ্ধি FY______ বিশ্বব্যাংক (World Bank) forecast ৩.৪%: ৩.২ % (৭ ডিসেম্বর ২০২৬) (৪)।",
+          "answer": "২৭,"
+        }
+      ],
+      "keywords": [
+        "bids",
+        "projects",
+        "growth",
+        "fy২৭",
+        "above"
+      ],
+      "detail": "BIDS projects ৪.৪% GDP growth in FY২৭, above IMF, WB, ADB forecasts but below govt target (৭ ডিসেম্বর ২০২৬)। BIDS Director General Professor Dr AK Enamul Haque presented findings updated (৬ ডিসেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: International Monetary Fund projected প্রবৃদ্ধি FY২৭, বিশ্বব্যাংক (World Bank) forecast ৩.৪%: ৩.২ % (৭ ডিসেম্বর ২০২৬) (৪)।"
+    },
+    "CA02": {
+      "headline": "চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে ৪.৪%, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস",
+      "image_url": "",
+      "summary": "বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি (৬ ডিসেম্বর ২০২৬) (৩)। চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস: ৪.৪ % (৬ ডিসেম্বর ২০২৬) (৪.৪; ৭.১)। দেশের অর্থনীতিতে বড় ধরনের পরিবর্তন না এলে চলতি ২০২৬ অর্থবছরে মোট দেশজ উৎপাদনের (জিডিপি): ২৭ (৬ ডিসেম্বর ২০২৬) (২০২৬; ২৭)।",
+      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+      "exam_facts": "বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি (৬ ডিসেম্বর ২০২৬) (৩)। চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস: ৪.৪ % (৬ ডিসেম্বর ২০২৬) (৪.৪; ৭.১)। দেশের অর্থনীতিতে বড় ধরনের পরিবর্তন না এলে চলতি ২০২৬ অর্থবছরে মোট দেশজ উৎপাদনের (জিডিপি): ২৭ (৬ ডিসেম্বর ২০২৬) (২০২৬; ২৭)।",
+      "key_people": "",
+      "figures": "৩; ৪.৪ % (৬ ডিসেম্বর ২০২৬); ২৭ (৬ ডিসেম্বর ২০২৬); ৭ (৬ ডিসেম্বর ২০২৬); ২৮ (৬ ডিসেম্বর ২০২৬)",
+      "one_liner": "বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি (৬ ডিসেম্বর ২০২৬) (৩)।",
+      "key_facts": [
+        {
+          "label": "World Bankের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে…",
+          "value": "৩",
+          "original": "বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি (৬ ডিসেম্বর ২০২৬) (৩)।"
+        },
+        {
+          "label": "চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে, inflation প্রায় ৭.১%: বিআইডিএস",
+          "value": "৪.৪ %",
+          "original": "চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস: ৪.৪ % (৬ ডিসেম্বর ২০২৬) (৪.৪; ৭.১)।"
+        },
+        {
+          "label": "দেশের অর্থনীতিতে বড় ধরনের পরিবর্তন না এলে চলতি ২০২৬ অর্থবছরে মোট দেশজ…",
+          "value": "২৭",
+          "original": "দেশের অর্থনীতিতে বড় ধরনের পরিবর্তন না এলে চলতি ২০২৬ অর্থবছরে মোট দেশজ উৎপাদনের (জিডিপি): ২৭ (৬ ডিসেম্বর ২০২৬) (২০২৬; ২৭)।"
+        },
+        {
+          "label": "inflation হতে পারে দশমিক ১ শতাংশ",
+          "value": "৭",
+          "original": "বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি (৬ ডিসেম্বর ২০২৬) (৩)। চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস: ৪.৪ % (৬ ডিসেম্বর ২০২৬) (৪.৪; ৭.১)। দেশের অর্থনীতিতে বড় ধরনের পরিবর্তন না এলে চলতি ২০২৬ অর্থবছরে মোট দেশজ উৎপাদনের (জিডিপি): ২৭ (৬ ডিসেম্বর ২০২৬) (২০২৬; ২৭)।"
+        }
+      ],
+      "what_happened": [
+        "বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি (৬ ডিসেম্বর ২০২৬) (৩)।",
+        "চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস: ৪.৪ % (৬ ডিসেম্বর ২০২৬) (৪.৪; ৭.১)।",
+        "দেশের অর্থনীতিতে বড় ধরনের পরিবর্তন না এলে চলতি ২০২৬ অর্থবছরে মোট দেশজ উৎপাদনের (জিডিপি): ২৭ (৬ ডিসেম্বর ২০২৬) (২০২৬; ২৭)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+        },
+        {
+          "q": "বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি কী (৬ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি প্রচেষ্টা হিসেবে খুব ভালো, কিন্তু এখনো প্রস্তুত নয়।"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-______ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি (৬ ডিসেম্বর ২০২৬) (৩)।",
+          "answer": "৩"
+        },
+        {
+          "cloze": "চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে, মূল্যস্ফীতি প্রায় ______%: বিআইডিএস: ৪.৪ % (৬ ডিসেম্বর ২০২৬) (৪.৪; ৭.১)।",
+          "answer": "৭.১"
+        }
+      ],
+      "keywords": [
+        "চলতি",
+        "অর্থবছরে",
+        "প্রবৃদ্ধি",
+        "পারে",
+        "মূল্যস্ফীতি"
+      ],
+      "detail": "চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে ৪.৪%, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস (৬ ডিসেম্বর ২০২৬)। বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি (৬ ডিসেম্বর ২০২৬) (৩)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস: ৪.৪ % (৬ ডিসেম্বর ২০২৬) (৪.৪; ৭.১)।"
+    },
+    "CA03": {
+      "headline": "Top ১০ industrial groups account for ১২pc of exports",
+      "image_url": "",
+      "summary": "result, South Korea’s Youngone Corporation returned list exporters: ১ বিলিয়ন। Prothom Alo compiled list দেশ’s top exporting industrial groups: ১০। According NBR data, Youngone exported goods worth USD last অর্থবছর: ১.১১৬১ বিলিয়ন (১৫.১৪)।",
+      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+      "exam_facts": "result, South Korea’s Youngone Corporation returned list exporters: ১ বিলিয়ন। Prothom Alo compiled list দেশ’s top exporting industrial groups: ১০। According NBR data, Youngone exported goods worth USD last অর্থবছর: ১.১১৬১ বিলিয়ন (১৫.১৪)।",
+      "key_people": "",
+      "figures": "১ billion; ১০; ১.১১৬১ billion; ৬২ percent",
+      "one_liner": "South Korea’s Youngone Corporation ১ বিলিয়ন ৫ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "As a result, South Korea’s Youngone Corporation has returned to the list…",
+          "value": "১ billion",
+          "original": "result, South Korea’s Youngone Corporation returned list exporters: ১ বিলিয়ন।"
+        },
+        {
+          "label": "Prothom Alo has compiled a list of the country’s top exporting industrial…",
+          "value": "১০",
+          "original": "Prothom Alo compiled list দেশ’s top exporting industrial groups: ১০।"
+        },
+        {
+          "label": "According to NBR data, Youngone exported goods worth USD in the last…",
+          "value": "১.১১৬১ billion",
+          "original": "According NBR data, Youngone exported goods worth USD last অর্থবছর: ১.১১৬১ বিলিয়ন (১৫.১৪)।"
+        },
+        {
+          "label": "As much as per cent of the group’s exports go to international…",
+          "value": "৬২ percent",
+          "original": "result, South Korea’s Youngone Corporation returned list exporters: ১ বিলিয়ন। Prothom Alo compiled list দেশ’s top exporting industrial groups: ১০। According NBR data, Youngone exported goods worth USD last অর্থবছর: ১.১১৬১ বিলিয়ন (১৫.১৪)।"
+        }
+      ],
+      "what_happened": [
+        "result, South Korea’s Youngone Corporation returned list exporters: ১ বিলিয়ন।",
+        "Prothom Alo compiled list দেশ’s top exporting industrial groups: ১০।",
+        "According NBR data, Youngone exported goods worth USD last অর্থবছর: ১.১১৬১ বিলিয়ন (১৫.১৪)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+        },
+        {
+          "q": "As a result, South Korea’s Youngone Corporation has returned to the list of exporters with annual sales of USD ______ billion or more after a gap of two years. — Which number goes in the blank?",
+          "a": "১ billion"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "result, South Korea’s Youngone Corporation returned list exporters: ______ বিলিয়ন।",
+          "answer": "১"
+        },
+        {
+          "cloze": "Prothom Alo compiled list দেশ’s top exporting industrial groups: ______।",
+          "answer": "১০"
+        }
+      ],
+      "keywords": [
+        "industrial",
+        "groups",
+        "account",
+        "১২pc",
+        "exports"
+      ],
+      "detail": "Top ১০ industrial groups account for ১২pc of exports (৫ ডিসেম্বর ২০২৬)। result, South Korea’s Youngone Corporation returned list exporters: ১ বিলিয়ন। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: Prothom Alo compiled list দেশ’s top exporting industrial groups: ১০।"
+    },
+    "CA04": {
+      "headline": "নিউজিল্যান্ডে ভোট পুনর্গণনাতেও জয় লেবার পার্টির, চাপে ক্ষমতাসীন ন্যাশনাল পার্টি",
+      "image_url": "",
+      "summary": "গত নিউজিল্যান্ডের সাধারণ নির্বাচনে ভোট অনুষ্ঠিত হয় (৭ নভেম্বর ২০২৬) (৭)। নিউজিল্যান্ডের প্রধানমন্ত্রী ক্রিস্টোফার লুক্সন (৬ ডিসেম্বর ২০২৬)। দেশটির ভারপ্রাপ্ত প্রধানমন্ত্রী ক্রিস্টোফার লুক্সনের জন্য এটি একটি বড় ধাক্কা (৬ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
+      "exam_facts": "গত নিউজিল্যান্ডের সাধারণ নির্বাচনে ভোট অনুষ্ঠিত হয় (৭ নভেম্বর ২০২৬) (৭)। নিউজিল্যান্ডের প্রধানমন্ত্রী ক্রিস্টোফার লুক্সন (৬ ডিসেম্বর ২০২৬)। দেশটির ভারপ্রাপ্ত প্রধানমন্ত্রী ক্রিস্টোফার লুক্সনের জন্য এটি একটি বড় ধাক্কা (৬ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৭; ১৬ thousand (৬ ডিসেম্বর ২০২৬)",
+      "one_liner": "গত নিউজিল্যান্ডের সাধারণ নির্বাচনে ভোট অনুষ্ঠিত হয় (৭ নভেম্বর ২০২৬) (৭)।",
+      "key_facts": [
+        {
+          "label": "গত নিউজিল্যান্ডের সাধারণ নির্বাচনে ভোট অনুষ্ঠিত হয়",
+          "value": "৭",
+          "original": "গত নিউজিল্যান্ডের সাধারণ নির্বাচনে ভোট অনুষ্ঠিত হয় (৭ নভেম্বর ২০২৬) (৭)।"
+        },
+        {
+          "label": "নিউজিল্যান্ডের প্রধানমন্ত্রী ক্রিস্টোফার লুক্সন",
+          "value": "৬ ডিসেম্বর ২০২৬",
+          "original": "নিউজিল্যান্ডের প্রধানমন্ত্রী ক্রিস্টোফার লুক্সন (৬ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "দেশটির ভারপ্রাপ্ত প্রধানমন্ত্রী ক্রিস্টোফার লুক্সনের জন্য এটি একটি বড় ধাক্কা",
+          "value": "৬ ডিসেম্বর ২০২৬",
+          "original": "দেশটির ভারপ্রাপ্ত প্রধানমন্ত্রী ক্রিস্টোফার লুক্সনের জন্য এটি একটি বড় ধাক্কা (৬ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "হ্যামিল্টন ইস্ট আসনে পুনর্গণনায় লেবার পার্টির জর্জি ড্যানসি পেয়েছেন ২২৩ ভোট",
+          "value": "১৬ thousand",
+          "original": "গত নিউজিল্যান্ডের সাধারণ নির্বাচনে ভোট অনুষ্ঠিত হয় (৭ নভেম্বর ২০২৬) (৭)। নিউজিল্যান্ডের প্রধানমন্ত্রী ক্রিস্টোফার লুক্সন (৬ ডিসেম্বর ২০২৬)। দেশটির ভারপ্রাপ্ত প্রধানমন্ত্রী ক্রিস্টোফার লুক্সনের জন্য এটি একটি বড় ধাক্কা (৬ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "গত নিউজিল্যান্ডের সাধারণ নির্বাচনে ভোট অনুষ্ঠিত হয় (৭ নভেম্বর ২০২৬) (৭)।",
+        "নিউজিল্যান্ডের প্রধানমন্ত্রী ক্রিস্টোফার লুক্সন (৬ ডিসেম্বর ২০২৬)।",
+        "দেশটির ভারপ্রাপ্ত প্রধানমন্ত্রী ক্রিস্টোফার লুক্সনের জন্য এটি একটি বড় ধাক্কা (৬ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।"
+        },
+        {
+          "q": "গত নিউজিল্যান্ডের সাধারণ নির্বাচনে ভোট অনুষ্ঠিত হয় কী (৭ নভেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "গত ৭ নভেম্বর নিউজিল্যান্ডের সাধারণ নির্বাচনে ভোট অনুষ্ঠিত হয়।"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "গত নিউজিল্যান্ডের সাধারণ নির্বাচনে ভোট অনুষ্ঠিত হয় (______ নভেম্বর ২০২৬) (৭)।",
+          "answer": "৭"
+        },
+        {
+          "cloze": "নিউজিল্যান্ডের প্রধানমন্ত্রী ক্রিস্টোফার লুক্সন (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৬"
+        }
+      ],
+      "keywords": [
+        "নিউজিল্যান্ডে",
+        "পুনর্গণনাতেও",
+        "লেবার",
+        "পার্টির",
+        "চাপে"
+      ],
+      "detail": "নিউজিল্যান্ডে ভোট পুনর্গণনাতেও জয় লেবার পার্টির, চাপে ক্ষমতাসীন ন্যাশনাল পার্টি (৬ ডিসেম্বর ২০২৬)। গত নিউজিল্যান্ডের সাধারণ নির্বাচনে ভোট অনুষ্ঠিত হয় (৭ নভেম্বর ২০২৬) (৭)। [পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়। মনে রাখুন: নিউজিল্যান্ডের প্রধানমন্ত্রী ক্রিস্টোফার লুক্সন (৬ ডিসেম্বর ২০২৬)।"
+    },
+    "CA05": {
+      "headline": "'The Odyssey' breaks Critics Choice Awards record with ১৯ nominations",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/05/screenshot_2026-12-05_132632.png",
+      "summary": "' Odyssey' breaks Critics Choice Awards রেকর্ড nominations: ১৯ (৫ ডিসেম্বর ২০২৬)। Christopher Nolan's \" Odyssey\" set new রেকর্ড Critics Choice Awards: ১৯ (৫ ডিসেম্বর ২০২৬) (৩২)। film surpassed previous রেকর্ড nominations \"Barbie\", set তিন years ago: ১৮ (৫ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।",
+      "exam_facts": "' Odyssey' breaks Critics Choice Awards রেকর্ড nominations: ১৯ (৫ ডিসেম্বর ২০২৬)। Christopher Nolan's \" Odyssey\" set new রেকর্ড Critics Choice Awards: ১৯ (৫ ডিসেম্বর ২০২৬) (৩২)। film surpassed previous রেকর্ড nominations \"Barbie\", set তিন years ago: ১৮ (৫ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "১৯ (৫ ডিসেম্বর ২০২৬); ১৮ (৫ ডিসেম্বর ২০২৬); ১১ (৫ ডিসেম্বর ২০২৬); ১০ (৫ ডিসেম্বর ২০২৬)",
+      "one_liner": "Odyssey' Critics Choice Awards রেকর্ড ১৯ ৫ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "'The Odyssey' breaks Critics Choice Awards record with nominations",
+          "value": "১৯",
+          "original": "' Odyssey' breaks Critics Choice Awards রেকর্ড nominations: ১৯ (৫ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Christopher Nolan's \"The Odyssey\" has set a new record at the Critics…",
+          "value": "১৯",
+          "original": "Christopher Nolan's \" Odyssey\" set new রেকর্ড Critics Choice Awards: ১৯ (৫ ডিসেম্বর ২০২৬) (৩২)।"
+        },
+        {
+          "label": "film surpassed the previous record of nominations held by \"Barbie\", set three…",
+          "value": "১৮",
+          "original": "film surpassed previous রেকর্ড nominations \"Barbie\", set তিন years ago: ১৮ (৫ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "\"Dune: Part Three\" and \"La Bola Negra\" followed with nominations each, while…",
+          "value": "১১",
+          "original": "' Odyssey' breaks Critics Choice Awards রেকর্ড nominations: ১৯ (৫ ডিসেম্বর ২০২৬)। Christopher Nolan's \" Odyssey\" set new রেকর্ড Critics Choice Awards: ১৯ (৫ ডিসেম্বর ২০২৬) (৩২)। film surpassed previous রেকর্ড nominations \"Barbie\", set তিন years ago: ১৮ (৫ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "' Odyssey' breaks Critics Choice Awards রেকর্ড nominations: ১৯ (৫ ডিসেম্বর ২০২৬)।",
+        "Christopher Nolan's \" Odyssey\" set new রেকর্ড Critics Choice Awards: ১৯ (৫ ডিসেম্বর ২০২৬) (৩২)।",
+        "film surpassed previous রেকর্ড nominations \"Barbie\", set তিন years ago: ১৮ (৫ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।"
+        },
+        {
+          "q": "'The Odyssey' breaks Critics Choice Awards record with ______ nominations — Which number goes in the blank?",
+          "a": "১৯"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "' Odyssey' breaks Critics Choice Awards রেকর্ড nominations: ______ (৫ ডিসেম্বর ২০২৬)।",
+          "answer": "১৯"
+        },
+        {
+          "cloze": "Christopher Nolan's \" Odyssey\" set new রেকর্ড Critics Choice Awards: ______ (৫ ডিসেম্বর ২০২৬) (৩২)।",
+          "answer": "১৯"
+        }
+      ],
+      "keywords": [
+        "odyssey",
+        "breaks",
+        "critics",
+        "choice",
+        "awards"
+      ],
+      "detail": "'The Odyssey' breaks Critics Choice Awards record with ১৯ nominations (৫ ডিসেম্বর ২০২৬)। ' Odyssey' breaks Critics Choice Awards রেকর্ড nominations: ১৯ (৫ ডিসেম্বর ২০২৬)। [পটভূমি] বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে। মনে রাখুন: Christopher Nolan's \" Odyssey\" set new রেকর্ড Critics Choice Awards: ১৯ (৫ ডিসেম্বর ২০২৬) (৩২)।"
+    },
+    "CA06": {
+      "headline": "Marchand, Douglass break swimming world records",
+      "image_url": "",
+      "summary": "European Aquatics Championships - Paris Aquatic Centre, Paris, France - France's Leon Marchand: ২০০ (১৫ আগস্ট ২০২৬)। Marchand smashes m medley world রেকর্ড, Douglass breaks ৫০m freestyle রেকর্ড twice: ৪০০ (৫ ডিসেম্বর ২০২৬)। Frenchman Leon Marchand shattered men's metres individual medley world রেকর্ড world: ৪০০ (৫ ডিসেম্বর ২০২৬) (৩; ৫২.২৩)।",
+      "why_it_matters": "বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।",
+      "exam_facts": "European Aquatics Championships - Paris Aquatic Centre, Paris, France - France's Leon Marchand: ২০০ (১৫ আগস্ট ২০২৬)। Marchand smashes m medley world রেকর্ড, Douglass breaks ৫০m freestyle রেকর্ড twice: ৪০০ (৫ ডিসেম্বর ২০২৬)। Frenchman Leon Marchand shattered men's metres individual medley world রেকর্ড world: ৪০০ (৫ ডিসেম্বর ২০২৬) (৩; ৫২.২৩)।",
+      "key_people": "",
+      "figures": "২০০ (১৫ আগস্ট ২০২৬); ৪০০ (৫ ডিসেম্বর ২০২৬); ৫০ (৫ ডিসেম্বর ২০২৬); ২২.৬৯ (৫ ডিসেম্বর ২০২৬)",
+      "one_liner": "European Aquatics Championships Paris Aquatic Centre Paris France France's Leon Marchand ২০০ ১৫ আগস্ট ২০২৬।",
+      "key_facts": [
+        {
+          "label": "European Aquatics Championships - Paris Aquatic Centre, Paris, France - France's Leon…",
+          "value": "২০০",
+          "original": "European Aquatics Championships - Paris Aquatic Centre, Paris, France - France's Leon Marchand: ২০০ (১৫ আগস্ট ২০২৬)।"
+        },
+        {
+          "label": "Marchand smashes m medley world record, Douglass breaks ৫০m freestyle record twice",
+          "value": "৪০০",
+          "original": "Marchand smashes m medley world রেকর্ড, Douglass breaks ৫০m freestyle রেকর্ড twice: ৪০০ (৫ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Frenchman Leon Marchand shattered the men's metres individual medley world record at…",
+          "value": "৪০০",
+          "original": "Frenchman Leon Marchand shattered men's metres individual medley world রেকর্ড world: ৪০০ (৫ ডিসেম্বর ২০২৬) (৩; ৫২.২৩)।"
+        },
+        {
+          "label": "American Kate Douglass continued her remarkable week, breaking the women's m freestyle…",
+          "value": "৫০",
+          "original": "European Aquatics Championships - Paris Aquatic Centre, Paris, France - France's Leon Marchand: ২০০ (১৫ আগস্ট ২০২৬)। Marchand smashes m medley world রেকর্ড, Douglass breaks ৫০m freestyle রেকর্ড twice: ৪০০ (৫ ডিসেম্বর ২০২৬)। Frenchman Leon Marchand shattered men's metres individual medley world রেকর্ড world: ৪০০ (৫ ডিসেম্বর ২০২৬) (৩; ৫২.২৩)।"
+        }
+      ],
+      "what_happened": [
+        "European Aquatics Championships - Paris Aquatic Centre, Paris, France - France's Leon Marchand: ২০০ (১৫ আগস্ট ২০২৬)।",
+        "Marchand smashes m medley world রেকর্ড, Douglass breaks ৫০m freestyle রেকর্ড twice: ৪০০ (৫ ডিসেম্বর ২০২৬)।",
+        "Frenchman Leon Marchand shattered men's metres individual medley world রেকর্ড world: ৪০০ (৫ ডিসেম্বর ২০২৬) (৩; ৫২.২৩)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।"
+        },
+        {
+          "q": "European Aquatics Championships - Paris Aquatic Centre, Paris, France - আগস্ট ১৫, ২০২৬ France's Leon Marchand in action during the Men's ______m Butterfly Final REUTERS/Gonzalo Fuentes — Which number goes in the blank?",
+          "a": "২০০"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "European Aquatics Championships - Paris Aquatic Centre, Paris, France - France's Leon Marchand: ______ (১৫ আগস্ট ২০২৬)।",
+          "answer": "২০০"
+        },
+        {
+          "cloze": "Marchand smashes m medley world রেকর্ড, Douglass breaks ______m freestyle রেকর্ড twice: ৪০০ (৫ ডিসেম্বর ২০২৬)।",
+          "answer": "৫০"
+        }
+      ],
+      "keywords": [
+        "marchand",
+        "douglass",
+        "break",
+        "swimming",
+        "world"
+      ],
+      "detail": "Marchand, Douglass break swimming world records (৫ ডিসেম্বর ২০২৬)। European Aquatics Championships - Paris Aquatic Centre, Paris, France - France's Leon Marchand: ২০০ (১৫ আগস্ট ২০২৬)। [পটভূমি] বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে। মনে রাখুন: Marchand smashes m medley world রেকর্ড, Douglass breaks ৫০m freestyle রেকর্ড twice: ৪০০ (৫ ডিসেম্বর ২০২৬)।"
+    },
+    "CA07": {
+      "headline": "Ctg Port's New Mooring terminal sets new record with ৫,৯৬৩ TEUs handled in ২৪hrs",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2024/02/13/ctg_port_container_photo_4_0.jpg",
+      "summary": "New Mooring Container Terminal Chattogram Port set new রেকর্ড handling: ৫,৯৬৩ (৬ ডিসেম্বর ২০২৬) (২৪; ৮)। previous রেকর্ড set , when New Mooring Container Terminal handled containers, equivalent: ৩,৩৬৬ (৮ মে ২০২৬) (৫৭০৯)। last বছর, Chittagong Dry Dock Limited took over operator (৭ জুলাই ২০২৬)।",
+      "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
+      "exam_facts": "New Mooring Container Terminal Chattogram Port set new রেকর্ড handling: ৫,৯৬৩ (৬ ডিসেম্বর ২০২৬) (২৪; ৮)। previous রেকর্ড set , when New Mooring Container Terminal handled containers, equivalent: ৩,৩৬৬ (৮ মে ২০২৬) (৫৭০৯)। last বছর, Chittagong Dry Dock Limited took over operator (৭ জুলাই ২০২৬)।",
+      "key_people": "",
+      "figures": "৫,৯৬৩ (৬ ডিসেম্বর ২০২৬); ৩,৩৬৬ (৮ মে ২০২৬); ৭; ৫,৮৫০ (৬ ডিসেম্বর ২০২৬)",
+      "one_liner": "New Mooring Container Terminal Chattogram Port রেকর্ড ৫,৯৬৩ (৬ ডিসেম্বর ২০২৬) ২৪; ৮।",
+      "key_facts": [
+        {
+          "label": "New Mooring Container Terminal of Chattogram Port has set a new record…",
+          "value": "৫,৯৬৩",
+          "original": "New Mooring Container Terminal Chattogram Port set new রেকর্ড handling: ৫,৯৬৩ (৬ ডিসেম্বর ২০২৬) (২৪; ৮)।"
+        },
+        {
+          "label": "previous record was set on, when the New Mooring Container Terminal handled…",
+          "value": "৩,৩৬৬",
+          "original": "previous রেকর্ড set , when New Mooring Container Terminal handled containers, equivalent: ৩,৩৬৬ (৮ মে ২০২৬) (৫৭০৯)।"
+        },
+        {
+          "label": "On last year, the Chittagong Dry Dock Limited took over as the…",
+          "value": "৭",
+          "original": "last বছর, Chittagong Dry Dock Limited took over operator (৭ জুলাই ২০২৬)।"
+        },
+        {
+          "label": "Ctg Port's New Mooring terminal sets new record with TEUs handled in…",
+          "value": "৫,৯৬৩",
+          "original": "New Mooring Container Terminal Chattogram Port set new রেকর্ড handling: ৫,৯৬৩ (৬ ডিসেম্বর ২০২৬) (২৪; ৮)। previous রেকর্ড set , when New Mooring Container Terminal handled containers, equivalent: ৩,৩৬৬ (৮ মে ২০২৬) (৫৭০৯)। last বছর, Chittagong Dry Dock Limited took over operator (৭ জুলাই ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "New Mooring Container Terminal Chattogram Port set new রেকর্ড handling: ৫,৯৬৩ (৬ ডিসেম্বর ২০২৬) (২৪; ৮)।",
+        "previous রেকর্ড set , when New Mooring Container Terminal handled containers, equivalent: ৩,৩৬৬ (৮ মে ২০২৬) (৫৭০৯)।",
+        "last বছর, Chittagong Dry Dock Limited took over operator (৭ জুলাই ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।"
+        },
+        {
+          "q": "The New Mooring Container Terminal of Chattogram Port has set a new record by handling ______ twenty-foot equivalent units (TEUs) in the ২৪ hours preceding ৮am today (৬ ডিসেম্বর), surpassing its previous record of ৫,৭০৯ TEUs set in মে this year. — Which number goes in the blank?",
+          "a": "৫,৯৬৩"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "New Mooring Container Terminal Chattogram Port set new রেকর্ড handling: ______ (৬ ডিসেম্বর ২০২৬) (২৪; ৮)।",
+          "answer": "৫,৯৬৩"
+        },
+        {
+          "cloze": "previous রেকর্ড set , when New Mooring Container Terminal handled containers, equivalent: ______ (৮ মে ২০২৬) (৫৭০৯)।",
+          "answer": "৩,৩৬৬"
+        }
+      ],
+      "keywords": [
+        "port's",
+        "mooring",
+        "terminal",
+        "sets",
+        "record"
+      ],
+      "detail": "Ctg Port's New Mooring terminal sets new record with ৫,৯৬৩ TEUs handled in ২৪hrs (৬ ডিসেম্বর ২০২৬)। New Mooring Container Terminal Chattogram Port set new রেকর্ড handling: ৫,৯৬৩ (৬ ডিসেম্বর ২০২৬) (২৪; ৮)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: previous রেকর্ড set , when New Mooring Container Terminal handled containers, equivalent: ৩,৩৬৬ (৮ মে ২০২৬) (৫৭০৯)।"
+    },
+    "CA08": {
+      "headline": "Consultant appointed ২ years after টাকা৮,৫৫৬cr Ctg-Cox’s Bazar Highway dev project approval",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/06/ctg_feature_.jpg",
+      "summary": "Executive Committee National অর্থনৈতিক Council (Ecnec) , project (৩১ অক্টোবর ২০২৩)। According RHD project documents, চুক্তি consortium led (১২ জানুয়ারি ২০২৬)। According Development Project Proposal (DPP), project scheduled completion (৩১ আগস্ট ২০২৯)।",
+      "why_it_matters": "পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে।",
+      "exam_facts": "Executive Committee National অর্থনৈতিক Council (Ecnec) , project (৩১ অক্টোবর ২০২৩)। According RHD project documents, চুক্তি consortium led (১২ জানুয়ারি ২০২৬)। According Development Project Proposal (DPP), project scheduled completion (৩১ আগস্ট ২০২৯)।",
+      "key_people": "",
+      "figures": "৩১; ১২; ২ (৬ ডিসেম্বর ২০২৬)",
+      "one_liner": "Executive Committee National অর্থনৈতিক Council (Ecnec) , project (৩১ অক্টোবর ২০২৩)।",
+      "key_facts": [
+        {
+          "label": "Approved by the Executive Committee of the National Economic Council (Ecnec) on,…",
+          "value": "৩১",
+          "original": "Executive Committee National অর্থনৈতিক Council (Ecnec) , project (৩১ অক্টোবর ২০২৩)।"
+        },
+        {
+          "label": "According to RHD project documents, an agreement was signed on with a…",
+          "value": "১২",
+          "original": "According RHD project documents, চুক্তি consortium led (১২ জানুয়ারি ২০২৬)।"
+        },
+        {
+          "label": "According to the Development Project Proposal (DPP), the project is scheduled for…",
+          "value": "৩১",
+          "original": "According Development Project Proposal (DPP), project scheduled completion (৩১ আগস্ট ২০২৯)।"
+        },
+        {
+          "label": "Consultant appointed years after টাকা৮,৫৫৬cr Ctg-Cox’s Bazar Highway dev project approval",
+          "value": "২",
+          "original": "Executive Committee National অর্থনৈতিক Council (Ecnec) , project (৩১ অক্টোবর ২০২৩)। According RHD project documents, চুক্তি consortium led (১২ জানুয়ারি ২০২৬)। According Development Project Proposal (DPP), project scheduled completion (৩১ আগস্ট ২০২৯)।"
+        }
+      ],
+      "what_happened": [
+        "Executive Committee National অর্থনৈতিক Council (Ecnec) , project (৩১ অক্টোবর ২০২৩)।",
+        "According RHD project documents, চুক্তি consortium led (১২ জানুয়ারি ২০২৬)।",
+        "According Development Project Proposal (DPP), project scheduled completion (৩১ আগস্ট ২০২৯)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে।"
+        },
+        {
+          "q": "Approved by the Executive Committee of the National Economic Council (Ecnec) on, the project কী (৩১ অক্টোবর ২০২৩ অনুযায়ী)?",
+          "a": "Approved by the Executive Committee of the National Economic Council (Ecnec) on ৩১ অক্টোবর ২০২৩, the project gained fresh momentum following the appointment of a Japanese-led consultancy consortium in জানুয়ারি this year."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "Executive Committee National অর্থনৈতিক Council (Ecnec) , project (______ অক্টোবর ২০২৩)।",
+          "answer": "৩১"
+        },
+        {
+          "cloze": "According RHD project documents, চুক্তি consortium led (______ জানুয়ারি ২০২৬)।",
+          "answer": "১২"
+        }
+      ],
+      "keywords": [
+        "consultant",
+        "appointed",
+        "years",
+        "৫৫৬cr",
+        "bazar"
+      ],
+      "detail": "Consultant appointed ২ years after টাকা৮,৫৫৬cr Ctg-Cox’s Bazar Highway dev project approval (৬ ডিসেম্বর ২০২৬)। Executive Committee National অর্থনৈতিক Council (Ecnec) , project (৩১ অক্টোবর ২০২৩)। [পটভূমি] পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে। মনে রাখুন: According RHD project documents, চুক্তি consortium led (১২ জানুয়ারি ২০২৬)।"
+    },
+    "CA09": {
+      "headline": "Structural reforms, higher investment key to sustainable economic recovery: Mahbub Ullah",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/10/29/mahbub_ullah.jpg",
+      "summary": "made remarks presenting keynote paper titled \"Pathways অর্থনৈতিক Recovery (৬ ডিসেম্বর ২০২৬)। provisional estimates বাংলাদেশ Bureau Statistics (BBS), Mahbub Ullah: ৩.৬৮ % (৬ ডিসেম্বর ২০২৬) (২৬; ৪.৬০)। Highlighting improvements external sector, প্রবাসী Bangladeshis sent remittances: ৩৫.৩৪ বিলিয়ন (৬ ডিসেম্বর ২০২৬) (২৬; ১১.৪৭)।",
+      "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
+      "exam_facts": "made remarks presenting keynote paper titled \"Pathways অর্থনৈতিক Recovery (৬ ডিসেম্বর ২০২৬)। provisional estimates বাংলাদেশ Bureau Statistics (BBS), Mahbub Ullah: ৩.৬৮ % (৬ ডিসেম্বর ২০২৬) (২৬; ৪.৬০)। Highlighting improvements external sector, প্রবাসী Bangladeshis sent remittances: ৩৫.৩৪ বিলিয়ন (৬ ডিসেম্বর ২০২৬) (২৬; ১১.৪৭)।",
+      "key_people": "",
+      "figures": "৬; ৩.৬৮ % (৬ ডিসেম্বর ২০২৬); ৩৫.৩৪ billion (৬ ডিসেম্বর ২০২৬); ৩৬.৩৩ billion (৬ ডিসেম্বর ২০২৬); ২০২২",
+      "one_liner": "\"Pathways অর্থনৈতিক Recovery ৬ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "He made the remarks while presenting a keynote paper titled \"Pathways to…",
+          "value": "৬",
+          "original": "made remarks presenting keynote paper titled \"Pathways অর্থনৈতিক Recovery (৬ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Citing provisional estimates from the Bangladesh Bureau of Statistics (BBS), Mahbub Ullah…",
+          "value": "৩.৬৮ %",
+          "original": "provisional estimates বাংলাদেশ Bureau Statistics (BBS), Mahbub Ullah: ৩.৬৮ % (৬ ডিসেম্বর ২০২৬) (২৬; ৪.৬০)।"
+        },
+        {
+          "label": "Highlighting improvements in the external sector, he said expatriate Bangladeshis sent around…",
+          "value": "৩৫.৩৪ billion",
+          "original": "Highlighting improvements external sector, প্রবাসী Bangladeshis sent remittances: ৩৫.৩৪ বিলিয়ন (৬ ডিসেম্বর ২০২৬) (২৬; ১১.৪৭)।"
+        },
+        {
+          "label": "According to Bangladesh Bank data, gross foreign exchange reserves rose to around…",
+          "value": "৩৬.৩৩ billion",
+          "original": "made remarks presenting keynote paper titled \"Pathways অর্থনৈতিক Recovery (৬ ডিসেম্বর ২০২৬)। provisional estimates বাংলাদেশ Bureau Statistics (BBS), Mahbub Ullah: ৩.৬৮ % (৬ ডিসেম্বর ২০২৬) (২৬; ৪.৬০)। Highlighting improvements external sector, প্রবাসী Bangladeshis sent remittances: ৩৫.৩৪ বিলিয়ন (৬ ডিসেম্বর ২০২৬) (২৬; ১১.৪৭)।"
+        }
+      ],
+      "what_happened": [
+        "made remarks presenting keynote paper titled \"Pathways অর্থনৈতিক Recovery (৬ ডিসেম্বর ২০২৬)।",
+        "provisional estimates বাংলাদেশ Bureau Statistics (BBS), Mahbub Ullah: ৩.৬৮ % (৬ ডিসেম্বর ২০২৬) (২৬; ৪.৬০)।",
+        "Highlighting improvements external sector, প্রবাসী Bangladeshis sent remittances: ৩৫.৩৪ বিলিয়ন (৬ ডিসেম্বর ২০২৬) (২৬; ১১.৪৭)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।"
+        },
+        {
+          "q": "He made the remarks while presenting a keynote paper titled \"Pathways to Economic Recovery কী (৬ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "He made the remarks while presenting a keynote paper titled \"Pathways to Economic Recovery and a Five-Year Strategic Roadmap\" at a Bangladesh Institute of Development Studies (BIDS) conference in Dhaka today (৬ ডিসেম্বর)."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "made remarks presenting keynote paper titled \"Pathways অর্থনৈতিক Recovery (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৬"
+        },
+        {
+          "cloze": "provisional estimates বাংলাদেশ Bureau Statistics (BBS), Mahbub Ullah: ______ % (৬ ডিসেম্বর ২০২৬) (২৬; ৪.৬০)।",
+          "answer": "৩.৬৮"
+        }
+      ],
+      "keywords": [
+        "structural",
+        "reforms",
+        "higher",
+        "investment",
+        "sustainable"
+      ],
+      "detail": "Structural reforms, higher investment key to sustainable economic recovery: Mahbub Ullah (৬ ডিসেম্বর ২০২৬)। made remarks presenting keynote paper titled \"Pathways অর্থনৈতিক Recovery (৬ ডিসেম্বর ২০২৬)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: provisional estimates বাংলাদেশ Bureau Statistics (BBS), Mahbub Ullah: ৩.৬৮ % (৬ ডিসেম্বর ২০২৬) (২৬; ৪.৬০)।"
+    },
+    "CA10": {
+      "headline": "Over half of persons with disabilities lack formal education, only ২২.৫৪% in labour force: BBS data",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/06/disabilities_bbs_data.jpg",
+      "summary": "Highlighting these disparities, disability rights advocates ( ) called inclusive education, employment opportunities (৬ ডিসেম্বর ২০২৬)। Presenting keynote, MJF Senior কর্মসূচি Manager Shaikh Giasuddin Ahmed BBS surveys showed: ৫৪.৭৪ % (৬ ডিসেম্বর ২০২৬)। addressed safety, protection access justice women girls: ১৬ (৬ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
+      "exam_facts": "Highlighting these disparities, disability rights advocates ( ) called inclusive education, employment opportunities (৬ ডিসেম্বর ২০২৬)। Presenting keynote, MJF Senior কর্মসূচি Manager Shaikh Giasuddin Ahmed BBS surveys showed: ৫৪.৭৪ % (৬ ডিসেম্বর ২০২৬)। addressed safety, protection access justice women girls: ১৬ (৬ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৬; ৫৪.৭৪ % (৬ ডিসেম্বর ২০২৬); ১৬ (৬ ডিসেম্বর ২০২৬); ২০১৩; ২০১৭",
+      "one_liner": "Highlighting ৬ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Highlighting these disparities, disability rights advocates ( ) called for inclusive education,…",
+          "value": "৬",
+          "original": "Highlighting these disparities, disability rights advocates ( ) called inclusive education, employment opportunities (৬ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Presenting the keynote, MJF Senior Programme Manager Shaikh Giasuddin Ahmed said BBS…",
+          "value": "৫৪.৭৪ %",
+          "original": "Presenting keynote, MJF Senior কর্মসূচি Manager Shaikh Giasuddin Ahmed BBS surveys showed: ৫৪.৭৪ % (৬ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "It also addressed the safety, protection and access to justice of women…",
+          "value": "১৬",
+          "original": "addressed safety, protection access justice women girls: ১৬ (৬ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "She urged stronger implementation of the Rights and Protection of Persons with…",
+          "value": "২০১৩",
+          "original": "Highlighting these disparities, disability rights advocates ( ) called inclusive education, employment opportunities (৬ ডিসেম্বর ২০২৬)। Presenting keynote, MJF Senior কর্মসূচি Manager Shaikh Giasuddin Ahmed BBS surveys showed: ৫৪.৭৪ % (৬ ডিসেম্বর ২০২৬)। addressed safety, protection access justice women girls: ১৬ (৬ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "Highlighting these disparities, disability rights advocates ( ) called inclusive education, employment opportunities (৬ ডিসেম্বর ২০২৬)।",
+        "Presenting keynote, MJF Senior কর্মসূচি Manager Shaikh Giasuddin Ahmed BBS surveys showed: ৫৪.৭৪ % (৬ ডিসেম্বর ২০২৬)।",
+        "addressed safety, protection access justice women girls: ১৬ (৬ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।"
+        },
+        {
+          "q": "Highlighting these disparities, disability rights advocates ( ) called for inclusive education, employment opportunities কী (৬ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "Highlighting these disparities, disability rights advocates today (৬ ডিসেম্বর) called for inclusive education, employment opportunities and accessible public and digital services, alongside stronger enforcement of disability rights legislation, dedicated budgets and greater government accountability at a discussion organised by Manusher Jonno Foundation (MJF) at Alok Training Centre in Dhaka's Mirpur, according to a press release."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "Highlighting these disparities, disability rights advocates ( ) called inclusive education, employment opportunities (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৬"
+        },
+        {
+          "cloze": "Presenting keynote, MJF Senior কর্মসূচি Manager Shaikh Giasuddin Ahmed BBS surveys showed: ______ % (৬ ডিসেম্বর ২০২৬)।",
+          "answer": "৫৪.৭৪"
+        }
+      ],
+      "keywords": [
+        "half",
+        "persons",
+        "disabilities",
+        "lack",
+        "formal"
+      ],
+      "detail": "Over half of persons with disabilities lack formal education, only ২২.৫৪% in labour force: BBS data (৬ ডিসেম্বর ২০২৬)। Highlighting these disparities, disability rights advocates ( ) called inclusive education, employment opportunities (৬ ডিসেম্বর ২০২৬)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: Presenting keynote, MJF Senior কর্মসূচি Manager Shaikh Giasuddin Ahmed BBS surveys showed: ৫৪.৭৪ % (৬ ডিসেম্বর ২০২৬)।"
+    },
+    "CA11": {
+      "headline": "Bangladesh Bank to work selecting ৬৪০ youth entrepreneurs to offer up to টাকা ১০ lakh collateral-free loans",
+      "image_url": "",
+      "summary": "বাংলাদেশ ব্যাংক (Bangladesh Bank) work selecting youth entrepreneurs offer up ১০ lakh collateral-free: ৬৪০। Subject বৈঠক terms eligibility criteria, each selected entrepreneur will be able: ১০ লাখ। eight selected districts Manikganj ( upazilas), Feni (৬), Naogaon (১১), Jhenaidah (৬), Bhola: ৭ (৯; ৮)।",
+      "why_it_matters": "বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ।",
+      "exam_facts": "বাংলাদেশ ব্যাংক (Bangladesh Bank) work selecting youth entrepreneurs offer up ১০ lakh collateral-free: ৬৪০। Subject বৈঠক terms eligibility criteria, each selected entrepreneur will be able: ১০ লাখ। eight selected districts Manikganj ( upazilas), Feni (৬), Naogaon (১১), Jhenaidah (৬), Bhola: ৭ (৯; ৮)।",
+      "key_people": "",
+      "figures": "৬৪০; ১০ lakh; ৭; ৬",
+      "one_liner": "বাংলাদেশ ব্যাংক ১০ ৬৪০ ৬ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Bangladesh Bank to work selecting youth entrepreneurs to offer up to ১০…",
+          "value": "৬৪০",
+          "original": "বাংলাদেশ ব্যাংক (Bangladesh Bank) work selecting youth entrepreneurs offer up ১০ lakh collateral-free: ৬৪০।"
+        },
+        {
+          "label": "Subject to meeting terms and eligibility criteria, each selected entrepreneur will be…",
+          "value": "১০ lakh",
+          "original": "Subject বৈঠক terms eligibility criteria, each selected entrepreneur will be able: ১০ লাখ।"
+        },
+        {
+          "label": "eight selected districts are Manikganj ( upazilas), Feni (৬), Naogaon (১১), Jhenaidah…",
+          "value": "৭",
+          "original": "eight selected districts Manikganj ( upazilas), Feni (৬), Naogaon (১১), Jhenaidah (৬), Bhola: ৭ (৯; ৮)।"
+        },
+        {
+          "label": "Manikganj ( upazilas): Eastern Bank (Manikganj Sadar), Dutch-Bangla Bank (Singair), Pubali Bank…",
+          "value": "৭",
+          "original": "বাংলাদেশ ব্যাংক (Bangladesh Bank) work selecting youth entrepreneurs offer up ১০ lakh collateral-free: ৬৪০। Subject বৈঠক terms eligibility criteria, each selected entrepreneur will be able: ১০ লাখ। eight selected districts Manikganj ( upazilas), Feni (৬), Naogaon (১১), Jhenaidah (৬), Bhola: ৭ (৯; ৮)।"
+        }
+      ],
+      "what_happened": [
+        "বাংলাদেশ ব্যাংক (Bangladesh Bank) work selecting youth entrepreneurs offer up ১০ lakh collateral-free: ৬৪০।",
+        "Subject বৈঠক terms eligibility criteria, each selected entrepreneur will be able: ১০ লাখ।",
+        "eight selected districts Manikganj ( upazilas), Feni (৬), Naogaon (১১), Jhenaidah (৬), Bhola: ৭ (৯; ৮)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ।"
+        },
+        {
+          "q": "Bangladesh Bank to work selecting ______ youth entrepreneurs to offer up to টাকা ১০ lakh collateral-free loans — Which number goes in the blank?",
+          "a": "৬৪০"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "বাংলাদেশ ব্যাংক (Bangladesh Bank) work selecting youth entrepreneurs offer up ______ lakh collateral-free: ৬৪০।",
+          "answer": "১০"
+        },
+        {
+          "cloze": "Subject বৈঠক terms eligibility criteria, each selected entrepreneur will be able: ______ লাখ।",
+          "answer": "১০"
+        }
+      ],
+      "keywords": [
+        "bangladesh",
+        "bank",
+        "work",
+        "selecting",
+        "youth"
+      ],
+      "detail": "Bangladesh Bank to work selecting ৬৪০ youth entrepreneurs to offer up to টাকা ১০ lakh collateral-free loans (৬ ডিসেম্বর ২০২৬)। বাংলাদেশ ব্যাংক (Bangladesh Bank) work selecting youth entrepreneurs offer up ১০ lakh collateral-free: ৬৪০। [পটভূমি] বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ। মনে রাখুন: Subject বৈঠক terms eligibility criteria, each selected entrepreneur will be able: ১০ লাখ।"
+    },
+    "CA12": {
+      "headline": "NRB Bank disburses টাকা১.০২ crore in agricultural loans to ৩৫ farmers in Rajshahi",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/06/6th_dec_pr_0.jpg",
+      "summary": "loans distributed open কৃষি ঋণ disbursement কর্মসূচি Wednesday ( ): ৭ % (২ ডিসেম্বর ২০২৬) (১০০০)। NRB ব্যাংক PLC disbursed কৃষি loans ৩৫ farmers Jaynagar Union: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)। NRB ব্যাংক disburses কৃষি loans ৩৫ farmers Rajshahi: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ।",
+      "exam_facts": "loans distributed open কৃষি ঋণ disbursement কর্মসূচি Wednesday ( ): ৭ % (২ ডিসেম্বর ২০২৬) (১০০০)। NRB ব্যাংক PLC disbursed কৃষি loans ৩৫ farmers Jaynagar Union: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)। NRB ব্যাংক disburses কৃষি loans ৩৫ farmers Rajshahi: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৭ % (২ ডিসেম্বর ২০২৬); ১.০২ crore (৬ ডিসেম্বর ২০২৬)",
+      "one_liner": "কৃষি ঋণ কর্মসূচি Wednesday ৭ % (২ ডিসেম্বর ২০২৬) ১০০০।",
+      "key_facts": [
+        {
+          "label": "loans were distributed at an open agricultural loan disbursement programme on Wednesday…",
+          "value": "৭ %",
+          "original": "loans distributed open কৃষি ঋণ disbursement কর্মসূচি Wednesday ( ): ৭ % (২ ডিসেম্বর ২০২৬) (১০০০)।"
+        },
+        {
+          "label": "NRB Bank PLC has disbursed in agricultural loans to ৩৫ farmers in…",
+          "value": "১.০২ crore",
+          "original": "NRB ব্যাংক PLC disbursed কৃষি loans ৩৫ farmers Jaynagar Union: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "NRB Bank disburses in agricultural loans to ৩৫ farmers in Rajshahi",
+          "value": "১.০২ crore",
+          "original": "NRB ব্যাংক disburses কৃষি loans ৩৫ farmers Rajshahi: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Bangladesh Bank Executive Director Muhommad Badiuzzaman Didar attended the programme as the…",
+          "value": "৬ ডিসেম্বর ২০২৬",
+          "original": "loans distributed open কৃষি ঋণ disbursement কর্মসূচি Wednesday ( ): ৭ % (২ ডিসেম্বর ২০২৬) (১০০০)। NRB ব্যাংক PLC disbursed কৃষি loans ৩৫ farmers Jaynagar Union: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)। NRB ব্যাংক disburses কৃষি loans ৩৫ farmers Rajshahi: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "loans distributed open কৃষি ঋণ disbursement কর্মসূচি Wednesday ( ): ৭ % (২ ডিসেম্বর ২০২৬) (১০০০)।",
+        "NRB ব্যাংক PLC disbursed কৃষি loans ৩৫ farmers Jaynagar Union: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)।",
+        "NRB ব্যাংক disburses কৃষি loans ৩৫ farmers Rajshahi: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ।"
+        },
+        {
+          "q": "The loans were distributed at an open agricultural loan disbursement programme on Wednesday (২ ডিসেম্বর) at an interest rate of ______% under Bangladesh Bank's টাকা১,০০০ crore refinancing scheme, according to the press release. — Which number goes in the blank?",
+          "a": "৭ %"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "loans distributed open কৃষি ঋণ disbursement কর্মসূচি Wednesday ( ): ______ % (২ ডিসেম্বর ২০২৬) (১০০০)।",
+          "answer": "৭"
+        },
+        {
+          "cloze": "NRB ব্যাংক PLC disbursed কৃষি loans ______ farmers Jaynagar Union: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)।",
+          "answer": "৩৫"
+        }
+      ],
+      "keywords": [
+        "bank",
+        "disburses",
+        "crore",
+        "agricultural",
+        "loans"
+      ],
+      "detail": "NRB Bank disburses টাকা১.০২ crore in agricultural loans to ৩৫ farmers in Rajshahi (৬ ডিসেম্বর ২০২৬)। loans distributed open কৃষি ঋণ disbursement কর্মসূচি Wednesday ( ): ৭ % (২ ডিসেম্বর ২০২৬) (১০০০)। [পটভূমি] বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ। মনে রাখুন: NRB ব্যাংক PLC disbursed কৃষি loans ৩৫ farmers Jaynagar Union: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)।"
+    },
+    "CA13": {
+      "headline": "Cuet students agree to talks with UGC but refuse to call off protest; teachers' association skips meeting",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/05/cuet_1.jpg",
+      "summary": "students will decide their পরবর্তী course action based (৬ ডিসেম্বর ২০২৬)। statement পরে বৈঠক, students presented their demands (২৮ নভেম্বর ২০২৬)। Fourth-বছর mechanical engineering student Ahnaf Shahriar Arnab told Business Standard that UGC (২৮ নভেম্বর ২০২৬)।",
+      "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
+      "exam_facts": "students will decide their পরবর্তী course action based (৬ ডিসেম্বর ২০২৬)। statement পরে বৈঠক, students presented their demands (২৮ নভেম্বর ২০২৬)। Fourth-বছর mechanical engineering student Ahnaf Shahriar Arnab told Business Standard that UGC (২৮ নভেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৬; ২৮; ২১; ২২",
+      "one_liner": "পরবর্তী ৬ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "students said they will decide on their next course of action based…",
+          "value": "৬",
+          "original": "students will decide their পরবর্তী course action based (৬ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "In a statement after the meeting, students said they presented their demands…",
+          "value": "২৮",
+          "original": "statement পরে বৈঠক, students presented their demands (২৮ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Fourth-year mechanical engineering student Ahnaf Shahriar Arnab told The Business Standard that…",
+          "value": "২৮",
+          "original": "Fourth-বছর mechanical engineering student Ahnaf Shahriar Arnab told Business Standard that UGC (২৮ নভেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Professor Sheikh Shariful Alam of Khulna University of Engineering and Technology (Kuet)…",
+          "value": "২১",
+          "original": "students will decide their পরবর্তী course action based (৬ ডিসেম্বর ২০২৬)। statement পরে বৈঠক, students presented their demands (২৮ নভেম্বর ২০২৬)। Fourth-বছর mechanical engineering student Ahnaf Shahriar Arnab told Business Standard that UGC (২৮ নভেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "students will decide their পরবর্তী course action based (৬ ডিসেম্বর ২০২৬)।",
+        "statement পরে বৈঠক, students presented their demands (২৮ নভেম্বর ২০২৬)।",
+        "Fourth-বছর mechanical engineering student Ahnaf Shahriar Arnab told Business Standard that UGC (২৮ নভেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।"
+        },
+        {
+          "q": "students said they will decide on their next course of action based on the কী (৬ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "The students said they will decide on their next course of action based on the outcome of the talks, while the Cuet Teachers' Association skipped a scheduled meeting with the UGC committee this morning (৬ ডিসেম্বর)."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "students will decide their পরবর্তী course action based (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৬"
+        },
+        {
+          "cloze": "statement পরে বৈঠক, students presented their demands (______ নভেম্বর ২০২৬)।",
+          "answer": "২৮"
+        }
+      ],
+      "keywords": [
+        "cuet",
+        "students",
+        "agree",
+        "talks",
+        "refuse"
+      ],
+      "detail": "Cuet students agree to talks with UGC but refuse to call off protest; teachers' association skips meeting (৬ ডিসেম্বর ২০২৬)। students will decide their পরবর্তী course action based (৬ ডিসেম্বর ২০২৬)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: statement পরে বৈঠক, students presented their demands (২৮ নভেম্বর ২০২৬)।"
+    },
+    "CA14": {
+      "headline": "HSBC Bangladesh honours ৪ exporters at annual awards",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/06/image_winners_1_16x9.png",
+      "summary": "awards ceremony Dhaka মন্ত্রণালয় Commerce (৬ ডিসেম্বর ২০২৬)। HSBC বাংলাদেশ honours exporters annual awards: ৪ (৬ ডিসেম্বর ২০২৬)। HSBC বাংলাদেশ recognised four businesses রপ্তানি (Export) Excellence Awards ২০২৬ their (৬ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "জাতীয় পুরস্কার ও প্রতিষ্ঠান সংক্রান্ত তথ্য সাধারণ জ্ঞান অংশে আসে।",
+      "exam_facts": "awards ceremony Dhaka মন্ত্রণালয় Commerce (৬ ডিসেম্বর ২০২৬)। HSBC বাংলাদেশ honours exporters annual awards: ৪ (৬ ডিসেম্বর ২০২৬)। HSBC বাংলাদেশ recognised four businesses রপ্তানি (Export) Excellence Awards ২০২৬ their (৬ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৬; ৪ (৬ ডিসেম্বর ২০২৬); ২০২৬; ১০০ million (৬ ডিসেম্বর ২০২৬); ৫০ million (৬ ডিসেম্বর ২০২৬)",
+      "one_liner": "Dhaka মন্ত্রণালয় Commerce ৬ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "awards ceremony was held in Dhaka on with the Ministry of Commerce…",
+          "value": "৬",
+          "original": "awards ceremony Dhaka মন্ত্রণালয় Commerce (৬ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "HSBC Bangladesh honours exporters at annual awards",
+          "value": "৪",
+          "original": "HSBC বাংলাদেশ honours exporters annual awards: ৪ (৬ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "HSBC Bangladesh has recognised four businesses at its Export Excellence Awards ২০২৬…",
+          "value": "২০২৬",
+          "original": "HSBC বাংলাদেশ recognised four businesses রপ্তানি (Export) Excellence Awards ২০২৬ their (৬ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Ready-made garments — export revenue of and above: Ayesha Clothing Company Limited",
+          "value": "১০০ million",
+          "original": "awards ceremony Dhaka মন্ত্রণালয় Commerce (৬ ডিসেম্বর ২০২৬)। HSBC বাংলাদেশ honours exporters annual awards: ৪ (৬ ডিসেম্বর ২০২৬)। HSBC বাংলাদেশ recognised four businesses রপ্তানি (Export) Excellence Awards ২০২৬ their (৬ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "awards ceremony Dhaka মন্ত্রণালয় Commerce (৬ ডিসেম্বর ২০২৬)।",
+        "HSBC বাংলাদেশ honours exporters annual awards: ৪ (৬ ডিসেম্বর ২০২৬)।",
+        "HSBC বাংলাদেশ recognised four businesses রপ্তানি (Export) Excellence Awards ২০২৬ their (৬ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] জাতীয় পুরস্কার ও প্রতিষ্ঠান সংক্রান্ত তথ্য সাধারণ জ্ঞান অংশে আসে।"
+        },
+        {
+          "q": "awards ceremony was held in Dhaka on with the Ministry of Commerce and the কী (৬ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "The awards ceremony was held in Dhaka on ৬ ডিসেম্বর with the Ministry of Commerce and the British High Commission Dhaka as programme partners, according to the press release."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "awards ceremony Dhaka মন্ত্রণালয় Commerce (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৬"
+        },
+        {
+          "cloze": "HSBC বাংলাদেশ honours exporters annual awards: ______ (৬ ডিসেম্বর ২০২৬)।",
+          "answer": "৪"
+        }
+      ],
+      "keywords": [
+        "hsbc",
+        "bangladesh",
+        "honours",
+        "exporters",
+        "annual"
+      ],
+      "detail": "HSBC Bangladesh honours ৪ exporters at annual awards (৬ ডিসেম্বর ২০২৬)। awards ceremony Dhaka মন্ত্রণালয় Commerce (৬ ডিসেম্বর ২০২৬)। [পটভূমি] জাতীয় পুরস্কার ও প্রতিষ্ঠান সংক্রান্ত তথ্য সাধারণ জ্ঞান অংশে আসে। মনে রাখুন: HSBC বাংলাদেশ honours exporters annual awards: ৪ (৬ ডিসেম্বর ২০২৬)।"
+    },
+    "CA15": {
+      "headline": "Interpreting import of services",
+      "image_url": "",
+      "summary": "Over the last couple of years, imports of services have seen a modest surge, reflecting an increased demand for the same from various sectors. Import of services also exceeded the export of the same, ...",
+      "why_it_matters": "মতামত: Over the last couple of years, imports of services have seen a modest surge, reflecting an increased demand for the same from various sectors. Import of services also exceeded the export of the same, ...",
+      "exam_facts": "Over the last couple of years, imports of services have seen a modest surge, reflecting an increased demand for the same from various sectors. Import of services also exceeded the export of the same, ...",
+      "key_people": "",
+      "figures": "প্রকাশিত ৫ ডিসেম্বর ২০২৬.",
+      "one_liner": "Interpreting।",
+      "key_facts": [
+        {
+          "label": "মতামত",
+          "value": "The Financial Express",
+          "original": "Over the last couple of years, imports of services have seen a modest surge, reflecting an increased demand for the same from various sectors. Import of services also exceeded the export of the same, ..."
+        }
+      ],
+      "what_happened": [
+        "Over the last couple of years, imports of services have seen a modest surge, reflecting an increased demand for the same from various sectors. Import of services also exceeded the export of the same, ..."
+      ],
+      "exam_qa": [
+        {
+          "q": "এই সম্পাদকীয়ের মূল বক্তব্য কী?",
+          "a": "Over the last couple of years, imports of services have seen a modest surge, reflecting an increased demand for the same from various sectors. Import of services also exceeded the export of the same, ..."
+        },
+        {
+          "q": "কোন প্রকাশনা এই সম্পাদকীয়টি প্রকাশ করেছে?",
+          "a": "The Financial Express"
+        }
+      ],
+      "recall_cards": [],
+      "keywords": [
+        "interpreting",
+        "import",
+        "services"
+      ],
+      "detail": "Over the last couple of years, imports of services have seen a modest surge, reflecting an increased demand for the same from various sectors. Import of services also exceeded the export of the same, ..."
+    }
+  },
+  "mcqs": {
+    "1": {
+      "question": "‘military’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "চেম্বার; সভাকক্ষ",
+        "B": "অনুদান; বরাদ্দ",
+        "C": "সামরিক",
+        "D": "ব্যাংকিং"
+      },
+      "explanation": "‘military’ মানে সামরিক।"
+    },
+    "2": {
+      "question": "‘resolve’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "বাজেট",
+        "B": "সমাধান করা; মীমাংসা করা",
+        "C": "প্রতিযোগিতামূলক",
+        "D": "অগ্রাধিকার"
+      },
+      "explanation": "‘resolve’ মানে সমাধান করা; মীমাংসা করা।"
+    },
+    "3": {
+      "question": "‘priority’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "চেম্বার; সভাকক্ষ",
+        "B": "অনুদান; বরাদ্দ",
+        "C": "সংলাপ; আলোচনা",
+        "D": "অগ্রাধিকার"
+      },
+      "explanation": "‘priority’ মানে অগ্রাধিকার।"
+    },
+    "4": {
+      "question": "‘grant’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "চেম্বার; সভাকক্ষ",
+        "B": "অনুদান; বরাদ্দ",
+        "C": "মূল্যায়ন; নিরূপণ",
+        "D": "আস্থা; বিশ্বাস"
+      },
+      "explanation": "‘grant’ মানে অনুদান; বরাদ্দ।"
+    },
+    "5": {
+      "question": "‘dialogue’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "চেম্বার; সভাকক্ষ",
+        "B": "অনুদান; বরাদ্দ",
+        "C": "সংলাপ; আলোচনা",
+        "D": "ব্যাংকিং"
+      },
+      "explanation": "‘dialogue’ মানে সংলাপ; আলোচনা।"
+    },
+    "6": {
+      "question": "‘banking’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "চেম্বার; সভাকক্ষ",
+        "B": "ব্যাংকিং",
+        "C": "অনুদান; বরাদ্দ",
+        "D": "পরিস্থিতি"
+      },
+      "explanation": "‘banking’ মানে ব্যাংকিং।"
+    },
+    "7": {
+      "question": "‘construction’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "চেম্বার; সভাকক্ষ",
+        "B": "অনুদান; বরাদ্দ",
+        "C": "নির্মাণ",
+        "D": "ব্যাংকিং"
+      },
+      "explanation": "‘construction’ মানে নির্মাণ।"
+    },
+    "8": {
+      "question": "‘enforcement’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "কৌশলগত",
+        "B": "রাষ্ট্রদূত",
+        "C": "কর্মক্ষেত্র",
+        "D": "প্রয়োগ; কার্যকরকরণ"
+      },
+      "explanation": "‘enforcement’ মানে প্রয়োগ; কার্যকরকরণ।"
+    },
+    "9": {
+      "question": "‘confidence’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "চেম্বার; সভাকক্ষ",
+        "B": "আস্থা; বিশ্বাস",
+        "C": "অনুদান; বরাদ্দ",
+        "D": "ব্যাংকিং"
+      },
+      "explanation": "‘confidence’ মানে আস্থা; বিশ্বাস।"
+    },
+    "10": {
+      "question": "‘protection’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "নিয়ন্ত্রক; নিয়ন্ত্রণ-সংক্রান্ত",
+        "B": "চেম্বার; সভাকক্ষ",
+        "C": "সুরক্ষা; সংরক্ষণ",
+        "D": "অনুদান; বরাদ্দ"
+      },
+      "explanation": "‘protection’ মানে সুরক্ষা; সংরক্ষণ।"
+    },
+    "11": {
+      "question": "‘development partners’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "পেশাগত উন্নয়ন",
+        "B": "সমান সুযোগ",
+        "C": "নারী ও কন্যাশিশু",
+        "D": "উন্নয়ন সহযোগী"
+      },
+      "explanation": "‘development partners’ বলতে উন্নয়ন সহযোগী বোঝায়।"
+    },
+    "12": {
+      "question": "‘senior officials’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "ঊর্ধ্বতন কর্মকর্তা",
+        "B": "আশ্রয়দাতা সম্প্রদায়",
+        "C": "পেশাগত উন্নয়ন",
+        "D": "সমান সুযোগ"
+      },
+      "explanation": "‘senior officials’ বলতে ঊর্ধ্বতন কর্মকর্তা বোঝায়।"
+    },
+    "13": {
+      "question": "The International Monetary Fund projected a ______% growth for FY২৭, while the World Bank forecast ৩.৪%, and the Asian Development Bank ৪%. — Which number goes in the blank?",
+      "options": {
+        "A": "২.৯ %",
+        "B": "৩.৫ %",
+        "C": "৩.২ %",
+        "D": "৪.০ %"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "14": {
+      "question": "চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে ______%, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস— শূন্যস্থানে কোন সংখ্যাটি বসবে?",
+      "options": {
+        "A": "৪.০ %",
+        "B": "৪.৮ %",
+        "C": "৪.৪ %",
+        "D": "৫.৫ %"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "15": {
+      "question": "As a result, South Korea’s Youngone Corporation has returned to the list of exporters with annual sales of USD ______ billion or more after a gap of two years. — Which number goes in the blank?",
+      "options": {
+        "A": "১ billion",
+        "B": "২ billion",
+        "C": "৩ billion",
+        "D": "৪ billion"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "16": {
+      "question": "হ্যামিল্টন ইস্ট আসনে পুনর্গণনায় লেবার পার্টির জর্জি ড্যানসি পেয়েছেন ______ হাজার ২২৩ ভোট।— শূন্যস্থানে কোন সংখ্যাটি বসবে?",
+      "options": {
+        "A": "১৬ হাজার",
+        "B": "১০ হাজার",
+        "C": "৩০ হাজার",
+        "D": "৪০ হাজার"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "17": {
+      "question": "'The Odyssey' breaks Critics Choice Awards record with ______ nominations — Which number goes in the blank?",
+      "options": {
+        "A": "১৯",
+        "B": "১০",
+        "C": "৩০",
+        "D": "৪০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "18": {
+      "question": "European Aquatics Championships - Paris Aquatic Centre, Paris, France - আগস্ট ১৫, ২০২৬ France's Leon Marchand in action during the Men's ______m Butterfly Final REUTERS/Gonzalo Fuentes — Which number goes in the blank?",
+      "options": {
+        "A": "১৯০",
+        "B": "২১০",
+        "C": "২২০",
+        "D": "২০০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "19": {
+      "question": "The New Mooring Container Terminal of Chattogram Port has set a new record by handling ______ twenty-foot equivalent units (TEUs) in the ২৪ hours preceding ৮am today (৬ ডিসেম্বর), surpassing its previous record of ৫,৭০৯ TEUs set in মে this year. — Which number goes in the blank?",
+      "options": {
+        "A": "৫,৯০০",
+        "B": "৫,৯৬৩",
+        "C": "৬,১০০",
+        "D": "৬,২০০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "20": {
+      "question": "Consultant appointed ______ years after টাকা৮,৫৫৬cr Ctg-Cox’s Bazar Highway dev project approval — Which number goes in the blank?",
+      "options": {
+        "A": "৩",
+        "B": "২",
+        "C": "৪",
+        "D": "১"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "21": {
+      "question": "Citing provisional estimates from the Bangladesh Bureau of Statistics (BBS), Mahbub Ullah said the country's real GDP grew by ______% in FY২৬, with growth reaching ৪.৬০% in the final quarter. — Which number goes in the blank?",
+      "options": {
+        "A": "৩.৩১ %",
+        "B": "৪.০৫ %",
+        "C": "৪.৬০ %",
+        "D": "৩.৬৮ %"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "22": {
+      "question": "Presenting the keynote, MJF Senior Programme Manager Shaikh Giasuddin Ahmed said BBS surveys showed that ______% of persons with disabilities aged three and above had no formal education. — Which number goes in the blank?",
+      "options": {
+        "A": "৪৯.২৭ %",
+        "B": "৬০.২১ %",
+        "C": "৬৮.৪২ %",
+        "D": "৫৪.৭৪ %"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "23": {
+      "question": "Bangladesh Bank to work selecting ______ youth entrepreneurs to offer up to টাকা ১০ lakh collateral-free loans — Which number goes in the blank?",
+      "options": {
+        "A": "৬৩০",
+        "B": "৬৫০",
+        "C": "৬৬০",
+        "D": "৬৪০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "24": {
+      "question": "The loans were distributed at an open agricultural loan disbursement programme on Wednesday (২ ডিসেম্বর) at an interest rate of ______% under Bangladesh Bank's টাকা১,০০০ crore refinancing scheme, according to the press release. — Which number goes in the blank?",
+      "options": {
+        "A": "৭ %",
+        "B": "৮ %",
+        "C": "৯ %",
+        "D": "৬ %"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "25": {
+      "question": "HSBC Bangladesh honours ______ exporters at annual awards — Which number goes in the blank?",
+      "options": {
+        "A": "৪",
+        "B": "৫",
+        "C": "৬",
+        "D": "৩"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    }
+  }
+}
