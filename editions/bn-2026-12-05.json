@@ -6,40 +6,35 @@
   "note": "Bengali overlay rendered from the v2 engine's Bangla fact lines (fact_lines) and sanitised v2 questions. Figures, dates, names and money are rendered in authentic Bengali: Bangla digits, Bangla month names, Taka as টাকা/কোটি/লাখ, and Bengali transliterations of proper nouns. Source publication names stay as in English. English fallback is disabled for this overlay (english_fallback_allowed is false).",
   "stories": {
     "CA01": {
-      "headline": "Govt hopeful of achieving targeted ৬.৫pc GDP growth",
+      "headline": "৬.৫ শতাংশ প্রবৃদ্ধির লক্ষ্য অর্জনে আশাবাদী সরকার",
       "image_url": "",
-      "summary": "সরকার policymakers found be hopeful getting budgetary লক্ষ্য (৬.৫)। সেপ্টেম্বর, Asian Development ব্যাংক (ADB) cut প্রবৃদ্ধি projection বাংলাদেশ: ৪.০ শতাংশ (২৭; ৪.৫)। International Monetary Fund (IMF), অক্টোবর, lowered প্রবৃদ্ধি projection cent: ৩.২ শতাংশ।",
+      "summary": "পূর্বাভাস অনুযায়ী, বাংলাদেশের প্রবৃদ্ধির পূর্বাভাস ৪.০ শতাংশ হবে। পূর্বাভাস অনুযায়ী, প্রবৃদ্ধির পূর্বাভাস ৩.২ শতাংশ হবে। পূর্বাভাস অনুযায়ী, বাংলাদেশের মোট দেশজ উৎপাদন প্রবৃদ্ধির পূর্বাভাস ৩.৪ শতাংশ হবে।",
       "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "সরকার policymakers found be hopeful getting budgetary লক্ষ্য (৬.৫)। সেপ্টেম্বর, Asian Development ব্যাংক (ADB) cut প্রবৃদ্ধি projection বাংলাদেশ: ৪.০ শতাংশ (২৭; ৪.৫)। International Monetary Fund (IMF), অক্টোবর, lowered প্রবৃদ্ধি projection cent: ৩.২ শতাংশ।",
+      "exam_facts": "পূর্বাভাস অনুযায়ী, বাংলাদেশের প্রবৃদ্ধির পূর্বাভাস ৪.০ শতাংশ হবে। পূর্বাভাস অনুযায়ী, প্রবৃদ্ধির পূর্বাভাস ৩.২ শতাংশ হবে। পূর্বাভাস অনুযায়ী, বাংলাদেশের মোট দেশজ উৎপাদন প্রবৃদ্ধির পূর্বাভাস ৩.৪ শতাংশ হবে।",
       "key_people": "",
-      "figures": "৬.৫; ৪.০ percent; ৩.২ percent; ৩.৪ percent; ৬.৫৩ percent",
-      "one_liner": "সরকার লক্ষ্য ৬.৫।",
+      "figures": "৪.০ শতাংশ; ৬.৫৩ শতাংশ; ৩.২ শতাংশ; ৩.৪ শতাংশ",
+      "one_liner": "পূর্বাভাস অনুযায়ী, বাংলাদেশের প্রবৃদ্ধির পূর্বাভাস ৪.০ শতাংশ হবে। পূর্বাভাস অনুযায়ী, প্রবৃদ্ধির পূর্বাভাস ৩.২ শতাংশ হবে।",
       "key_facts": [
         {
-          "label": "Government policymakers were found to be hopeful of getting to the budgetary…",
-          "value": "৬.৫",
-          "original": "সরকার policymakers found be hopeful getting budgetary লক্ষ্য (৬.৫)।"
+          "label": "বাংলাদেশের প্রবৃদ্ধির পূর্বাভাস কত?",
+          "value": "৪.০ শতাংশ",
+          "original": "পূর্বাভাস অনুযায়ী, বাংলাদেশের প্রবৃদ্ধির পূর্বাভাস ৪.০ শতাংশ হবে।"
         },
         {
-          "label": "This সেপ্টেম্বর, the Asian Development Bank (ADB) cut its growth projection for…",
-          "value": "৪.০ percent",
-          "original": "সেপ্টেম্বর, Asian Development ব্যাংক (ADB) cut প্রবৃদ্ধি projection বাংলাদেশ: ৪.০ শতাংশ (২৭; ৪.৫)।"
+          "label": "প্রবৃদ্ধির পূর্বাভাস কত?",
+          "value": "৩.২ শতাংশ",
+          "original": "পূর্বাভাস অনুযায়ী, প্রবৃদ্ধির পূর্বাভাস ৩.২ শতাংশ হবে।"
         },
         {
-          "label": "International Monetary Fund (IMF), this অক্টোবর, also lowered the growth projection to…",
-          "value": "৩.২ percent",
-          "original": "International Monetary Fund (IMF), অক্টোবর, lowered প্রবৃদ্ধি projection cent: ৩.২ শতাংশ।"
-        },
-        {
-          "label": "World Bank, also this অক্টোবর, cut down Bangladesh's gross domestic product (GDP)…",
-          "value": "৩.৪ percent",
-          "original": "সরকার policymakers found be hopeful getting budgetary লক্ষ্য (৬.৫)। সেপ্টেম্বর, Asian Development ব্যাংক (ADB) cut প্রবৃদ্ধি projection বাংলাদেশ: ৪.০ শতাংশ (২৭; ৪.৫)। International Monetary Fund (IMF), অক্টোবর, lowered প্রবৃদ্ধি projection cent: ৩.২ শতাংশ।"
+          "label": "বাংলাদেশের মোট দেশজ উৎপাদন প্রবৃদ্ধির পূর্বাভাস কত?",
+          "value": "৩.৪ শতাংশ",
+          "original": "পূর্বাভাস অনুযায়ী, বাংলাদেশের মোট দেশজ উৎপাদন প্রবৃদ্ধির পূর্বাভাস ৩.৪ শতাংশ হবে।"
         }
       ],
       "what_happened": [
-        "সরকার policymakers found be hopeful getting budgetary লক্ষ্য (৬.৫)।",
-        "সেপ্টেম্বর, Asian Development ব্যাংক (ADB) cut প্রবৃদ্ধি projection বাংলাদেশ: ৪.০ শতাংশ (২৭; ৪.৫)।",
-        "International Monetary Fund (IMF), অক্টোবর, lowered প্রবৃদ্ধি projection cent: ৩.২ শতাংশ।"
+        "পূর্বাভাস অনুযায়ী, বাংলাদেশের প্রবৃদ্ধির পূর্বাভাস ৪.০ শতাংশ হবে।",
+        "পূর্বাভাস অনুযায়ী, প্রবৃদ্ধির পূর্বাভাস ৩.২ শতাংশ হবে।",
+        "পূর্বাভাস অনুযায়ী, বাংলাদেশের মোট দেশজ উৎপাদন প্রবৃদ্ধির পূর্বাভাস ৩.৪ শতাংশ হবে।"
       ],
       "exam_qa": [
         {
@@ -53,12 +48,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "সরকার policymakers found be hopeful getting budgetary লক্ষ্য (______)।",
-          "answer": "৬.৫"
+          "cloze": "পূর্বাভাস অনুযায়ী, বাংলাদেশের প্রবৃদ্ধির পূর্বাভাস ______ হবে।",
+          "answer": "৪.০ শতাংশ"
         },
         {
-          "cloze": "সেপ্টেম্বর, Asian Development ব্যাংক (ADB) cut প্রবৃদ্ধি projection বাংলাদেশ: ______ শতাংশ (২৭; ৪.৫)।",
-          "answer": "৪.০"
+          "cloze": "পূর্বাভাস অনুযায়ী, প্রবৃদ্ধির পূর্বাভাস ______ হবে।",
+          "answer": "৩.২ শতাংশ"
         }
       ],
       "keywords": [
@@ -68,43 +63,30 @@
         "targeted",
         "growth"
       ],
-      "detail": "Govt hopeful of achieving targeted ৬.৫pc GDP growth (৪ ডিসেম্বর ২০২৬)। সরকার policymakers found be hopeful getting budgetary লক্ষ্য (৬.৫)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: সেপ্টেম্বর, Asian Development ব্যাংক (ADB) cut প্রবৃদ্ধি projection বাংলাদেশ: ৪.০ শতাংশ (২৭; ৪.৫)।"
+      "detail": "পূর্বাভাস অনুযায়ী, বাংলাদেশের প্রবৃদ্ধির পূর্বাভাস ৪.০ শতাংশ হবে। পূর্বাভাস অনুযায়ী, প্রবৃদ্ধির পূর্বাভাস ৩.২ শতাংশ হবে। পূর্বাভাস অনুযায়ী, বাংলাদেশের মোট দেশজ উৎপাদন প্রবৃদ্ধির পূর্বাভাস ৩.৪ শতাংশ হবে।"
     },
     "CA02": {
       "headline": "ত্রিপুরার পৌর নির্বাচনে বিজেপির বড় জয়, সন্ত্রাসের অভিযোগ কংগ্রেসের",
       "image_url": "",
-      "summary": "গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)। গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয় (২ ডিসেম্বর ২০২৬) (২)। ২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি (৩ ডিসেম্বর ২০২৬) (২০১৮)।",
+      "summary": "গত ২৭ নভেম্বর ত্রিপুরার ২১টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়। গতকাল ২ ডিসেম্বর নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয়। ২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি। রাজধানী আগরতলা পৌর নিগমের ৫১টি ওয়ার্ডের মধ্যে ৪৯টিতে জয় পেয়েছে বিজেপি। রাজ্যের ২১টি পৌরসভার ৩৪৫টি ওয়ার্ডের মধ্যে ৩২৬টিতেই জয় পেয়েছে দলটি।",
       "why_it_matters": "প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।",
-      "exam_facts": "গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)। গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয় (২ ডিসেম্বর ২০২৬) (২)। ২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি (৩ ডিসেম্বর ২০২৬) (২০১৮)।",
+      "exam_facts": "গত ২৭ নভেম্বর ত্রিপুরার ২১টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়। গতকাল ২ ডিসেম্বর নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয়। ২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি। রাজধানী আগরতলা পৌর নিগমের ৫১টি ওয়ার্ডের মধ্যে ৪৯টিতে জয় পেয়েছে বিজেপি। রাজ্যের ২১টি পৌরসভার ৩৪৫টি ওয়ার্ডের মধ্যে ৩২৬টিতেই জয় পেয়েছে দলটি।",
       "key_people": "",
-      "figures": "২১ (২৭ নভেম্বর ২০২৬); ২; ২০১৮; ৫১ (৩ ডিসেম্বর ২০২৬); ২১ (৩ ডিসেম্বর ২০২৬)",
-      "one_liner": "গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)।",
+      "figures": "২১; ৫১; ২১",
+      "one_liner": "গত ২৭ নভেম্বর ত্রিপুরার ২১টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়। গতকাল ২ ডিসেম্বর নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয়।",
       "key_facts": [
         {
-          "label": "গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়",
-          "value": "২১",
-          "original": "গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)।"
-        },
-        {
-          "label": "গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয়",
-          "value": "২",
-          "original": "গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয় (২ ডিসেম্বর ২০২৬) (২)।"
-        },
-        {
-          "label": "২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি",
-          "value": "২০১৮",
-          "original": "২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি (৩ ডিসেম্বর ২০২৬) (২০১৮)।"
-        },
-        {
-          "label": "রাজধানী আগরতলা পৌর নিগমের টি ওয়ার্ডের মধ্যে ৪৯টিতে জয় পেয়েছে বিজেপি",
-          "value": "৫১",
-          "original": "গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)। গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয় (২ ডিসেম্বর ২০২৬) (২)। ২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি (৩ ডিসেম্বর ২০২৬) (২০১৮)।"
+          "label": "এটি কবে প্রকাশিত হয়েছে?",
+          "value": "৩ ডিসেম্বর ২০২৬",
+          "original": "গত ২৭ নভেম্বর ত্রিপুরার ২১টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়। গতকাল ২ ডিসেম্বর নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয়।"
         }
       ],
       "what_happened": [
-        "গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)।",
-        "গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয় (২ ডিসেম্বর ২০২৬) (২)।",
-        "২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি (৩ ডিসেম্বর ২০২৬) (২০১৮)।"
+        "গত ২৭ নভেম্বর ত্রিপুরার ২১টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়।",
+        "গতকাল ২ ডিসেম্বর নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয়।",
+        "২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি।",
+        "রাজধানী আগরতলা পৌর নিগমের ৫১টি ওয়ার্ডের মধ্যে ৪৯টিতে জয় পেয়েছে বিজেপি।",
+        "রাজ্যের ২১টি পৌরসভার ৩৪৫টি ওয়ার্ডের মধ্যে ৩২৬টিতেই জয় পেয়েছে দলটি।"
       ],
       "exam_qa": [
         {
@@ -118,11 +100,11 @@
       ],
       "recall_cards": [
         {
-          "cloze": "গত ত্রিপুরার টি পৌরসভার ______টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)।",
-          "answer": "৩৪৫"
+          "cloze": "গত ২৭ নভেম্বর ত্রিপুরার ______টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়।",
+          "answer": "২১"
         },
         {
-          "cloze": "গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয় (______ ডিসেম্বর ২০২৬) (২)।",
+          "cloze": "গতকাল ______ ডিসেম্বর নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয়।",
           "answer": "২"
         }
       ],
@@ -133,43 +115,29 @@
         "সন্ত্রাসের",
         "অভিযোগ"
       ],
-      "detail": "ত্রিপুরার পৌর নির্বাচনে বিজেপির বড় জয়, সন্ত্রাসের অভিযোগ কংগ্রেসের (৩ ডিসেম্বর ২০২৬)। গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)। [পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ। মনে রাখুন: গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয় (২ ডিসেম্বর ২০২৬) (২)।"
+      "detail": "গত ২৭ নভেম্বর ত্রিপুরার ২১টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়। গতকাল ২ ডিসেম্বর নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয়। ২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি। রাজধানী আগরতলা পৌর নিগমের ৫১টি ওয়ার্ডের মধ্যে ৪৯টিতে জয় পেয়েছে বিজেপি। রাজ্যের ২১টি পৌরসভার ৩৪৫টি ওয়ার্ডের মধ্যে ৩২৬টিতেই জয় পেয়েছে দলটি।"
     },
     "CA03": {
       "headline": "কর-জিডিপি অনুপাত ২০ শতাংশের ওপরে নেওয়া স্বপ্নের মতো: বাণিজ্যসচিব",
       "image_url": "",
-      "summary": "কর-জিডিপি অনুপাত শতাংশের ওপরে নেওয়া স্বপ্নের মতো: বাণিজ্যসচিব: ২০ (৩ ডিসেম্বর ২০২৬) (২০)। আজ বৃহস্পতিবার রাজধানীর তোপখানা রোডে সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও উদ্দেশ্য অর্জনে (৩ ডিসেম্বর ২০২৬) (২০২৩)। আজ রাজধানীর সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও উদ্দেশ্য নিয়ে কর্মশালা হয় (৩ ডিসেম্বর ২০২৬) (২০২৩)।",
+      "summary": "শতাংশ ২০ হয়েছে। আজ বৃহস্পতিবার রাজধানীর তোপখানা রোডে সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও উদ্দেশ্য অর্জনে সমন্বিত অধ্যয়নের ওপর আয়োজিত এক কর্মশালায় প্রধান অতিথির বক্তব্যে বাণিজ্যসচিব এ কথা বলেন। আজ রাজধানীর সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও উদ্দেশ্য নিয়ে কর্মশালা হয়। তিনি বলেন, ‘আমাদের কর-জিডিপি অনুপাত বর্তমানে মাত্র ৭ থেকে ৮ শতাংশের মতো।",
       "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "কর-জিডিপি অনুপাত শতাংশের ওপরে নেওয়া স্বপ্নের মতো: বাণিজ্যসচিব: ২০ (৩ ডিসেম্বর ২০২৬) (২০)। আজ বৃহস্পতিবার রাজধানীর তোপখানা রোডে সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও উদ্দেশ্য অর্জনে (৩ ডিসেম্বর ২০২৬) (২০২৩)। আজ রাজধানীর সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও উদ্দেশ্য নিয়ে কর্মশালা হয় (৩ ডিসেম্বর ২০২৬) (২০২৩)।",
+      "exam_facts": "শতাংশ ২০ হয়েছে। আজ বৃহস্পতিবার রাজধানীর তোপখানা রোডে সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও উদ্দেশ্য অর্জনে সমন্বিত অধ্যয়নের ওপর আয়োজিত এক কর্মশালায় প্রধান অতিথির বক্তব্যে বাণিজ্যসচিব এ কথা বলেন। আজ রাজধানীর সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও উদ্দেশ্য নিয়ে কর্মশালা হয়। তিনি বলেন, ‘আমাদের কর-জিডিপি অনুপাত বর্তমানে মাত্র ৭ থেকে ৮ শতাংশের মতো।",
       "key_people": "",
-      "figures": "২০ (৩ ডিসেম্বর ২০২৬); ২০২৩; ৭ (৩ ডিসেম্বর ২০২৬)",
-      "one_liner": "কর-জিডিপি অনুপাত শতাংশের ওপরে নেওয়া স্বপ্নের মতো: বাণিজ্যসচিব: ২০ (৩ ডিসেম্বর ২০২৬) (২০)।",
+      "figures": "২০; ৭; ২০",
+      "one_liner": "শতাংশ ২০ হয়েছে। আজ বৃহস্পতিবার রাজধানীর তোপখানা রোডে সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও উদ্দেশ্য অর্জনে সমন্বিত অধ্যয়নের ওপর আয়োজিত এক কর্মশালায় প্রধান অতিথির বক্তব্যে বাণিজ্যসচিব এ কথা বলেন।",
       "key_facts": [
         {
-          "label": "কর-GDP অনুপাত শতাংশের ওপরে নেওয়া স্বপ্নের মতো: বাণিজ্যসচিব",
-          "value": "২০",
-          "original": "কর-জিডিপি অনুপাত শতাংশের ওপরে নেওয়া স্বপ্নের মতো: বাণিজ্যসচিব: ২০ (৩ ডিসেম্বর ২০২৬) (২০)।"
-        },
-        {
-          "label": "আজ বৃহস্পতিবার রাজধানীর তোপখানা রোডে সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও…",
-          "value": "২০২৩",
-          "original": "আজ বৃহস্পতিবার রাজধানীর তোপখানা রোডে সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও উদ্দেশ্য অর্জনে (৩ ডিসেম্বর ২০২৬) (২০২৩)।"
-        },
-        {
-          "label": "আজ রাজধানীর সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও উদ্দেশ্য নিয়ে কর্মশালা…",
-          "value": "২০২৩",
-          "original": "আজ রাজধানীর সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও উদ্দেশ্য নিয়ে কর্মশালা হয় (৩ ডিসেম্বর ২০২৬) (২০২৩)।"
-        },
-        {
-          "label": "তিনি বলেন, ‘আমাদের কর-GDP অনুপাত বর্তমানে মাত্র থেকে ৮ শতাংশের মতো",
+          "label": "কর-জিডিপি অনুপাত কত?",
           "value": "৭",
-          "original": "কর-জিডিপি অনুপাত শতাংশের ওপরে নেওয়া স্বপ্নের মতো: বাণিজ্যসচিব: ২০ (৩ ডিসেম্বর ২০২৬) (২০)। আজ বৃহস্পতিবার রাজধানীর তোপখানা রোডে সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও উদ্দেশ্য অর্জনে (৩ ডিসেম্বর ২০২৬) (২০২৩)। আজ রাজধানীর সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও উদ্দেশ্য নিয়ে কর্মশালা হয় (৩ ডিসেম্বর ২০২৬) (২০২৩)।"
+          "original": "তিনি বলেন, ‘আমাদের কর-জিডিপি অনুপাত বর্তমানে মাত্র ৭ থেকে ৮ শতাংশের মতো।"
         }
       ],
       "what_happened": [
-        "কর-জিডিপি অনুপাত শতাংশের ওপরে নেওয়া স্বপ্নের মতো: বাণিজ্যসচিব: ২০ (৩ ডিসেম্বর ২০২৬) (২০)।",
-        "আজ বৃহস্পতিবার রাজধানীর তোপখানা রোডে সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও উদ্দেশ্য অর্জনে (৩ ডিসেম্বর ২০২৬) (২০২৩)।",
-        "আজ রাজধানীর সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও উদ্দেশ্য নিয়ে কর্মশালা হয় (৩ ডিসেম্বর ২০২৬) (২০২৩)।"
+        "শতাংশ ২০ হয়েছে।",
+        "আজ বৃহস্পতিবার রাজধানীর তোপখানা রোডে সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও উদ্দেশ্য অর্জনে সমন্বিত অধ্যয়নের ওপর আয়োজিত এক কর্মশালায় প্রধান অতিথির বক্তব্যে বাণিজ্যসচিব এ কথা বলেন।",
+        "আজ রাজধানীর সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও উদ্দেশ্য নিয়ে কর্মশালা হয়।",
+        "তিনি বলেন, ‘আমাদের কর-জিডিপি অনুপাত বর্তমানে মাত্র ৭ থেকে ৮ শতাংশের মতো।"
       ],
       "exam_qa": [
         {
@@ -183,11 +151,11 @@
       ],
       "recall_cards": [
         {
-          "cloze": "কর-জিডিপি অনুপাত শতাংশের ওপরে নেওয়া স্বপ্নের মতো: বাণিজ্যসচিব: ______ (৩ ডিসেম্বর ২০২৬) (২০)।",
+          "cloze": "শতাংশ ______ হয়েছে।",
           "answer": "২০"
         },
         {
-          "cloze": "আজ বৃহস্পতিবার রাজধানীর তোপখানা রোডে সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ______’-এর লক্ষ্য ও উদ্দেশ্য অর্জনে (৩ ডিসেম্বর ২০২৬) (২০২৩)।",
+          "cloze": "আজ বৃহস্পতিবার রাজধানীর তোপখানা রোডে সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ______’-এর লক্ষ্য ও উদ্দেশ্য অর্জনে সমন্বিত অধ্যয়নের ওপর আয়োজিত এক কর্মশালায় প্রধান অতিথির বক্তব্যে বাণিজ্যসচিব এ কথা বলেন।",
           "answer": "২০২৩"
         }
       ],
@@ -198,43 +166,45 @@
         "ওপরে",
         "নেওয়া"
       ],
-      "detail": "কর-জিডিপি অনুপাত ২০ শতাংশের ওপরে নেওয়া স্বপ্নের মতো: বাণিজ্যসচিব (৩ ডিসেম্বর ২০২৬)। কর-জিডিপি অনুপাত শতাংশের ওপরে নেওয়া স্বপ্নের মতো: বাণিজ্যসচিব: ২০ (৩ ডিসেম্বর ২০২৬) (২০)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: আজ বৃহস্পতিবার রাজধানীর তোপখানা রোডে সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও উদ্দেশ্য অর্জনে (৩ ডিসেম্বর ২০২৬) (২০২৩)।"
+      "detail": "শতাংশ ২০ হয়েছে। আজ বৃহস্পতিবার রাজধানীর তোপখানা রোডে সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও উদ্দেশ্য অর্জনে সমন্বিত অধ্যয়নের ওপর আয়োজিত এক কর্মশালায় প্রধান অতিথির বক্তব্যে বাণিজ্যসচিব এ কথা বলেন। আজ রাজধানীর সিরডাপ মিলনায়তনে ‘জাতীয় শুল্কনীতি ২০২৩’-এর লক্ষ্য ও উদ্দেশ্য নিয়ে কর্মশালা হয়। তিনি বলেন, ‘আমাদের কর-জিডিপি অনুপাত বর্তমানে মাত্র ৭ থেকে ৮ শতাংশের মতো।"
     },
     "CA04": {
-      "headline": "ADB approves $৩৫০ million financing package to modernise education",
+      "headline": "অর্থায়ন প্যাকেজ ৩৫০ মিলিয়ন ডলার অনুমোদন",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/09/29/classroom.jpeg",
-      "summary": "Asian Development ব্যাংক (ADB) financing package help বাংলাদেশ provide more: ৩৫০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (২১)। কর্মসূচি will modernise teaching practices upgrade skills teachers, education leaders: ৮.৫২ লাখ (২ ডিসেম্বর ২০২৬)। package comprises results-based ঋণ $৫০ million grant Global Partnership: ৩০০ মিলিয়ন (৩ ডিসেম্বর ২০২৬)।",
+      "summary": "এডিবি অর্থায়ন প্যাকেজ ৩৫০ মিলিয়ন ডলার অনুমোদন করেছে। আজ শিক্ষক ৮.৫২ লাখে দাঁড়িয়েছে। ফলাফলভিত্তিক ঋণ ৩০০ মিলিয়ন ডলারে দাঁড়িয়েছে। মাধ্যমিক শিক্ষা শিক্ষক ৩৫,০০০ হয়েছে। জাতীয় মাধ্যমিক শিক্ষা সমাপনীর হার ১০ শতাংশ বাড়ানোর পরিকল্পনা রয়েছে।",
       "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
-      "exam_facts": "Asian Development ব্যাংক (ADB) financing package help বাংলাদেশ provide more: ৩৫০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (২১)। কর্মসূচি will modernise teaching practices upgrade skills teachers, education leaders: ৮.৫২ লাখ (২ ডিসেম্বর ২০২৬)। package comprises results-based ঋণ $৫০ million grant Global Partnership: ৩০০ মিলিয়ন (৩ ডিসেম্বর ২০২৬)।",
+      "exam_facts": "এডিবি অর্থায়ন প্যাকেজ ৩৫০ মিলিয়ন ডলার অনুমোদন করেছে। আজ শিক্ষক ৮.৫২ লাখে দাঁড়িয়েছে। ফলাফলভিত্তিক ঋণ ৩০০ মিলিয়ন ডলারে দাঁড়িয়েছে। মাধ্যমিক শিক্ষা শিক্ষক ৩৫,০০০ হয়েছে। জাতীয় মাধ্যমিক শিক্ষা সমাপনীর হার ১০ শতাংশ বাড়ানোর পরিকল্পনা রয়েছে।",
       "key_people": "",
-      "figures": "৩৫০ million (৩ ডিসেম্বর ২০২৬); ৮.৫২ lakh (২ ডিসেম্বর ২০২৬); ৩০০ million (৩ ডিসেম্বর ২০২৬); ৩৫,০০০ (৩ ডিসেম্বর ২০২৬); ১০ percent (৩ ডিসেম্বর ২০২৬)",
-      "one_liner": "Asian Development ব্যাংক বাংলাদেশ ৩৫০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) ২১।",
+      "figures": "৩৫০ মিলিয়ন ডলার; ৮.৫২ লাখ; ৩০০ মিলিয়ন ডলার; ৩৫,০০০; ১০ শতাংশ",
+      "one_liner": "এডিবি অর্থায়ন প্যাকেজ ৩৫০ মিলিয়ন ডলার অনুমোদন করেছে। আজ শিক্ষক ৮.৫২ লাখে দাঁড়িয়েছে।",
       "key_facts": [
         {
-          "label": "Asian Development Bank (ADB) has approved a financing package to help Bangladesh…",
-          "value": "৩৫০ million",
-          "original": "Asian Development ব্যাংক (ADB) financing package help বাংলাদেশ provide more: ৩৫০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (২১)।"
+          "label": "অর্থায়ন প্যাকেজ কত?",
+          "value": "৩৫০ মিলিয়ন ডলার",
+          "original": "এডিবি অর্থায়ন প্যাকেজ ৩৫০ মিলিয়ন ডলার অনুমোদন করেছে।"
         },
         {
-          "label": "programme will also modernise teaching practices and upgrade the skills of teachers,…",
-          "value": "৮.৫২ lakh",
-          "original": "কর্মসূচি will modernise teaching practices upgrade skills teachers, education leaders: ৮.৫২ লাখ (২ ডিসেম্বর ২০২৬)।"
+          "label": "কতজন শিক্ষক?",
+          "value": "৮.৫২ লাখ",
+          "original": "আজ শিক্ষক ৮.৫২ লাখে দাঁড়িয়েছে।"
         },
         {
-          "label": "package comprises a results-based loan and a $৫০ million grant from the…",
-          "value": "৩০০ million",
-          "original": "package comprises results-based ঋণ $৫০ million grant Global Partnership: ৩০০ মিলিয়ন (৩ ডিসেম্বর ২০২৬)।"
+          "label": "ফলাফলভিত্তিক ঋণ কত?",
+          "value": "৩০০ মিলিয়ন ডলার",
+          "original": "ফলাফলভিত্তিক ঋণ ৩০০ মিলিয়ন ডলারে দাঁড়িয়েছে।"
         },
         {
-          "label": "At least secondary education teachers and ৬০,০০০ government primary school teachers will…",
-          "value": "৩৫,০০০",
-          "original": "Asian Development ব্যাংক (ADB) financing package help বাংলাদেশ provide more: ৩৫০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (২১)। কর্মসূচি will modernise teaching practices upgrade skills teachers, education leaders: ৮.৫২ লাখ (২ ডিসেম্বর ২০২৬)। package comprises results-based ঋণ $৫০ million grant Global Partnership: ৩০০ মিলিয়ন (৩ ডিসেম্বর ২০২৬)।"
+          "label": "মাধ্যমিক শিক্ষা শিক্ষক কতজন?",
+          "value": "কমপক্ষে ৩৫,০০০",
+          "original": "মাধ্যমিক শিক্ষা শিক্ষক ৩৫,০০০ হয়েছে।"
         }
       ],
       "what_happened": [
-        "Asian Development ব্যাংক (ADB) financing package help বাংলাদেশ provide more: ৩৫০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (২১)।",
-        "কর্মসূচি will modernise teaching practices upgrade skills teachers, education leaders: ৮.৫২ লাখ (২ ডিসেম্বর ২০২৬)।",
-        "package comprises results-based ঋণ $৫০ million grant Global Partnership: ৩০০ মিলিয়ন (৩ ডিসেম্বর ২০২৬)।"
+        "এডিবি অর্থায়ন প্যাকেজ ৩৫০ মিলিয়ন ডলার অনুমোদন করেছে।",
+        "আজ শিক্ষক ৮.৫২ লাখে দাঁড়িয়েছে।",
+        "ফলাফলভিত্তিক ঋণ ৩০০ মিলিয়ন ডলারে দাঁড়িয়েছে।",
+        "মাধ্যমিক শিক্ষা শিক্ষক ৩৫,০০০ হয়েছে।",
+        "জাতীয় মাধ্যমিক শিক্ষা সমাপনীর হার ১০ শতাংশ বাড়ানোর পরিকল্পনা রয়েছে।"
       ],
       "exam_qa": [
         {
@@ -248,12 +218,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "Asian Development ব্যাংক (ADB) financing package help বাংলাদেশ provide more: ______ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (২১)।",
-          "answer": "৩৫০"
+          "cloze": "এডিবি অর্থায়ন প্যাকেজ ______ অনুমোদন করেছে।",
+          "answer": "৩৫০ মিলিয়ন ডলার"
         },
         {
-          "cloze": "কর্মসূচি will modernise teaching practices upgrade skills teachers, education leaders: ______ লাখ (২ ডিসেম্বর ২০২৬)।",
-          "answer": "৮.৫২"
+          "cloze": "আজ শিক্ষক ______ে দাঁড়িয়েছে।",
+          "answer": "৮.৫২ লাখ"
         }
       ],
       "keywords": [
@@ -263,43 +233,26 @@
         "package",
         "modernise"
       ],
-      "detail": "ADB approves $৩৫০ million financing package to modernise education (৩ ডিসেম্বর ২০২৬)। Asian Development ব্যাংক (ADB) financing package help বাংলাদেশ provide more: ৩৫০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (২১)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: কর্মসূচি will modernise teaching practices upgrade skills teachers, education leaders: ৮.৫২ লাখ (২ ডিসেম্বর ২০২৬)।"
+      "detail": "এডিবি অর্থায়ন প্যাকেজ ৩৫০ মিলিয়ন ডলার অনুমোদন করেছে। আজ শিক্ষক ৮.৫২ লাখে দাঁড়িয়েছে। ফলাফলভিত্তিক ঋণ ৩০০ মিলিয়ন ডলারে দাঁড়িয়েছে। মাধ্যমিক শিক্ষা শিক্ষক ৩৫,০০০ হয়েছে। জাতীয় মাধ্যমিক শিক্ষা সমাপনীর হার ১০ শতাংশ বাড়ানোর পরিকল্পনা রয়েছে।"
     },
     "CA05": {
-      "headline": "Consensual sex followed by failure to marry is not a crime: High Court",
+      "headline": "সম্মতিতে যৌন সম্পর্কের পর বিয়ে না হলে তা অপরাধ নয়: হাইকোর্ট",
       "image_url": "",
-      "summary": "হাইকোর্ট (High Court) made these observations verdict dismissing writ petition challenging (৩ ডিসেম্বর ২০২৬) (৯)। আদালত laid down principles ensure proper interpretation application Section: ১০ (৩ ডিসেম্বর ২০২৬) (৯)। result dismissal, Section ৯B আইন (law) remains valid (৩ ডিসেম্বর ২০২৬)।",
+      "summary": "১০টি নীতি রয়েছে।",
       "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
-      "exam_facts": "হাইকোর্ট (High Court) made these observations verdict dismissing writ petition challenging (৩ ডিসেম্বর ২০২৬) (৯)। আদালত laid down principles ensure proper interpretation application Section: ১০ (৩ ডিসেম্বর ২০২৬) (৯)। result dismissal, Section ৯B আইন (law) remains valid (৩ ডিসেম্বর ২০২৬)।",
+      "exam_facts": "১০টি নীতি রয়েছে।",
       "key_people": "",
-      "figures": "৯; ১০ (৩ ডিসেম্বর ২০২৬); ১৬ (৩ ডিসেম্বর ২০২৬)",
-      "one_liner": "হাইকোর্ট (৩ ডিসেম্বর ২০২৬) ৯।",
+      "figures": "১০; ১০; ১৬",
+      "one_liner": "সম্মতিতে যৌন সম্পর্কের পর বিয়ে না হলে তা অপরাধ নয়: হাইকোর্ট। ১০টি নীতি রয়েছে।",
       "key_facts": [
         {
-          "label": "High Court made these observations in its verdict dismissing a writ petition…",
-          "value": "৯",
-          "original": "হাইকোর্ট (High Court) made these observations verdict dismissing writ petition challenging (৩ ডিসেম্বর ২০২৬) (৯)।"
-        },
-        {
-          "label": "court also laid down principles to ensure the proper interpretation and application…",
+          "label": "কতটি নীতি?",
           "value": "১০",
-          "original": "আদালত laid down principles ensure proper interpretation application Section: ১০ (৩ ডিসেম্বর ২০২৬) (৯)।"
-        },
-        {
-          "label": "As a result of the dismissal, Section ৯B of the law remains…",
-          "value": "৯",
-          "original": "result dismissal, Section ৯B আইন (law) remains valid (৩ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "However, Ishrat Hasan, lawyer for the writ petitioner, told Prothom Alo that…",
-          "value": "১০",
-          "original": "হাইকোর্ট (High Court) made these observations verdict dismissing writ petition challenging (৩ ডিসেম্বর ২০২৬) (৯)। আদালত laid down principles ensure proper interpretation application Section: ১০ (৩ ডিসেম্বর ২০২৬) (৯)। result dismissal, Section ৯B আইন (law) remains valid (৩ ডিসেম্বর ২০২৬)।"
+          "original": "১০টি নীতি রয়েছে।"
         }
       ],
       "what_happened": [
-        "হাইকোর্ট (High Court) made these observations verdict dismissing writ petition challenging (৩ ডিসেম্বর ২০২৬) (৯)।",
-        "আদালত laid down principles ensure proper interpretation application Section: ১০ (৩ ডিসেম্বর ২০২৬) (৯)।",
-        "result dismissal, Section ৯B আইন (law) remains valid (৩ ডিসেম্বর ২০২৬)।"
+        "১০টি নীতি রয়েছে।"
       ],
       "exam_qa": [
         {
@@ -313,11 +266,7 @@
       ],
       "recall_cards": [
         {
-          "cloze": "হাইকোর্ট (High Court) made these observations verdict dismissing writ petition challenging (______ ডিসেম্বর ২০২৬) (৯)।",
-          "answer": "৩"
-        },
-        {
-          "cloze": "আদালত laid down principles ensure proper interpretation application Section: ______ (৩ ডিসেম্বর ২০২৬) (৯)।",
+          "cloze": "______টি নীতি রয়েছে।",
           "answer": "১০"
         }
       ],
@@ -328,43 +277,27 @@
         "marry",
         "crime"
       ],
-      "detail": "Consensual sex followed by failure to marry is not a crime: High Court (৩ ডিসেম্বর ২০২৬)। হাইকোর্ট (High Court) made these observations verdict dismissing writ petition challenging (৩ ডিসেম্বর ২০২৬) (৯)। [পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়। মনে রাখুন: আদালত laid down principles ensure proper interpretation application Section: ১০ (৩ ডিসেম্বর ২০২৬) (৯)।"
+      "detail": "১০টি নীতি রয়েছে।"
     },
     "CA06": {
-      "headline": "Expertise, coordination vital for trade, tariff management: Commerce secretary",
+      "headline": "বাণিজ্য ও শুল্ক ব্যবস্থাপনায় দক্ষতা ও সমন্বয় জরুরি: বাণিজ্যসচিব",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/03/image-452909-1796285059.jpg",
-      "summary": "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed importance expertise (৩ ডিসেম্বর ২০২৬)। Highlighting দেশের low tax- -জিডিপি (GDP) ratio, commerce secretary বাংলাদেশের ratio currently: ৭ (৩ ডিসেম্বর ২০২৬) (৮; ৪০)। secretary chief guest validation workshop integrated (৩ ডিসেম্বর ২০২৬) (২০২৩)।",
+      "summary": "অনুপাত ৭ থেকে ৮% এর মধ্যে রয়েছে। ৩০০ জন বিনিয়োগকারী রয়েছে।",
       "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
-      "exam_facts": "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed importance expertise (৩ ডিসেম্বর ২০২৬)। Highlighting দেশের low tax- -জিডিপি (GDP) ratio, commerce secretary বাংলাদেশের ratio currently: ৭ (৩ ডিসেম্বর ২০২৬) (৮; ৪০)। secretary chief guest validation workshop integrated (৩ ডিসেম্বর ২০২৬) (২০২৩)।",
+      "exam_facts": "অনুপাত ৭ থেকে ৮% এর মধ্যে রয়েছে। ৩০০ জন বিনিয়োগকারী রয়েছে।",
       "key_people": "",
-      "figures": "৩; ৭ (৩ ডিসেম্বর ২০২৬); ২০২৩; ২০ % (৩ ডিসেম্বর ২০২৬); ৩০০ (৩ ডিসেম্বর ২০২৬)",
-      "one_liner": "Commerce Secretary Sharf Uddin Ahmed Choudhury ৩ ডিসেম্বর ২০২৬।",
+      "figures": "৭; ২০%; ৩০০",
+      "one_liner": "বাণিজ্য ও শুল্ক ব্যবস্থাপনায় দক্ষতা ও সমন্বয় জরুরি: বাণিজ্যসচিব। অনুপাত ৭ থেকে ৮% এর মধ্যে রয়েছে।",
       "key_facts": [
         {
-          "label": "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed the importance of…",
-          "value": "৩",
-          "original": "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed importance expertise (৩ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Highlighting the country's low tax-to-GDP ratio, the commerce secretary said Bangladesh's ratio…",
-          "value": "৭",
-          "original": "Highlighting দেশের low tax- -জিডিপি (GDP) ratio, commerce secretary বাংলাদেশের ratio currently: ৭ (৩ ডিসেম্বর ২০২৬) (৮; ৪০)।"
-        },
-        {
-          "label": "secretary was speaking as the chief guest at a validation workshop on…",
-          "value": "২০২৩",
-          "original": "secretary chief guest validation workshop integrated (৩ ডিসেম্বর ২০২৬) (২০২৩)।"
-        },
-        {
-          "label": "\"Raising it above in the context of Bangladesh is still a distant…",
-          "value": "২০ %",
-          "original": "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed importance expertise (৩ ডিসেম্বর ২০২৬)। Highlighting দেশের low tax- -জিডিপি (GDP) ratio, commerce secretary বাংলাদেশের ratio currently: ৭ (৩ ডিসেম্বর ২০২৬) (৮; ৪০)। secretary chief guest validation workshop integrated (৩ ডিসেম্বর ২০২৬) (২০২৩)।"
+          "label": "কতজন বিনিয়োগকারী?",
+          "value": "৩০০-এর বেশি",
+          "original": "৩০০ জন বিনিয়োগকারী রয়েছে।"
         }
       ],
       "what_happened": [
-        "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed importance expertise (৩ ডিসেম্বর ২০২৬)।",
-        "Highlighting দেশের low tax- -জিডিপি (GDP) ratio, commerce secretary বাংলাদেশের ratio currently: ৭ (৩ ডিসেম্বর ২০২৬) (৮; ৪০)।",
-        "secretary chief guest validation workshop integrated (৩ ডিসেম্বর ২০২৬) (২০২৩)।"
+        "অনুপাত ৭ থেকে ৮% এর মধ্যে রয়েছে।",
+        "৩০০ জন বিনিয়োগকারী রয়েছে।"
       ],
       "exam_qa": [
         {
@@ -378,12 +311,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed importance expertise (______ ডিসেম্বর ২০২৬)।",
-          "answer": "৩"
+          "cloze": "অনুপাত ______ থেকে ৮% এর মধ্যে রয়েছে।",
+          "answer": "৭"
         },
         {
-          "cloze": "Highlighting দেশের low tax- -জিডিপি (GDP) ratio, commerce secretary বাংলাদেশের ratio currently: ______ (৩ ডিসেম্বর ২০২৬) (৮; ৪০)।",
-          "answer": "৭"
+          "cloze": "______ জন বিনিয়োগকারী রয়েছে।",
+          "answer": "৩০০"
         }
       ],
       "keywords": [
@@ -393,43 +326,45 @@
         "trade",
         "tariff"
       ],
-      "detail": "Expertise, coordination vital for trade, tariff management: Commerce secretary (৩ ডিসেম্বর ২০২৬)। Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed importance expertise (৩ ডিসেম্বর ২০২৬)। [পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়। মনে রাখুন: Highlighting দেশের low tax- -জিডিপি (GDP) ratio, commerce secretary বাংলাদেশের ratio currently: ৭ (৩ ডিসেম্বর ২০২৬) (৮; ৪০)।"
+      "detail": "অনুপাত ৭ থেকে ৮% এর মধ্যে রয়েছে। ৩০০ জন বিনিয়োগকারী রয়েছে।"
     },
     "CA07": {
-      "headline": "ADB to lend $১০০mn for high-value crops",
+      "headline": "ঋণ ১০০ মিলিয়ন ডলার",
       "image_url": "",
-      "summary": "Asian Development ব্যাংক (ADB) will provide ঋণ boost production high-value: ১০০ মিলিয়ন (৩ ডিসেম্বর ২০২৬)। initiative set benefit over farmers, ১৪,০০০ women receiving training home-based: ১৯০,০০০ (৩ ডিসেম্বর ২০২৬)। part , credit facility will be created support least: ৬০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (৮০০)।",
+      "summary": "এডিবি ১০০ মিলিয়ন ডলার দেবে। ১৯০,০০০টি কৃষক রয়েছে। ৬০ মিলিয়ন ডলারের ঋণ সুবিধা তৈরি করা হবে। সহায়তাপ্রাপ্ত উদ্যোগ ২০ শতাংশ হয়েছে। উৎপাদন উচ্চমূল্যের ১০ শতাংশ বাড়ানোর পরিকল্পনা রয়েছে।",
       "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "Asian Development ব্যাংক (ADB) will provide ঋণ boost production high-value: ১০০ মিলিয়ন (৩ ডিসেম্বর ২০২৬)। initiative set benefit over farmers, ১৪,০০০ women receiving training home-based: ১৯০,০০০ (৩ ডিসেম্বর ২০২৬)। part , credit facility will be created support least: ৬০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (৮০০)।",
+      "exam_facts": "এডিবি ১০০ মিলিয়ন ডলার দেবে। ১৯০,০০০টি কৃষক রয়েছে। ৬০ মিলিয়ন ডলারের ঋণ সুবিধা তৈরি করা হবে। সহায়তাপ্রাপ্ত উদ্যোগ ২০ শতাংশ হয়েছে। উৎপাদন উচ্চমূল্যের ১০ শতাংশ বাড়ানোর পরিকল্পনা রয়েছে।",
       "key_people": "",
-      "figures": "১০০ million (৩ ডিসেম্বর ২০২৬); ১৯০,০০০ (৩ ডিসেম্বর ২০২৬); ৬০ million (৩ ডিসেম্বর ২০২৬); ২০ percent (৩ ডিসেম্বর ২০২৬); ১০ percent (৩ ডিসেম্বর ২০২৬)",
-      "one_liner": "Asian Development ব্যাংক ঋণ ১০০ মিলিয়ন ৩ ডিসেম্বর ২০২৬।",
+      "figures": "১০০ মিলিয়ন ডলার; ১৯০,০০০; ৬০ মিলিয়ন ডলার; ২০ শতাংশ; ১০ শতাংশ",
+      "one_liner": "এডিবি ১০০ মিলিয়ন ডলার দেবে। ১৯০,০০০টি কৃষক রয়েছে।",
       "key_facts": [
         {
-          "label": "Asian Development Bank (ADB) will provide a loan to boost the production…",
-          "value": "১০০ million",
-          "original": "Asian Development ব্যাংক (ADB) will provide ঋণ boost production high-value: ১০০ মিলিয়ন (৩ ডিসেম্বর ২০২৬)।"
+          "label": "ঋণ কত?",
+          "value": "১০০ মিলিয়ন ডলার",
+          "original": "এডিবি ১০০ মিলিয়ন ডলার দেবে।"
         },
         {
-          "label": "initiative is set to benefit over farmers, with ১৪,০০০ women receiving training…",
-          "value": "১৯০,০০০",
-          "original": "initiative set benefit over farmers, ১৪,০০০ women receiving training home-based: ১৯০,০০০ (৩ ডিসেম্বর ২০২৬)।"
+          "label": "কতজন কৃষক?",
+          "value": "১৯০,০০০-এর বেশি",
+          "original": "১৯০,০০০টি কৃষক রয়েছে।"
         },
         {
-          "label": "As part of this, a credit facility will be created to support…",
-          "value": "৬০ million",
-          "original": "part , credit facility will be created support least: ৬০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (৮০০)।"
+          "label": "ঋণ সুবিধা কত?",
+          "value": "৬০ মিলিয়ন ডলার",
+          "original": "৬০ মিলিয়ন ডলারের ঋণ সুবিধা তৈরি করা হবে।"
         },
         {
-          "label": "At least of supported enterprises will be women-owned or managed",
-          "value": "২০ percent",
-          "original": "Asian Development ব্যাংক (ADB) will provide ঋণ boost production high-value: ১০০ মিলিয়ন (৩ ডিসেম্বর ২০২৬)। initiative set benefit over farmers, ১৪,০০০ women receiving training home-based: ১৯০,০০০ (৩ ডিসেম্বর ২০২৬)। part , credit facility will be created support least: ৬০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (৮০০)।"
+          "label": "সহায়তাপ্রাপ্ত উদ্যোগ কত?",
+          "value": "কমপক্ষে ২০ শতাংশ",
+          "original": "সহায়তাপ্রাপ্ত উদ্যোগ ২০ শতাংশ হয়েছে।"
         }
       ],
       "what_happened": [
-        "Asian Development ব্যাংক (ADB) will provide ঋণ boost production high-value: ১০০ মিলিয়ন (৩ ডিসেম্বর ২০২৬)।",
-        "initiative set benefit over farmers, ১৪,০০০ women receiving training home-based: ১৯০,০০০ (৩ ডিসেম্বর ২০২৬)।",
-        "part , credit facility will be created support least: ৬০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (৮০০)।"
+        "এডিবি ১০০ মিলিয়ন ডলার দেবে।",
+        "১৯০,০০০টি কৃষক রয়েছে।",
+        "৬০ মিলিয়ন ডলারের ঋণ সুবিধা তৈরি করা হবে।",
+        "সহায়তাপ্রাপ্ত উদ্যোগ ২০ শতাংশ হয়েছে।",
+        "উৎপাদন উচ্চমূল্যের ১০ শতাংশ বাড়ানোর পরিকল্পনা রয়েছে।"
       ],
       "exam_qa": [
         {
@@ -443,12 +378,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "Asian Development ব্যাংক (ADB) will provide ঋণ boost production high-value: ______ মিলিয়ন (৩ ডিসেম্বর ২০২৬)।",
-          "answer": "১০০"
+          "cloze": "এডিবি ______ দেবে।",
+          "answer": "১০০ মিলিয়ন ডলার"
         },
         {
-          "cloze": "initiative set benefit over farmers, ______ women receiving training home-based: ১৯০,০০০ (৩ ডিসেম্বর ২০২৬)।",
-          "answer": "১৪,০০০"
+          "cloze": "______টি কৃষক রয়েছে।",
+          "answer": "১৯০,০০০"
         }
       ],
       "keywords": [
@@ -458,43 +393,26 @@
         "value",
         "crops"
       ],
-      "detail": "ADB to lend $১০০mn for high-value crops (৩ ডিসেম্বর ২০২৬)। Asian Development ব্যাংক (ADB) will provide ঋণ boost production high-value: ১০০ মিলিয়ন (৩ ডিসেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: initiative set benefit over farmers, ১৪,০০০ women receiving training home-based: ১৯০,০০০ (৩ ডিসেম্বর ২০২৬)।"
+      "detail": "এডিবি ১০০ মিলিয়ন ডলার দেবে। ১৯০,০০০টি কৃষক রয়েছে। ৬০ মিলিয়ন ডলারের ঋণ সুবিধা তৈরি করা হবে। সহায়তাপ্রাপ্ত উদ্যোগ ২০ শতাংশ হয়েছে। উৎপাদন উচ্চমূল্যের ১০ শতাংশ বাড়ানোর পরিকল্পনা রয়েছে।"
     },
     "CA08": {
-      "headline": "BNP picks Sumon for Kishoreganj-৩ by-election",
+      "headline": "কিশোরগঞ্জ-৩ উপনির্বাচনে সুমনকে মনোনয়ন দিয়েছে বিএনপি",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/04/sumon_bnp.jpg",
-      "summary": "According নির্বাচন কমিশন (Election Commission)'s schedule, deadline submitting nomination papers (৬ ডিসেম্বর ২০২৬)। Kabir elected member সংসদ (parliament) then Kishoreganj-৪ constituency (১৫ ফেব্রুয়ারি ১৯৯৬)। BNP nominated Saiful Islam Sumon, former youth affairs secretary party's Kishoreganj (৪ ডিসেম্বর ২০২৬) (৩)।",
+      "summary": "কিশোরগঞ্জ-৩ উপনির্বাচনে সুমনকে মনোনয়ন দিয়েছে বিএনপি।",
       "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
-      "exam_facts": "According নির্বাচন কমিশন (Election Commission)'s schedule, deadline submitting nomination papers (৬ ডিসেম্বর ২০২৬)। Kabir elected member সংসদ (parliament) then Kishoreganj-৪ constituency (১৫ ফেব্রুয়ারি ১৯৯৬)। BNP nominated Saiful Islam Sumon, former youth affairs secretary party's Kishoreganj (৪ ডিসেম্বর ২০২৬) (৩)।",
+      "exam_facts": "কিশোরগঞ্জ-৩ উপনির্বাচনে সুমনকে মনোনয়ন দিয়েছে বিএনপি।",
       "key_people": "",
-      "figures": "৬; ৪; ৩; ১০",
-      "one_liner": "According নির্বাচন কমিশন 's ৬ ডিসেম্বর ২০২৬।",
+      "figures": "৩",
+      "one_liner": "কিশোরগঞ্জ-৩ উপনির্বাচনে সুমনকে মনোনয়ন দিয়েছে বিএনপি।",
       "key_facts": [
         {
-          "label": "According to the Election Commission's schedule, is the deadline for submitting nomination…",
-          "value": "৬",
-          "original": "According নির্বাচন কমিশন (Election Commission)'s schedule, deadline submitting nomination papers (৬ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Kabir was elected a member of parliament from the then Kishoreganj-৪ constituency…",
-          "value": "৪",
-          "original": "Kabir elected member সংসদ (parliament) then Kishoreganj-৪ constituency (১৫ ফেব্রুয়ারি ১৯৯৬)।"
-        },
-        {
-          "label": "BNP has nominated Saiful Islam Sumon, former youth affairs secretary of the…",
-          "value": "৩",
-          "original": "BNP nominated Saiful Islam Sumon, former youth affairs secretary party's Kishoreganj (৪ ডিসেম্বর ২০২৬) (৩)।"
-        },
-        {
-          "label": "Kishoreganj-৩ constituency, comprising Karimganj and Tarail upazilas, fell vacant following the resignation…",
-          "value": "৩",
-          "original": "According নির্বাচন কমিশন (Election Commission)'s schedule, deadline submitting nomination papers (৬ ডিসেম্বর ২০২৬)। Kabir elected member সংসদ (parliament) then Kishoreganj-৪ constituency (১৫ ফেব্রুয়ারি ১৯৯৬)। BNP nominated Saiful Islam Sumon, former youth affairs secretary party's Kishoreganj (৪ ডিসেম্বর ২০২৬) (৩)।"
+          "label": "এটি কবে প্রকাশিত হয়েছে?",
+          "value": "৪ ডিসেম্বর ২০২৬",
+          "original": "কিশোরগঞ্জ-৩ উপনির্বাচনে সুমনকে মনোনয়ন দিয়েছে বিএনপি।"
         }
       ],
       "what_happened": [
-        "According নির্বাচন কমিশন (Election Commission)'s schedule, deadline submitting nomination papers (৬ ডিসেম্বর ২০২৬)।",
-        "Kabir elected member সংসদ (parliament) then Kishoreganj-৪ constituency (১৫ ফেব্রুয়ারি ১৯৯৬)।",
-        "BNP nominated Saiful Islam Sumon, former youth affairs secretary party's Kishoreganj (৪ ডিসেম্বর ২০২৬) (৩)।"
+        "কিশোরগঞ্জ-৩ উপনির্বাচনে সুমনকে মনোনয়ন দিয়েছে বিএনপি।"
       ],
       "exam_qa": [
         {
@@ -506,59 +424,34 @@
           "a": "According to the Election Commission's schedule, ৬ ডিসেম্বর is the deadline for submitting nomination papers to the returning officer."
         }
       ],
-      "recall_cards": [
-        {
-          "cloze": "According নির্বাচন কমিশন (Election Commission)'s schedule, deadline submitting nomination papers (______ ডিসেম্বর ২০২৬)।",
-          "answer": "৬"
-        },
-        {
-          "cloze": "Kabir elected member সংসদ (parliament) then Kishoreganj-______ constituency (১৫ ফেব্রুয়ারি ১৯৯৬)।",
-          "answer": "৪"
-        }
-      ],
+      "recall_cards": [],
       "keywords": [
         "picks",
         "sumon",
         "kishoreganj",
         "election"
       ],
-      "detail": "BNP picks Sumon for Kishoreganj-৩ by-election (৪ ডিসেম্বর ২০২৬)। According নির্বাচন কমিশন (Election Commission)'s schedule, deadline submitting nomination papers (৬ ডিসেম্বর ২০২৬)। [পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়। মনে রাখুন: Kabir elected member সংসদ (parliament) then Kishoreganj-৪ constituency (১৫ ফেব্রুয়ারি ১৯৯৬)।"
+      "detail": "কিশোরগঞ্জ-৩ উপনির্বাচনে সুমনকে মনোনয়ন দিয়েছে বিএনপি।"
     },
     "CA09": {
-      "headline": "BBA plans independent survey after expressway toll-count allegations",
+      "headline": "এক্সপ্রেসওয়ে টোল গণনায় অভিযোগের পর স্বতন্ত্র জরিপের পরিকল্পনা করছে বাংলাদেশ সেতু কর্তৃপক্ষ",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/03/1000072865_16x9.png",
-      "summary": "During survey week, traffic exceeded one day, reaching ৮৩,০১৭ vehicles Thursday: ৮০,০০০ (২৬ নভেম্বর ২০২৬)। BBA survey's daily average vehicles ৪.০১% higher than previous: ৭৩,২৬১ (৩০ অক্টোবর ২০২৬) (৭০৩২২; ২.৫৫)। higher than average ২৪–, authority: ৪.৯২ % (৩০ নভেম্বর ২০২৫)।",
+      "summary": "নভেম্বরে যানবাহন ৮০,০০০ ছাড়িয়েছে। মিল ৯৯.৪৩% হয়েছে।",
       "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
-      "exam_facts": "During survey week, traffic exceeded one day, reaching ৮৩,০১৭ vehicles Thursday: ৮০,০০০ (২৬ নভেম্বর ২০২৬)। BBA survey's daily average vehicles ৪.০১% higher than previous: ৭৩,২৬১ (৩০ অক্টোবর ২০২৬) (৭০৩২২; ২.৫৫)। higher than average ২৪–, authority: ৪.৯২ % (৩০ নভেম্বর ২০২৫)।",
+      "exam_facts": "নভেম্বরে যানবাহন ৮০,০০০ ছাড়িয়েছে। মিল ৯৯.৪৩% হয়েছে।",
       "key_people": "",
-      "figures": "৮০,০০০ (২৬ নভেম্বর ২০২৬); ৭৩,২৬১ (৩০ অক্টোবর ২০২৬); ৪.৯২ % (৩০ নভেম্বর ২০২৫); ৯৯.৪৩ % (৩ ডিসেম্বর ২০২৬); ২৪ (৩০ নভেম্বর ২০২৬)",
-      "one_liner": "During ৮৩,০১৭ Thursday ৮০,০০০ ২৬ নভেম্বর ২০২৬।",
+      "figures": "৮০,০০০; ৭৩,২৬১; ৪.৯২%; ৯৯.৪৩%",
+      "one_liner": "এক্সপ্রেসওয়ে টোল গণনায় অভিযোগের পর স্বতন্ত্র জরিপের পরিকল্পনা করছে বাংলাদেশ সেতু কর্তৃপক্ষ। নভেম্বরে যানবাহন ৮০,০০০ ছাড়িয়েছে।",
       "key_facts": [
         {
-          "label": "During the survey week, traffic exceeded on one day, reaching ৮৩,০১৭ vehicles…",
-          "value": "৮০,০০০",
-          "original": "During survey week, traffic exceeded one day, reaching ৮৩,০১৭ vehicles Thursday: ৮০,০০০ (২৬ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "BBA said the survey's daily average of vehicles was ৪.০১% higher than…",
-          "value": "৭৩,২৬১",
-          "original": "BBA survey's daily average vehicles ৪.০১% higher than previous: ৭৩,২৬১ (৩০ অক্টোবর ২০২৬) (৭০৩২২; ২.৫৫)।"
-        },
-        {
-          "label": "It was also higher than the average for ২৪–, the authority said",
-          "value": "৪.৯২ %",
-          "original": "higher than average ২৪–, authority: ৪.৯২ % (৩০ নভেম্বর ২০২৫)।"
-        },
-        {
-          "label": "Bangladesh Bridge Authority (BBA) said a seven-day vehicle-counting survey found a match…",
-          "value": "৯৯.৪৩ %",
-          "original": "During survey week, traffic exceeded one day, reaching ৮৩,০১৭ vehicles Thursday: ৮০,০০০ (২৬ নভেম্বর ২০২৬)। BBA survey's daily average vehicles ৪.০১% higher than previous: ৭৩,২৬১ (৩০ অক্টোবর ২০২৬) (৭০৩২২; ২.৫৫)। higher than average ২৪–, authority: ৪.৯২ % (৩০ নভেম্বর ২০২৫)।"
+          "label": "মিল কত?",
+          "value": "৯৯.৪৩%",
+          "original": "মিল ৯৯.৪৩% হয়েছে।"
         }
       ],
       "what_happened": [
-        "During survey week, traffic exceeded one day, reaching ৮৩,০১৭ vehicles Thursday: ৮০,০০০ (২৬ নভেম্বর ২০২৬)।",
-        "BBA survey's daily average vehicles ৪.০১% higher than previous: ৭৩,২৬১ (৩০ অক্টোবর ২০২৬) (৭০৩২২; ২.৫৫)।",
-        "higher than average ২৪–, authority: ৪.৯২ % (৩০ নভেম্বর ২০২৫)।"
+        "নভেম্বরে যানবাহন ৮০,০০০ ছাড়িয়েছে।",
+        "মিল ৯৯.৪৩% হয়েছে।"
       ],
       "exam_qa": [
         {
@@ -572,12 +465,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "During survey week, traffic exceeded one day, reaching ______ vehicles Thursday: ৮০,০০০ (২৬ নভেম্বর ২০২৬)।",
-          "answer": "৮৩,০১৭"
+          "cloze": "নভেম্বরে যানবাহন ______ ছাড়িয়েছে।",
+          "answer": "৮০,০০০"
         },
         {
-          "cloze": "BBA survey's daily average vehicles ______% higher than previous: ৭৩,২৬১ (৩০ অক্টোবর ২০২৬) (৭০৩২২; ২.৫৫)।",
-          "answer": "৪.০১"
+          "cloze": "মিল ______ হয়েছে।",
+          "answer": "৯৯.৪৩%"
         }
       ],
       "keywords": [
@@ -587,43 +480,26 @@
         "expressway",
         "toll"
       ],
-      "detail": "BBA plans independent survey after expressway toll-count allegations (৩ ডিসেম্বর ২০২৬)। During survey week, traffic exceeded one day, reaching ৮৩,০১৭ vehicles Thursday: ৮০,০০০ (২৬ নভেম্বর ২০২৬)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: BBA survey's daily average vehicles ৪.০১% higher than previous: ৭৩,২৬১ (৩০ অক্টোবর ২০২৬) (৭০৩২২; ২.৫৫)।"
+      "detail": "নভেম্বরে যানবাহন ৮০,০০০ ছাড়িয়েছে। মিল ৯৯.৪৩% হয়েছে।"
     },
     "CA10": {
-      "headline": "PM to visit Bogura, Gaibandha today",
+      "headline": "প্রধানমন্ত্রী আজ বগুড়া ও গাইবান্ধা সফর করবেন",
       "image_url": "",
-      "summary": "PM visit Bogura, Gaibandha। প্রধানমন্ত্রী (PM) Tarique Rahman scheduled visit Bogura Gaibandha (Saturday)। During daylong visit, will attend four programmes Bogura তিন।",
+      "summary": "প্রধানমন্ত্রী আজ বগুড়া ও গাইবান্ধা সফর করবেন।",
       "why_it_matters": "প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।",
-      "exam_facts": "PM visit Bogura, Gaibandha। প্রধানমন্ত্রী (PM) Tarique Rahman scheduled visit Bogura Gaibandha (Saturday)। During daylong visit, will attend four programmes Bogura তিন।",
+      "exam_facts": "প্রধানমন্ত্রী আজ বগুড়া ও গাইবান্ধা সফর করবেন।",
       "key_people": "",
       "figures": "৯",
-      "one_liner": "PM visit Bogura, Gaibandha।",
+      "one_liner": "প্রধানমন্ত্রী আজ বগুড়া ও গাইবান্ধা সফর করবেন।",
       "key_facts": [
         {
-          "label": "PM to visit Bogura, Gaibandha",
-          "value": "",
-          "original": "PM visit Bogura, Gaibandha।"
-        },
-        {
-          "label": "Prime Minister (PM) Tarique Rahman is scheduled to visit Bogura and Gaibandha…",
-          "value": "",
-          "original": "প্রধানমন্ত্রী (PM) Tarique Rahman scheduled visit Bogura Gaibandha (Saturday)।"
-        },
-        {
-          "label": "During the daylong visit, he will attend four programmes in Bogura and…",
-          "value": "",
-          "original": "During daylong visit, will attend four programmes Bogura তিন।"
-        },
-        {
-          "label": "Prime Minister will arrive at Bogura Airport aboard a military aircraft in…",
-          "value": "",
-          "original": "PM visit Bogura, Gaibandha। প্রধানমন্ত্রী (PM) Tarique Rahman scheduled visit Bogura Gaibandha (Saturday)। During daylong visit, will attend four programmes Bogura তিন।"
+          "label": "এটি কবে প্রকাশিত হয়েছে?",
+          "value": "৪ ডিসেম্বর ২০২৬",
+          "original": "প্রধানমন্ত্রী আজ বগুড়া ও গাইবান্ধা সফর করবেন।"
         }
       ],
       "what_happened": [
-        "PM visit Bogura, Gaibandha।",
-        "প্রধানমন্ত্রী (PM) Tarique Rahman scheduled visit Bogura Gaibandha (Saturday)।",
-        "During daylong visit, will attend four programmes Bogura তিন।"
+        "প্রধানমন্ত্রী আজ বগুড়া ও গাইবান্ধা সফর করবেন।"
       ],
       "exam_qa": [
         {
@@ -642,43 +518,27 @@
         "gaibandha",
         "today"
       ],
-      "detail": "PM to visit Bogura, Gaibandha today (৪ ডিসেম্বর ২০২৬)। PM visit Bogura, Gaibandha। [পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ। মনে রাখুন: প্রধানমন্ত্রী (PM) Tarique Rahman scheduled visit Bogura Gaibandha (Saturday)।"
+      "detail": "প্রধানমন্ত্রী আজ বগুড়া ও গাইবান্ধা সফর করবেন।"
     },
     "CA11": {
-      "headline": "What is Russia's Sarov nuclear weapons research centre, where five staff were killed?",
+      "headline": "রাশিয়ার সারভ পারমাণবিক অস্ত্র গবেষণা কেন্দ্র কী, যেখানে পাঁচ কর্মী নিহত হয়েছেন?",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/04/d1c5b040-efbc-11f1-a716-1bf9cf1a0445.jpg.jpg",
-      "summary": "Formerly known Arzamas-১৬, secretive facility developed Soviet Union's first atomic bomb (৪ ডিসেম্বর ২০২৬)। Five staff members killed serious incident পারমাণবিক weapons research: ৪০০ কিলোমিটার (৪ ডিসেম্বর ২০২৬) (২৫০)। Scientists Sarov developed first Soviet atomic bomb, known RDS-১, which (৪ ডিসেম্বর ২০২৬) (১৯৪৯)।",
+      "summary": "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ ৪০০ কিলোমিটারে দাঁড়িয়েছে। আগে আরজামাস-১৬ নামে পরিচিত এই গোপন কেন্দ্রটি সোভিয়েত ইউনিয়নের প্রথম পারমাণবিক বোমা তৈরি করেছিল এবং এখনও রাশিয়ার দুটি প্রধান পারমাণবিক অস্ত্র গবেষণাগারের একটি।",
       "why_it_matters": "বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।",
-      "exam_facts": "Formerly known Arzamas-১৬, secretive facility developed Soviet Union's first atomic bomb (৪ ডিসেম্বর ২০২৬)। Five staff members killed serious incident পারমাণবিক weapons research: ৪০০ কিলোমিটার (৪ ডিসেম্বর ২০২৬) (২৫০)। Scientists Sarov developed first Soviet atomic bomb, known RDS-১, which (৪ ডিসেম্বর ২০২৬) (১৯৪৯)।",
+      "exam_facts": "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ ৪০০ কিলোমিটারে দাঁড়িয়েছে। আগে আরজামাস-১৬ নামে পরিচিত এই গোপন কেন্দ্রটি সোভিয়েত ইউনিয়নের প্রথম পারমাণবিক বোমা তৈরি করেছিল এবং এখনও রাশিয়ার দুটি প্রধান পারমাণবিক অস্ত্র গবেষণাগারের একটি।",
       "key_people": "",
-      "figures": "১৬; ৪০০ km (৪ ডিসেম্বর ২০২৬); ১; ৬; ৪৭ (৪ ডিসেম্বর ২০২৬)",
-      "one_liner": "Formerly Arzamas-১৬ Soviet Union's ৪ ডিসেম্বর ২০২৬।",
+      "figures": "৪০০ কিলোমিটার",
+      "one_liner": "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ ৪০০ কিলোমিটারে দাঁড়িয়েছে। আগে আরজামাস-১৬ নামে পরিচিত এই গোপন কেন্দ্রটি সোভিয়েত ইউনিয়নের প্রথম পারমাণবিক বোমা তৈরি করেছিল এবং এখনও রাশিয়ার দুটি প্রধান পারমাণবিক অস্ত্র গবেষণাগারের একটি।",
       "key_facts": [
         {
-          "label": "Formerly known as Arzamas-১৬, the secretive facility developed the Soviet Union's first…",
-          "value": "১৬",
-          "original": "Formerly known Arzamas-১৬, secretive facility developed Soviet Union's first atomic bomb (৪ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Five staff members were killed in a serious incident at a nuclear…",
-          "value": "৪০০ km",
-          "original": "Five staff members killed serious incident পারমাণবিক weapons research: ৪০০ কিলোমিটার (৪ ডিসেম্বর ২০২৬) (২৫০)।"
-        },
-        {
-          "label": "Scientists at Sarov developed the first Soviet atomic bomb, known as RDS-১,…",
-          "value": "১",
-          "original": "Scientists Sarov developed first Soviet atomic bomb, known RDS-১, which (৪ ডিসেম্বর ২০২৬) (১৯৪৯)।"
-        },
-        {
-          "label": "centre later played a leading role in developing Soviet thermonuclear weapons, including…",
-          "value": "৬",
-          "original": "Formerly known Arzamas-১৬, secretive facility developed Soviet Union's first atomic bomb (৪ ডিসেম্বর ২০২৬)। Five staff members killed serious incident পারমাণবিক weapons research: ৪০০ কিলোমিটার (৪ ডিসেম্বর ২০২৬) (২৫০)। Scientists Sarov developed first Soviet atomic bomb, known RDS-১, which (৪ ডিসেম্বর ২০২৬) (১৯৪৯)।"
+          "label": "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ কত দূরে?",
+          "value": "প্রায় ৪০০ কিলোমিটার",
+          "original": "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ ৪০০ কিলোমিটারে দাঁড়িয়েছে।"
         }
       ],
       "what_happened": [
-        "Formerly known Arzamas-১৬, secretive facility developed Soviet Union's first atomic bomb (৪ ডিসেম্বর ২০২৬)।",
-        "Five staff members killed serious incident পারমাণবিক weapons research: ৪০০ কিলোমিটার (৪ ডিসেম্বর ২০২৬) (২৫০)।",
-        "Scientists Sarov developed first Soviet atomic bomb, known RDS-১, which (৪ ডিসেম্বর ২০২৬) (১৯৪৯)।"
+        "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ ৪০০ কিলোমিটারে দাঁড়িয়েছে।",
+        "আগে আরজামাস-১৬ নামে পরিচিত এই গোপন কেন্দ্রটি সোভিয়েত ইউনিয়নের প্রথম পারমাণবিক বোমা তৈরি করেছিল এবং এখনও রাশিয়ার দুটি প্রধান পারমাণবিক অস্ত্র গবেষণাগারের একটি।"
       ],
       "exam_qa": [
         {
@@ -692,12 +552,8 @@
       ],
       "recall_cards": [
         {
-          "cloze": "Formerly known Arzamas-______ secretive facility developed Soviet Union's first atomic bomb (৪ ডিসেম্বর ২০২৬)।",
-          "answer": "১৬,"
-        },
-        {
-          "cloze": "Five staff members killed serious incident পারমাণবিক weapons research: ______ কিলোমিটার (৪ ডিসেম্বর ২০২৬) (২৫০)।",
-          "answer": "৪০০"
+          "cloze": "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ ______ে দাঁড়িয়েছে।",
+          "answer": "৪০০ কিলোমিটার"
         }
       ],
       "keywords": [
@@ -707,33 +563,26 @@
         "weapons",
         "research"
       ],
-      "detail": "What is Russia's Sarov nuclear weapons research centre, where five staff were killed? (৪ ডিসেম্বর ২০২৬)। Formerly known Arzamas-১৬, secretive facility developed Soviet Union's first atomic bomb (৪ ডিসেম্বর ২০২৬)। [পটভূমি] বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস। মনে রাখুন: Five staff members killed serious incident পারমাণবিক weapons research: ৪০০ কিলোমিটার (৪ ডিসেম্বর ২০২৬) (২৫০)।"
+      "detail": "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ ৪০০ কিলোমিটারে দাঁড়িয়েছে। আগে আরজামাস-১৬ নামে পরিচিত এই গোপন কেন্দ্রটি সোভিয়েত ইউনিয়নের প্রথম পারমাণবিক বোমা তৈরি করেছিল এবং এখনও রাশিয়ার দুটি প্রধান পারমাণবিক অস্ত্র গবেষণাগারের একটি।"
     },
     "CA12": {
-      "headline": "Trump links Nobel chair's ouster to his prize snub",
+      "headline": "নোবেল পুরস্কার না পাওয়ার সঙ্গে নোবেল চেয়ারের অপসারণকে যুক্ত করলেন ট্রাম্প",
       "image_url": "",
-      "summary": "US রাষ্ট্রপতি Donald Trump participates bilateral signing ceremony Azerbaijani রাষ্ট্রপতি Ilham (১ ডিসেম্বর ২০২৬)। \"Sources say that reason your favourite রাষ্ট্রপতি, ME(!), did not receive: ৮ (৪ ডিসেম্বর ২০২৬)। ২০২৫ laureate, Venezuelan opposition leader Maria Corina Machado, gave her Nobel Peace Prize gold (৪ ডিসেম্বর ২০২৬)।",
+      "summary": "নোবেল পুরস্কার না পাওয়ার সঙ্গে নোবেল চেয়ারের অপসারণকে যুক্ত করলেন ট্রাম্প।",
       "why_it_matters": "পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে।",
-      "exam_facts": "US রাষ্ট্রপতি Donald Trump participates bilateral signing ceremony Azerbaijani রাষ্ট্রপতি Ilham (১ ডিসেম্বর ২০২৬)। \"Sources say that reason your favourite রাষ্ট্রপতি, ME(!), did not receive: ৮ (৪ ডিসেম্বর ২০২৬)। ২০২৫ laureate, Venezuelan opposition leader Maria Corina Machado, gave her Nobel Peace Prize gold (৪ ডিসেম্বর ২০২৬)।",
+      "exam_facts": "নোবেল পুরস্কার না পাওয়ার সঙ্গে নোবেল চেয়ারের অপসারণকে যুক্ত করলেন ট্রাম্প।",
       "key_people": "",
-      "figures": "১; ৮ (৪ ডিসেম্বর ২০২৬)",
-      "one_liner": "US রাষ্ট্রপতি Donald Trump Azerbaijani রাষ্ট্রপতি Ilham ১ ডিসেম্বর ২০২৬।",
+      "figures": "৮",
+      "one_liner": "নোবেল পুরস্কার না পাওয়ার সঙ্গে নোবেল চেয়ারের অপসারণকে যুক্ত করলেন ট্রাম্প।",
       "key_facts": [
         {
-          "label": "US President Donald Trump participates in a bilateral signing ceremony with Azerbaijani…",
-          "value": "১",
-          "original": "US রাষ্ট্রপতি Donald Trump participates bilateral signing ceremony Azerbaijani রাষ্ট্রপতি Ilham (১ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "\"Sources say that this is the reason your favourite President, ME(!), did…",
-          "value": "৮",
-          "original": "\"Sources say that reason your favourite রাষ্ট্রপতি, ME(!), did not receive: ৮ (৪ ডিসেম্বর ২০২৬)।"
+          "label": "এটি কবে প্রকাশিত হয়েছে?",
+          "value": "৪ ডিসেম্বর ২০২৬",
+          "original": "নোবেল পুরস্কার না পাওয়ার সঙ্গে নোবেল চেয়ারের অপসারণকে যুক্ত করলেন ট্রাম্প।"
         }
       ],
       "what_happened": [
-        "US রাষ্ট্রপতি Donald Trump participates bilateral signing ceremony Azerbaijani রাষ্ট্রপতি Ilham (১ ডিসেম্বর ২০২৬)।",
-        "\"Sources say that reason your favourite রাষ্ট্রপতি, ME(!), did not receive: ৮ (৪ ডিসেম্বর ২০২৬)।",
-        "২০২৫ laureate, Venezuelan opposition leader Maria Corina Machado, gave her Nobel Peace Prize gold (৪ ডিসেম্বর ২০২৬)।"
+        "নোবেল পুরস্কার না পাওয়ার সঙ্গে নোবেল চেয়ারের অপসারণকে যুক্ত করলেন ট্রাম্প।"
       ],
       "exam_qa": [
         {
@@ -745,16 +594,7 @@
           "a": "US President Donald Trump participates in a bilateral signing ceremony with Azerbaijani President Ilham Aliyev at the White House in Washington, DC, US, ডিসেম্বর ১, ২০২৬."
         }
       ],
-      "recall_cards": [
-        {
-          "cloze": "US রাষ্ট্রপতি Donald Trump participates bilateral signing ceremony Azerbaijani রাষ্ট্রপতি Ilham (______ ডিসেম্বর ২০২৬)।",
-          "answer": "১"
-        },
-        {
-          "cloze": "\"Sources say that reason your favourite রাষ্ট্রপতি, ME(!), did not receive: ______ (৪ ডিসেম্বর ২০২৬)।",
-          "answer": "৮"
-        }
-      ],
+      "recall_cards": [],
       "keywords": [
         "trump",
         "links",
@@ -762,33 +602,26 @@
         "chair's",
         "ouster"
       ],
-      "detail": "Trump links Nobel chair's ouster to his prize snub (৪ ডিসেম্বর ২০২৬)। US রাষ্ট্রপতি Donald Trump participates bilateral signing ceremony Azerbaijani রাষ্ট্রপতি Ilham (১ ডিসেম্বর ২০২৬)। [পটভূমি] পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে। মনে রাখুন: \"Sources say that reason your favourite রাষ্ট্রপতি, ME(!), did not receive: ৮ (৪ ডিসেম্বর ২০২৬)।"
+      "detail": "নোবেল পুরস্কার না পাওয়ার সঙ্গে নোবেল চেয়ারের অপসারণকে যুক্ত করলেন ট্রাম্প।"
     },
     "CA13": {
-      "headline": "Trump says Nobel chair's ouster shows Peace Prize 'politically controlled'",
+      "headline": "নোবেল চেয়ারের অপসারণ প্রমাণ করে শান্তি পুরস্কার রাজনৈতিকভাবে নিয়ন্ত্রিত, বললেন ট্রাম্প",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2025/10/15/usa_donald_trump_0.jpg",
-      "summary": "Norwegian সংসদ (parliament)'s সিদ্ধান্ত deny leader Nobel Peace Prize committee (৩ ডিসেম্বর ২০২৬)। \"Sources say that reason your favorite রাষ্ট্রপতি, ME(!), did not receive: ৮ (৩ ডিসেম্বর ২০২৬)। ২০১০, China froze diplomatic relations Norway over awarding Nobel (৩ ডিসেম্বর ২০২৬)।",
+      "summary": "নোবেল চেয়ারের অপসারণ প্রমাণ করে শান্তি পুরস্কার রাজনৈতিকভাবে নিয়ন্ত্রিত, বললেন ট্রাম্প।",
       "why_it_matters": "পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে।",
-      "exam_facts": "Norwegian সংসদ (parliament)'s সিদ্ধান্ত deny leader Nobel Peace Prize committee (৩ ডিসেম্বর ২০২৬)। \"Sources say that reason your favorite রাষ্ট্রপতি, ME(!), did not receive: ৮ (৩ ডিসেম্বর ২০২৬)। ২০১০, China froze diplomatic relations Norway over awarding Nobel (৩ ডিসেম্বর ২০২৬)।",
+      "exam_facts": "নোবেল চেয়ারের অপসারণ প্রমাণ করে শান্তি পুরস্কার রাজনৈতিকভাবে নিয়ন্ত্রিত, বললেন ট্রাম্প।",
       "key_people": "",
-      "figures": "৩; ২০২৬",
-      "one_liner": "Norwegian সংসদ 's সিদ্ধান্ত Nobel Peace Prize ৩ ডিসেম্বর ২০২৬।",
+      "figures": "২০২৬",
+      "one_liner": "নোবেল চেয়ারের অপসারণ প্রমাণ করে শান্তি পুরস্কার রাজনৈতিকভাবে নিয়ন্ত্রিত, বললেন ট্রাম্প।",
       "key_facts": [
         {
-          "label": "Norwegian parliament's decision to deny the leader of the Nobel Peace Prize…",
-          "value": "৩",
-          "original": "Norwegian সংসদ (parliament)'s সিদ্ধান্ত deny leader Nobel Peace Prize committee (৩ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "২০২৬ prize went to former ICC judge Navi Pillay \"for her efforts…",
-          "value": "২০২৬",
-          "original": "\"Sources say that reason your favorite রাষ্ট্রপতি, ME(!), did not receive: ৮ (৩ ডিসেম্বর ২০২৬)।"
+          "label": "এটি কবে প্রকাশিত হয়েছে?",
+          "value": "৩ ডিসেম্বর ২০২৬",
+          "original": "নোবেল চেয়ারের অপসারণ প্রমাণ করে শান্তি পুরস্কার রাজনৈতিকভাবে নিয়ন্ত্রিত, বললেন ট্রাম্প।"
         }
       ],
       "what_happened": [
-        "Norwegian সংসদ (parliament)'s সিদ্ধান্ত deny leader Nobel Peace Prize committee (৩ ডিসেম্বর ২০২৬)।",
-        "\"Sources say that reason your favorite রাষ্ট্রপতি, ME(!), did not receive: ৮ (৩ ডিসেম্বর ২০২৬)।",
-        "২০১০, China froze diplomatic relations Norway over awarding Nobel (৩ ডিসেম্বর ২০২৬)।"
+        "নোবেল চেয়ারের অপসারণ প্রমাণ করে শান্তি পুরস্কার রাজনৈতিকভাবে নিয়ন্ত্রিত, বললেন ট্রাম্প।"
       ],
       "exam_qa": [
         {
@@ -800,16 +633,7 @@
           "a": "The Norwegian parliament's decision to deny the leader of the Nobel Peace Prize committee a new term proves that the award is politically controlled, and not independently decided, US President Donald Trump said today (৩ ডিসেম্বর)."
         }
       ],
-      "recall_cards": [
-        {
-          "cloze": "Norwegian সংসদ (parliament)'s সিদ্ধান্ত deny leader Nobel Peace Prize committee (______ ডিসেম্বর ২০২৬)।",
-          "answer": "৩"
-        },
-        {
-          "cloze": "\"Sources say that reason your favorite রাষ্ট্রপতি, ME(!), did not receive: ______ (৩ ডিসেম্বর ২০২৬)।",
-          "answer": "৮"
-        }
-      ],
+      "recall_cards": [],
       "keywords": [
         "trump",
         "says",
@@ -817,43 +641,32 @@
         "chair's",
         "ouster"
       ],
-      "detail": "Trump says Nobel chair's ouster shows Peace Prize 'politically controlled' (৩ ডিসেম্বর ২০২৬)। Norwegian সংসদ (parliament)'s সিদ্ধান্ত deny leader Nobel Peace Prize committee (৩ ডিসেম্বর ২০২৬)। [পটভূমি] পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে। মনে রাখুন: \"Sources say that reason your favorite রাষ্ট্রপতি, ME(!), did not receive: ৮ (৩ ডিসেম্বর ২০২৬)।"
+      "detail": "নোবেল চেয়ারের অপসারণ প্রমাণ করে শান্তি পুরস্কার রাজনৈতিকভাবে নিয়ন্ত্রিত, বললেন ট্রাম্প।"
     },
     "CA14": {
-      "headline": "৩rd terminal targets ২০m passengers, ১৫-minute baggage delivery",
+      "headline": "শাহজালাল আন্তর্জাতিক বার্ষিক সক্ষমতা বেড়ে ২০ মিলিয়ন",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2023/10/07/p1_story_syedzakirhossain_1091.jpg",
-      "summary": "signing ১৫-বছর concession চুক্তি Japanese consortium cleared way (৩০ নভেম্বর ২০২৬) (২০২৩)। Hazrat Shahjalal International Airport's (HSIA's) annual passenger-handling capacity will বৃদ্ধি eight million: ২০ মিলিয়ন (৪ ডিসেম্বর ২০২৬) (১৫)। Designed handle passengers বছর, new terminal will raise Hazrat Shahjalal International: ১২ মিলিয়ন (৪ ডিসেম্বর ২০২৬) (২০)।",
+      "summary": "শাহজালাল আন্তর্জাতিক বার্ষিক সক্ষমতা বেড়ে ২০ মিলিয়ন হয়েছে। নতুন টার্মিনালটি বছরে ১২ মিলিয়ন যাত্রী সামলাতে পারবে।",
       "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
-      "exam_facts": "signing ১৫-বছর concession চুক্তি Japanese consortium cleared way (৩০ নভেম্বর ২০২৬) (২০২৩)। Hazrat Shahjalal International Airport's (HSIA's) annual passenger-handling capacity will বৃদ্ধি eight million: ২০ মিলিয়ন (৪ ডিসেম্বর ২০২৬) (১৫)। Designed handle passengers বছর, new terminal will raise Hazrat Shahjalal International: ১২ মিলিয়ন (৪ ডিসেম্বর ২০২৬) (২০)।",
+      "exam_facts": "শাহজালাল আন্তর্জাতিক বার্ষিক সক্ষমতা বেড়ে ২০ মিলিয়ন হয়েছে। নতুন টার্মিনালটি বছরে ১২ মিলিয়ন যাত্রী সামলাতে পারবে।",
       "key_people": "",
-      "figures": "৩০; ২০ million (৪ ডিসেম্বর ২০২৬); ১২ million (৪ ডিসেম্বর ২০২৬); ১৫ (৪ ডিসেম্বর ২০২৬); ৪২.৫ (৪ ডিসেম্বর ২০২৬)",
-      "one_liner": "১৫-বছর চুক্তি Japanese (৩০ নভেম্বর ২০২৬) ২০২৩।",
+      "figures": "২০ মিলিয়ন; ১২ মিলিয়ন; ১৫; ৪২.৫",
+      "one_liner": "শাহজালাল আন্তর্জাতিক বার্ষিক সক্ষমতা বেড়ে ২০ মিলিয়ন হয়েছে। নতুন টার্মিনালটি বছরে ১২ মিলিয়ন যাত্রী সামলাতে পারবে।",
       "key_facts": [
         {
-          "label": "signing of a ১৫-year concession agreement with a Japanese consortium cleared the…",
-          "value": "৩০",
-          "original": "signing ১৫-বছর concession চুক্তি Japanese consortium cleared way (৩০ নভেম্বর ২০২৬) (২০২৩)।"
+          "label": "শাহজালাল আন্তর্জাতিক বার্ষিক সক্ষমতা কত?",
+          "value": "২০ মিলিয়ন",
+          "original": "শাহজালাল আন্তর্জাতিক বার্ষিক সক্ষমতা বেড়ে ২০ মিলিয়ন হয়েছে।"
         },
         {
-          "label": "Hazrat Shahjalal International Airport's (HSIA's) annual passenger-handling capacity will rise from eight…",
-          "value": "২০ million",
-          "original": "Hazrat Shahjalal International Airport's (HSIA's) annual passenger-handling capacity will বৃদ্ধি eight million: ২০ মিলিয়ন (৪ ডিসেম্বর ২০২৬) (১৫)।"
-        },
-        {
-          "label": "Designed to handle passengers a year, the new terminal will raise Hazrat…",
-          "value": "১২ million",
-          "original": "Designed handle passengers বছর, new terminal will raise Hazrat Shahjalal International: ১২ মিলিয়ন (৪ ডিসেম্বর ২০২৬) (২০)।"
-        },
-        {
-          "label": "Under the concession agreement, the first piece of checked baggage must reach…",
-          "value": "১৫",
-          "original": "signing ১৫-বছর concession চুক্তি Japanese consortium cleared way (৩০ নভেম্বর ২০২৬) (২০২৩)। Hazrat Shahjalal International Airport's (HSIA's) annual passenger-handling capacity will বৃদ্ধি eight million: ২০ মিলিয়ন (৪ ডিসেম্বর ২০২৬) (১৫)। Designed handle passengers বছর, new terminal will raise Hazrat Shahjalal International: ১২ মিলিয়ন (৪ ডিসেম্বর ২০২৬) (২০)।"
+          "label": "কতজন যাত্রী?",
+          "value": "১২ মিলিয়ন",
+          "original": "নতুন টার্মিনালটি বছরে ১২ মিলিয়ন যাত্রী সামলাতে পারবে।"
         }
       ],
       "what_happened": [
-        "signing ১৫-বছর concession চুক্তি Japanese consortium cleared way (৩০ নভেম্বর ২০২৬) (২০২৩)।",
-        "Hazrat Shahjalal International Airport's (HSIA's) annual passenger-handling capacity will বৃদ্ধি eight million: ২০ মিলিয়ন (৪ ডিসেম্বর ২০২৬) (১৫)।",
-        "Designed handle passengers বছর, new terminal will raise Hazrat Shahjalal International: ১২ মিলিয়ন (৪ ডিসেম্বর ২০২৬) (২০)।"
+        "শাহজালাল আন্তর্জাতিক বার্ষিক সক্ষমতা বেড়ে ২০ মিলিয়ন হয়েছে।",
+        "নতুন টার্মিনালটি বছরে ১২ মিলিয়ন যাত্রী সামলাতে পারবে।"
       ],
       "exam_qa": [
         {
@@ -867,12 +680,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "signing ______-বছর concession চুক্তি Japanese consortium cleared way (৩০ নভেম্বর ২০২৬) (২০২৩)।",
-          "answer": "১৫"
+          "cloze": "শাহজালাল আন্তর্জাতিক বার্ষিক সক্ষমতা বেড়ে ______ হয়েছে।",
+          "answer": "২০ মিলিয়ন"
         },
         {
-          "cloze": "Hazrat Shahjalal International Airport's (HSIA's) annual passenger-handling capacity will বৃদ্ধি eight million: ______ মিলিয়ন (৪ ডিসেম্বর ২০২৬) (১৫)।",
-          "answer": "২০"
+          "cloze": "Designed ______ে দাঁড়িয়েছে।",
+          "answer": "১২ মিলিয়ন"
         }
       ],
       "keywords": [
@@ -882,38 +695,47 @@
         "minute",
         "baggage"
       ],
-      "detail": "৩rd terminal targets ২০m passengers, ১৫-minute baggage delivery (৪ ডিসেম্বর ২০২৬)। signing ১৫-বছর concession চুক্তি Japanese consortium cleared way (৩০ নভেম্বর ২০২৬) (২০২৩)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: Hazrat Shahjalal International Airport's (HSIA's) annual passenger-handling capacity will বৃদ্ধি eight million: ২০ মিলিয়ন (৪ ডিসেম্বর ২০২৬) (১৫)।"
+      "detail": "শাহজালাল আন্তর্জাতিক বার্ষিক সক্ষমতা বেড়ে ২০ মিলিয়ন হয়েছে। নতুন টার্মিনালটি বছরে ১২ মিলিয়ন যাত্রী সামলাতে পারবে।"
     },
     "CA15": {
-      "headline": "COP৩১: Global deadlock, Bangladesh’s growing climate diplomacy and the road ahead",
+      "headline": "কপ৩১: বৈশ্বিক বাংলাদেশের জলবায়ু ও সড়ক",
       "image_url": "",
-      "summary": "Despite disappointing global negotiations, Bangladesh’s engagement in Antalya reflected a more coordinated approach to climate diplomacy, combining political leadership, multilateral advocacy, ...",
-      "why_it_matters": "মতামত: Despite disappointing global negotiations, Bangladesh’s engagement in Antalya reflected a more coordinated approach to climate diplomacy, combining political leadership, multilateral advocacy, ...",
-      "exam_facts": "Despite disappointing global negotiations, Bangladesh’s engagement in Antalya reflected a more coordinated approach to climate diplomacy, combining political leadership, multilateral advocacy, ...",
+      "summary": "এই সম্পাদকীয়টি কপ৩১ নিয়ে লেখা হয়েছে।",
+      "why_it_matters": "মতামত: এই সম্পাদকীয়টি কপ৩১ নিয়ে লেখা হয়েছে।",
+      "exam_facts": "এই সম্পাদকীয়টি কপ৩১ নিয়ে লেখা হয়েছে।",
       "key_people": "",
       "figures": "প্রকাশিত ৩ ডিসেম্বর ২০২৬.",
-      "one_liner": "Despite Bangladesh’s Antalya।",
+      "one_liner": "এই সম্পাদকীয়টি কপ৩১ নিয়ে লেখা হয়েছে।",
       "key_facts": [
         {
-          "label": "মতামত",
-          "value": "The Business Standard",
-          "original": "Despite disappointing global negotiations, Bangladesh’s engagement in Antalya reflected a more coordinated approach to climate diplomacy, combining political leadership, multilateral advocacy, ..."
+          "label": "মতামতটি কোথায় প্রকাশিত হয়েছে?",
+          "value": "দ্য বিজনেস স্ট্যান্ডার্ড",
+          "original": "এই সম্পাদকীয়টি কপ৩১ নিয়ে লেখা হয়েছে।"
         }
       ],
       "what_happened": [
-        "Despite disappointing global negotiations, Bangladesh’s engagement in Antalya reflected a more coordinated approach to climate diplomacy, combining political leadership, multilateral advocacy, ..."
+        "এই সম্পাদকীয়টি কপ৩১ নিয়ে লেখা হয়েছে।"
       ],
       "exam_qa": [
         {
-          "q": "এই সম্পাদকীয়ের মূল বক্তব্য কী?",
-          "a": "Despite disappointing global negotiations, Bangladesh’s engagement in Antalya reflected a more coordinated approach to climate diplomacy, combining political leadership, multilateral advocacy, ..."
+          "q": "এই সম্পাদকীয়টি কোন বিষয়ে?",
+          "a": "কপ৩১"
         },
         {
           "q": "কোন প্রকাশনা এই সম্পাদকীয়টি প্রকাশ করেছে?",
           "a": "The Business Standard"
         }
       ],
-      "recall_cards": [],
+      "recall_cards": [
+        {
+          "cloze": "এই সম্পাদকীয়ের মূল বক্তব্য ______।",
+          "answer": "Despite disappointing global negotiations, Bangladesh’s engagement in Antalya reflected a more coordinated approach to climate diplomacy, combining political leadership, multilateral advocacy,."
+        },
+        {
+          "cloze": "এই সম্পাদকীয়টি প্রকাশ করেছে ______।",
+          "answer": "The Business Standard"
+        }
+      ],
       "keywords": [
         "cop৩১",
         "global",
@@ -921,7 +743,7 @@
         "bangladesh",
         "growing"
       ],
-      "detail": "Despite disappointing global negotiations, Bangladesh’s engagement in Antalya reflected a more coordinated approach to climate diplomacy, combining political leadership, multilateral advocacy, ..."
+      "detail": "এই সম্পাদকীয়টি কপ৩১ নিয়ে লেখা হয়েছে।"
     }
   },
   "mcqs": {

@@ -6,40 +6,30 @@
   "note": "Bengali overlay rendered from the v2 engine's Bangla fact lines (fact_lines) and sanitised v2 questions. Figures, dates, names and money are rendered in authentic Bengali: Bangla digits, Bangla month names, Taka as টাকা/কোটি/লাখ, and Bengali transliterations of proper nouns. Source publication names stay as in English. English fallback is disabled for this overlay (english_fallback_allowed is false).",
   "stories": {
     "CA01": {
-      "headline": "BIDS projects ৪.৪% GDP growth in FY২৭, above IMF, WB, ADB forecasts but below govt target",
+      "headline": "২০২৭ অর্থবছরে প্রবৃদ্ধি ৪.৪% হতে পারে: বিআইডিএস",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/06/bids_gdp.jpeg",
-      "summary": "BIDS Director General Professor Dr AK Enamul Haque presented findings updated (৬ ডিসেম্বর ২০২৬)। International Monetary Fund projected প্রবৃদ্ধি FY২৭, বিশ্বব্যাংক (World Bank) forecast ৩.৪%: ৩.২ % (৭ ডিসেম্বর ২০২৬) (৪)। If Brent crude barrel $৯২, প্রবৃদ্ধি weaken slightly: ১১২ মার্কিন ডলার (৭ ডিসেম্বর ২০২৬)।",
+      "summary": "পূর্বাভাস অনুযায়ী, জিডিপি প্রবৃদ্ধি ৪.৪% হবে। পূর্বাভাস অনুযায়ী, জিডিপি প্রবৃদ্ধি ৩.২% হবে। ব্রেন্ট ক্রুড ব্যারেলপ্রতি ৯২ ডলার থেকে ১১২ ডলারে উঠলে প্রবৃদ্ধি কিছুটা কমতে পারে এবং মূল্যস্ফীতির চাপ আরও এক বছর ধরে থাকতে পারে।",
       "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "BIDS Director General Professor Dr AK Enamul Haque presented findings updated (৬ ডিসেম্বর ২০২৬)। International Monetary Fund projected প্রবৃদ্ধি FY২৭, বিশ্বব্যাংক (World Bank) forecast ৩.৪%: ৩.২ % (৭ ডিসেম্বর ২০২৬) (৪)। If Brent crude barrel $৯২, প্রবৃদ্ধি weaken slightly: ১১২ মার্কিন ডলার (৭ ডিসেম্বর ২০২৬)।",
+      "exam_facts": "পূর্বাভাস অনুযায়ী, জিডিপি প্রবৃদ্ধি ৪.৪% হবে। পূর্বাভাস অনুযায়ী, জিডিপি প্রবৃদ্ধি ৩.২% হবে। ব্রেন্ট ক্রুড ব্যারেলপ্রতি ৯২ ডলার থেকে ১১২ ডলারে উঠলে প্রবৃদ্ধি কিছুটা কমতে পারে এবং মূল্যস্ফীতির চাপ আরও এক বছর ধরে থাকতে পারে।",
       "key_people": "",
-      "figures": "২০২৬; ৩.২ % (৭ ডিসেম্বর ২০২৬); ১১২ USD (৭ ডিসেম্বর ২০২৬); ৪৫ (৭ ডিসেম্বর ২০২৬); ৪.৪ % (৭ ডিসেম্বর ২০২৬)",
-      "one_liner": "BIDS Director General Professor Dr AK Enamul Haque ৬ ডিসেম্বর ২০২৬।",
+      "figures": "৪.৪%; ৩.২%; ১১২ ডলার; ৪৫",
+      "one_liner": "পূর্বাভাস অনুযায়ী, জিডিপি প্রবৃদ্ধি ৪.৪% হবে। পূর্বাভাস অনুযায়ী, জিডিপি প্রবৃদ্ধি ৩.২% হবে।",
       "key_facts": [
         {
-          "label": "BIDS Director General Professor Dr AK Enamul Haque presented the findings of…",
-          "value": "২০২৬",
-          "original": "BIDS Director General Professor Dr AK Enamul Haque presented findings updated (৬ ডিসেম্বর ২০২৬)।"
+          "label": "জিডিপি প্রবৃদ্ধি কত?",
+          "value": "৪.৪%",
+          "original": "পূর্বাভাস অনুযায়ী, জিডিপি প্রবৃদ্ধি ৪.৪% হবে।"
         },
         {
-          "label": "International Monetary Fund projected a growth for FY২৭, while the World Bank…",
-          "value": "৩.২ %",
-          "original": "International Monetary Fund projected প্রবৃদ্ধি FY২৭, বিশ্বব্যাংক (World Bank) forecast ৩.৪%: ৩.২ % (৭ ডিসেম্বর ২০২৬) (৪)।"
-        },
-        {
-          "label": "If Brent crude rises to per barrel from $৯২, growth could weaken…",
-          "value": "১১২ USD",
-          "original": "If Brent crude barrel $৯২, প্রবৃদ্ধি weaken slightly: ১১২ মার্কিন ডলার (৭ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Dr Zahid Hussain, former lead economist at the World Bank's Dhaka office,…",
-          "value": "৪৫",
-          "original": "BIDS Director General Professor Dr AK Enamul Haque presented findings updated (৬ ডিসেম্বর ২০২৬)। International Monetary Fund projected প্রবৃদ্ধি FY২৭, বিশ্বব্যাংক (World Bank) forecast ৩.৪%: ৩.২ % (৭ ডিসেম্বর ২০২৬) (৪)। If Brent crude barrel $৯২, প্রবৃদ্ধি weaken slightly: ১১২ মার্কিন ডলার (৭ ডিসেম্বর ২০২৬)।"
+          "label": "ব্রেন্ট ক্রুড কত?",
+          "value": "১১২ ডলার",
+          "original": "ব্রেন্ট ক্রুড ব্যারেলপ্রতি ৯২ ডলার থেকে ১১২ ডলারে উঠলে প্রবৃদ্ধি কিছুটা কমতে পারে এবং মূল্যস্ফীতির চাপ আরও এক বছর ধরে থাকতে পারে।"
         }
       ],
       "what_happened": [
-        "BIDS Director General Professor Dr AK Enamul Haque presented findings updated (৬ ডিসেম্বর ২০২৬)।",
-        "International Monetary Fund projected প্রবৃদ্ধি FY২৭, বিশ্বব্যাংক (World Bank) forecast ৩.৪%: ৩.২ % (৭ ডিসেম্বর ২০২৬) (৪)।",
-        "If Brent crude barrel $৯২, প্রবৃদ্ধি weaken slightly: ১১২ মার্কিন ডলার (৭ ডিসেম্বর ২০২৬)।"
+        "পূর্বাভাস অনুযায়ী, জিডিপি প্রবৃদ্ধি ৪.৪% হবে।",
+        "পূর্বাভাস অনুযায়ী, জিডিপি প্রবৃদ্ধি ৩.২% হবে।",
+        "ব্রেন্ট ক্রুড ব্যারেলপ্রতি ৯২ ডলার থেকে ১১২ ডলারে উঠলে প্রবৃদ্ধি কিছুটা কমতে পারে এবং মূল্যস্ফীতির চাপ আরও এক বছর ধরে থাকতে পারে।"
       ],
       "exam_qa": [
         {
@@ -53,12 +43,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "BIDS Director General Professor Dr AK Enamul Haque presented findings updated (______ ডিসেম্বর ২০২৬)।",
-          "answer": "৬"
+          "cloze": "পূর্বাভাস অনুযায়ী, জিডিপি প্রবৃদ্ধি ______ হবে।",
+          "answer": "৪.৪%"
         },
         {
-          "cloze": "International Monetary Fund projected প্রবৃদ্ধি FY______ বিশ্বব্যাংক (World Bank) forecast ৩.৪%: ৩.২ % (৭ ডিসেম্বর ২০২৬) (৪)।",
-          "answer": "২৭,"
+          "cloze": "পূর্বাভাস অনুযায়ী, জিডিপি প্রবৃদ্ধি ______ হবে।",
+          "answer": "৩.২%"
         }
       ],
       "keywords": [
@@ -68,43 +58,44 @@
         "fy২৭",
         "above"
       ],
-      "detail": "BIDS projects ৪.৪% GDP growth in FY২৭, above IMF, WB, ADB forecasts but below govt target (৭ ডিসেম্বর ২০২৬)। BIDS Director General Professor Dr AK Enamul Haque presented findings updated (৬ ডিসেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: International Monetary Fund projected প্রবৃদ্ধি FY২৭, বিশ্বব্যাংক (World Bank) forecast ৩.৪%: ৩.২ % (৭ ডিসেম্বর ২০২৬) (৪)।"
+      "detail": "পূর্বাভাস অনুযায়ী, জিডিপি প্রবৃদ্ধি ৪.৪% হবে। পূর্বাভাস অনুযায়ী, জিডিপি প্রবৃদ্ধি ৩.২% হবে। ব্রেন্ট ক্রুড ব্যারেলপ্রতি ৯২ ডলার থেকে ১১২ ডলারে উঠলে প্রবৃদ্ধি কিছুটা কমতে পারে এবং মূল্যস্ফীতির চাপ আরও এক বছর ধরে থাকতে পারে।"
     },
     "CA02": {
-      "headline": "Import surge doubles current account deficit to $২b in four months",
+      "headline": "চলতি অর্থবছরের প্রথম চার মাসে চলতি হিসাবের ঘাটতি দ্বিগুণ হয়ে ২ বিলিয়ন ডলার",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/11/30/import.png",
-      "summary": "ঘাটতি corresponding period previous অর্থবছর, according: ১.০৩ বিলিয়ন (৭ ডিসেম্বর ২০২৬)। particular, capital machinery আমদানি more than, keeping বাণিজ্য ঘাটতি relatively: ৩০ % (৮ ডিসেম্বর ২০২৬)। আমদানি (Import) surge doubles current account ঘাটতি b four মাস: ২ মার্কিন ডলার (৮ ডিসেম্বর ২০২৬)।",
+      "summary": "চলতি অর্থবছরের প্রথম চার মাসে চলতি হিসাবের ঘাটতি দ্বিগুণ হয়ে ২ বিলিয়ন ডলার হয়েছে। আগের অর্থবছরের একই সময়ে চলতি হিসাবের ঘাটতি ছিল ১.০৩ বিলিয়ন ডলার। মূলধন যন্ত্রপাতির আমদানি ৩০ শতাংশের বেশি কমেছে। জুলাই-অক্টোবরে বাণিজ্য ঘাটতি বেড়ে ১০.৩০ বিলিয়ন ডলার হয়েছে।",
       "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "ঘাটতি corresponding period previous অর্থবছর, according: ১.০৩ বিলিয়ন (৭ ডিসেম্বর ২০২৬)। particular, capital machinery আমদানি more than, keeping বাণিজ্য ঘাটতি relatively: ৩০ % (৮ ডিসেম্বর ২০২৬)। আমদানি (Import) surge doubles current account ঘাটতি b four মাস: ২ মার্কিন ডলার (৮ ডিসেম্বর ২০২৬)।",
+      "exam_facts": "চলতি অর্থবছরের প্রথম চার মাসে চলতি হিসাবের ঘাটতি দ্বিগুণ হয়ে ২ বিলিয়ন ডলার হয়েছে। আগের অর্থবছরের একই সময়ে চলতি হিসাবের ঘাটতি ছিল ১.০৩ বিলিয়ন ডলার। মূলধন যন্ত্রপাতির আমদানি ৩০ শতাংশের বেশি কমেছে। জুলাই-অক্টোবরে বাণিজ্য ঘাটতি বেড়ে ১০.৩০ বিলিয়ন ডলার হয়েছে।",
       "key_people": "",
-      "figures": "১.০৩ billion (৭ ডিসেম্বর ২০২৬); ৩০ % (৮ ডিসেম্বর ২০২৬); ২ USD (৮ ডিসেম্বর ২০২৬); ২ billion (৮ ডিসেম্বর ২০২৬); ১০.৩০ billion (৮ ডিসেম্বর ২০২৬)",
-      "one_liner": "ঘাটতি অর্থবছর ১.০৩ বিলিয়ন ৭ ডিসেম্বর ২০২৬।",
+      "figures": "২ বিলিয়ন ডলার; ১.০৩ বিলিয়ন ডলার; ৩০%; ২ বিলিয়ন ডলার; ১০.৩০ বিলিয়ন ডলার",
+      "one_liner": "চলতি অর্থবছরের প্রথম চার মাসে চলতি হিসাবের ঘাটতি দ্বিগুণ হয়ে ২ বিলিয়ন ডলার হয়েছে। আগের অর্থবছরের একই সময়ে চলতি হিসাবের ঘাটতি ছিল ১.০৩ বিলিয়ন ডলার।",
       "key_facts": [
         {
-          "label": "deficit stood at in the corresponding period of the previous fiscal year,…",
-          "value": "১.০৩ billion",
-          "original": "ঘাটতি corresponding period previous অর্থবছর, according: ১.০৩ বিলিয়ন (৭ ডিসেম্বর ২০২৬)।"
+          "label": "চলতি হিসাবের ঘাটতি কত?",
+          "value": "২ বিলিয়ন ডলার",
+          "original": "চলতি অর্থবছরের প্রথম চার মাসে চলতি হিসাবের ঘাটতি দ্বিগুণ হয়ে ২ বিলিয়ন ডলার হয়েছে।"
         },
         {
-          "label": "In particular, capital machinery imports fell by more than, keeping the trade…",
-          "value": "৩০ %",
-          "original": "particular, capital machinery আমদানি more than, keeping বাণিজ্য ঘাটতি relatively: ৩০ % (৮ ডিসেম্বর ২০২৬)।"
+          "label": "আগের অর্থবছরের একই সময়ে চলতি হিসাবের ঘাটতি কত ছিল?",
+          "value": "১.০৩ বিলিয়ন ডলার",
+          "original": "আগের অর্থবছরের একই সময়ে চলতি হিসাবের ঘাটতি ছিল ১.০৩ বিলিয়ন ডলার।"
         },
         {
-          "label": "Import surge doubles current account deficit to b in four months",
-          "value": "২ USD",
-          "original": "আমদানি (Import) surge doubles current account ঘাটতি b four মাস: ২ মার্কিন ডলার (৮ ডিসেম্বর ২০২৬)।"
+          "label": "মূলধন যন্ত্রপাতির আমদানি কত কমেছে?",
+          "value": "৩০% এর বেশি",
+          "original": "মূলধন যন্ত্রপাতির আমদানি ৩০ শতাংশের বেশি কমেছে।"
         },
         {
-          "label": "Bangladesh's current account deficit nearly doubled to in the first four months…",
-          "value": "২ billion",
-          "original": "ঘাটতি corresponding period previous অর্থবছর, according: ১.০৩ বিলিয়ন (৭ ডিসেম্বর ২০২৬)। particular, capital machinery আমদানি more than, keeping বাণিজ্য ঘাটতি relatively: ৩০ % (৮ ডিসেম্বর ২০২৬)। আমদানি (Import) surge doubles current account ঘাটতি b four মাস: ২ মার্কিন ডলার (৮ ডিসেম্বর ২০২৬)।"
+          "label": "বাণিজ্য ঘাটতি কত?",
+          "value": "১০.৩০ বিলিয়ন ডলার",
+          "original": "জুলাই-অক্টোবরে বাণিজ্য ঘাটতি বেড়ে ১০.৩০ বিলিয়ন ডলার হয়েছে।"
         }
       ],
       "what_happened": [
-        "ঘাটতি corresponding period previous অর্থবছর, according: ১.০৩ বিলিয়ন (৭ ডিসেম্বর ২০২৬)।",
-        "particular, capital machinery আমদানি more than, keeping বাণিজ্য ঘাটতি relatively: ৩০ % (৮ ডিসেম্বর ২০২৬)।",
-        "আমদানি (Import) surge doubles current account ঘাটতি b four মাস: ২ মার্কিন ডলার (৮ ডিসেম্বর ২০২৬)।"
+        "চলতি অর্থবছরের প্রথম চার মাসে চলতি হিসাবের ঘাটতি দ্বিগুণ হয়ে ২ বিলিয়ন ডলার হয়েছে।",
+        "আগের অর্থবছরের একই সময়ে চলতি হিসাবের ঘাটতি ছিল ১.০৩ বিলিয়ন ডলার।",
+        "মূলধন যন্ত্রপাতির আমদানি ৩০ শতাংশের বেশি কমেছে।",
+        "জুলাই-অক্টোবরে বাণিজ্য ঘাটতি বেড়ে ১০.৩০ বিলিয়ন ডলার হয়েছে।"
       ],
       "exam_qa": [
         {
@@ -118,12 +109,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "ঘাটতি corresponding period previous অর্থবছর, according: ______ বিলিয়ন (৭ ডিসেম্বর ২০২৬)।",
-          "answer": "১.০৩"
+          "cloze": "চলতি অর্থবছরের প্রথম চার মাসে চলতি হিসাবের ঘাটতি দ্বিগুণ হয়ে ______ হয়েছে।",
+          "answer": "২ বিলিয়ন ডলার"
         },
         {
-          "cloze": "particular, capital machinery আমদানি more than, keeping বাণিজ্য ঘাটতি relatively: ______ % (৮ ডিসেম্বর ২০২৬)।",
-          "answer": "৩০"
+          "cloze": "আগের অর্থবছরের একই সময়ে চলতি হিসাবের ঘাটতি ছিল ______।",
+          "answer": "১.০৩ বিলিয়ন ডলার"
         }
       ],
       "keywords": [
@@ -133,43 +124,29 @@
         "current",
         "account"
       ],
-      "detail": "Import surge doubles current account deficit to $২b in four months (৮ ডিসেম্বর ২০২৬)। ঘাটতি corresponding period previous অর্থবছর, according: ১.০৩ বিলিয়ন (৭ ডিসেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: particular, capital machinery আমদানি more than, keeping বাণিজ্য ঘাটতি relatively: ৩০ % (৮ ডিসেম্বর ২০২৬)।"
+      "detail": "চলতি অর্থবছরের প্রথম চার মাসে চলতি হিসাবের ঘাটতি দ্বিগুণ হয়ে ২ বিলিয়ন ডলার হয়েছে। আগের অর্থবছরের একই সময়ে চলতি হিসাবের ঘাটতি ছিল ১.০৩ বিলিয়ন ডলার। মূলধন যন্ত্রপাতির আমদানি ৩০ শতাংশের বেশি কমেছে। জুলাই-অক্টোবরে বাণিজ্য ঘাটতি বেড়ে ১০.৩০ বিলিয়ন ডলার হয়েছে।"
     },
     "CA03": {
       "headline": "চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে ৪.৪%, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস",
       "image_url": "",
-      "summary": "বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি (৬ ডিসেম্বর ২০২৬) (৩)। চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস: ৪.৪ % (৬ ডিসেম্বর ২০২৬) (৪.৪; ৭.১)। দেশের অর্থনীতিতে বড় ধরনের পরিবর্তন না এলে চলতি ২০২৬ অর্থবছরে মোট দেশজ উৎপাদনের (জিডিপি): ২৭ (৬ ডিসেম্বর ২০২৬) (২০২৬; ২৭)।",
+      "summary": "প্রবৃদ্ধি ৪.৪% হতে পারে। বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি প্রচেষ্টা হিসেবে খুব ভালো, কিন্তু এখনো প্রস্তুত নয়। দেশের অর্থনীতিতে বড় ধরনের পরিবর্তন না এলে চলতি ২০২৬-২৭ অর্থবছরে মোট দেশজ উৎপাদনের (জিডিপি) প্রবৃদ্ধি হতে পারে ৪ দশমিক ৪ শতাংশ। অনুষ্ঠানে বলা হয়, বড় ধরনের পরিবর্তন না এলে মূল্যস্ফীতি আগামী ২০২৭-২৮ অর্থবছরে ৬ দশমিক ১ শতাংশ হতে পারে।",
       "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি (৬ ডিসেম্বর ২০২৬) (৩)। চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস: ৪.৪ % (৬ ডিসেম্বর ২০২৬) (৪.৪; ৭.১)। দেশের অর্থনীতিতে বড় ধরনের পরিবর্তন না এলে চলতি ২০২৬ অর্থবছরে মোট দেশজ উৎপাদনের (জিডিপি): ২৭ (৬ ডিসেম্বর ২০২৬) (২০২৬; ২৭)।",
+      "exam_facts": "প্রবৃদ্ধি ৪.৪% হতে পারে। বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি প্রচেষ্টা হিসেবে খুব ভালো, কিন্তু এখনো প্রস্তুত নয়। দেশের অর্থনীতিতে বড় ধরনের পরিবর্তন না এলে চলতি ২০২৬-২৭ অর্থবছরে মোট দেশজ উৎপাদনের (জিডিপি) প্রবৃদ্ধি হতে পারে ৪ দশমিক ৪ শতাংশ। অনুষ্ঠানে বলা হয়, বড় ধরনের পরিবর্তন না এলে মূল্যস্ফীতি আগামী ২০২৭-২৮ অর্থবছরে ৬ দশমিক ১ শতাংশ হতে পারে।",
       "key_people": "",
-      "figures": "৩; ৪.৪ % (৬ ডিসেম্বর ২০২৬); ২৭ (৬ ডিসেম্বর ২০২৬); ৭ (৬ ডিসেম্বর ২০২৬); ২৮ (৬ ডিসেম্বর ২০২৬)",
-      "one_liner": "বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি (৬ ডিসেম্বর ২০২৬) (৩)।",
+      "figures": "৪.৪%; ৭",
+      "one_liner": "প্রবৃদ্ধি ৪.৪% হতে পারে। বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি প্রচেষ্টা হিসেবে খুব ভালো, কিন্তু এখনো প্রস্তুত নয়।",
       "key_facts": [
         {
-          "label": "World Bankের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে…",
-          "value": "৩",
-          "original": "বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি (৬ ডিসেম্বর ২০২৬) (৩)।"
-        },
-        {
-          "label": "চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে, inflation প্রায় ৭.১%: বিআইডিএস",
-          "value": "৪.৪ %",
-          "original": "চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস: ৪.৪ % (৬ ডিসেম্বর ২০২৬) (৪.৪; ৭.১)।"
-        },
-        {
-          "label": "দেশের অর্থনীতিতে বড় ধরনের পরিবর্তন না এলে চলতি ২০২৬ অর্থবছরে মোট দেশজ…",
-          "value": "২৭",
-          "original": "দেশের অর্থনীতিতে বড় ধরনের পরিবর্তন না এলে চলতি ২০২৬ অর্থবছরে মোট দেশজ উৎপাদনের (জিডিপি): ২৭ (৬ ডিসেম্বর ২০২৬) (২০২৬; ২৭)।"
-        },
-        {
-          "label": "inflation হতে পারে দশমিক ১ শতাংশ",
-          "value": "৭",
-          "original": "বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি (৬ ডিসেম্বর ২০২৬) (৩)। চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস: ৪.৪ % (৬ ডিসেম্বর ২০২৬) (৪.৪; ৭.১)। দেশের অর্থনীতিতে বড় ধরনের পরিবর্তন না এলে চলতি ২০২৬ অর্থবছরে মোট দেশজ উৎপাদনের (জিডিপি): ২৭ (৬ ডিসেম্বর ২০২৬) (২০২৬; ২৭)।"
+          "label": "প্রবৃদ্ধি কত?",
+          "value": "৪.৪%",
+          "original": "প্রবৃদ্ধি ৪.৪% হতে পারে।"
         }
       ],
       "what_happened": [
-        "বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি (৬ ডিসেম্বর ২০২৬) (৩)।",
-        "চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস: ৪.৪ % (৬ ডিসেম্বর ২০২৬) (৪.৪; ৭.১)।",
-        "দেশের অর্থনীতিতে বড় ধরনের পরিবর্তন না এলে চলতি ২০২৬ অর্থবছরে মোট দেশজ উৎপাদনের (জিডিপি): ২৭ (৬ ডিসেম্বর ২০২৬) (২০২৬; ২৭)।"
+        "প্রবৃদ্ধি ৪.৪% হতে পারে।",
+        "বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি প্রচেষ্টা হিসেবে খুব ভালো, কিন্তু এখনো প্রস্তুত নয়।",
+        "দেশের অর্থনীতিতে বড় ধরনের পরিবর্তন না এলে চলতি ২০২৬-২৭ অর্থবছরে মোট দেশজ উৎপাদনের (জিডিপি) প্রবৃদ্ধি হতে পারে ৪ দশমিক ৪ শতাংশ।",
+        "অনুষ্ঠানে বলা হয়, বড় ধরনের পরিবর্তন না এলে মূল্যস্ফীতি আগামী ২০২৭-২৮ অর্থবছরে ৬ দশমিক ১ শতাংশ হতে পারে।"
       ],
       "exam_qa": [
         {
@@ -183,12 +160,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-______ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি (৬ ডিসেম্বর ২০২৬) (৩)।",
-          "answer": "৩"
+          "cloze": "প্রবৃদ্ধি ______ হতে পারে।",
+          "answer": "৪.৪%"
         },
         {
-          "cloze": "চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে, মূল্যস্ফীতি প্রায় ______%: বিআইডিএস: ৪.৪ % (৬ ডিসেম্বর ২০২৬) (৪.৪; ৭.১)।",
-          "answer": "৭.১"
+          "cloze": "দেশের অর্থনীতিতে বড় ধরনের পরিবর্তন না এলে চলতি ২০২৬-______ অর্থবছরে মোট দেশজ উৎপাদনের (জিডিপি) প্রবৃদ্ধি হতে পারে ৪ দশমিক ৪ শতাংশ।",
+          "answer": "২৭"
         }
       ],
       "keywords": [
@@ -198,43 +175,35 @@
         "পারে",
         "মূল্যস্ফীতি"
       ],
-      "detail": "চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে ৪.৪%, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস (৬ ডিসেম্বর ২০২৬)। বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি (৬ ডিসেম্বর ২০২৬) (৩)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: চলতি অর্থবছরে প্রবৃদ্ধি হতে পারে, মূল্যস্ফীতি প্রায় ৭.১%: বিআইডিএস: ৪.৪ % (৬ ডিসেম্বর ২০২৬) (৪.৪; ৭.১)।"
+      "detail": "প্রবৃদ্ধি ৪.৪% হতে পারে। বিশ্বব্যাংকের ঢাকা কার্যালয়ের সাবেক মুখ্য অর্থনীতিবিদ জাহিদ হোসেন ব্যানসিম-৩ মডেল নিয়ে অনুষ্ঠানে বলেন, ‘এটি প্রচেষ্টা হিসেবে খুব ভালো, কিন্তু এখনো প্রস্তুত নয়। দেশের অর্থনীতিতে বড় ধরনের পরিবর্তন না এলে চলতি ২০২৬-২৭ অর্থবছরে মোট দেশজ উৎপাদনের (জিডিপি) প্রবৃদ্ধি হতে পারে ৪ দশমিক ৪ শতাংশ। অনুষ্ঠানে বলা হয়, বড় ধরনের পরিবর্তন না এলে মূল্যস্ফীতি আগামী ২০২৭-২৮ অর্থবছরে ৬ দশমিক ১ শতাংশ হতে পারে।"
     },
     "CA04": {
       "headline": "লাদাখে পার্বত্য পরিষদের ভোটে কংগ্রেসের জয়জয়কার, বিজেপি পর্যুদস্ত",
       "image_url": "",
-      "summary": "ফলে ভোট হয়েছিল মোট আসনে: ৯৫ (৪ ডিসেম্বর ২০২৬) (৪; ৯৫)। জম্মু–কাশ্মীরের শাসক দল ন্যাশনাল কনফেরেন্স জিতেছে টি আসন: ৪ (৭ ডিসেম্বর ২০২৬) (৪)। প্রধানমন্ত্রী নরেন্দ্র মোদি ও তাঁর দলের উদ্দেশে রাহুল ওই পোস্টে লেখেন, ‘প্রধানমন্ত্রী মোদি ও (৭ ডিসেম্বর ২০২৬)।",
+      "summary": "ফলে ৪ ডিসেম্বর ভোট হয়েছিল মোট ৯৫ আসনে। জম্মু–কাশ্মীরের শাসক দল ন্যাশনাল কনফেরেন্স জিতেছে ৪টি আসন। প্রধানমন্ত্রী নরেন্দ্র মোদি ও তাঁর দলের উদ্দেশে রাহুল ওই পোস্টে লেখেন, ‘প্রধানমন্ত্রী মোদি ও শাসক দল বিজেপি লাদাখকে ষষ্ঠ তফসিলভুক্ত করার প্রতিশ্রুতি দিয়েছিলেন। লাদাখকে মোট ৮টি অঞ্চলে ভাগ করে ৮টি পার্বত্য পরিষদে ভোট হয়। ৭১ শতাংশের বেশি ভোট পড়েছে—পরিবেশবিদ ও শিক্ষাবিদ সোনম ওয়াংচুক যাকে ‘লাদাখি জনগণের প্রতিবাদ’ বলে অভিহিত করেছেন।",
       "why_it_matters": "প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।",
-      "exam_facts": "ফলে ভোট হয়েছিল মোট আসনে: ৯৫ (৪ ডিসেম্বর ২০২৬) (৪; ৯৫)। জম্মু–কাশ্মীরের শাসক দল ন্যাশনাল কনফেরেন্স জিতেছে টি আসন: ৪ (৭ ডিসেম্বর ২০২৬) (৪)। প্রধানমন্ত্রী নরেন্দ্র মোদি ও তাঁর দলের উদ্দেশে রাহুল ওই পোস্টে লেখেন, ‘প্রধানমন্ত্রী মোদি ও (৭ ডিসেম্বর ২০২৬)।",
+      "exam_facts": "ফলে ৪ ডিসেম্বর ভোট হয়েছিল মোট ৯৫ আসনে। জম্মু–কাশ্মীরের শাসক দল ন্যাশনাল কনফেরেন্স জিতেছে ৪টি আসন। প্রধানমন্ত্রী নরেন্দ্র মোদি ও তাঁর দলের উদ্দেশে রাহুল ওই পোস্টে লেখেন, ‘প্রধানমন্ত্রী মোদি ও শাসক দল বিজেপি লাদাখকে ষষ্ঠ তফসিলভুক্ত করার প্রতিশ্রুতি দিয়েছিলেন। লাদাখকে মোট ৮টি অঞ্চলে ভাগ করে ৮টি পার্বত্য পরিষদে ভোট হয়। ৭১ শতাংশের বেশি ভোট পড়েছে—পরিবেশবিদ ও শিক্ষাবিদ সোনম ওয়াংচুক যাকে ‘লাদাখি জনগণের প্রতিবাদ’ বলে অভিহিত করেছেন।",
       "key_people": "",
-      "figures": "৯৫ (৪ ডিসেম্বর ২০২৬); ৪ (৭ ডিসেম্বর ২০২৬); ৮ (৭ ডিসেম্বর ২০২৬); ৭১ (৭ ডিসেম্বর ২০২৬)",
-      "one_liner": "ফলে ভোট হয়েছিল মোট আসনে: ৯৫ (৪ ডিসেম্বর ২০২৬) (৪; ৯৫)।",
+      "figures": "৯৫; ৪; ৮; ৭১",
+      "one_liner": "লাদাখে পার্বত্য পরিষদের ভোটে কংগ্রেসের জয়জয়কার, বিজেপি পর্যুদস্ত। ফলে ৪ ডিসেম্বর ভোট হয়েছিল মোট ৯৫ আসনে।",
       "key_facts": [
         {
-          "label": "ফলে ভোট হয়েছিল মোট আসনে",
+          "label": "কতটি আসন?",
           "value": "৯৫",
-          "original": "ফলে ভোট হয়েছিল মোট আসনে: ৯৫ (৪ ডিসেম্বর ২০২৬) (৪; ৯৫)।"
+          "original": "ফলে ৪ ডিসেম্বর ভোট হয়েছিল মোট ৯৫ আসনে।"
         },
         {
-          "label": "জম্মু–কাশ্মীরের শাসক দল ন্যাশনাল কনফেরেন্স জিতেছে টি আসন",
-          "value": "৪",
-          "original": "জম্মু–কাশ্মীরের শাসক দল ন্যাশনাল কনফেরেন্স জিতেছে টি আসন: ৪ (৭ ডিসেম্বর ২০২৬) (৪)।"
-        },
-        {
-          "label": "প্রধানমন্ত্রী নরেন্দ্র মোদি ও তাঁর দলের উদ্দেশে রাহুল ওই পোস্টে লেখেন, ‘প্রধানমন্ত্রী…",
-          "value": "৭ ডিসেম্বর ২০২৬",
-          "original": "প্রধানমন্ত্রী নরেন্দ্র মোদি ও তাঁর দলের উদ্দেশে রাহুল ওই পোস্টে লেখেন, ‘প্রধানমন্ত্রী মোদি ও (৭ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "লাদাখকে মোট টি অঞ্চলে ভাগ করে ৮টি পার্বত্য পরিষদে ভোট হয়",
+          "label": "কতটি অঞ্চল?",
           "value": "৮",
-          "original": "ফলে ভোট হয়েছিল মোট আসনে: ৯৫ (৪ ডিসেম্বর ২০২৬) (৪; ৯৫)। জম্মু–কাশ্মীরের শাসক দল ন্যাশনাল কনফেরেন্স জিতেছে টি আসন: ৪ (৭ ডিসেম্বর ২০২৬) (৪)। প্রধানমন্ত্রী নরেন্দ্র মোদি ও তাঁর দলের উদ্দেশে রাহুল ওই পোস্টে লেখেন, ‘প্রধানমন্ত্রী মোদি ও (৭ ডিসেম্বর ২০২৬)।"
+          "original": "লাদাখকে মোট ৮টি অঞ্চলে ভাগ করে ৮টি পার্বত্য পরিষদে ভোট হয়।"
         }
       ],
       "what_happened": [
-        "ফলে ভোট হয়েছিল মোট আসনে: ৯৫ (৪ ডিসেম্বর ২০২৬) (৪; ৯৫)।",
-        "জম্মু–কাশ্মীরের শাসক দল ন্যাশনাল কনফেরেন্স জিতেছে টি আসন: ৪ (৭ ডিসেম্বর ২০২৬) (৪)।",
-        "প্রধানমন্ত্রী নরেন্দ্র মোদি ও তাঁর দলের উদ্দেশে রাহুল ওই পোস্টে লেখেন, ‘প্রধানমন্ত্রী মোদি ও (৭ ডিসেম্বর ২০২৬)।"
+        "ফলে ৪ ডিসেম্বর ভোট হয়েছিল মোট ৯৫ আসনে।",
+        "জম্মু–কাশ্মীরের শাসক দল ন্যাশনাল কনফেরেন্স জিতেছে ৪টি আসন।",
+        "প্রধানমন্ত্রী নরেন্দ্র মোদি ও তাঁর দলের উদ্দেশে রাহুল ওই পোস্টে লেখেন, ‘প্রধানমন্ত্রী মোদি ও শাসক দল বিজেপি লাদাখকে ষষ্ঠ তফসিলভুক্ত করার প্রতিশ্রুতি দিয়েছিলেন।",
+        "লাদাখকে মোট ৮টি অঞ্চলে ভাগ করে ৮টি পার্বত্য পরিষদে ভোট হয়।",
+        "৭১ শতাংশের বেশি ভোট পড়েছে—পরিবেশবিদ ও শিক্ষাবিদ সোনম ওয়াংচুক যাকে ‘লাদাখি জনগণের প্রতিবাদ’ বলে অভিহিত করেছেন।"
       ],
       "exam_qa": [
         {
@@ -248,11 +217,11 @@
       ],
       "recall_cards": [
         {
-          "cloze": "ফলে ভোট হয়েছিল মোট আসনে: ______ (৪ ডিসেম্বর ২০২৬) (৪; ৯৫)।",
+          "cloze": "ফলে ৪ ডিসেম্বর ভোট হয়েছিল মোট ______ আসনে।",
           "answer": "৯৫"
         },
         {
-          "cloze": "জম্মু–কাশ্মীরের শাসক দল ন্যাশনাল কনফেরেন্স জিতেছে টি আসন: ______ (৭ ডিসেম্বর ২০২৬) (৪)।",
+          "cloze": "জম্মু–কাশ্মীরের শাসক দল ন্যাশনাল কনফেরেন্স জিতেছে ______টি আসন।",
           "answer": "৪"
         }
       ],
@@ -263,43 +232,39 @@
         "ভোটে",
         "কংগ্রেসের"
       ],
-      "detail": "লাদাখে পার্বত্য পরিষদের ভোটে কংগ্রেসের জয়জয়কার, বিজেপি পর্যুদস্ত (৭ ডিসেম্বর ২০২৬)। ফলে ভোট হয়েছিল মোট আসনে: ৯৫ (৪ ডিসেম্বর ২০২৬) (৪; ৯৫)। [পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ। মনে রাখুন: জম্মু–কাশ্মীরের শাসক দল ন্যাশনাল কনফেরেন্স জিতেছে টি আসন: ৪ (৭ ডিসেম্বর ২০২৬) (৪)।"
+      "detail": "ফলে ৪ ডিসেম্বর ভোট হয়েছিল মোট ৯৫ আসনে। জম্মু–কাশ্মীরের শাসক দল ন্যাশনাল কনফেরেন্স জিতেছে ৪টি আসন। প্রধানমন্ত্রী নরেন্দ্র মোদি ও তাঁর দলের উদ্দেশে রাহুল ওই পোস্টে লেখেন, ‘প্রধানমন্ত্রী মোদি ও শাসক দল বিজেপি লাদাখকে ষষ্ঠ তফসিলভুক্ত করার প্রতিশ্রুতি দিয়েছিলেন। লাদাখকে মোট ৮টি অঞ্চলে ভাগ করে ৮টি পার্বত্য পরিষদে ভোট হয়। ৭১ শতাংশের বেশি ভোট পড়েছে—পরিবেশবিদ ও শিক্ষাবিদ সোনম ওয়াংচুক যাকে ‘লাদাখি জনগণের প্রতিবাদ’ বলে অভিহিত করেছেন।"
     },
     "CA05": {
-      "headline": "Ctg Port's New Mooring terminal sets new record with ৫,৯৬৩ TEUs handled in ২৪hrs",
+      "headline": "২৪ ঘণ্টায় ৫,৯৬৩ টিইইউ পরিচালনা করে নতুন রেকর্ড গড়েছে চট্টগ্রাম বন্দরের নিউ মুরিং টার্মিনাল",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2024/02/13/ctg_port_container_photo_4_0.jpg",
-      "summary": "New Mooring Container Terminal Chattogram Port set new রেকর্ড handling: ৫,৯৬৩ (৬ ডিসেম্বর ২০২৬) (২৪; ৮)। previous রেকর্ড set , when New Mooring Container Terminal handled containers, equivalent: ৩,৩৬৬ (৮ মে ২০২৬) (৫৭০৯)। last বছর, Chittagong Dry Dock Limited took over operator (৭ জুলাই ২০২৬)।",
+      "summary": "৫,৯৬৩টি টিইইউ রয়েছে। ৩,৩৬৬টি কনটেইনার রয়েছে। ৫,৯৬৩টি টিইইউ রয়েছে। ৫,৮৫০টি টিইইউ রয়েছে।",
       "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
-      "exam_facts": "New Mooring Container Terminal Chattogram Port set new রেকর্ড handling: ৫,৯৬৩ (৬ ডিসেম্বর ২০২৬) (২৪; ৮)। previous রেকর্ড set , when New Mooring Container Terminal handled containers, equivalent: ৩,৩৬৬ (৮ মে ২০২৬) (৫৭০৯)। last বছর, Chittagong Dry Dock Limited took over operator (৭ জুলাই ২০২৬)।",
+      "exam_facts": "৫,৯৬৩টি টিইইউ রয়েছে। ৩,৩৬৬টি কনটেইনার রয়েছে। ৫,৯৬৩টি টিইইউ রয়েছে। ৫,৮৫০টি টিইইউ রয়েছে।",
       "key_people": "",
-      "figures": "৫,৯৬৩ (৬ ডিসেম্বর ২০২৬); ৩,৩৬৬ (৮ মে ২০২৬); ৭; ৫,৮৫০ (৬ ডিসেম্বর ২০২৬)",
-      "one_liner": "New Mooring Container Terminal Chattogram Port রেকর্ড ৫,৯৬৩ (৬ ডিসেম্বর ২০২৬) ২৪; ৮।",
+      "figures": "৫,৯৬৩; ৩,৩৬৬; ৫,৯৬৩; ৫,৮৫০",
+      "one_liner": "৫,৯৬৩টি টিইইউ রয়েছে। ৩,৩৬৬টি কনটেইনার রয়েছে।",
       "key_facts": [
         {
-          "label": "New Mooring Container Terminal of Chattogram Port has set a new record…",
+          "label": "কতটি টিইইউ?",
           "value": "৫,৯৬৩",
-          "original": "New Mooring Container Terminal Chattogram Port set new রেকর্ড handling: ৫,৯৬৩ (৬ ডিসেম্বর ২০২৬) (২৪; ৮)।"
+          "original": "৫,৯৬৩টি টিইইউ রয়েছে।"
         },
         {
-          "label": "previous record was set on, when the New Mooring Container Terminal handled…",
+          "label": "কতটি কনটেইনার?",
           "value": "৩,৩৬৬",
-          "original": "previous রেকর্ড set , when New Mooring Container Terminal handled containers, equivalent: ৩,৩৬৬ (৮ মে ২০২৬) (৫৭০৯)।"
+          "original": "৩,৩৬৬টি কনটেইনার রয়েছে।"
         },
         {
-          "label": "On last year, the Chittagong Dry Dock Limited took over as the…",
-          "value": "৭",
-          "original": "last বছর, Chittagong Dry Dock Limited took over operator (৭ জুলাই ২০২৬)।"
-        },
-        {
-          "label": "Ctg Port's New Mooring terminal sets new record with TEUs handled in…",
-          "value": "৫,৯৬৩",
-          "original": "New Mooring Container Terminal Chattogram Port set new রেকর্ড handling: ৫,৯৬৩ (৬ ডিসেম্বর ২০২৬) (২৪; ৮)। previous রেকর্ড set , when New Mooring Container Terminal handled containers, equivalent: ৩,৩৬৬ (৮ মে ২০২৬) (৫৭০৯)। last বছর, Chittagong Dry Dock Limited took over operator (৭ জুলাই ২০২৬)।"
+          "label": "চট্টগ্রাম ড্রাই ডক লিমিটেড কতটি টিইইউ?",
+          "value": "৫,৮৫০",
+          "original": "৫,৮৫০টি টিইইউ রয়েছে।"
         }
       ],
       "what_happened": [
-        "New Mooring Container Terminal Chattogram Port set new রেকর্ড handling: ৫,৯৬৩ (৬ ডিসেম্বর ২০২৬) (২৪; ৮)।",
-        "previous রেকর্ড set , when New Mooring Container Terminal handled containers, equivalent: ৩,৩৬৬ (৮ মে ২০২৬) (৫৭০৯)।",
-        "last বছর, Chittagong Dry Dock Limited took over operator (৭ জুলাই ২০২৬)।"
+        "৫,৯৬৩টি টিইইউ রয়েছে।",
+        "৩,৩৬৬টি কনটেইনার রয়েছে।",
+        "৫,৯৬৩টি টিইইউ রয়েছে।",
+        "৫,৮৫০টি টিইইউ রয়েছে।"
       ],
       "exam_qa": [
         {
@@ -313,11 +278,11 @@
       ],
       "recall_cards": [
         {
-          "cloze": "New Mooring Container Terminal Chattogram Port set new রেকর্ড handling: ______ (৬ ডিসেম্বর ২০২৬) (২৪; ৮)।",
+          "cloze": "______টি টিইইউ রয়েছে।",
           "answer": "৫,৯৬৩"
         },
         {
-          "cloze": "previous রেকর্ড set , when New Mooring Container Terminal handled containers, equivalent: ______ (৮ মে ২০২৬) (৫৭০৯)।",
+          "cloze": "______টি কনটেইনার রয়েছে।",
           "answer": "৩,৩৬৬"
         }
       ],
@@ -328,43 +293,38 @@
         "sets",
         "record"
       ],
-      "detail": "Ctg Port's New Mooring terminal sets new record with ৫,৯৬৩ TEUs handled in ২৪hrs (৬ ডিসেম্বর ২০২৬)। New Mooring Container Terminal Chattogram Port set new রেকর্ড handling: ৫,৯৬৩ (৬ ডিসেম্বর ২০২৬) (২৪; ৮)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: previous রেকর্ড set , when New Mooring Container Terminal handled containers, equivalent: ৩,৩৬৬ (৮ মে ২০২৬) (৫৭০৯)।"
+      "detail": "৫,৯৬৩টি টিইইউ রয়েছে। ৩,৩৬৬টি কনটেইনার রয়েছে। ৫,৯৬৩টি টিইইউ রয়েছে। ৫,৮৫০টি টিইইউ রয়েছে।"
     },
     "CA06": {
-      "headline": "MRA, AFI call for gender-inclusive microfinance products to empower women",
+      "headline": "নারীদের ক্ষমতায়নে লিঙ্গ-সংবেদনশীল ক্ষুদ্রঋণ পণ্য চালুর আহ্বান জানিয়েছে এমআরএ ও এএফআই",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/07/7th_dec_pr_23.jpg",
-      "summary": "call made national seminar presenting findings study titled (৭ ডিসেম্বর ২০২৬)। Presenting research findings, BER research team study conducted using: ৭১ (৭ ডিসেম্বর ২০২৬) (১১৬৭; ১১১২)। ঋণ products analysed, median maximum ঋণ limit women-specific products: ৩০৪ (৭ ডিসেম্বর ২০২৬) (১; ৩.৭৫)।",
+      "summary": "৭১টি শাখা রয়েছে। ৩০৪টি ঋণ পণ্য রয়েছে। সক্রিয় ক্ষুদ্রঋণ সদস্যদের ৯০.৫% নারী।",
       "why_it_matters": "বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ।",
-      "exam_facts": "call made national seminar presenting findings study titled (৭ ডিসেম্বর ২০২৬)। Presenting research findings, BER research team study conducted using: ৭১ (৭ ডিসেম্বর ২০২৬) (১১৬৭; ১১১২)। ঋণ products analysed, median maximum ঋণ limit women-specific products: ৩০৪ (৭ ডিসেম্বর ২০২৬) (১; ৩.৭৫)।",
+      "exam_facts": "৭১টি শাখা রয়েছে। ৩০৪টি ঋণ পণ্য রয়েছে। সক্রিয় ক্ষুদ্রঋণ সদস্যদের ৯০.৫% নারী।",
       "key_people": "",
-      "figures": "৭; ৭১ (৭ ডিসেম্বর ২০২৬); ৩০৪ (৭ ডিসেম্বর ২০২৬); ৪৫.৯ % (৭ ডিসেম্বর ২০২৬); ৯০.৫ % (৭ ডিসেম্বর ২০২৬)",
-      "one_liner": "MRA AFI।",
+      "figures": "৭১; ৩০৪; ৪৫.৯%; ৯০.৫%",
+      "one_liner": "৭১টি শাখা রয়েছে। ৩০৪টি ঋণ পণ্য রয়েছে।",
       "key_facts": [
         {
-          "label": "call was made at a national seminar presenting the findings of a…",
-          "value": "৭",
-          "original": "call made national seminar presenting findings study titled (৭ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Presenting the research findings, the BER research team said the study was…",
+          "label": "কতটি শাখা?",
           "value": "৭১",
-          "original": "Presenting research findings, BER research team study conducted using: ৭১ (৭ ডিসেম্বর ২০২৬) (১১৬৭; ১১১২)।"
+          "original": "৭১টি শাখা রয়েছে।"
         },
         {
-          "label": "Among the loan products analysed, the median maximum loan limit for women-specific…",
+          "label": "কতটি ঋণ পণ্য?",
           "value": "৩০৪",
-          "original": "ঋণ products analysed, median maximum ঋণ limit women-specific products: ৩০৪ (৭ ডিসেম্বর ২০২৬) (১; ৩.৭৫)।"
+          "original": "৩০৪টি ঋণ পণ্য রয়েছে।"
         },
         {
-          "label": "Meanwhile, of women did not personally use any portion of their loan…",
-          "value": "৪৫.৯ %",
-          "original": "call made national seminar presenting findings study titled (৭ ডিসেম্বর ২০২৬)। Presenting research findings, BER research team study conducted using: ৭১ (৭ ডিসেম্বর ২০২৬) (১১৬৭; ১১১২)। ঋণ products analysed, median maximum ঋণ limit women-specific products: ৩০৪ (৭ ডিসেম্বর ২০২৬) (১; ৩.৭৫)।"
+          "label": "নারী কত শতাংশ?",
+          "value": "৯০.৫%",
+          "original": "সক্রিয় ক্ষুদ্রঋণ সদস্যদের ৯০.৫% নারী।"
         }
       ],
       "what_happened": [
-        "call made national seminar presenting findings study titled (৭ ডিসেম্বর ২০২৬)।",
-        "Presenting research findings, BER research team study conducted using: ৭১ (৭ ডিসেম্বর ২০২৬) (১১৬৭; ১১১২)।",
-        "ঋণ products analysed, median maximum ঋণ limit women-specific products: ৩০৪ (৭ ডিসেম্বর ২০২৬) (১; ৩.৭৫)।"
+        "৭১টি শাখা রয়েছে।",
+        "৩০৪টি ঋণ পণ্য রয়েছে।",
+        "সক্রিয় ক্ষুদ্রঋণ সদস্যদের ৯০.৫% নারী।"
       ],
       "exam_qa": [
         {
@@ -378,12 +338,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "call made national seminar presenting findings study titled (______ ডিসেম্বর ২০২৬)।",
-          "answer": "৭"
+          "cloze": "______টি শাখা রয়েছে।",
+          "answer": "৭১"
         },
         {
-          "cloze": "Presenting research findings, BER research team study conducted using: ______ (৭ ডিসেম্বর ২০২৬) (১১৬৭; ১১১২)।",
-          "answer": "৭১"
+          "cloze": "______টি ঋণ পণ্য রয়েছে।",
+          "answer": "৩০৪"
         }
       ],
       "keywords": [
@@ -393,43 +353,26 @@
         "microfinance",
         "products"
       ],
-      "detail": "MRA, AFI call for gender-inclusive microfinance products to empower women (৭ ডিসেম্বর ২০২৬)। call made national seminar presenting findings study titled (৭ ডিসেম্বর ২০২৬)। [পটভূমি] বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ। মনে রাখুন: Presenting research findings, BER research team study conducted using: ৭১ (৭ ডিসেম্বর ২০২৬) (১১৬৭; ১১১২)।"
+      "detail": "৭১টি শাখা রয়েছে। ৩০৪টি ঋণ পণ্য রয়েছে। সক্রিয় ক্ষুদ্রঋণ সদস্যদের ৯০.৫% নারী।"
     },
     "CA07": {
-      "headline": "Cuet deadlock deepens as teachers, staff launch indefinite work stoppage over VC appointment",
+      "headline": "উপাচার্য নিয়োগ নিয়ে শিক্ষক ও কর্মচারীদের অনির্দিষ্টকালের কর্মবিরতিতে চুয়েটের অচলাবস্থা আরও গভীর হয়েছে",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/05/cuet_1.jpg",
-      "summary": "Cuet Teachers' Association, Officers' Association Staff Association কর্মসূচি joint (৭ ডিসেম্বর ২০২৬)। questioned legality online syndicate বৈঠক (১৬ অক্টোবর ২০২৬)। সংকট began , when সরকার removed Cuet's then vice-chancellor, Professor Abu Sadat Muhammad (২১ সেপ্টেম্বর ২০২৬)।",
+      "summary": "চুয়েট শিক্ষক সমিতি, কর্মকর্তা সমিতি ও কর্মচারী সমিতি আজ (৭ ডিসেম্বর) যৌথ বিবৃতিতে কর্মসূচি ঘোষণা করেছে; বিশ্ববিদ্যালয়ের জ্যেষ্ঠ শিক্ষকদের মধ্য থেকে উপাচার্য নিয়োগ প্রশাসনিক স্থিতিশীলতা ও স্বাভাবিক শিক্ষা কার্যক্রম ফেরাতে অপরিহার্য বলে তারা জানিয়েছে।",
       "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
-      "exam_facts": "Cuet Teachers' Association, Officers' Association Staff Association কর্মসূচি joint (৭ ডিসেম্বর ২০২৬)। questioned legality online syndicate বৈঠক (১৬ অক্টোবর ২০২৬)। সংকট began , when সরকার removed Cuet's then vice-chancellor, Professor Abu Sadat Muhammad (২১ সেপ্টেম্বর ২০২৬)।",
+      "exam_facts": "চুয়েট শিক্ষক সমিতি, কর্মকর্তা সমিতি ও কর্মচারী সমিতি আজ (৭ ডিসেম্বর) যৌথ বিবৃতিতে কর্মসূচি ঘোষণা করেছে; বিশ্ববিদ্যালয়ের জ্যেষ্ঠ শিক্ষকদের মধ্য থেকে উপাচার্য নিয়োগ প্রশাসনিক স্থিতিশীলতা ও স্বাভাবিক শিক্ষা কার্যক্রম ফেরাতে অপরিহার্য বলে তারা জানিয়েছে।",
       "key_people": "",
-      "figures": "৭; ১৬; ২১; ৬; ২২",
-      "one_liner": "Cuet Teachers' Association, Officers' Association Staff Association কর্মসূচি joint (৭ ডিসেম্বর ২০২৬)।",
+      "figures": "Published ৭ ডিসেম্বর ২০২৬.",
+      "one_liner": "চুয়েট শিক্ষক সমিতি, কর্মকর্তা সমিতি ও কর্মচারী সমিতি আজ (৭ ডিসেম্বর) যৌথ বিবৃতিতে কর্মসূচি ঘোষণা করেছে; বিশ্ববিদ্যালয়ের জ্যেষ্ঠ শিক্ষকদের মধ্য থেকে উপাচার্য নিয়োগ প্রশাসনিক স্থিতিশীলতা ও স্বাভাবিক শিক্ষা কার্যক্রম ফেরাতে অপরিহার্য বলে তারা জানিয়েছে।",
       "key_facts": [
         {
-          "label": "Cuet Teachers' Association, Officers' Association and Staff Association announced the programme in…",
-          "value": "৭",
-          "original": "Cuet Teachers' Association, Officers' Association Staff Association কর্মসূচি joint (৭ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "It also questioned the legality of an online syndicate meeting held on,…",
-          "value": "১৬",
-          "original": "questioned legality online syndicate বৈঠক (১৬ অক্টোবর ২০২৬)।"
-        },
-        {
-          "label": "crisis began on, when the government removed Cuet's then vice-chancellor, Professor Abu…",
-          "value": "২১",
-          "original": "সংকট began , when সরকার removed Cuet's then vice-chancellor, Professor Abu Sadat Muhammad (২১ সেপ্টেম্বর ২০২৬)।"
-        },
-        {
-          "label": "In a statement issued on, the association alleged that the committee had…",
-          "value": "৬",
-          "original": "Cuet Teachers' Association, Officers' Association Staff Association কর্মসূচি joint (৭ ডিসেম্বর ২০২৬)। questioned legality online syndicate বৈঠক (১৬ অক্টোবর ২০২৬)। সংকট began , when সরকার removed Cuet's then vice-chancellor, Professor Abu Sadat Muhammad (২১ সেপ্টেম্বর ২০২৬)।"
+          "label": "এটি কবে প্রকাশিত হয়েছে?",
+          "value": "৭ ডিসেম্বর ২০২৬",
+          "original": "চুয়েট শিক্ষক সমিতি, কর্মকর্তা সমিতি ও কর্মচারী সমিতি আজ (৭ ডিসেম্বর) যৌথ বিবৃতিতে কর্মসূচি ঘোষণা করেছে; বিশ্ববিদ্যালয়ের জ্যেষ্ঠ শিক্ষকদের মধ্য থেকে উপাচার্য নিয়োগ প্রশাসনিক স্থিতিশীলতা ও স্বাভাবিক শিক্ষা কার্যক্রম ফেরাতে অপরিহার্য বলে তারা জানিয়েছে।"
         }
       ],
       "what_happened": [
-        "Cuet Teachers' Association, Officers' Association Staff Association কর্মসূচি joint (৭ ডিসেম্বর ২০২৬)।",
-        "questioned legality online syndicate বৈঠক (১৬ অক্টোবর ২০২৬)।",
-        "সংকট began , when সরকার removed Cuet's then vice-chancellor, Professor Abu Sadat Muhammad (২১ সেপ্টেম্বর ২০২৬)।"
+        "চুয়েট শিক্ষক সমিতি, কর্মকর্তা সমিতি ও কর্মচারী সমিতি আজ (৭ ডিসেম্বর) যৌথ বিবৃতিতে কর্মসূচি ঘোষণা করেছে; বিশ্ববিদ্যালয়ের জ্যেষ্ঠ শিক্ষকদের মধ্য থেকে উপাচার্য নিয়োগ প্রশাসনিক স্থিতিশীলতা ও স্বাভাবিক শিক্ষা কার্যক্রম ফেরাতে অপরিহার্য বলে তারা জানিয়েছে।"
       ],
       "exam_qa": [
         {
@@ -443,12 +386,8 @@
       ],
       "recall_cards": [
         {
-          "cloze": "Cuet Teachers' Association, Officers' Association Staff Association কর্মসূচি joint (______ ডিসেম্বর ২০২৬)।",
+          "cloze": "চুয়েট শিক্ষক সমিতি, কর্মকর্তা সমিতি ও কর্মচারী সমিতি আজ (______ ডিসেম্বর) যৌথ বিবৃতিতে কর্মসূচি ঘোষণা করেছে; বিশ্ববিদ্যালয়ের জ্যেষ্ঠ শিক্ষকদের মধ্য থেকে উপাচার্য নিয়োগ প্রশাসনিক স্থিতিশীলতা ও স্বাভাবিক শিক্ষা কার্যক্রম ফেরাতে অপরিহার্য বলে তারা জানিয়েছে।",
           "answer": "৭"
-        },
-        {
-          "cloze": "questioned legality online syndicate বৈঠক (______ অক্টোবর ২০২৬)।",
-          "answer": "১৬"
         }
       ],
       "keywords": [
@@ -458,43 +397,28 @@
         "teachers",
         "staff"
       ],
-      "detail": "Cuet deadlock deepens as teachers, staff launch indefinite work stoppage over VC appointment (৭ ডিসেম্বর ২০২৬)। Cuet Teachers' Association, Officers' Association Staff Association কর্মসূচি joint (৭ ডিসেম্বর ২০২৬)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: questioned legality online syndicate বৈঠক (১৬ অক্টোবর ২০২৬)।"
+      "detail": "চুয়েট শিক্ষক সমিতি, কর্মকর্তা সমিতি ও কর্মচারী সমিতি আজ (৭ ডিসেম্বর) যৌথ বিবৃতিতে কর্মসূচি ঘোষণা করেছে; বিশ্ববিদ্যালয়ের জ্যেষ্ঠ শিক্ষকদের মধ্য থেকে উপাচার্য নিয়োগ প্রশাসনিক স্থিতিশীলতা ও স্বাভাবিক শিক্ষা কার্যক্রম ফেরাতে অপরিহার্য বলে তারা জানিয়েছে।"
     },
     "CA08": {
-      "headline": "Ganges Treaty: What happens to Bangladesh and India if they fail to renew the deal?",
+      "headline": "গঙ্গা পানি বণ্টন চুক্তি: নবায়ন না হলে বাংলাদেশ ও ভারতের কী হবে?",
       "image_url": "",
-      "summary": "Ganges Water Sharing চুক্তি (Treaty) New Delhi then prime (১২ ডিসেম্বর ১৯৯৬)। But ৩০-বছর চুক্তি approaches expiry , বাংলাদেশ faces critical question (১২ ডিসেম্বর ২০২৬)। ৩০-বছর water-sharing চুক্তি set expire ডিসেম্বর, বাংলাদেশ faces uncertainty over: ১২।",
+      "summary": "৩০ বছরের পানি বণ্টন চুক্তির মেয়াদ ১২ ডিসেম্বর শেষ হচ্ছে; নবায়ন না হলে বাংলাদেশ শুষ্ক মৌসুমের পানি নিরাপত্তা, কৃষি উৎপাদন ও সুন্দরবন নিয়ে অনিশ্চয়তায় পড়বে। প্রবাহ ৭০,০০০ থেকে ৭৫,০০০ কিউসেকের মধ্যে রয়েছে। ভারত ৪০,০০০ হয়েছে।",
       "why_it_matters": "আন্তর্জাতিক সংস্থার সিদ্ধান্ত বাংলাদেশের অর্থনীতি ও কূটনীতির সঙ্গে যুক্ত বলে পরীক্ষায় আসে।",
-      "exam_facts": "Ganges Water Sharing চুক্তি (Treaty) New Delhi then prime (১২ ডিসেম্বর ১৯৯৬)। But ৩০-বছর চুক্তি approaches expiry , বাংলাদেশ faces critical question (১২ ডিসেম্বর ২০২৬)। ৩০-বছর water-sharing চুক্তি set expire ডিসেম্বর, বাংলাদেশ faces uncertainty over: ১২।",
+      "exam_facts": "৩০ বছরের পানি বণ্টন চুক্তির মেয়াদ ১২ ডিসেম্বর শেষ হচ্ছে; নবায়ন না হলে বাংলাদেশ শুষ্ক মৌসুমের পানি নিরাপত্তা, কৃষি উৎপাদন ও সুন্দরবন নিয়ে অনিশ্চয়তায় পড়বে। প্রবাহ ৭০,০০০ থেকে ৭৫,০০০ কিউসেকের মধ্যে রয়েছে। ভারত ৪০,০০০ হয়েছে।",
       "key_people": "",
-      "figures": "১২; ৩০; ৭০,০০০; ৪০,০০০",
-      "one_liner": "Ganges Water Sharing চুক্তি New Delhi ১২ ডিসেম্বর ১৯৯৬।",
+      "figures": "৭০,০০০; ৪০,০০০",
+      "one_liner": "৩০ বছরের পানি বণ্টন চুক্তির মেয়াদ ১২ ডিসেম্বর শেষ হচ্ছে; নবায়ন না হলে বাংলাদেশ শুষ্ক মৌসুমের পানি নিরাপত্তা, কৃষি উৎপাদন ও সুন্দরবন নিয়ে অনিশ্চয়তায় পড়বে। প্রবাহ ৭০,০০০ থেকে ৭৫,০০০ কিউসেকের মধ্যে রয়েছে।",
       "key_facts": [
         {
-          "label": "Ganges Water Sharing Treaty was signed on in New Delhi by the…",
-          "value": "১২",
-          "original": "Ganges Water Sharing চুক্তি (Treaty) New Delhi then prime (১২ ডিসেম্বর ১৯৯৬)।"
-        },
-        {
-          "label": "But as the ৩০-year treaty approaches its expiry on, Bangladesh faces a…",
-          "value": "৩০",
-          "original": "But ৩০-বছর চুক্তি approaches expiry , বাংলাদেশ faces critical question (১২ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "With the ৩০-year water-sharing agreement set to expire on ডিসেম্বর, Bangladesh faces…",
-          "value": "১২",
-          "original": "৩০-বছর water-sharing চুক্তি set expire ডিসেম্বর, বাংলাদেশ faces uncertainty over: ১২।"
-        },
-        {
-          "label": "When the flow is between and ৭৫,০০০ cusecs, Bangladesh receives ৩৫,০০০ cusecs,…",
-          "value": "৭০,০০০",
-          "original": "Ganges Water Sharing চুক্তি (Treaty) New Delhi then prime (১২ ডিসেম্বর ১৯৯৬)। But ৩০-বছর চুক্তি approaches expiry , বাংলাদেশ faces critical question (১২ ডিসেম্বর ২০২৬)। ৩০-বছর water-sharing চুক্তি set expire ডিসেম্বর, বাংলাদেশ faces uncertainty over: ১২।"
+          "label": "ভারত কত?",
+          "value": "৪০,০০০",
+          "original": "ভারত ৪০,০০০ হয়েছে।"
         }
       ],
       "what_happened": [
-        "Ganges Water Sharing চুক্তি (Treaty) New Delhi then prime (১২ ডিসেম্বর ১৯৯৬)।",
-        "But ৩০-বছর চুক্তি approaches expiry , বাংলাদেশ faces critical question (১২ ডিসেম্বর ২০২৬)।",
-        "৩০-বছর water-sharing চুক্তি set expire ডিসেম্বর, বাংলাদেশ faces uncertainty over: ১২।"
+        "৩০ বছরের পানি বণ্টন চুক্তির মেয়াদ ১২ ডিসেম্বর শেষ হচ্ছে; নবায়ন না হলে বাংলাদেশ শুষ্ক মৌসুমের পানি নিরাপত্তা, কৃষি উৎপাদন ও সুন্দরবন নিয়ে অনিশ্চয়তায় পড়বে।",
+        "প্রবাহ ৭০,০০০ থেকে ৭৫,০০০ কিউসেকের মধ্যে রয়েছে।",
+        "ভারত ৪০,০০০ হয়েছে।"
       ],
       "exam_qa": [
         {
@@ -508,12 +432,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "Ganges Water Sharing চুক্তি (Treaty) New Delhi then prime (______ ডিসেম্বর ১৯৯৬)।",
+          "cloze": "৩০ বছরের পানি বণ্টন চুক্তির মেয়াদ ______ ডিসেম্বর শেষ হচ্ছে; নবায়ন না হলে বাংলাদেশ শুষ্ক মৌসুমের পানি নিরাপত্তা, কৃষি উৎপাদন ও সুন্দরবন নিয়ে অনিশ্চয়তায় পড়বে।",
           "answer": "১২"
         },
         {
-          "cloze": "But ______-বছর চুক্তি approaches expiry , বাংলাদেশ faces critical question (১২ ডিসেম্বর ২০২৬)।",
-          "answer": "৩০"
+          "cloze": "প্রবাহ ______ থেকে ৭৫,০০০ কিউসেকের মধ্যে রয়েছে।",
+          "answer": "৭০,০০০"
         }
       ],
       "keywords": [
@@ -523,43 +447,26 @@
         "bangladesh",
         "india"
       ],
-      "detail": "Ganges Treaty: What happens to Bangladesh and India if they fail to renew the deal? (৭ ডিসেম্বর ২০২৬)। Ganges Water Sharing চুক্তি (Treaty) New Delhi then prime (১২ ডিসেম্বর ১৯৯৬)। [পটভূমি] আন্তর্জাতিক সংস্থার সিদ্ধান্ত বাংলাদেশের অর্থনীতি ও কূটনীতির সঙ্গে যুক্ত বলে পরীক্ষায় আসে। মনে রাখুন: But ৩০-বছর চুক্তি approaches expiry , বাংলাদেশ faces critical question (১২ ডিসেম্বর ২০২৬)।"
+      "detail": "৩০ বছরের পানি বণ্টন চুক্তির মেয়াদ ১২ ডিসেম্বর শেষ হচ্ছে; নবায়ন না হলে বাংলাদেশ শুষ্ক মৌসুমের পানি নিরাপত্তা, কৃষি উৎপাদন ও সুন্দরবন নিয়ে অনিশ্চয়তায় পড়বে। প্রবাহ ৭০,০০০ থেকে ৭৫,০০০ কিউসেকের মধ্যে রয়েছে। ভারত ৪০,০০০ হয়েছে।"
     },
     "CA09": {
-      "headline": "Over half of persons with disabilities lack formal education, only ২২.৫৪% in labour force: BBS data",
+      "headline": "প্রতিবন্ধী ব্যক্তি ৫৪.৭৪%",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/06/disabilities_bbs_data.jpg",
-      "summary": "Highlighting these disparities, disability rights advocates ( ) called inclusive education, employment opportunities (৬ ডিসেম্বর ২০২৬)। Presenting keynote, MJF Senior কর্মসূচি Manager Shaikh Giasuddin Ahmed BBS surveys showed: ৫৪.৭৪ % (৬ ডিসেম্বর ২০২৬)। addressed safety, protection access justice women girls: ১৬ (৬ ডিসেম্বর ২০২৬)।",
+      "summary": "প্রতিবন্ধী ব্যক্তি ৫৪.৭৪% হয়েছে।",
       "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
-      "exam_facts": "Highlighting these disparities, disability rights advocates ( ) called inclusive education, employment opportunities (৬ ডিসেম্বর ২০২৬)। Presenting keynote, MJF Senior কর্মসূচি Manager Shaikh Giasuddin Ahmed BBS surveys showed: ৫৪.৭৪ % (৬ ডিসেম্বর ২০২৬)। addressed safety, protection access justice women girls: ১৬ (৬ ডিসেম্বর ২০২৬)।",
+      "exam_facts": "প্রতিবন্ধী ব্যক্তি ৫৪.৭৪% হয়েছে।",
       "key_people": "",
-      "figures": "৬; ৫৪.৭৪ % (৬ ডিসেম্বর ২০২৬); ১৬ (৬ ডিসেম্বর ২০২৬); ২০১৩; ২০১৭",
-      "one_liner": "Highlighting ৬ ডিসেম্বর ২০২৬।",
+      "figures": "৫৪.৭৪%; ১৬",
+      "one_liner": "প্রতিবন্ধী ব্যক্তি ৫৪.৭৪% হয়েছে।",
       "key_facts": [
         {
-          "label": "Highlighting these disparities, disability rights advocates ( ) called for inclusive education,…",
-          "value": "৬",
-          "original": "Highlighting these disparities, disability rights advocates ( ) called inclusive education, employment opportunities (৬ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Presenting the keynote, MJF Senior Programme Manager Shaikh Giasuddin Ahmed said BBS…",
-          "value": "৫৪.৭৪ %",
-          "original": "Presenting keynote, MJF Senior কর্মসূচি Manager Shaikh Giasuddin Ahmed BBS surveys showed: ৫৪.৭৪ % (৬ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "It also addressed the safety, protection and access to justice of women…",
-          "value": "১৬",
-          "original": "addressed safety, protection access justice women girls: ১৬ (৬ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "She urged stronger implementation of the Rights and Protection of Persons with…",
-          "value": "২০১৩",
-          "original": "Highlighting these disparities, disability rights advocates ( ) called inclusive education, employment opportunities (৬ ডিসেম্বর ২০২৬)। Presenting keynote, MJF Senior কর্মসূচি Manager Shaikh Giasuddin Ahmed BBS surveys showed: ৫৪.৭৪ % (৬ ডিসেম্বর ২০২৬)। addressed safety, protection access justice women girls: ১৬ (৬ ডিসেম্বর ২০২৬)।"
+          "label": "প্রতিবন্ধী ব্যক্তি কত শতাংশ?",
+          "value": "৫৪.৭৪%",
+          "original": "প্রতিবন্ধী ব্যক্তি ৫৪.৭৪% হয়েছে।"
         }
       ],
       "what_happened": [
-        "Highlighting these disparities, disability rights advocates ( ) called inclusive education, employment opportunities (৬ ডিসেম্বর ২০২৬)।",
-        "Presenting keynote, MJF Senior কর্মসূচি Manager Shaikh Giasuddin Ahmed BBS surveys showed: ৫৪.৭৪ % (৬ ডিসেম্বর ২০২৬)।",
-        "addressed safety, protection access justice women girls: ১৬ (৬ ডিসেম্বর ২০২৬)।"
+        "প্রতিবন্ধী ব্যক্তি ৫৪.৭৪% হয়েছে।"
       ],
       "exam_qa": [
         {
@@ -573,12 +480,8 @@
       ],
       "recall_cards": [
         {
-          "cloze": "Highlighting these disparities, disability rights advocates ( ) called inclusive education, employment opportunities (______ ডিসেম্বর ২০২৬)।",
-          "answer": "৬"
-        },
-        {
-          "cloze": "Presenting keynote, MJF Senior কর্মসূচি Manager Shaikh Giasuddin Ahmed BBS surveys showed: ______ % (৬ ডিসেম্বর ২০২৬)।",
-          "answer": "৫৪.৭৪"
+          "cloze": "প্রতিবন্ধী ব্যক্তি ______ হয়েছে।",
+          "answer": "৫৪.৭৪%"
         }
       ],
       "keywords": [
@@ -588,43 +491,38 @@
         "lack",
         "formal"
       ],
-      "detail": "Over half of persons with disabilities lack formal education, only ২২.৫৪% in labour force: BBS data (৬ ডিসেম্বর ২০২৬)। Highlighting these disparities, disability rights advocates ( ) called inclusive education, employment opportunities (৬ ডিসেম্বর ২০২৬)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: Presenting keynote, MJF Senior কর্মসূচি Manager Shaikh Giasuddin Ahmed BBS surveys showed: ৫৪.৭৪ % (৬ ডিসেম্বর ২০২৬)।"
+      "detail": "প্রতিবন্ধী ব্যক্তি ৫৪.৭৪% হয়েছে।"
     },
     "CA10": {
-      "headline": "Moody's slaps 'Very Weak+' macro rating on Bangladesh as economic woes weigh on banks",
+      "headline": "বাংলাদেশের সামষ্টিক অর্থনৈতিক প্রোফাইল 'খুবই দুর্বল+': মুডি'স",
       "image_url": "",
-      "summary": "latest assessment, released ( ডিসেম্বর), Moody's warned that দেশের growing macroeconomic: ৭। Credit প্রবৃদ্ধি just during first six মাস ২০২৬, reflecting subdued: ৪.৩ %। non-performing loans unclassified rescheduled loans together accounted total banking: ৪৫ % (২০২৫)।",
+      "summary": "ঋণ প্রবৃদ্ধি ৪.৩%-এ নেমেছে। ডিসেম্বরে মোট ব্যাংকিং ব্যবস্থার ঋণ ৪৫% হয়েছে। ডিসেম্বরে শীর্ষ পাঁচটি ব্যাংক ৩১% হয়েছে।",
       "why_it_matters": "বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ।",
-      "exam_facts": "latest assessment, released ( ডিসেম্বর), Moody's warned that দেশের growing macroeconomic: ৭। Credit প্রবৃদ্ধি just during first six মাস ২০২৬, reflecting subdued: ৪.৩ %। non-performing loans unclassified rescheduled loans together accounted total banking: ৪৫ % (২০২৫)।",
+      "exam_facts": "ঋণ প্রবৃদ্ধি ৪.৩%-এ নেমেছে। ডিসেম্বরে মোট ব্যাংকিং ব্যবস্থার ঋণ ৪৫% হয়েছে। ডিসেম্বরে শীর্ষ পাঁচটি ব্যাংক ৩১% হয়েছে।",
       "key_people": "",
-      "figures": "৭; ৪.৩ %; ৪৫ %; ১২; ৩১ %",
-      "one_liner": "Moody's দেশের ৭ ৭ ডিসেম্বর ২০২৬।",
+      "figures": "৪.৩%; ৪৫%; ১২; ৩১%",
+      "one_liner": "বাংলাদেশের সামষ্টিক অর্থনৈতিক প্রোফাইল 'খুবই দুর্বল+': মুডি'স। ঋণ প্রবৃদ্ধি ৪.৩%-এ নেমেছে।",
       "key_facts": [
         {
-          "label": "In its latest assessment, released ( ডিসেম্বর), Moody's warned that the country's…",
-          "value": "৭",
-          "original": "latest assessment, released ( ডিসেম্বর), Moody's warned that দেশের growing macroeconomic: ৭।"
+          "label": "ঋণ প্রবৃদ্ধি কত?",
+          "value": "৪.৩%",
+          "original": "ঋণ প্রবৃদ্ধি ৪.৩%-এ নেমেছে।"
         },
         {
-          "label": "Credit growth fell to just during the first six months of ২০২৬,…",
-          "value": "৪.৩ %",
-          "original": "Credit প্রবৃদ্ধি just during first six মাস ২০২৬, reflecting subdued: ৪.৩ %।"
+          "label": "মোট ব্যাংকিং ব্যবস্থার ঋণ কত?",
+          "value": "প্রায় ৪৫%",
+          "original": "ডিসেম্বরে মোট ব্যাংকিং ব্যবস্থার ঋণ ৪৫% হয়েছে।"
         },
         {
-          "label": "Reported non-performing loans and unclassified rescheduled loans together accounted for around of…",
-          "value": "৪৫ %",
-          "original": "non-performing loans unclassified rescheduled loans together accounted total banking: ৪৫ % (২০২৫)।"
-        },
-        {
-          "label": "Moody's expects credit growth to recover gradually over the next to ১৮…",
-          "value": "১২",
-          "original": "latest assessment, released ( ডিসেম্বর), Moody's warned that দেশের growing macroeconomic: ৭। Credit প্রবৃদ্ধি just during first six মাস ২০২৬, reflecting subdued: ৪.৩ %। non-performing loans unclassified rescheduled loans together accounted total banking: ৪৫ % (২০২৫)।"
+          "label": "শীর্ষ পাঁচটি ব্যাংক কত?",
+          "value": "৩১%",
+          "original": "ডিসেম্বরে শীর্ষ পাঁচটি ব্যাংক ৩১% হয়েছে।"
         }
       ],
       "what_happened": [
-        "latest assessment, released ( ডিসেম্বর), Moody's warned that দেশের growing macroeconomic: ৭।",
-        "Credit প্রবৃদ্ধি just during first six মাস ২০২৬, reflecting subdued: ৪.৩ %।",
-        "non-performing loans unclassified rescheduled loans together accounted total banking: ৪৫ % (২০২৫)।"
+        "ঋণ প্রবৃদ্ধি ৪.৩%-এ নেমেছে।",
+        "ডিসেম্বরে মোট ব্যাংকিং ব্যবস্থার ঋণ ৪৫% হয়েছে।",
+        "ডিসেম্বরে শীর্ষ পাঁচটি ব্যাংক ৩১% হয়েছে।"
       ],
       "exam_qa": [
         {
@@ -638,12 +536,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "latest assessment, released ( ডিসেম্বর), Moody's warned that দেশের growing macroeconomic: ______।",
-          "answer": "৭"
+          "cloze": "ঋণ প্রবৃদ্ধি ______-এ নেমেছে।",
+          "answer": "৪.৩%"
         },
         {
-          "cloze": "Credit প্রবৃদ্ধি just during first six মাস ______ reflecting subdued: ৪.৩ %।",
-          "answer": "২০২৬,"
+          "cloze": "ডিসেম্বরে মোট ব্যাংকিং ব্যবস্থার ঋণ ______ হয়েছে।",
+          "answer": "৪৫%"
         }
       ],
       "keywords": [
@@ -653,43 +551,27 @@
         "macro",
         "rating"
       ],
-      "detail": "Moody's slaps 'Very Weak+' macro rating on Bangladesh as economic woes weigh on banks (৭ ডিসেম্বর ২০২৬)। latest assessment, released ( ডিসেম্বর), Moody's warned that দেশের growing macroeconomic: ৭। [পটভূমি] বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ। মনে রাখুন: Credit প্রবৃদ্ধি just during first six মাস ২০২৬, reflecting subdued: ৪.৩ %।"
+      "detail": "ঋণ প্রবৃদ্ধি ৪.৩%-এ নেমেছে। ডিসেম্বরে মোট ব্যাংকিং ব্যবস্থার ঋণ ৪৫% হয়েছে। ডিসেম্বরে শীর্ষ পাঁচটি ব্যাংক ৩১% হয়েছে।"
     },
     "CA11": {
-      "headline": "BNP, Jamaat, two other parties in Kishoreganj-৩ by-election race",
+      "headline": "বিএনপি, জামায়াত, আরও দুটি দল কিশোরগঞ্জ-৩ উপনির্বাচনের লড়াই",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/23/image-449051-1795413474.jpg",
-      "summary": "নির্বাচন কমিশন (Election Commission) নির্বাচন schedule constituency, which vacant: ১৫ (২৫ নভেম্বর ২০২৬)। Speaker Hafiz Uddin Ahmad informed সংসদ (parliament) that received accepted Faruk's (১৭ নভেম্বর ২০২৬)। সংসদ Secretariat issued গেজেট notification same day, declaring seat vacant following (১৫ নভেম্বর ২০২৬)।",
+      "summary": "নির্বাচন কমিশন ২৫ নভেম্বর নির্বাচনের তফসিল ঘোষণা করেছে। বিএনপি, জামায়াতে ইসলামীসহ চারটি দল কিশোরগঞ্জ-৩ আসনের উপনির্বাচনে প্রতিদ্বন্দ্বিতা করছে।",
       "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
-      "exam_facts": "নির্বাচন কমিশন (Election Commission) নির্বাচন schedule constituency, which vacant: ১৫ (২৫ নভেম্বর ২০২৬)। Speaker Hafiz Uddin Ahmad informed সংসদ (parliament) that received accepted Faruk's (১৭ নভেম্বর ২০২৬)। সংসদ Secretariat issued গেজেট notification same day, declaring seat vacant following (১৫ নভেম্বর ২০২৬)।",
+      "exam_facts": "নির্বাচন কমিশন ২৫ নভেম্বর নির্বাচনের তফসিল ঘোষণা করেছে। বিএনপি, জামায়াতে ইসলামীসহ চারটি দল কিশোরগঞ্জ-৩ আসনের উপনির্বাচনে প্রতিদ্বন্দ্বিতা করছে।",
       "key_people": "",
-      "figures": "১৫ (২৫ নভেম্বর ২০২৬); ১৭; ১৫; ২৯ (১০ অক্টোবর ২০০১); ৩",
-      "one_liner": "নির্বাচন কমিশন নির্বাচন ১৫ ২৫ নভেম্বর ২০২৬।",
+      "figures": "Published ৭ ডিসেম্বর ২০২৬.",
+      "one_liner": "নির্বাচন কমিশন ২৫ নভেম্বর নির্বাচনের তফসিল ঘোষণা করেছে। বিএনপি, জামায়াতে ইসলামীসহ চারটি দল কিশোরগঞ্জ-৩ আসনের উপনির্বাচনে প্রতিদ্বন্দ্বিতা করছে।",
       "key_facts": [
         {
-          "label": "On, the Election Commission announced the election schedule for the constituency, which…",
-          "value": "১৫",
-          "original": "নির্বাচন কমিশন (Election Commission) নির্বাচন schedule constituency, which vacant: ১৫ (২৫ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Speaker Hafiz Uddin Ahmad informed parliament on that he had received and…",
-          "value": "১৭",
-          "original": "Speaker Hafiz Uddin Ahmad informed সংসদ (parliament) that received accepted Faruk's (১৭ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Parliament Secretariat issued a gazette notification the same day, declaring the seat…",
-          "value": "১৫",
-          "original": "সংসদ Secretariat issued গেজেট notification same day, declaring seat vacant following (১৫ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "He served as education minister from to অক্টোবর ২০০৬ in the cabinet…",
-          "value": "২৯",
-          "original": "নির্বাচন কমিশন (Election Commission) নির্বাচন schedule constituency, which vacant: ১৫ (২৫ নভেম্বর ২০২৬)। Speaker Hafiz Uddin Ahmad informed সংসদ (parliament) that received accepted Faruk's (১৭ নভেম্বর ২০২৬)। সংসদ Secretariat issued গেজেট notification same day, declaring seat vacant following (১৫ নভেম্বর ২০২৬)।"
+          "label": "এটি কবে প্রকাশিত হয়েছে?",
+          "value": "৭ ডিসেম্বর ২০২৬",
+          "original": "নির্বাচন কমিশন ২৫ নভেম্বর নির্বাচনের তফসিল ঘোষণা করেছে। বিএনপি, জামায়াতে ইসলামীসহ চারটি দল কিশোরগঞ্জ-৩ আসনের উপনির্বাচনে প্রতিদ্বন্দ্বিতা করছে।"
         }
       ],
       "what_happened": [
-        "নির্বাচন কমিশন (Election Commission) নির্বাচন schedule constituency, which vacant: ১৫ (২৫ নভেম্বর ২০২৬)।",
-        "Speaker Hafiz Uddin Ahmad informed সংসদ (parliament) that received accepted Faruk's (১৭ নভেম্বর ২০২৬)।",
-        "সংসদ Secretariat issued গেজেট notification same day, declaring seat vacant following (১৫ নভেম্বর ২০২৬)।"
+        "নির্বাচন কমিশন ২৫ নভেম্বর নির্বাচনের তফসিল ঘোষণা করেছে।",
+        "বিএনপি, জামায়াতে ইসলামীসহ চারটি দল কিশোরগঞ্জ-৩ আসনের উপনির্বাচনে প্রতিদ্বন্দ্বিতা করছে।"
       ],
       "exam_qa": [
         {
@@ -703,12 +585,8 @@
       ],
       "recall_cards": [
         {
-          "cloze": "নির্বাচন কমিশন (Election Commission) নির্বাচন schedule constituency, which vacant: ______ (২৫ নভেম্বর ২০২৬)।",
-          "answer": "১৫"
-        },
-        {
-          "cloze": "Speaker Hafiz Uddin Ahmad informed সংসদ (parliament) that received accepted Faruk's (______ নভেম্বর ২০২৬)।",
-          "answer": "১৭"
+          "cloze": "নির্বাচন কমিশন ______ নভেম্বর নির্বাচনের তফসিল ঘোষণা করেছে।",
+          "answer": "২৫"
         }
       ],
       "keywords": [
@@ -718,43 +596,38 @@
         "election",
         "race"
       ],
-      "detail": "BNP, Jamaat, two other parties in Kishoreganj-৩ by-election race (৭ ডিসেম্বর ২০২৬)। নির্বাচন কমিশন (Election Commission) নির্বাচন schedule constituency, which vacant: ১৫ (২৫ নভেম্বর ২০২৬)। [পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়। মনে রাখুন: Speaker Hafiz Uddin Ahmad informed সংসদ (parliament) that received accepted Faruk's (১৭ নভেম্বর ২০২৬)।"
+      "detail": "নির্বাচন কমিশন ২৫ নভেম্বর নির্বাচনের তফসিল ঘোষণা করেছে। বিএনপি, জামায়াতে ইসলামীসহ চারটি দল কিশোরগঞ্জ-৩ আসনের উপনির্বাচনে প্রতিদ্বন্দ্বিতা করছে।"
     },
     "CA12": {
-      "headline": "YDSB calls for inclusion of local communities in CHT climate adaptation plans",
+      "headline": "সিএইচটির জলবায়ু অভিযোজন পরিকল্পনায় স্থানীয় সম্প্রদায়কে অন্তর্ভুক্ত করার দাবি জানাল ওয়াইডিএসবি",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/07/7th_dec_pr_13.jpg",
-      "summary": "call made মাধ্যমে presentation \"Chittagong Hill Tracts Climate Declaration ২০২৬\" (৭ ডিসেম্বর ২০২৬)। declaration highlighted opportunities incorporate region's specific needs more clearly into: ৩.০ (৭ ডিসেম্বর ২০২৬)। declaration priority recommendations strengthen climate resilience sustainable development Chittagong: ১০ (৭ ডিসেম্বর ২০২৬)।",
+      "summary": "১০টি অগ্রাধিকার সুপারিশ রয়েছে। ১৯টি উপজেলা রয়েছে। ৭৫০ জন মানুষ রয়েছে।",
       "why_it_matters": "জলবায়ু ও দুর্যোগ সংক্রান্ত তথ্য পরিবেশ ও ভূগোল অংশে জিজ্ঞাসা করা হয়।",
-      "exam_facts": "call made মাধ্যমে presentation \"Chittagong Hill Tracts Climate Declaration ২০২৬\" (৭ ডিসেম্বর ২০২৬)। declaration highlighted opportunities incorporate region's specific needs more clearly into: ৩.০ (৭ ডিসেম্বর ২০২৬)। declaration priority recommendations strengthen climate resilience sustainable development Chittagong: ১০ (৭ ডিসেম্বর ২০২৬)।",
+      "exam_facts": "১০টি অগ্রাধিকার সুপারিশ রয়েছে। ১৯টি উপজেলা রয়েছে। ৭৫০ জন মানুষ রয়েছে।",
       "key_people": "",
-      "figures": "২০২৬; ৩.০ (৭ ডিসেম্বর ২০২৬); ১০ (৭ ডিসেম্বর ২০২৬); ১৯ (৭ ডিসেম্বর ২০২৬); ৭৫০ (৭ ডিসেম্বর ২০২৬)",
-      "one_liner": "মাধ্যমে \"Chittagong Hill Tracts Climate Declaration ২০২৬\" ৭ ডিসেম্বর ২০২৬।",
+      "figures": "৩.০; ১০; ১৯; ৭৫০",
+      "one_liner": "সিএইচটির জলবায়ু অভিযোজন পরিকল্পনায় স্থানীয় সম্প্রদায়কে অন্তর্ভুক্ত করার দাবি জানাল ওয়াইডিএসবি। ১০টি অগ্রাধিকার সুপারিশ রয়েছে।",
       "key_facts": [
         {
-          "label": "call was made through the presentation of the \"Chittagong Hill Tracts Climate…",
-          "value": "২০২৬",
-          "original": "call made মাধ্যমে presentation \"Chittagong Hill Tracts Climate Declaration ২০২৬\" (৭ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "declaration also highlighted opportunities to incorporate the region's specific needs more clearly…",
-          "value": "৩.০",
-          "original": "declaration highlighted opportunities incorporate region's specific needs more clearly into: ৩.০ (৭ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "declaration outlined priority recommendations to strengthen climate resilience and sustainable development in…",
+          "label": "কতটি অগ্রাধিকার সুপারিশ?",
           "value": "১০",
-          "original": "declaration priority recommendations strengthen climate resilience sustainable development Chittagong: ১০ (৭ ডিসেম্বর ২০২৬)।"
+          "original": "১০টি অগ্রাধিকার সুপারিশ রয়েছে।"
         },
         {
-          "label": "declaration was prepared based on the experiences, opinions and priorities of participants…",
+          "label": "কতটি উপজেলা?",
           "value": "১৯",
-          "original": "call made মাধ্যমে presentation \"Chittagong Hill Tracts Climate Declaration ২০২৬\" (৭ ডিসেম্বর ২০২৬)। declaration highlighted opportunities incorporate region's specific needs more clearly into: ৩.০ (৭ ডিসেম্বর ২০২৬)। declaration priority recommendations strengthen climate resilience sustainable development Chittagong: ১০ (৭ ডিসেম্বর ২০২৬)।"
+          "original": "১৯টি উপজেলা রয়েছে।"
+        },
+        {
+          "label": "কতজন মানুষ?",
+          "value": "প্রায় ৭৫০",
+          "original": "৭৫০ জন মানুষ রয়েছে।"
         }
       ],
       "what_happened": [
-        "call made মাধ্যমে presentation \"Chittagong Hill Tracts Climate Declaration ২০২৬\" (৭ ডিসেম্বর ২০২৬)।",
-        "declaration highlighted opportunities incorporate region's specific needs more clearly into: ৩.০ (৭ ডিসেম্বর ২০২৬)।",
-        "declaration priority recommendations strengthen climate resilience sustainable development Chittagong: ১০ (৭ ডিসেম্বর ২০২৬)।"
+        "১০টি অগ্রাধিকার সুপারিশ রয়েছে।",
+        "১৯টি উপজেলা রয়েছে।",
+        "৭৫০ জন মানুষ রয়েছে।"
       ],
       "exam_qa": [
         {
@@ -768,12 +641,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "call made মাধ্যমে presentation \"Chittagong Hill Tracts Climate Declaration ______\" (৭ ডিসেম্বর ২০২৬)।",
-          "answer": "২০২৬"
+          "cloze": "______টি অগ্রাধিকার সুপারিশ রয়েছে।",
+          "answer": "১০"
         },
         {
-          "cloze": "declaration highlighted opportunities incorporate region's specific needs more clearly into: ______ (৭ ডিসেম্বর ২০২৬)।",
-          "answer": "৩.০"
+          "cloze": "______টি উপজেলা রয়েছে।",
+          "answer": "১৯"
         }
       ],
       "keywords": [
@@ -783,43 +656,32 @@
         "local",
         "communities"
       ],
-      "detail": "YDSB calls for inclusion of local communities in CHT climate adaptation plans (৭ ডিসেম্বর ২০২৬)। call made মাধ্যমে presentation \"Chittagong Hill Tracts Climate Declaration ২০২৬\" (৭ ডিসেম্বর ২০২৬)। [পটভূমি] জলবায়ু ও দুর্যোগ সংক্রান্ত তথ্য পরিবেশ ও ভূগোল অংশে জিজ্ঞাসা করা হয়। মনে রাখুন: declaration highlighted opportunities incorporate region's specific needs more clearly into: ৩.০ (৭ ডিসেম্বর ২০২৬)।"
+      "detail": "১০টি অগ্রাধিকার সুপারিশ রয়েছে। ১৯টি উপজেলা রয়েছে। ৭৫০ জন মানুষ রয়েছে।"
     },
     "CA13": {
-      "headline": "NRB Bank disburses টাকা১.০২ crore in agricultural loans to ৩৫ farmers in Rajshahi",
+      "headline": "রাজশাহীতে ৩৫ কৃষককে ১.০২ কোটি টাকা কৃষিঋণ বিতরণ করেছে এনআরবি ব্যাংক",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/06/6th_dec_pr_0.jpg",
-      "summary": "loans distributed open কৃষি ঋণ disbursement কর্মসূচি Wednesday ( ): ৭ % (২ ডিসেম্বর ২০২৬) (১০০০)। NRB ব্যাংক PLC disbursed কৃষি loans ৩৫ farmers Jaynagar Union: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)। NRB ব্যাংক disburses কৃষি loans ৩৫ farmers Rajshahi: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)।",
+      "summary": "এনআরবি ব্যাংক ১.০২ কোটি টাকা বিতরণ করেছে। ডিসেম্বরে সুদের হার ৭% হয়েছে।",
       "why_it_matters": "বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ।",
-      "exam_facts": "loans distributed open কৃষি ঋণ disbursement কর্মসূচি Wednesday ( ): ৭ % (২ ডিসেম্বর ২০২৬) (১০০০)। NRB ব্যাংক PLC disbursed কৃষি loans ৩৫ farmers Jaynagar Union: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)। NRB ব্যাংক disburses কৃষি loans ৩৫ farmers Rajshahi: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)।",
+      "exam_facts": "এনআরবি ব্যাংক ১.০২ কোটি টাকা বিতরণ করেছে। ডিসেম্বরে সুদের হার ৭% হয়েছে।",
       "key_people": "",
-      "figures": "৭ % (২ ডিসেম্বর ২০২৬); ১.০২ crore (৬ ডিসেম্বর ২০২৬)",
-      "one_liner": "কৃষি ঋণ কর্মসূচি Wednesday ৭ % (২ ডিসেম্বর ২০২৬) ১০০০।",
+      "figures": "১.০২ কোটি টাকা; ৭%; ১.০২ কোটি টাকা",
+      "one_liner": "এনআরবি ব্যাংক ১.০২ কোটি টাকা বিতরণ করেছে। ডিসেম্বরে সুদের হার ৭% হয়েছে।",
       "key_facts": [
         {
-          "label": "loans were distributed at an open agricultural loan disbursement programme on Wednesday…",
-          "value": "৭ %",
-          "original": "loans distributed open কৃষি ঋণ disbursement কর্মসূচি Wednesday ( ): ৭ % (২ ডিসেম্বর ২০২৬) (১০০০)।"
+          "label": "কৃষিঋণ কত?",
+          "value": "১.০২ কোটি টাকা",
+          "original": "এনআরবি ব্যাংক ১.০২ কোটি টাকা বিতরণ করেছে।"
         },
         {
-          "label": "NRB Bank PLC has disbursed in agricultural loans to ৩৫ farmers in…",
-          "value": "১.০২ crore",
-          "original": "NRB ব্যাংক PLC disbursed কৃষি loans ৩৫ farmers Jaynagar Union: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "NRB Bank disburses in agricultural loans to ৩৫ farmers in Rajshahi",
-          "value": "১.০২ crore",
-          "original": "NRB ব্যাংক disburses কৃষি loans ৩৫ farmers Rajshahi: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Bangladesh Bank Executive Director Muhommad Badiuzzaman Didar attended the programme as the…",
-          "value": "৬ ডিসেম্বর ২০২৬",
-          "original": "loans distributed open কৃষি ঋণ disbursement কর্মসূচি Wednesday ( ): ৭ % (২ ডিসেম্বর ২০২৬) (১০০০)। NRB ব্যাংক PLC disbursed কৃষি loans ৩৫ farmers Jaynagar Union: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)। NRB ব্যাংক disburses কৃষি loans ৩৫ farmers Rajshahi: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)।"
+          "label": "সুদের হার কত?",
+          "value": "৭%",
+          "original": "ডিসেম্বরে সুদের হার ৭% হয়েছে।"
         }
       ],
       "what_happened": [
-        "loans distributed open কৃষি ঋণ disbursement কর্মসূচি Wednesday ( ): ৭ % (২ ডিসেম্বর ২০২৬) (১০০০)।",
-        "NRB ব্যাংক PLC disbursed কৃষি loans ৩৫ farmers Jaynagar Union: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)।",
-        "NRB ব্যাংক disburses কৃষি loans ৩৫ farmers Rajshahi: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)।"
+        "এনআরবি ব্যাংক ১.০২ কোটি টাকা বিতরণ করেছে।",
+        "ডিসেম্বরে সুদের হার ৭% হয়েছে।"
       ],
       "exam_qa": [
         {
@@ -833,12 +695,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "loans distributed open কৃষি ঋণ disbursement কর্মসূচি Wednesday ( ): ______ % (২ ডিসেম্বর ২০২৬) (১০০০)।",
-          "answer": "৭"
+          "cloze": "এনআরবি ব্যাংক ______ বিতরণ করেছে।",
+          "answer": "১.০২ কোটি টাকা"
         },
         {
-          "cloze": "NRB ব্যাংক PLC disbursed কৃষি loans ______ farmers Jaynagar Union: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)।",
-          "answer": "৩৫"
+          "cloze": "ডিসেম্বরে সুদের হার ______ হয়েছে।",
+          "answer": "৭%"
         }
       ],
       "keywords": [
@@ -848,43 +710,26 @@
         "agricultural",
         "loans"
       ],
-      "detail": "NRB Bank disburses টাকা১.০২ crore in agricultural loans to ৩৫ farmers in Rajshahi (৬ ডিসেম্বর ২০২৬)। loans distributed open কৃষি ঋণ disbursement কর্মসূচি Wednesday ( ): ৭ % (২ ডিসেম্বর ২০২৬) (১০০০)। [পটভূমি] বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ। মনে রাখুন: NRB ব্যাংক PLC disbursed কৃষি loans ৩৫ farmers Jaynagar Union: ১.০২ কোটি (৬ ডিসেম্বর ২০২৬)।"
+      "detail": "এনআরবি ব্যাংক ১.০২ কোটি টাকা বিতরণ করেছে। ডিসেম্বরে সুদের হার ৭% হয়েছে।"
     },
     "CA14": {
-      "headline": "Ex-BRU VC Kalimullah secures bail in জুলাই Uprising case",
+      "headline": "জুলাই অভ্যুত্থান মামলায় জামিন পেয়েছেন বেগম রোকেয়া বিশ্ববিদ্যালয়ের সাবেক উপাচার্য কালিমুল্লাহ",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2025/08/07/526843854_2037102690366697_3962381183923407112_n.jpg",
-      "summary": "Chamber Justice Md Rezaul Haque passed \"no order\" state petition seeking (৭ ডিসেম্বর ২০২৬)। হাইকোর্ট (High Court) granted him bail Kafrul case (২৩ নভেম্বর ২০২৬)। ACC filed case last বছর against Kalimullah four others over alleged (৬ জুন ২০২৬)।",
+      "summary": "চেম্বার বিচারপতি মো. রেজাউল হক আজ (৭ ডিসেম্বর) জামিনের আদেশের ওপর স্থগিতাদেশ চেয়ে রাষ্ট্রপক্ষের আবেদনে 'কোনো আদেশ নয়' বলে আদেশ দিয়েছেন।",
       "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
-      "exam_facts": "Chamber Justice Md Rezaul Haque passed \"no order\" state petition seeking (৭ ডিসেম্বর ২০২৬)। হাইকোর্ট (High Court) granted him bail Kafrul case (২৩ নভেম্বর ২০২৬)। ACC filed case last বছর against Kalimullah four others over alleged (৬ জুন ২০২৬)।",
+      "exam_facts": "চেম্বার বিচারপতি মো. রেজাউল হক আজ (৭ ডিসেম্বর) জামিনের আদেশের ওপর স্থগিতাদেশ চেয়ে রাষ্ট্রপক্ষের আবেদনে 'কোনো আদেশ নয়' বলে আদেশ দিয়েছেন।",
       "key_people": "",
-      "figures": "৭; ২৩; ৬; ৪",
-      "one_liner": "Chamber Justice Md Rezaul Haque ৭ ডিসেম্বর ২০২৬।",
+      "figures": "Published ৭ ডিসেম্বর ২০২৬.",
+      "one_liner": "চেম্বার বিচারপতি মো. রেজাউল হক আজ (৭ ডিসেম্বর) জামিনের আদেশের ওপর স্থগিতাদেশ চেয়ে রাষ্ট্রপক্ষের আবেদনে 'কোনো আদেশ নয়' বলে আদেশ দিয়েছেন।",
       "key_facts": [
         {
-          "label": "Chamber Justice Md Rezaul Haque passed a \"no order\" on a state…",
-          "value": "৭",
-          "original": "Chamber Justice Md Rezaul Haque passed \"no order\" state petition seeking (৭ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "High Court granted him bail in the Kafrul case on",
-          "value": "২৩",
-          "original": "হাইকোর্ট (High Court) granted him bail Kafrul case (২৩ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "ACC filed a case on last year against Kalimullah and four others…",
-          "value": "৬",
-          "original": "ACC filed case last বছর against Kalimullah four others over alleged (৬ জুন ২০২৬)।"
-        },
-        {
-          "label": "Detective Branch of Dhaka Metropolitan Police arrested Kalimullah from a house in…",
-          "value": "৬",
-          "original": "Chamber Justice Md Rezaul Haque passed \"no order\" state petition seeking (৭ ডিসেম্বর ২০২৬)। হাইকোর্ট (High Court) granted him bail Kafrul case (২৩ নভেম্বর ২০২৬)। ACC filed case last বছর against Kalimullah four others over alleged (৬ জুন ২০২৬)।"
+          "label": "এটি কবে প্রকাশিত হয়েছে?",
+          "value": "৭ ডিসেম্বর ২০২৬",
+          "original": "চেম্বার বিচারপতি মো. রেজাউল হক আজ (৭ ডিসেম্বর) জামিনের আদেশের ওপর স্থগিতাদেশ চেয়ে রাষ্ট্রপক্ষের আবেদনে 'কোনো আদেশ নয়' বলে আদেশ দিয়েছেন।"
         }
       ],
       "what_happened": [
-        "Chamber Justice Md Rezaul Haque passed \"no order\" state petition seeking (৭ ডিসেম্বর ২০২৬)।",
-        "হাইকোর্ট (High Court) granted him bail Kafrul case (২৩ নভেম্বর ২০২৬)।",
-        "ACC filed case last বছর against Kalimullah four others over alleged (৬ জুন ২০২৬)।"
+        "চেম্বার বিচারপতি মো. রেজাউল হক আজ (৭ ডিসেম্বর) জামিনের আদেশের ওপর স্থগিতাদেশ চেয়ে রাষ্ট্রপক্ষের আবেদনে 'কোনো আদেশ নয়' বলে আদেশ দিয়েছেন।"
       ],
       "exam_qa": [
         {
@@ -898,12 +743,8 @@
       ],
       "recall_cards": [
         {
-          "cloze": "Chamber Justice Md Rezaul Haque passed \"no order\" state petition seeking (______ ডিসেম্বর ২০২৬)।",
+          "cloze": "চেম্বার বিচারপতি মো. রেজাউল হক আজ (______ ডিসেম্বর) জামিনের আদেশের ওপর স্থগিতাদেশ চেয়ে রাষ্ট্রপক্ষের আবেদনে 'কোনো আদেশ নয়' বলে আদেশ দিয়েছেন।",
           "answer": "৭"
-        },
-        {
-          "cloze": "হাইকোর্ট (High Court) granted him bail Kafrul case (______ নভেম্বর ২০২৬)।",
-          "answer": "২৩"
         }
       ],
       "keywords": [
@@ -913,38 +754,47 @@
         "জুলাই",
         "uprising"
       ],
-      "detail": "Ex-BRU VC Kalimullah secures bail in জুলাই Uprising case (৭ ডিসেম্বর ২০২৬)। Chamber Justice Md Rezaul Haque passed \"no order\" state petition seeking (৭ ডিসেম্বর ২০২৬)। [পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়। মনে রাখুন: হাইকোর্ট (High Court) granted him bail Kafrul case (২৩ নভেম্বর ২০২৬)।"
+      "detail": "চেম্বার বিচারপতি মো. রেজাউল হক আজ (৭ ডিসেম্বর) জামিনের আদেশের ওপর স্থগিতাদেশ চেয়ে রাষ্ট্রপক্ষের আবেদনে 'কোনো আদেশ নয়' বলে আদেশ দিয়েছেন।"
     },
     "CA15": {
-      "headline": "Turning Bangladesh's renewable potential into energy independence",
+      "headline": "বাংলাদেশের নবায়নযোগ্য সম্ভাবনাকে জ্বালানি স্বনির্ভরতায় রূপান্তর",
       "image_url": "",
-      "summary": "Bangladesh's dependence on imported fossil fuels has exposed its economy to external shocks. Harnessing its renewable energy potential, with communities at the centre of the transition and transparent ...",
-      "why_it_matters": "মতামত: Bangladesh's dependence on imported fossil fuels has exposed its economy to external shocks. Harnessing its renewable energy potential, with communities at the centre of the transition and transparent ...",
-      "exam_facts": "Bangladesh's dependence on imported fossil fuels has exposed its economy to external shocks. Harnessing its renewable energy potential, with communities at the centre of the transition and transparent ...",
+      "summary": "এই সম্পাদকীয়টি বাংলাদেশের নবায়নযোগ্য সম্ভাবনাকে জ্বালানি স্বনির্ভরতায় রূপান্তর নিয়ে লেখা হয়েছে।",
+      "why_it_matters": "মতামত: এই সম্পাদকীয়টি বাংলাদেশের নবায়নযোগ্য সম্ভাবনাকে জ্বালানি স্বনির্ভরতায় রূপান্তর নিয়ে লেখা হয়েছে।",
+      "exam_facts": "এই সম্পাদকীয়টি বাংলাদেশের নবায়নযোগ্য সম্ভাবনাকে জ্বালানি স্বনির্ভরতায় রূপান্তর নিয়ে লেখা হয়েছে।",
       "key_people": "",
       "figures": "প্রকাশিত ৬ ডিসেম্বর ২০২৬.",
-      "one_liner": "Bangladesh's Harnessing।",
+      "one_liner": "এই সম্পাদকীয়টি বাংলাদেশের নবায়নযোগ্য সম্ভাবনাকে জ্বালানি স্বনির্ভরতায় রূপান্তর নিয়ে লেখা হয়েছে।",
       "key_facts": [
         {
-          "label": "মতামত",
-          "value": "The Business Standard",
-          "original": "Bangladesh's dependence on imported fossil fuels has exposed its economy to external shocks. Harnessing its renewable energy potential, with communities at the centre of the transition and transparent ..."
+          "label": "মতামতটি কোথায় প্রকাশিত হয়েছে?",
+          "value": "দ্য বিজনেস স্ট্যান্ডার্ড",
+          "original": "এই সম্পাদকীয়টি বাংলাদেশের নবায়নযোগ্য সম্ভাবনাকে জ্বালানি স্বনির্ভরতায় রূপান্তর নিয়ে লেখা হয়েছে।"
         }
       ],
       "what_happened": [
-        "Bangladesh's dependence on imported fossil fuels has exposed its economy to external shocks. Harnessing its renewable energy potential, with communities at the centre of the transition and transparent ..."
+        "এই সম্পাদকীয়টি বাংলাদেশের নবায়নযোগ্য সম্ভাবনাকে জ্বালানি স্বনির্ভরতায় রূপান্তর নিয়ে লেখা হয়েছে।"
       ],
       "exam_qa": [
         {
-          "q": "এই সম্পাদকীয়ের মূল বক্তব্য কী?",
-          "a": "Bangladesh's dependence on imported fossil fuels has exposed its economy to external shocks. Harnessing its renewable energy potential, with communities at the centre of the transition and transparent ..."
+          "q": "এই সম্পাদকীয়টি কোন বিষয়ে?",
+          "a": "বাংলাদেশের নবায়নযোগ্য সম্ভাবনাকে জ্বালানি স্বনির্ভরতায় রূপান্তর"
         },
         {
           "q": "কোন প্রকাশনা এই সম্পাদকীয়টি প্রকাশ করেছে?",
           "a": "The Business Standard"
         }
       ],
-      "recall_cards": [],
+      "recall_cards": [
+        {
+          "cloze": "এই সম্পাদকীয়ের মূল বক্তব্য ______।",
+          "answer": "Bangladesh's dependence on imported fossil fuels has exposed its economy to external shocks. Harnessing its renewable energy potential, with communities at the centre of the transition and transparent."
+        },
+        {
+          "cloze": "এই সম্পাদকীয়টি প্রকাশ করেছে ______।",
+          "answer": "The Business Standard"
+        }
+      ],
       "keywords": [
         "turning",
         "bangladesh's",
@@ -952,7 +802,7 @@
         "potential",
         "energy"
       ],
-      "detail": "Bangladesh's dependence on imported fossil fuels has exposed its economy to external shocks. Harnessing its renewable energy potential, with communities at the centre of the transition and transparent ..."
+      "detail": "এই সম্পাদকীয়টি বাংলাদেশের নবায়নযোগ্য সম্ভাবনাকে জ্বালানি স্বনির্ভরতায় রূপান্তর নিয়ে লেখা হয়েছে।"
     }
   },
   "mcqs": {
