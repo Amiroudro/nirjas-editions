@@ -1,0 +1,1210 @@
+{
+  "edition_date": "2026-12-09",
+  "status": "published",
+  "language": "bn",
+  "english_fallback_allowed": false,
+  "note": "Bengali overlay rendered from the v2 engine's Bangla fact lines (fact_lines) and sanitised v2 questions. Figures, dates, names and money are rendered in authentic Bengali: Bangla digits, Bangla month names, Taka as টাকা/কোটি/লাখ, and Bengali transliterations of proper nouns. Source publication names stay as in English. English fallback is disabled for this overlay (english_fallback_allowed is false).",
+  "stories": {
+    "CA01": {
+      "headline": "Import surge doubles current account deficit to $২b in four months",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/11/30/import.png",
+      "summary": "ঘাটতি corresponding period previous অর্থবছর, according: ১.০৩ বিলিয়ন (৭ ডিসেম্বর ২০২৬)। particular, capital machinery আমদানি more than, keeping বাণিজ্য ঘাটতি relatively: ৩০ % (৮ ডিসেম্বর ২০২৬)। আমদানি (Import) surge doubles current account ঘাটতি b four মাস: ২ মার্কিন ডলার (৮ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+      "exam_facts": "ঘাটতি corresponding period previous অর্থবছর, according: ১.০৩ বিলিয়ন (৭ ডিসেম্বর ২০২৬)। particular, capital machinery আমদানি more than, keeping বাণিজ্য ঘাটতি relatively: ৩০ % (৮ ডিসেম্বর ২০২৬)। আমদানি (Import) surge doubles current account ঘাটতি b four মাস: ২ মার্কিন ডলার (৮ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "১.০৩ billion (৭ ডিসেম্বর ২০২৬); ৩০ % (৮ ডিসেম্বর ২০২৬); ২ USD (৮ ডিসেম্বর ২০২৬); ২ billion (৮ ডিসেম্বর ২০২৬); ১০.৩০ billion (৮ ডিসেম্বর ২০২৬)",
+      "one_liner": "ঘাটতি অর্থবছর ১.০৩ বিলিয়ন ৭ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "deficit stood at in the corresponding period of the previous fiscal year,…",
+          "value": "১.০৩ billion",
+          "original": "ঘাটতি corresponding period previous অর্থবছর, according: ১.০৩ বিলিয়ন (৭ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "In particular, capital machinery imports fell by more than, keeping the trade…",
+          "value": "৩০ %",
+          "original": "particular, capital machinery আমদানি more than, keeping বাণিজ্য ঘাটতি relatively: ৩০ % (৮ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Import surge doubles current account deficit to b in four months",
+          "value": "২ USD",
+          "original": "আমদানি (Import) surge doubles current account ঘাটতি b four মাস: ২ মার্কিন ডলার (৮ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Bangladesh's current account deficit nearly doubled to in the first four months…",
+          "value": "২ billion",
+          "original": "ঘাটতি corresponding period previous অর্থবছর, according: ১.০৩ বিলিয়ন (৭ ডিসেম্বর ২০২৬)। particular, capital machinery আমদানি more than, keeping বাণিজ্য ঘাটতি relatively: ৩০ % (৮ ডিসেম্বর ২০২৬)। আমদানি (Import) surge doubles current account ঘাটতি b four মাস: ২ মার্কিন ডলার (৮ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "ঘাটতি corresponding period previous অর্থবছর, according: ১.০৩ বিলিয়ন (৭ ডিসেম্বর ২০২৬)।",
+        "particular, capital machinery আমদানি more than, keeping বাণিজ্য ঘাটতি relatively: ৩০ % (৮ ডিসেম্বর ২০২৬)।",
+        "আমদানি (Import) surge doubles current account ঘাটতি b four মাস: ২ মার্কিন ডলার (৮ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+        },
+        {
+          "q": "The deficit stood at $______ billion in the corresponding period of the previous fiscal year, according to a Bangladesh Bank report released today (৭ ডিসেম্বর). — Which number goes in the blank?",
+          "a": "১.০৩ billion"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "ঘাটতি corresponding period previous অর্থবছর, according: ______ বিলিয়ন (৭ ডিসেম্বর ২০২৬)।",
+          "answer": "১.০৩"
+        },
+        {
+          "cloze": "particular, capital machinery আমদানি more than, keeping বাণিজ্য ঘাটতি relatively: ______ % (৮ ডিসেম্বর ২০২৬)।",
+          "answer": "৩০"
+        }
+      ],
+      "keywords": [
+        "import",
+        "surge",
+        "doubles",
+        "current",
+        "account"
+      ],
+      "detail": "Import surge doubles current account deficit to $২b in four months (৮ ডিসেম্বর ২০২৬)। ঘাটতি corresponding period previous অর্থবছর, according: ১.০৩ বিলিয়ন (৭ ডিসেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: particular, capital machinery আমদানি more than, keeping বাণিজ্য ঘাটতি relatively: ৩০ % (৮ ডিসেম্বর ২০২৬)।"
+    },
+    "CA02": {
+      "headline": "China's trade surplus hits record $১.১৬t as exports remain strong",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/10/12/china_port_ev_export.jpg",
+      "summary": "US-China বাণিজ্য truce that kept tariffs মধ্যে agreed limits maintained flows (১০ জানুয়ারি ২০২৬)। ইউরোপীয় ইউনিয়ন (European Union) last মাস imposed temporary limits আমদানি hybrid vehicles দেশগুলো (১ ডিসেম্বর ২০২৬)। রপ্তানি নভেম্বর বছর earlier, customs data showed Tuesday, roughly: ৩০.২ % (৮ ডিসেম্বর ২০২৬) (৩০.৫; ৩৫.২)।",
+      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+      "exam_facts": "US-China বাণিজ্য truce that kept tariffs মধ্যে agreed limits maintained flows (১০ জানুয়ারি ২০২৬)। ইউরোপীয় ইউনিয়ন (European Union) last মাস imposed temporary limits আমদানি hybrid vehicles দেশগুলো (১ ডিসেম্বর ২০২৬)। রপ্তানি নভেম্বর বছর earlier, customs data showed Tuesday, roughly: ৩০.২ % (৮ ডিসেম্বর ২০২৬) (৩০.৫; ৩৫.২)।",
+      "key_people": "",
+      "figures": "১০; ১; ৩০.২ % (৮ ডিসেম্বর ২০২৬); ২০২৭; ১.১৬ USD (৮ ডিসেম্বর ২০২৬)",
+      "one_liner": "US-China বাণিজ্য মধ্যে ১০ জানুয়ারি ২০২৬।",
+      "key_facts": [
+        {
+          "label": "US-China trade truce that has kept tariffs within agreed limits and maintained…",
+          "value": "১০",
+          "original": "US-China বাণিজ্য truce that kept tariffs মধ্যে agreed limits maintained flows (১০ জানুয়ারি ২০২৬)।"
+        },
+        {
+          "label": "European Union last month imposed temporary limits on imports of hybrid vehicles…",
+          "value": "১",
+          "original": "ইউরোপীয় ইউনিয়ন (European Union) last মাস imposed temporary limits আমদানি hybrid vehicles দেশগুলো (১ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Exports rose in নভেম্বর from a year earlier, customs data showed on…",
+          "value": "৩০.২ %",
+          "original": "রপ্তানি নভেম্বর বছর earlier, customs data showed Tuesday, roughly: ৩০.২ % (৮ ডিসেম্বর ২০২৬) (৩০.৫; ৩৫.২)।"
+        },
+        {
+          "label": "Investors are also watching China's annual Central Economic Work Conference, typically held…",
+          "value": "২০২৭",
+          "original": "US-China বাণিজ্য truce that kept tariffs মধ্যে agreed limits maintained flows (১০ জানুয়ারি ২০২৬)। ইউরোপীয় ইউনিয়ন (European Union) last মাস imposed temporary limits আমদানি hybrid vehicles দেশগুলো (১ ডিসেম্বর ২০২৬)। রপ্তানি নভেম্বর বছর earlier, customs data showed Tuesday, roughly: ৩০.২ % (৮ ডিসেম্বর ২০২৬) (৩০.৫; ৩৫.২)।"
+        }
+      ],
+      "what_happened": [
+        "US-China বাণিজ্য truce that kept tariffs মধ্যে agreed limits maintained flows (১০ জানুয়ারি ২০২৬)।",
+        "ইউরোপীয় ইউনিয়ন (European Union) last মাস imposed temporary limits আমদানি hybrid vehicles দেশগুলো (১ ডিসেম্বর ২০২৬)।",
+        "রপ্তানি নভেম্বর বছর earlier, customs data showed Tuesday, roughly: ৩০.২ % (৮ ডিসেম্বর ২০২৬) (৩০.৫; ৩৫.২)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+        },
+        {
+          "q": "US-China trade truce that has kept tariffs within agreed limits and maintained flows of কী (১০ জানুয়ারি ২০২৬ অনুযায়ী)?",
+          "a": "A US-China trade truce that has kept tariffs within agreed limits and maintained flows of Chinese critical minerals is due to expire on ১০ জানুয়ারি."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "US-China বাণিজ্য truce that kept tariffs মধ্যে agreed limits maintained flows (______ জানুয়ারি ২০২৬)।",
+          "answer": "১০"
+        },
+        {
+          "cloze": "ইউরোপীয় ইউনিয়ন (European Union) last মাস imposed temporary limits আমদানি hybrid vehicles দেশগুলো (______ ডিসেম্বর ২০২৬)।",
+          "answer": "১"
+        }
+      ],
+      "keywords": [
+        "china's",
+        "trade",
+        "surplus",
+        "hits",
+        "record"
+      ],
+      "detail": "China's trade surplus hits record $১.১৬t as exports remain strong (৮ ডিসেম্বর ২০২৬)। US-China বাণিজ্য truce that kept tariffs মধ্যে agreed limits maintained flows (১০ জানুয়ারি ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: ইউরোপীয় ইউনিয়ন (European Union) last মাস imposed temporary limits আমদানি hybrid vehicles দেশগুলো (১ ডিসেম্বর ২০২৬)।"
+    },
+    "CA03": {
+      "headline": "Bangladesh's exports to Turkey surge record ৬৯.৪৩% in জুলাই-নভেম্বর",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/07/image-454192-1796634801.jpg",
+      "summary": "বাংলাদেশের রপ্তানি Turkey surge রেকর্ড জুলাই-নভেম্বর: ৬৯.৪৩ % (৭ ডিসেম্বর ২০২৬)। top রপ্তানি (export) destinations, Turkey highest বছর- -বছর প্রবৃদ্ধি during জুলাই-নভেম্বর: ২০ (৭ ডিসেম্বর ২০২৬) (৬.৪৯; ৩৮২.৬৯)। বাংলাদেশের রপ্তানি earnings Turkey surged বছর- -বছর $৩৬২.৬৮ million first five: ৬৯.৪৩ % (৭ ডিসেম্বর ২০২৬) (২০)।",
+      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+      "exam_facts": "বাংলাদেশের রপ্তানি Turkey surge রেকর্ড জুলাই-নভেম্বর: ৬৯.৪৩ % (৭ ডিসেম্বর ২০২৬)। top রপ্তানি (export) destinations, Turkey highest বছর- -বছর প্রবৃদ্ধি during জুলাই-নভেম্বর: ২০ (৭ ডিসেম্বর ২০২৬) (৬.৪৯; ৩৮২.৬৯)। বাংলাদেশের রপ্তানি earnings Turkey surged বছর- -বছর $৩৬২.৬৮ million first five: ৬৯.৪৩ % (৭ ডিসেম্বর ২০২৬) (২০)।",
+      "key_people": "",
+      "figures": "৬৯.৪৩ % (৭ ডিসেম্বর ২০২৬); ২০ (৭ ডিসেম্বর ২০২৬); ২১৪.০৬ million (৭ ডিসেম্বর ২০২৬); ৩০.২৭ % (৭ ডিসেম্বর ২০২৬)",
+      "one_liner": "বাংলাদেশের রপ্তানি Turkey রেকর্ড জুলাই-নভেম্বর ৬৯.৪৩ % ৭ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Bangladesh's exports to Turkey surge record in জুলাই-নভেম্বর",
+          "value": "৬৯.৪৩ %",
+          "original": "বাংলাদেশের রপ্তানি Turkey surge রেকর্ড জুলাই-নভেম্বর: ৬৯.৪৩ % (৭ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Among the top export destinations, Turkey recorded the highest year-on-year growth during…",
+          "value": "২০",
+          "original": "top রপ্তানি (export) destinations, Turkey highest বছর- -বছর প্রবৃদ্ধি during জুলাই-নভেম্বর: ২০ (৭ ডিসেম্বর ২০২৬) (৬.৪৯; ৩৮২.৬৯)।"
+        },
+        {
+          "label": "Bangladesh's export earnings from Turkey surged year-on-year to $৩৬২.৬৮ million in the…",
+          "value": "৬৯.৪৩ %",
+          "original": "বাংলাদেশের রপ্তানি earnings Turkey surged বছর- -বছর $৩৬২.৬৮ million first five: ৬৯.৪৩ % (৭ ডিসেম্বর ২০২৬) (২০)।"
+        },
+        {
+          "label": "Export Promotion Bureau (EPB) data showed that Bangladesh earned from exports to…",
+          "value": "২১৪.০৬ million",
+          "original": "বাংলাদেশের রপ্তানি Turkey surge রেকর্ড জুলাই-নভেম্বর: ৬৯.৪৩ % (৭ ডিসেম্বর ২০২৬)। top রপ্তানি (export) destinations, Turkey highest বছর- -বছর প্রবৃদ্ধি during জুলাই-নভেম্বর: ২০ (৭ ডিসেম্বর ২০২৬) (৬.৪৯; ৩৮২.৬৯)। বাংলাদেশের রপ্তানি earnings Turkey surged বছর- -বছর $৩৬২.৬৮ million first five: ৬৯.৪৩ % (৭ ডিসেম্বর ২০২৬) (২০)।"
+        }
+      ],
+      "what_happened": [
+        "বাংলাদেশের রপ্তানি Turkey surge রেকর্ড জুলাই-নভেম্বর: ৬৯.৪৩ % (৭ ডিসেম্বর ২০২৬)।",
+        "top রপ্তানি (export) destinations, Turkey highest বছর- -বছর প্রবৃদ্ধি during জুলাই-নভেম্বর: ২০ (৭ ডিসেম্বর ২০২৬) (৬.৪৯; ৩৮২.৬৯)।",
+        "বাংলাদেশের রপ্তানি earnings Turkey surged বছর- -বছর $৩৬২.৬৮ million first five: ৬৯.৪৩ % (৭ ডিসেম্বর ২০২৬) (২০)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+        },
+        {
+          "q": "Bangladesh's exports to Turkey surge record ______% in জুলাই-নভেম্বর — Which number goes in the blank?",
+          "a": "৬৯.৪৩ %"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "বাংলাদেশের রপ্তানি Turkey surge রেকর্ড জুলাই-নভেম্বর: ______ % (৭ ডিসেম্বর ২০২৬)।",
+          "answer": "৬৯.৪৩"
+        },
+        {
+          "cloze": "top রপ্তানি (export) destinations, Turkey highest বছর- -বছর প্রবৃদ্ধি during জুলাই-নভেম্বর: ______ (৭ ডিসেম্বর ২০২৬) (৬.৪৯; ৩৮২.৬৯)।",
+          "answer": "২০"
+        }
+      ],
+      "keywords": [
+        "bangladesh's",
+        "exports",
+        "turkey",
+        "surge",
+        "record"
+      ],
+      "detail": "Bangladesh's exports to Turkey surge record ৬৯.৪৩% in জুলাই-নভেম্বর (৭ ডিসেম্বর ২০২৬)। বাংলাদেশের রপ্তানি Turkey surge রেকর্ড জুলাই-নভেম্বর: ৬৯.৪৩ % (৭ ডিসেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: top রপ্তানি (export) destinations, Turkey highest বছর- -বছর প্রবৃদ্ধি during জুলাই-নভেম্বর: ২০ (৭ ডিসেম্বর ২০২৬) (৬.৪৯; ৩৮২.৬৯)।"
+    },
+    "CA04": {
+      "headline": "লাদাখে পার্বত্য পরিষদের ভোটে কংগ্রেসের জয়জয়কার, বিজেপি পর্যুদস্ত",
+      "image_url": "",
+      "summary": "ফলে ভোট হয়েছিল মোট আসনে: ৯৫ (৪ ডিসেম্বর ২০২৬) (৪; ৯৫)। জম্মু–কাশ্মীরের শাসক দল ন্যাশনাল কনফেরেন্স জিতেছে টি আসন: ৪ (৭ ডিসেম্বর ২০২৬) (৪)। প্রধানমন্ত্রী নরেন্দ্র মোদি ও তাঁর দলের উদ্দেশে রাহুল ওই পোস্টে লেখেন, ‘প্রধানমন্ত্রী মোদি ও (৭ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।",
+      "exam_facts": "ফলে ভোট হয়েছিল মোট আসনে: ৯৫ (৪ ডিসেম্বর ২০২৬) (৪; ৯৫)। জম্মু–কাশ্মীরের শাসক দল ন্যাশনাল কনফেরেন্স জিতেছে টি আসন: ৪ (৭ ডিসেম্বর ২০২৬) (৪)। প্রধানমন্ত্রী নরেন্দ্র মোদি ও তাঁর দলের উদ্দেশে রাহুল ওই পোস্টে লেখেন, ‘প্রধানমন্ত্রী মোদি ও (৭ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৯৫ (৪ ডিসেম্বর ২০২৬); ৪ (৭ ডিসেম্বর ২০২৬); ৮ (৭ ডিসেম্বর ২০২৬); ৭১ (৭ ডিসেম্বর ২০২৬)",
+      "one_liner": "ফলে ভোট হয়েছিল মোট আসনে: ৯৫ (৪ ডিসেম্বর ২০২৬) (৪; ৯৫)।",
+      "key_facts": [
+        {
+          "label": "ফলে ভোট হয়েছিল মোট আসনে",
+          "value": "৯৫",
+          "original": "ফলে ভোট হয়েছিল মোট আসনে: ৯৫ (৪ ডিসেম্বর ২০২৬) (৪; ৯৫)।"
+        },
+        {
+          "label": "জম্মু–কাশ্মীরের শাসক দল ন্যাশনাল কনফেরেন্স জিতেছে টি আসন",
+          "value": "৪",
+          "original": "জম্মু–কাশ্মীরের শাসক দল ন্যাশনাল কনফেরেন্স জিতেছে টি আসন: ৪ (৭ ডিসেম্বর ২০২৬) (৪)।"
+        },
+        {
+          "label": "প্রধানমন্ত্রী নরেন্দ্র মোদি ও তাঁর দলের উদ্দেশে রাহুল ওই পোস্টে লেখেন, ‘প্রধানমন্ত্রী…",
+          "value": "৭ ডিসেম্বর ২০২৬",
+          "original": "প্রধানমন্ত্রী নরেন্দ্র মোদি ও তাঁর দলের উদ্দেশে রাহুল ওই পোস্টে লেখেন, ‘প্রধানমন্ত্রী মোদি ও (৭ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "লাদাখকে মোট টি অঞ্চলে ভাগ করে ৮টি পার্বত্য পরিষদে ভোট হয়",
+          "value": "৮",
+          "original": "ফলে ভোট হয়েছিল মোট আসনে: ৯৫ (৪ ডিসেম্বর ২০২৬) (৪; ৯৫)। জম্মু–কাশ্মীরের শাসক দল ন্যাশনাল কনফেরেন্স জিতেছে টি আসন: ৪ (৭ ডিসেম্বর ২০২৬) (৪)। প্রধানমন্ত্রী নরেন্দ্র মোদি ও তাঁর দলের উদ্দেশে রাহুল ওই পোস্টে লেখেন, ‘প্রধানমন্ত্রী মোদি ও (৭ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "ফলে ভোট হয়েছিল মোট আসনে: ৯৫ (৪ ডিসেম্বর ২০২৬) (৪; ৯৫)।",
+        "জম্মু–কাশ্মীরের শাসক দল ন্যাশনাল কনফেরেন্স জিতেছে টি আসন: ৪ (৭ ডিসেম্বর ২০২৬) (৪)।",
+        "প্রধানমন্ত্রী নরেন্দ্র মোদি ও তাঁর দলের উদ্দেশে রাহুল ওই পোস্টে লেখেন, ‘প্রধানমন্ত্রী মোদি ও (৭ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।"
+        },
+        {
+          "q": "ফলে ৪ ডিসেম্বর ভোট হয়েছিল মোট ______ আসনে।— শূন্যস্থানে কোন সংখ্যাটি বসবে?",
+          "a": "৯৫"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "ফলে ভোট হয়েছিল মোট আসনে: ______ (৪ ডিসেম্বর ২০২৬) (৪; ৯৫)।",
+          "answer": "৯৫"
+        },
+        {
+          "cloze": "জম্মু–কাশ্মীরের শাসক দল ন্যাশনাল কনফেরেন্স জিতেছে টি আসন: ______ (৭ ডিসেম্বর ২০২৬) (৪)।",
+          "answer": "৪"
+        }
+      ],
+      "keywords": [
+        "লাদাখে",
+        "পার্বত্য",
+        "পরিষদের",
+        "ভোটে",
+        "কংগ্রেসের"
+      ],
+      "detail": "লাদাখে পার্বত্য পরিষদের ভোটে কংগ্রেসের জয়জয়কার, বিজেপি পর্যুদস্ত (৭ ডিসেম্বর ২০২৬)। ফলে ভোট হয়েছিল মোট আসনে: ৯৫ (৪ ডিসেম্বর ২০২৬) (৪; ৯৫)। [পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ। মনে রাখুন: জম্মু–কাশ্মীরের শাসক দল ন্যাশনাল কনফেরেন্স জিতেছে টি আসন: ৪ (৭ ডিসেম্বর ২০২৬) (৪)।"
+    },
+    "CA05": {
+      "headline": "Bangladesh records ২nd mpox case as another Saudi returnee tests positive",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2024/08/18/mpox.png",
+      "summary": "বাংলাদেশ detected second monkeypox (mpox) case man who returned (৬ ডিসেম্বর ২০২৬)। patient being kept isolation Infectious Diseases Hospital capital's (৮ ডিসেম্বর ২০২৬)। বাংলাদেশ records nd mpox case another Saudi returnee tests positive: ২ (৮ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।",
+      "exam_facts": "বাংলাদেশ detected second monkeypox (mpox) case man who returned (৬ ডিসেম্বর ২০২৬)। patient being kept isolation Infectious Diseases Hospital capital's (৮ ডিসেম্বর ২০২৬)। বাংলাদেশ records nd mpox case another Saudi returnee tests positive: ২ (৮ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৬; ৮; ২ (৮ ডিসেম্বর ২০২৬)",
+      "one_liner": "বাংলাদেশ ৬ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "Bangladesh has detected its second monkeypox (mpox) case in a man who…",
+          "value": "৬",
+          "original": "বাংলাদেশ detected second monkeypox (mpox) case man who returned (৬ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "patient is being kept in isolation at the Infectious Diseases Hospital in…",
+          "value": "৮",
+          "original": "patient being kept isolation Infectious Diseases Hospital capital's (৮ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Bangladesh records nd mpox case as another Saudi returnee tests positive",
+          "value": "২",
+          "original": "বাংলাদেশ records nd mpox case another Saudi returnee tests positive: ২ (৮ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "following day, he sought treatment at Ibn Sina Hospital in Dhanmondi after…",
+          "value": "৮ ডিসেম্বর ২০২৬",
+          "original": "বাংলাদেশ detected second monkeypox (mpox) case man who returned (৬ ডিসেম্বর ২০২৬)। patient being kept isolation Infectious Diseases Hospital capital's (৮ ডিসেম্বর ২০২৬)। বাংলাদেশ records nd mpox case another Saudi returnee tests positive: ২ (৮ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "বাংলাদেশ detected second monkeypox (mpox) case man who returned (৬ ডিসেম্বর ২০২৬)।",
+        "patient being kept isolation Infectious Diseases Hospital capital's (৮ ডিসেম্বর ২০২৬)।",
+        "বাংলাদেশ records nd mpox case another Saudi returnee tests positive: ২ (৮ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।"
+        },
+        {
+          "q": "Bangladesh has detected its second monkeypox (mpox) case in a man who returned from কী (৬ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "Bangladesh has detected its second monkeypox (mpox) case in a man who returned from Saudi Arabia's Jeddah on ৬ ডিসেম্বর, with the infection unrelated to the country's first reported case."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "বাংলাদেশ detected second monkeypox (mpox) case man who returned (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৬"
+        },
+        {
+          "cloze": "patient being kept isolation Infectious Diseases Hospital capital's (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৮"
+        }
+      ],
+      "keywords": [
+        "bangladesh",
+        "records",
+        "mpox",
+        "case",
+        "another"
+      ],
+      "detail": "Bangladesh records ২nd mpox case as another Saudi returnee tests positive (৮ ডিসেম্বর ২০২৬)। বাংলাদেশ detected second monkeypox (mpox) case man who returned (৬ ডিসেম্বর ২০২৬)। [পটভূমি] বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে। মনে রাখুন: patient being kept isolation Infectious Diseases Hospital capital's (৮ ডিসেম্বর ২০২৬)।"
+    },
+    "CA06": {
+      "headline": "Ecnec greenlights টাকা৬১,৬৭১cr health push to upgrade grassroots hospitals, expand primary care",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/08/ecnec_meeting.png",
+      "summary": "projects বৈঠক Executive Committee National অর্থনৈতিক (৮ ডিসেম্বর ২০২৬)। তিন initiatives Upazila Health Complex Expansion Project, costing ; Construction, Reconstruction: ৪৪,৭৫২.৩৪ কোটি (৯ ডিসেম্বর ২০২৬) (১৩৫৫৬.০২; ৩৩৬২.৮৩)। Ecnec greenlights cr health push upgrade grassroots hospitals, expand primary care: ৬১,৬৭১ (৯ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
+      "exam_facts": "projects বৈঠক Executive Committee National অর্থনৈতিক (৮ ডিসেম্বর ২০২৬)। তিন initiatives Upazila Health Complex Expansion Project, costing ; Construction, Reconstruction: ৪৪,৭৫২.৩৪ কোটি (৯ ডিসেম্বর ২০২৬) (১৩৫৫৬.০২; ৩৩৬২.৮৩)। Ecnec greenlights cr health push upgrade grassroots hospitals, expand primary care: ৬১,৬৭১ (৯ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৮; ৪৪,৭৫২.৩৪ crore (৯ ডিসেম্বর ২০২৬); ৬১,৬৭১ (৯ ডিসেম্বর ২০২৬); ৬১,৬৭১.১৯ crore (৯ ডিসেম্বর ২০২৬); ৭২,৭৪৫ crore (৯ ডিসেম্বর ২০২৬)",
+      "one_liner": "projects বৈঠক Executive Committee National অর্থনৈতিক (৮ ডিসেম্বর ২০২৬)।",
+      "key_facts": [
+        {
+          "label": "projects were approved at a meeting of the Executive Committee of the…",
+          "value": "৮",
+          "original": "projects বৈঠক Executive Committee National অর্থনৈতিক (৮ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "three initiatives are the Upazila Health Complex Expansion Project, costing ; the…",
+          "value": "৪৪,৭৫২.৩৪ crore",
+          "original": "তিন initiatives Upazila Health Complex Expansion Project, costing ; Construction, Reconstruction: ৪৪,৭৫২.৩৪ কোটি (৯ ডিসেম্বর ২০২৬) (১৩৫৫৬.০২; ৩৩৬২.৮৩)।"
+        },
+        {
+          "label": "Ecnec greenlights cr health push to upgrade grassroots hospitals, expand primary care",
+          "value": "৬১,৬৭১",
+          "original": "Ecnec greenlights cr health push upgrade grassroots hospitals, expand primary care: ৬১,৬৭১ (৯ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "government has approved three healthcare projects worth to expand medical facilities at…",
+          "value": "৬১,৬৭১.১৯ crore",
+          "original": "projects বৈঠক Executive Committee National অর্থনৈতিক (৮ ডিসেম্বর ২০২৬)। তিন initiatives Upazila Health Complex Expansion Project, costing ; Construction, Reconstruction: ৪৪,৭৫২.৩৪ কোটি (৯ ডিসেম্বর ২০২৬) (১৩৫৫৬.০২; ৩৩৬২.৮৩)। Ecnec greenlights cr health push upgrade grassroots hospitals, expand primary care: ৬১,৬৭১ (৯ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "projects বৈঠক Executive Committee National অর্থনৈতিক (৮ ডিসেম্বর ২০২৬)।",
+        "তিন initiatives Upazila Health Complex Expansion Project, costing ; Construction, Reconstruction: ৪৪,৭৫২.৩৪ কোটি (৯ ডিসেম্বর ২০২৬) (১৩৫৫৬.০২; ৩৩৬২.৮৩)।",
+        "Ecnec greenlights cr health push upgrade grassroots hospitals, expand primary care: ৬১,৬৭১ (৯ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।"
+        },
+        {
+          "q": "projects were approved at a meeting of the Executive Committee of the National Economic কী (৮ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "The projects were approved at a meeting of the Executive Committee of the National Economic Council (Ecnec), chaired by Prime Minister Tarique Rahman at the Secretariat today (৮ ডিসেম্বর)."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "projects বৈঠক Executive Committee National অর্থনৈতিক (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৮"
+        },
+        {
+          "cloze": "তিন initiatives Upazila Health Complex Expansion Project, costing ; Construction, Reconstruction: ______ কোটি (৯ ডিসেম্বর ২০২৬) (১৩৫৫৬.০২; ৩৩৬২.৮৩)।",
+          "answer": "৪৪,৭৫২.৩৪"
+        }
+      ],
+      "keywords": [
+        "ecnec",
+        "greenlights",
+        "tk৬১",
+        "৬৭১cr",
+        "health"
+      ],
+      "detail": "Ecnec greenlights টাকা৬১,৬৭১cr health push to upgrade grassroots hospitals, expand primary care (৯ ডিসেম্বর ২০২৬)। projects বৈঠক Executive Committee National অর্থনৈতিক (৮ ডিসেম্বর ২০২৬)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: তিন initiatives Upazila Health Complex Expansion Project, costing ; Construction, Reconstruction: ৪৪,৭৫২.৩৪ কোটি (৯ ডিসেম্বর ২০২৬) (১৩৫৫৬.০২; ৩৩৬২.৮৩)।"
+    },
+    "CA07": {
+      "headline": "MRA, AFI call for gender-inclusive microfinance products to empower women",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/07/7th_dec_pr_23.jpg",
+      "summary": "call made national seminar presenting findings study titled (৭ ডিসেম্বর ২০২৬)। Presenting research findings, BER research team study conducted using: ৭১ (৭ ডিসেম্বর ২০২৬) (১১৬৭; ১১১২)। ঋণ products analysed, median maximum ঋণ limit women-specific products: ৩০৪ (৭ ডিসেম্বর ২০২৬) (১; ৩.৭৫)।",
+      "why_it_matters": "বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ।",
+      "exam_facts": "call made national seminar presenting findings study titled (৭ ডিসেম্বর ২০২৬)। Presenting research findings, BER research team study conducted using: ৭১ (৭ ডিসেম্বর ২০২৬) (১১৬৭; ১১১২)। ঋণ products analysed, median maximum ঋণ limit women-specific products: ৩০৪ (৭ ডিসেম্বর ২০২৬) (১; ৩.৭৫)।",
+      "key_people": "",
+      "figures": "৭; ৭১ (৭ ডিসেম্বর ২০২৬); ৩০৪ (৭ ডিসেম্বর ২০২৬); ৪৫.৯ % (৭ ডিসেম্বর ২০২৬); ৯০.৫ % (৭ ডিসেম্বর ২০২৬)",
+      "one_liner": "MRA AFI।",
+      "key_facts": [
+        {
+          "label": "call was made at a national seminar presenting the findings of a…",
+          "value": "৭",
+          "original": "call made national seminar presenting findings study titled (৭ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Presenting the research findings, the BER research team said the study was…",
+          "value": "৭১",
+          "original": "Presenting research findings, BER research team study conducted using: ৭১ (৭ ডিসেম্বর ২০২৬) (১১৬৭; ১১১২)।"
+        },
+        {
+          "label": "Among the loan products analysed, the median maximum loan limit for women-specific…",
+          "value": "৩০৪",
+          "original": "ঋণ products analysed, median maximum ঋণ limit women-specific products: ৩০৪ (৭ ডিসেম্বর ২০২৬) (১; ৩.৭৫)।"
+        },
+        {
+          "label": "Meanwhile, of women did not personally use any portion of their loan…",
+          "value": "৪৫.৯ %",
+          "original": "call made national seminar presenting findings study titled (৭ ডিসেম্বর ২০২৬)। Presenting research findings, BER research team study conducted using: ৭১ (৭ ডিসেম্বর ২০২৬) (১১৬৭; ১১১২)। ঋণ products analysed, median maximum ঋণ limit women-specific products: ৩০৪ (৭ ডিসেম্বর ২০২৬) (১; ৩.৭৫)।"
+        }
+      ],
+      "what_happened": [
+        "call made national seminar presenting findings study titled (৭ ডিসেম্বর ২০২৬)।",
+        "Presenting research findings, BER research team study conducted using: ৭১ (৭ ডিসেম্বর ২০২৬) (১১৬৭; ১১১২)।",
+        "ঋণ products analysed, median maximum ঋণ limit women-specific products: ৩০৪ (৭ ডিসেম্বর ২০২৬) (১; ৩.৭৫)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ।"
+        },
+        {
+          "q": "call was made at a national seminar presenting the findings of a study titled কী (৭ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "The call was made at a national seminar presenting the findings of a study titled \"Landscape Assessment on Gender Inclusive Microfinance Products in Bangladesh\" at Pan Pacific Sonargaon Hotel in Dhaka today (৭ ডিসেম্বর), according to the press release."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "call made national seminar presenting findings study titled (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৭"
+        },
+        {
+          "cloze": "Presenting research findings, BER research team study conducted using: ______ (৭ ডিসেম্বর ২০২৬) (১১৬৭; ১১১২)।",
+          "answer": "৭১"
+        }
+      ],
+      "keywords": [
+        "call",
+        "gender",
+        "inclusive",
+        "microfinance",
+        "products"
+      ],
+      "detail": "MRA, AFI call for gender-inclusive microfinance products to empower women (৭ ডিসেম্বর ২০২৬)। call made national seminar presenting findings study titled (৭ ডিসেম্বর ২০২৬)। [পটভূমি] বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ। মনে রাখুন: Presenting research findings, BER research team study conducted using: ৭১ (৭ ডিসেম্বর ২০২৬) (১১৬৭; ১১১২)।"
+    },
+    "CA08": {
+      "headline": "ADB lends $২০০m to upgrade power distribution network around Dhaka",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/08/adb_200_million_dollars_contract.jpg",
+      "summary": "Md Shahriar Kader Siddiky, secretary অর্থনৈতিক Relations Division (ERD), Qingfeng Zhang (৮ ডিসেম্বর ২০২৬)। Asian Development ব্যাংক (ADB) ঋণ চুক্তি সরকার modernise: ২০০ মিলিয়ন (৮ ডিসেম্বর ২০২৬)। বিদ্যুৎ Distribution Network Enhancement Project will support বাংলাদেশ Rural Electrification বোর্ড (BREB): ১৩ (৮ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
+      "exam_facts": "Md Shahriar Kader Siddiky, secretary অর্থনৈতিক Relations Division (ERD), Qingfeng Zhang (৮ ডিসেম্বর ২০২৬)। Asian Development ব্যাংক (ADB) ঋণ চুক্তি সরকার modernise: ২০০ মিলিয়ন (৮ ডিসেম্বর ২০২৬)। বিদ্যুৎ Distribution Network Enhancement Project will support বাংলাদেশ Rural Electrification বোর্ড (BREB): ১৩ (৮ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৮; ২০০ million (৮ ডিসেম্বর ২০২৬); ১৩ (৮ ডিসেম্বর ২০২৬); ৫২ (৮ ডিসেম্বর ২০২৬); ৯০০ (৮ ডিসেম্বর ২০২৬)",
+      "one_liner": "Md Shahriar Kader Siddiky, secretary অর্থনৈতিক Relations Division (ERD), Qingfeng Zhang (৮ ডিসেম্বর ২০২৬)।",
+      "key_facts": [
+        {
+          "label": "Md Shahriar Kader Siddiky, secretary of the Economic Relations Division (ERD), and…",
+          "value": "৮",
+          "original": "Md Shahriar Kader Siddiky, secretary অর্থনৈতিক Relations Division (ERD), Qingfeng Zhang (৮ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Asian Development Bank (ADB) has signed a loan agreement with the government…",
+          "value": "২০০ million",
+          "original": "Asian Development ব্যাংক (ADB) ঋণ চুক্তি সরকার modernise: ২০০ মিলিয়ন (৮ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Power Distribution Network Enhancement Project will support the Bangladesh Rural Electrification Board…",
+          "value": "১৩",
+          "original": "বিদ্যুৎ Distribution Network Enhancement Project will support বাংলাদেশ Rural Electrification বোর্ড (BREB): ১৩ (৮ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "project will upgrade substations, expand distribution capacity and install over ২,৬০০km of…",
+          "value": "৫২",
+          "original": "Md Shahriar Kader Siddiky, secretary অর্থনৈতিক Relations Division (ERD), Qingfeng Zhang (৮ ডিসেম্বর ২০২৬)। Asian Development ব্যাংক (ADB) ঋণ চুক্তি সরকার modernise: ২০০ মিলিয়ন (৮ ডিসেম্বর ২০২৬)। বিদ্যুৎ Distribution Network Enhancement Project will support বাংলাদেশ Rural Electrification বোর্ড (BREB): ১৩ (৮ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "Md Shahriar Kader Siddiky, secretary অর্থনৈতিক Relations Division (ERD), Qingfeng Zhang (৮ ডিসেম্বর ২০২৬)।",
+        "Asian Development ব্যাংক (ADB) ঋণ চুক্তি সরকার modernise: ২০০ মিলিয়ন (৮ ডিসেম্বর ২০২৬)।",
+        "বিদ্যুৎ Distribution Network Enhancement Project will support বাংলাদেশ Rural Electrification বোর্ড (BREB): ১৩ (৮ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।"
+        },
+        {
+          "q": "Md Shahriar Kader Siddiky, secretary of the Economic Relations Division (ERD), and Qingfeng Zhang কী (৮ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "Md Shahriar Kader Siddiky, secretary of the Economic Relations Division (ERD), and Qingfeng Zhang, ADB country director for Bangladesh, signed the agreement on behalf of their respective organisations at the ERD office in Dhaka today (৮ ডিসেম্বর)."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "Md Shahriar Kader Siddiky, secretary অর্থনৈতিক Relations Division (ERD), Qingfeng Zhang (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৮"
+        },
+        {
+          "cloze": "Asian Development ব্যাংক (ADB) ঋণ চুক্তি সরকার modernise: ______ মিলিয়ন (৮ ডিসেম্বর ২০২৬)।",
+          "answer": "২০০"
+        }
+      ],
+      "keywords": [
+        "lends",
+        "২০০m",
+        "upgrade",
+        "power",
+        "distribution"
+      ],
+      "detail": "ADB lends $২০০m to upgrade power distribution network around Dhaka (৮ ডিসেম্বর ২০২৬)। Md Shahriar Kader Siddiky, secretary অর্থনৈতিক Relations Division (ERD), Qingfeng Zhang (৮ ডিসেম্বর ২০২৬)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: Asian Development ব্যাংক (ADB) ঋণ চুক্তি সরকার modernise: ২০০ মিলিয়ন (৮ ডিসেম্বর ২০২৬)।"
+    },
+    "CA09": {
+      "headline": "Cuet deadlock deepens as teachers, staff launch indefinite work stoppage over VC appointment",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/05/cuet_1.jpg",
+      "summary": "Cuet Teachers' Association, Officers' Association Staff Association কর্মসূচি joint (৭ ডিসেম্বর ২০২৬)। questioned legality online syndicate বৈঠক (১৬ অক্টোবর ২০২৬)। সংকট began , when সরকার removed Cuet's then vice-chancellor, Professor Abu Sadat Muhammad (২১ সেপ্টেম্বর ২০২৬)।",
+      "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
+      "exam_facts": "Cuet Teachers' Association, Officers' Association Staff Association কর্মসূচি joint (৭ ডিসেম্বর ২০২৬)। questioned legality online syndicate বৈঠক (১৬ অক্টোবর ২০২৬)। সংকট began , when সরকার removed Cuet's then vice-chancellor, Professor Abu Sadat Muhammad (২১ সেপ্টেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৭; ১৬; ২১; ৬; ২২",
+      "one_liner": "Cuet Teachers' Association, Officers' Association Staff Association কর্মসূচি joint (৭ ডিসেম্বর ২০২৬)।",
+      "key_facts": [
+        {
+          "label": "Cuet Teachers' Association, Officers' Association and Staff Association announced the programme in…",
+          "value": "৭",
+          "original": "Cuet Teachers' Association, Officers' Association Staff Association কর্মসূচি joint (৭ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "It also questioned the legality of an online syndicate meeting held on,…",
+          "value": "১৬",
+          "original": "questioned legality online syndicate বৈঠক (১৬ অক্টোবর ২০২৬)।"
+        },
+        {
+          "label": "crisis began on, when the government removed Cuet's then vice-chancellor, Professor Abu…",
+          "value": "২১",
+          "original": "সংকট began , when সরকার removed Cuet's then vice-chancellor, Professor Abu Sadat Muhammad (২১ সেপ্টেম্বর ২০২৬)।"
+        },
+        {
+          "label": "In a statement issued on, the association alleged that the committee had…",
+          "value": "৬",
+          "original": "Cuet Teachers' Association, Officers' Association Staff Association কর্মসূচি joint (৭ ডিসেম্বর ২০২৬)। questioned legality online syndicate বৈঠক (১৬ অক্টোবর ২০২৬)। সংকট began , when সরকার removed Cuet's then vice-chancellor, Professor Abu Sadat Muhammad (২১ সেপ্টেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "Cuet Teachers' Association, Officers' Association Staff Association কর্মসূচি joint (৭ ডিসেম্বর ২০২৬)।",
+        "questioned legality online syndicate বৈঠক (১৬ অক্টোবর ২০২৬)।",
+        "সংকট began , when সরকার removed Cuet's then vice-chancellor, Professor Abu Sadat Muhammad (২১ সেপ্টেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।"
+        },
+        {
+          "q": "Cuet Teachers' Association, Officers' Association and Staff Association announced the programme in a joint কী (৭ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "The Cuet Teachers' Association, Officers' Association and Staff Association announced the programme in a joint statement today (৭ ডিসেম্বর), saying appointing a VC from among the university's senior teachers was essential to restoring administrative stability and normal academic activities."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "Cuet Teachers' Association, Officers' Association Staff Association কর্মসূচি joint (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৭"
+        },
+        {
+          "cloze": "questioned legality online syndicate বৈঠক (______ অক্টোবর ২০২৬)।",
+          "answer": "১৬"
+        }
+      ],
+      "keywords": [
+        "cuet",
+        "deadlock",
+        "deepens",
+        "teachers",
+        "staff"
+      ],
+      "detail": "Cuet deadlock deepens as teachers, staff launch indefinite work stoppage over VC appointment (৭ ডিসেম্বর ২০২৬)। Cuet Teachers' Association, Officers' Association Staff Association কর্মসূচি joint (৭ ডিসেম্বর ২০২৬)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: questioned legality online syndicate বৈঠক (১৬ অক্টোবর ২০২৬)।"
+    },
+    "CA10": {
+      "headline": "Ganges Water Sharing Treaty: What happens to Bangladesh and India if they fail to renew the deal?",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/28/ganges_treaty.jpg",
+      "summary": "৩০-বছর water-sharing চুক্তি set expire , বাংলাদেশ faces uncertainty over dry-season (১২ ডিসেম্বর ২০২৬)। Ganges Water Sharing চুক্তি (Treaty) New Delhi then prime (১২ ডিসেম্বর ১৯৯৬)। But ৩০-বছর চুক্তি approaches expiry , বাংলাদেশ faces critical question (১২ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।",
+      "exam_facts": "৩০-বছর water-sharing চুক্তি set expire , বাংলাদেশ faces uncertainty over dry-season (১২ ডিসেম্বর ২০২৬)। Ganges Water Sharing চুক্তি (Treaty) New Delhi then prime (১২ ডিসেম্বর ১৯৯৬)। But ৩০-বছর চুক্তি approaches expiry , বাংলাদেশ faces critical question (১২ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৩০; ১২; ৭; ৩১ (১ জানুয়ারি ২০২৬)",
+      "one_liner": "৩০-বছর চুক্তি বাংলাদেশ ১২ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "With the ৩০-year water-sharing agreement set to expire on, Bangladesh faces uncertainty…",
+          "value": "৩০",
+          "original": "৩০-বছর water-sharing চুক্তি set expire , বাংলাদেশ faces uncertainty over dry-season (১২ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Ganges Water Sharing Treaty was signed on in New Delhi by the…",
+          "value": "১২",
+          "original": "Ganges Water Sharing চুক্তি (Treaty) New Delhi then prime (১২ ডিসেম্বর ১৯৯৬)।"
+        },
+        {
+          "label": "But as the ৩০-year treaty approaches its expiry on, Bangladesh faces a…",
+          "value": "৩০",
+          "original": "But ৩০-বছর চুক্তি approaches expiry , বাংলাদেশ faces critical question (১২ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "As Bangladesh has sought negotiations through diplomatic channels, but a formal agreement…",
+          "value": "৭",
+          "original": "৩০-বছর water-sharing চুক্তি set expire , বাংলাদেশ faces uncertainty over dry-season (১২ ডিসেম্বর ২০২৬)। Ganges Water Sharing চুক্তি (Treaty) New Delhi then prime (১২ ডিসেম্বর ১৯৯৬)। But ৩০-বছর চুক্তি approaches expiry , বাংলাদেশ faces critical question (১২ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "৩০-বছর water-sharing চুক্তি set expire , বাংলাদেশ faces uncertainty over dry-season (১২ ডিসেম্বর ২০২৬)।",
+        "Ganges Water Sharing চুক্তি (Treaty) New Delhi then prime (১২ ডিসেম্বর ১৯৯৬)।",
+        "But ৩০-বছর চুক্তি approaches expiry , বাংলাদেশ faces critical question (১২ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।"
+        },
+        {
+          "q": "With the ৩০-year water-sharing agreement set to expire on, Bangladesh faces uncertainty over dry-season কী (১২ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "With the ৩০-year water-sharing agreement set to expire on ১২ ডিসেম্বর, Bangladesh faces uncertainty over dry-season water security, agricultural production, and the Sundarbans."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "______-বছর water-sharing চুক্তি set expire , বাংলাদেশ faces uncertainty over dry-season (১২ ডিসেম্বর ২০২৬)।",
+          "answer": "৩০"
+        },
+        {
+          "cloze": "Ganges Water Sharing চুক্তি (Treaty) New Delhi then prime (______ ডিসেম্বর ১৯৯৬)।",
+          "answer": "১২"
+        }
+      ],
+      "keywords": [
+        "ganges",
+        "water",
+        "sharing",
+        "treaty",
+        "happens"
+      ],
+      "detail": "Ganges Water Sharing Treaty: What happens to Bangladesh and India if they fail to renew the deal? (৭ ডিসেম্বর ২০২৬)। ৩০-বছর water-sharing চুক্তি set expire , বাংলাদেশ faces uncertainty over dry-season (১২ ডিসেম্বর ২০২৬)। [পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ। মনে রাখুন: Ganges Water Sharing চুক্তি (Treaty) New Delhi then prime (১২ ডিসেম্বর ১৯৯৬)।"
+    },
+    "CA11": {
+      "headline": "UCB plans টাকা১,০০০cr bond amid capital shortfall",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2025/08/17/ucb.jpg",
+      "summary": "According ব্যাংকের audited financial statements ২০২৫, capital adequacy ratio (CRAR): ৮.৪২ % (৩১ ডিসেম্বর ২০২৫) (১২.৫০)। United Commercial ব্যাংক PLC (UCB) পরিকল্পনা issue another subordinated বন্ড strengthen: ১,০০০ কোটি (৮ ডিসেম্বর ২০২৬) (২০২৫)। auditor capital shortfall: ২,৬৫৯.৬৪ কোটি (৮ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ।",
+      "exam_facts": "According ব্যাংকের audited financial statements ২০২৫, capital adequacy ratio (CRAR): ৮.৪২ % (৩১ ডিসেম্বর ২০২৫) (১২.৫০)। United Commercial ব্যাংক PLC (UCB) পরিকল্পনা issue another subordinated বন্ড strengthen: ১,০০০ কোটি (৮ ডিসেম্বর ২০২৬) (২০২৫)। auditor capital shortfall: ২,৬৫৯.৬৪ কোটি (৮ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৮.৪২ % (৩১ ডিসেম্বর ২০২৫); ১,০০০ crore (৮ ডিসেম্বর ২০২৬); ২,৬৫৯.৬৪ crore (৮ ডিসেম্বর ২০২৬); ৫,৯৭৫.৫২ crore (৮ ডিসেম্বর ২০২৬); ৭৭৫.১৯ crore (৮ ডিসেম্বর ২০২৬)",
+      "one_liner": "According ব্যাংকের ২০২৫ ৮.৪২ % (৩১ ডিসেম্বর ২০২৫) ১২.৫০।",
+      "key_facts": [
+        {
+          "label": "According to the bank's audited financial statements for ২০২৫, its capital adequacy…",
+          "value": "৮.৪২ %",
+          "original": "According ব্যাংকের audited financial statements ২০২৫, capital adequacy ratio (CRAR): ৮.৪২ % (৩১ ডিসেম্বর ২০২৫) (১২.৫০)।"
+        },
+        {
+          "label": "United Commercial Bank PLC (UCB) plans to issue another subordinated bond to…",
+          "value": "১,০০০ crore",
+          "original": "United Commercial ব্যাংক PLC (UCB) পরিকল্পনা issue another subordinated বন্ড strengthen: ১,০০০ কোটি (৮ ডিসেম্বর ২০২৬) (২০২৫)।"
+        },
+        {
+          "label": "auditor reported a capital shortfall of",
+          "value": "২,৬৫৯.৬৪ crore",
+          "original": "auditor capital shortfall: ২,৬৫৯.৬৪ কোটি (৮ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "It also said the shortfall would have increased to if the full…",
+          "value": "৫,৯৭৫.৫২ crore",
+          "original": "According ব্যাংকের audited financial statements ২০২৫, capital adequacy ratio (CRAR): ৮.৪২ % (৩১ ডিসেম্বর ২০২৫) (১২.৫০)। United Commercial ব্যাংক PLC (UCB) পরিকল্পনা issue another subordinated বন্ড strengthen: ১,০০০ কোটি (৮ ডিসেম্বর ২০২৬) (২০২৫)। auditor capital shortfall: ২,৬৫৯.৬৪ কোটি (৮ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "According ব্যাংকের audited financial statements ২০২৫, capital adequacy ratio (CRAR): ৮.৪২ % (৩১ ডিসেম্বর ২০২৫) (১২.৫০)।",
+        "United Commercial ব্যাংক PLC (UCB) পরিকল্পনা issue another subordinated বন্ড strengthen: ১,০০০ কোটি (৮ ডিসেম্বর ২০২৬) (২০২৫)।",
+        "auditor capital shortfall: ২,৬৫৯.৬৪ কোটি (৮ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ।"
+        },
+        {
+          "q": "According to the bank's audited financial statements for ২০২৫, its capital adequacy ratio (CRAR) on a solo basis stood at ______% as of ৩১ ডিসেম্বর ২০২৫, against the regulatory requirement of ১২.৫০%, including the capital conservation buffer. — Which number goes in the blank?",
+          "a": "৮.৪২ %"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "According ব্যাংকের audited financial statements ______ capital adequacy ratio (CRAR): ৮.৪২ % (৩১ ডিসেম্বর ২০২৫) (১২.৫০)।",
+          "answer": "২০২৫,"
+        },
+        {
+          "cloze": "United Commercial ব্যাংক PLC (UCB) পরিকল্পনা issue another subordinated বন্ড strengthen: ______ কোটি (৮ ডিসেম্বর ২০২৬) (২০২৫)।",
+          "answer": "১,০০০"
+        }
+      ],
+      "keywords": [
+        "plans",
+        "০০০cr",
+        "bond",
+        "amid",
+        "capital"
+      ],
+      "detail": "UCB plans টাকা১,০০০cr bond amid capital shortfall (৮ ডিসেম্বর ২০২৬)। According ব্যাংকের audited financial statements ২০২৫, capital adequacy ratio (CRAR): ৮.৪২ % (৩১ ডিসেম্বর ২০২৫) (১২.৫০)। [পটভূমি] বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ। মনে রাখুন: United Commercial ব্যাংক PLC (UCB) পরিকল্পনা issue another subordinated বন্ড strengthen: ১,০০০ কোটি (৮ ডিসেম্বর ২০২৬) (২০২৫)।"
+    },
+    "CA12": {
+      "headline": "Moody's slaps 'Very Weak+' macro rating on Bangladesh as economic woes weigh on banks",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/09/15/moodys-and-bangladesh.jpg",
+      "summary": "latest assessment, released ( ), Moody's warned that দেশের growing macroeconomic (৭ ডিসেম্বর ২০২৬)। Credit প্রবৃদ্ধি just during first six মাস ২০২৬, reflecting subdued: ৪.৩ % (৮ ডিসেম্বর ২০২৬)। non-performing loans unclassified rescheduled loans together accounted total banking: ৪৫ % (৮ ডিসেম্বর ২০২৬) (২০২৫)।",
+      "why_it_matters": "বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ।",
+      "exam_facts": "latest assessment, released ( ), Moody's warned that দেশের growing macroeconomic (৭ ডিসেম্বর ২০২৬)। Credit প্রবৃদ্ধি just during first six মাস ২০২৬, reflecting subdued: ৪.৩ % (৮ ডিসেম্বর ২০২৬)। non-performing loans unclassified rescheduled loans together accounted total banking: ৪৫ % (৮ ডিসেম্বর ২০২৬) (২০২৫)।",
+      "key_people": "",
+      "figures": "৭; ৪.৩ % (৮ ডিসেম্বর ২০২৬); ৪৫ % (৮ ডিসেম্বর ২০২৬); ১২ (৮ ডিসেম্বর ২০২৬); ৩১ % (৮ ডিসেম্বর ২০২৬)",
+      "one_liner": "Moody's দেশের ৭ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "In its latest assessment, released ( ), Moody's warned that the country's…",
+          "value": "৭",
+          "original": "latest assessment, released ( ), Moody's warned that দেশের growing macroeconomic (৭ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Credit growth fell to just during the first six months of ২০২৬,…",
+          "value": "৪.৩ %",
+          "original": "Credit প্রবৃদ্ধি just during first six মাস ২০২৬, reflecting subdued: ৪.৩ % (৮ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Reported non-performing loans and unclassified rescheduled loans together accounted for around of…",
+          "value": "৪৫ %",
+          "original": "non-performing loans unclassified rescheduled loans together accounted total banking: ৪৫ % (৮ ডিসেম্বর ২০২৬) (২০২৫)।"
+        },
+        {
+          "label": "Moody's expects credit growth to recover gradually over the next to ১৮…",
+          "value": "১২",
+          "original": "latest assessment, released ( ), Moody's warned that দেশের growing macroeconomic (৭ ডিসেম্বর ২০২৬)। Credit প্রবৃদ্ধি just during first six মাস ২০২৬, reflecting subdued: ৪.৩ % (৮ ডিসেম্বর ২০২৬)। non-performing loans unclassified rescheduled loans together accounted total banking: ৪৫ % (৮ ডিসেম্বর ২০২৬) (২০২৫)।"
+        }
+      ],
+      "what_happened": [
+        "latest assessment, released ( ), Moody's warned that দেশের growing macroeconomic (৭ ডিসেম্বর ২০২৬)।",
+        "Credit প্রবৃদ্ধি just during first six মাস ২০২৬, reflecting subdued: ৪.৩ % (৮ ডিসেম্বর ২০২৬)।",
+        "non-performing loans unclassified rescheduled loans together accounted total banking: ৪৫ % (৮ ডিসেম্বর ২০২৬) (২০২৫)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ।"
+        },
+        {
+          "q": "In its latest assessment, released ( ), Moody's warned that the country's growing macroeconomic কী (৭ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "In its latest assessment, released yesterday (৭ ডিসেম্বর), Moody's warned that the country's growing macroeconomic vulnerabilities are compounding existing weaknesses in its banking sector."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "latest assessment, released ( ), Moody's warned that দেশের growing macroeconomic (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৭"
+        },
+        {
+          "cloze": "Credit প্রবৃদ্ধি just during first six মাস ______ reflecting subdued: ৪.৩ % (৮ ডিসেম্বর ২০২৬)।",
+          "answer": "২০২৬,"
+        }
+      ],
+      "keywords": [
+        "moody's",
+        "slaps",
+        "weak",
+        "macro",
+        "rating"
+      ],
+      "detail": "Moody's slaps 'Very Weak+' macro rating on Bangladesh as economic woes weigh on banks (৮ ডিসেম্বর ২০২৬)। latest assessment, released ( ), Moody's warned that দেশের growing macroeconomic (৭ ডিসেম্বর ২০২৬)। [পটভূমি] বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ। মনে রাখুন: Credit প্রবৃদ্ধি just during first six মাস ২০২৬, reflecting subdued: ৪.৩ % (৮ ডিসেম্বর ২০২৬)।"
+    },
+    "CA13": {
+      "headline": "BSEC approves Runner Autos টাকা২৫০cr preference share issuance plan",
+      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/04/09/runner_automobile.jpg",
+      "summary": "commission capital-raising proposal বৈঠক ( ), according (৮ ডিসেম্বর ২০২৬)। বাংলাদেশ Securities Exchange Commission (BSEC) Runner Automobiles PLC's পরিকল্পনা raise: ২৫০ কোটি (৮ ডিসেম্বর ২০২৬)। Runner Automobiles নিযুক্ত Green Delta Capital Limited mandated lead arranger: ২৫০ কোটি (৮ ডিসেম্বর ২০২৬)।",
+      "why_it_matters": "পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে।",
+      "exam_facts": "commission capital-raising proposal বৈঠক ( ), according (৮ ডিসেম্বর ২০২৬)। বাংলাদেশ Securities Exchange Commission (BSEC) Runner Automobiles PLC's পরিকল্পনা raise: ২৫০ কোটি (৮ ডিসেম্বর ২০২৬)। Runner Automobiles নিযুক্ত Green Delta Capital Limited mandated lead arranger: ২৫০ কোটি (৮ ডিসেম্বর ২০২৬)।",
+      "key_people": "",
+      "figures": "৮; ২৫০ crore (৮ ডিসেম্বর ২০২৬); ৫৯ (৮ ডিসেম্বর ২০২৬)",
+      "one_liner": "বৈঠক ৮ ডিসেম্বর ২০২৬।",
+      "key_facts": [
+        {
+          "label": "commission approved the capital-raising proposal at a meeting held ( ), according…",
+          "value": "৮",
+          "original": "commission capital-raising proposal বৈঠক ( ), according (৮ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Bangladesh Securities and Exchange Commission (BSEC) has approved Runner Automobiles PLC's plan…",
+          "value": "২৫০ crore",
+          "original": "বাংলাদেশ Securities Exchange Commission (BSEC) Runner Automobiles PLC's পরিকল্পনা raise: ২৫০ কোটি (৮ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Runner Automobiles has appointed Green Delta Capital Limited as the mandated lead…",
+          "value": "২৫০ crore",
+          "original": "Runner Automobiles নিযুক্ত Green Delta Capital Limited mandated lead arranger: ২৫০ কোটি (৮ ডিসেম্বর ২০২৬)।"
+        },
+        {
+          "label": "Following the regulatory approval, Runner Automobiles shares traded at around each on…",
+          "value": "৫৯",
+          "original": "commission capital-raising proposal বৈঠক ( ), according (৮ ডিসেম্বর ২০২৬)। বাংলাদেশ Securities Exchange Commission (BSEC) Runner Automobiles PLC's পরিকল্পনা raise: ২৫০ কোটি (৮ ডিসেম্বর ২০২৬)। Runner Automobiles নিযুক্ত Green Delta Capital Limited mandated lead arranger: ২৫০ কোটি (৮ ডিসেম্বর ২০২৬)।"
+        }
+      ],
+      "what_happened": [
+        "commission capital-raising proposal বৈঠক ( ), according (৮ ডিসেম্বর ২০২৬)।",
+        "বাংলাদেশ Securities Exchange Commission (BSEC) Runner Automobiles PLC's পরিকল্পনা raise: ২৫০ কোটি (৮ ডিসেম্বর ২০২৬)।",
+        "Runner Automobiles নিযুক্ত Green Delta Capital Limited mandated lead arranger: ২৫০ কোটি (৮ ডিসেম্বর ২০২৬)।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে।"
+        },
+        {
+          "q": "commission approved the capital-raising proposal at a meeting held ( ), according to a কী (৮ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "The commission approved the capital-raising proposal at a meeting held today (৮ ডিসেম্বর), according to a press release."
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "commission capital-raising proposal বৈঠক ( ), according (______ ডিসেম্বর ২০২৬)।",
+          "answer": "৮"
+        },
+        {
+          "cloze": "বাংলাদেশ Securities Exchange Commission (BSEC) Runner Automobiles PLC's পরিকল্পনা raise: ______ কোটি (৮ ডিসেম্বর ২০২৬)।",
+          "answer": "২৫০"
+        }
+      ],
+      "keywords": [
+        "bsec",
+        "approves",
+        "runner",
+        "autos",
+        "tk২৫০cr"
+      ],
+      "detail": "BSEC approves Runner Autos টাকা২৫০cr preference share issuance plan (৮ ডিসেম্বর ২০২৬)। commission capital-raising proposal বৈঠক ( ), according (৮ ডিসেম্বর ২০২৬)। [পটভূমি] পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে। মনে রাখুন: বাংলাদেশ Securities Exchange Commission (BSEC) Runner Automobiles PLC's পরিকল্পনা raise: ২৫০ কোটি (৮ ডিসেম্বর ২০২৬)।"
+    },
+    "CA14": {
+      "headline": "Zelenskyy urges US to put more pressure on Russia amid aid uncertainty",
+      "image_url": "",
+      "summary": "Meanwhile, Civil Protection Shelter Coalition Ukraine, comprising European দেশগুলো international organisations: ২৫ (১১৫; ১২৪)। Ukraine's State Emergency Service that people Ukrainian-controlled territories access: ৫৫ শতাংশ। Another Russian strike targeting civilian infrastructure outskirts Vinnytsia killed তিন people: ১৬।",
+      "why_it_matters": "প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।",
+      "exam_facts": "Meanwhile, Civil Protection Shelter Coalition Ukraine, comprising European দেশগুলো international organisations: ২৫ (১১৫; ১২৪)। Ukraine's State Emergency Service that people Ukrainian-controlled territories access: ৫৫ শতাংশ। Another Russian strike targeting civilian infrastructure outskirts Vinnytsia killed তিন people: ১৬।",
+      "key_people": "",
+      "figures": "২৫; ৫৫ percent; ১৬; ৫৯; ২৭",
+      "one_liner": "Meanwhile Civil Protection Shelter Coalition Ukraine European দেশগুলো ২৫ ১১৫; ১২৪।",
+      "key_facts": [
+        {
+          "label": "Meanwhile, the Civil Protection Shelter Coalition for Ukraine, comprising European countries and…",
+          "value": "২৫",
+          "original": "Meanwhile, Civil Protection Shelter Coalition Ukraine, comprising European দেশগুলো international organisations: ২৫ (১১৫; ১২৪)।"
+        },
+        {
+          "label": "Ukraine's State Emergency Service reported that around of people in Ukrainian-controlled territories…",
+          "value": "৫৫ percent",
+          "original": "Ukraine's State Emergency Service that people Ukrainian-controlled territories access: ৫৫ শতাংশ।"
+        },
+        {
+          "label": "Another Russian strike targeting civilian infrastructure on the outskirts of Vinnytsia killed…",
+          "value": "১৬",
+          "original": "Another Russian strike targeting civilian infrastructure outskirts Vinnytsia killed তিন people: ১৬।"
+        },
+        {
+          "label": "Russia's Defence Ministry, meanwhile, said its forces intercepted Ukrainian drones over several…",
+          "value": "৫৯",
+          "original": "Meanwhile, Civil Protection Shelter Coalition Ukraine, comprising European দেশগুলো international organisations: ২৫ (১১৫; ১২৪)। Ukraine's State Emergency Service that people Ukrainian-controlled territories access: ৫৫ শতাংশ। Another Russian strike targeting civilian infrastructure outskirts Vinnytsia killed তিন people: ১৬।"
+        }
+      ],
+      "what_happened": [
+        "Meanwhile, Civil Protection Shelter Coalition Ukraine, comprising European দেশগুলো international organisations: ২৫ (১১৫; ১২৪)।",
+        "Ukraine's State Emergency Service that people Ukrainian-controlled territories access: ৫৫ শতাংশ।",
+        "Another Russian strike targeting civilian infrastructure outskirts Vinnytsia killed তিন people: ১৬।"
+      ],
+      "exam_qa": [
+        {
+          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+          "a": "[পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।"
+        },
+        {
+          "q": "Meanwhile, the Civil Protection Shelter Coalition for Ukraine, comprising ______ European countries and international organisations, pledged ১১৫ million euros ($১২৪ million) to build bunkers and provide mobile shelters, Zelenskyy said. — Which number goes in the blank?",
+          "a": "২৫"
+        }
+      ],
+      "recall_cards": [
+        {
+          "cloze": "Meanwhile, Civil Protection Shelter Coalition Ukraine, comprising European দেশগুলো international organisations: ______ (১১৫; ১২৪)।",
+          "answer": "২৫"
+        },
+        {
+          "cloze": "Ukraine's State Emergency Service that people Ukrainian-controlled territories access: ______ শতাংশ।",
+          "answer": "৫৫"
+        }
+      ],
+      "keywords": [
+        "zelenskyy",
+        "urges",
+        "pressure",
+        "russia",
+        "amid"
+      ],
+      "detail": "Zelenskyy urges US to put more pressure on Russia amid aid uncertainty (৮ ডিসেম্বর ২০২৬)। Meanwhile, Civil Protection Shelter Coalition Ukraine, comprising European দেশগুলো international organisations: ২৫ (১১৫; ১২৪)। [পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ। মনে রাখুন: Ukraine's State Emergency Service that people Ukrainian-controlled territories access: ৫৫ শতাংশ।"
+    },
+    "CA15": {
+      "headline": "The Liberation War: Historical legacy, present responsibilities and future aspirations",
+      "image_url": "",
+      "summary": "The history of Bangladesh’s Liberation War must be preserved beyond partisan interests, and the promises of independence must be translated into the realities of public life ...",
+      "why_it_matters": "মতামত: The history of Bangladesh’s Liberation War must be preserved beyond partisan interests, and the promises of independence must be translated into the realities of public life ...",
+      "exam_facts": "The history of Bangladesh’s Liberation War must be preserved beyond partisan interests, and the promises of independence must be translated into the realities of public life ...",
+      "key_people": "",
+      "figures": "প্রকাশিত ৭ ডিসেম্বর ২০২৬.",
+      "one_liner": "Bangladesh’s Liberation War।",
+      "key_facts": [
+        {
+          "label": "মতামত",
+          "value": "The Business Standard",
+          "original": "The history of Bangladesh’s Liberation War must be preserved beyond partisan interests, and the promises of independence must be translated into the realities of public life ..."
+        }
+      ],
+      "what_happened": [
+        "The history of Bangladesh’s Liberation War must be preserved beyond partisan interests, and the promises of independence must be translated into the realities of public life ..."
+      ],
+      "exam_qa": [
+        {
+          "q": "এই সম্পাদকীয়ের মূল বক্তব্য কী?",
+          "a": "The history of Bangladesh’s Liberation War must be preserved beyond partisan interests, and the promises of independence must be translated into the realities of public life ..."
+        },
+        {
+          "q": "কোন প্রকাশনা এই সম্পাদকীয়টি প্রকাশ করেছে?",
+          "a": "The Business Standard"
+        }
+      ],
+      "recall_cards": [],
+      "keywords": [
+        "liberation",
+        "historical",
+        "legacy",
+        "present",
+        "responsibilities"
+      ],
+      "detail": "The history of Bangladesh’s Liberation War must be preserved beyond partisan interests, and the promises of independence must be translated into the realities of public life ..."
+    }
+  },
+  "mcqs": {
+    "1": {
+      "question": "‘inclusion’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "পরিষদ; সমাবেশ",
+        "B": "প্রতিবন্ধিতা; অক্ষমতা",
+        "C": "জনসংখ্যা",
+        "D": "অন্তর্ভুক্তি"
+      },
+      "explanation": "‘inclusion’ মানে অন্তর্ভুক্তি।"
+    },
+    "2": {
+      "question": "‘campaign’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "অভিযান; প্রচারণা",
+        "B": "রিট",
+        "C": "পদত্যাগ",
+        "D": "মুদ্রা"
+      },
+      "explanation": "‘campaign’ মানে অভিযান; প্রচারণা।"
+    },
+    "3": {
+      "question": "‘population’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "পরিষদ; সমাবেশ",
+        "B": "প্রতিবন্ধিতা; অক্ষমতা",
+        "C": "জনসংখ্যা",
+        "D": "কাস্টমস; শুল্ক বিভাগ"
+      },
+      "explanation": "‘population’ মানে জনসংখ্যা।"
+    },
+    "4": {
+      "question": "‘evidence’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "ইকুইটি; ন্যায্যতা",
+        "B": "গণতন্ত্র",
+        "C": "সম্প্রসারণ",
+        "D": "প্রমাণ; সাক্ষ্য"
+      },
+      "explanation": "‘evidence’ মানে প্রমাণ; সাক্ষ্য।"
+    },
+    "5": {
+      "question": "‘customs’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "পরিষদ; সমাবেশ",
+        "B": "প্রতিবন্ধিতা; অক্ষমতা",
+        "C": "জনসংখ্যা",
+        "D": "কাস্টমস; শুল্ক বিভাগ"
+      },
+      "explanation": "‘customs’ মানে কাস্টমস; শুল্ক বিভাগ।"
+    },
+    "6": {
+      "question": "‘equity’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "পরিষদ; সমাবেশ",
+        "B": "প্রতিবন্ধিতা; অক্ষমতা",
+        "C": "ইকুইটি; ন্যায্যতা",
+        "D": "জনসংখ্যা"
+      },
+      "explanation": "‘equity’ মানে ইকুইটি; ন্যায্যতা।"
+    },
+    "7": {
+      "question": "‘writ’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "রিট",
+        "B": "পরিষদ; সমাবেশ",
+        "C": "প্রতিবন্ধিতা; অক্ষমতা",
+        "D": "জনসংখ্যা"
+      },
+      "explanation": "‘writ’ মানে রিট।"
+    },
+    "8": {
+      "question": "‘disability’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "পরিষদ; সমাবেশ",
+        "B": "জরুরি পরিস্থিতি; জরুরি অবস্থা",
+        "C": "প্রতিবন্ধিতা; অক্ষমতা",
+        "D": "উপস্থিতি"
+      },
+      "explanation": "‘disability’ মানে প্রতিবন্ধিতা; অক্ষমতা।"
+    },
+    "9": {
+      "question": "‘emergency’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "পরিষদ; সমাবেশ",
+        "B": "প্রতিবন্ধিতা; অক্ষমতা",
+        "C": "জনসংখ্যা",
+        "D": "জরুরি পরিস্থিতি; জরুরি অবস্থা"
+      },
+      "explanation": "‘emergency’ মানে জরুরি পরিস্থিতি; জরুরি অবস্থা।"
+    },
+    "10": {
+      "question": "‘assembly’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "পরিষদ; সমাবেশ",
+        "B": "উন্নতি; বৃদ্ধি",
+        "C": "কাঠামোগত",
+        "D": "মূল্যায়ন"
+      },
+      "explanation": "‘assembly’ মানে পরিষদ; সমাবেশ।"
+    },
+    "11": {
+      "question": "‘hybrid vehicles’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "হাইব্রিড যানবাহন",
+        "B": "পরিবার কল্যাণ",
+        "C": "জাতিসংঘের শান্তিরক্ষা কার্যক্রম",
+        "D": "মার্কিন সিনেট"
+      },
+      "explanation": "‘hybrid vehicles’ বলতে হাইব্রিড যানবাহন বোঝায়।"
+    },
+    "12": {
+      "question": "‘courtesy call’ বলতে কী বোঝায়?",
+      "options": {
+        "A": "ব্যাংক হিসাব",
+        "B": "প্রবাসী বাংলাদেশি",
+        "C": "সৌজন্য সাক্ষাৎ",
+        "D": "সরকারি উদ্যোগ"
+      },
+      "explanation": "‘courtesy call’ বলতে সৌজন্য সাক্ষাৎ বোঝায়।"
+    },
+    "13": {
+      "question": "The deficit stood at $______ billion in the corresponding period of the previous fiscal year, according to a Bangladesh Bank report released today (৭ ডিসেম্বর). — Which number goes in the blank?",
+      "options": {
+        "A": "০.৯৩ billion",
+        "B": "১.১৩ billion",
+        "C": "১.২৯ billion",
+        "D": "১.০৩ billion"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "14": {
+      "question": "Exports rose ______% in নভেম্বর from a year earlier, customs data showed on Tuesday, roughly in line with a Reuters poll forecast of a ৩০.৫% increase, although down from অক্টোবর's ৩৫.২% surge — Which number goes in the blank?",
+      "options": {
+        "A": "৩০.২ %",
+        "B": "২৭.২ %",
+        "C": "৩৩.২ %",
+        "D": "৩৭.৮ %"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "15": {
+      "question": "Bangladesh's exports to Turkey surge record ______% in জুলাই-নভেম্বর — Which number goes in the blank?",
+      "options": {
+        "A": "৬২.৪৯ %",
+        "B": "৭৬.৩৭ %",
+        "C": "৮৬.৭৯ %",
+        "D": "৬৯.৪৩ %"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "16": {
+      "question": "ফলে ৪ ডিসেম্বর ভোট হয়েছিল মোট ______ আসনে।— শূন্যস্থানে কোন সংখ্যাটি বসবে?",
+      "options": {
+        "A": "৮০",
+        "B": "৯৫",
+        "C": "১০০",
+        "D": "১২০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "17": {
+      "question": "Bangladesh records ______nd mpox case as another Saudi returnee tests positive — Which number goes in the blank?",
+      "options": {
+        "A": "৩",
+        "B": "২",
+        "C": "৪",
+        "D": "১"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "18": {
+      "question": "The three initiatives are the Upazila Health Complex Expansion Project, costing টাকা______ crore; the Construction, Reconstruction and Renovation of Primary Healthcare Infrastructure at Union and Ward Levels Project, worth টাকা১৩,৫৫৬.০২ crore; and the Tuberculosis, HIV/AIDS and Malaria Control Project, with an allocation of টাকা৩,৩৬২.৮৩ crore. — Which number goes in the blank?",
+      "options": {
+        "A": "৪৪,৭৫২.৩৪ crore",
+        "B": "৪০,২৭৭.১১ crore",
+        "C": "৪৯,২২৭.৫৭ crore",
+        "D": "৫৫,৯৪০.৪২ crore"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "19": {
+      "question": "Presenting the research findings, the BER research team said the study was conducted using data collected from ______ branches of microfinance institutions across the country's eight divisions and ১,১৬৭ borrowers, including ১,১১২ women. — Which number goes in the blank?",
+      "options": {
+        "A": "৬০",
+        "B": "৭১",
+        "C": "৮০",
+        "D": "৯০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "20": {
+      "question": "The Asian Development Bank (ADB) has signed a $______ million loan agreement with the government to modernise Bangladesh's power distribution network in fast-growing industrial and urban areas around Dhaka. — Which number goes in the blank?",
+      "options": {
+        "A": "১৯০ million",
+        "B": "২০০ million",
+        "C": "২১০ million",
+        "D": "২২০ million"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "21": {
+      "question": "Under the ১৯৯৬ agreement, Bangladesh and India share the Ganges water at Farakka during the dry season, from ১ জানুয়ারি to ______ মে each year. — Which number goes in the blank?",
+      "options": {
+        "A": "২০",
+        "B": "৪০",
+        "C": "৩১",
+        "D": "৫০"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "22": {
+      "question": "According to the bank's audited financial statements for ২০২৫, its capital adequacy ratio (CRAR) on a solo basis stood at ______% as of ৩১ ডিসেম্বর ২০২৫, against the regulatory requirement of ১২.৫০%, including the capital conservation buffer. — Which number goes in the blank?",
+      "options": {
+        "A": "৭.৫৮ %",
+        "B": "৯.২৬ %",
+        "C": "৮.৪২ %",
+        "D": "১০.৫৩ %"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "23": {
+      "question": "Credit growth fell to just ______% during the first six months of ২০২৬, reflecting subdued investment demand, high borrowing costs, and growing risk aversion among banks amid rising non-performing loans and severely weakened capital positions. — Which number goes in the blank?",
+      "options": {
+        "A": "৩.৯ %",
+        "B": "৪.৩ %",
+        "C": "৪.৭ %",
+        "D": "৫.৪ %"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "24": {
+      "question": "The Bangladesh Securities and Exchange Commission (BSEC) has approved Runner Automobiles PLC's plan to raise টাকা______ crore through the issuance of preference shares to finance its electric vehicle (EV) manufacturing project in partnership with Chinese automaker BYD. — Which number goes in the blank?",
+      "options": {
+        "A": "২৪০ crore",
+        "B": "২৬০ crore",
+        "C": "২৭০ crore",
+        "D": "২৫০ crore"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    },
+    "25": {
+      "question": "Ukraine's State Emergency Service reported that around ______ percent of people in Ukrainian-controlled territories have access to shelters during emergencies. — Which number goes in the blank?",
+      "options": {
+        "A": "৪০ percent",
+        "B": "৫৫ percent",
+        "C": "৬০ percent",
+        "D": "৮০ percent"
+      },
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    }
+  }
+}
