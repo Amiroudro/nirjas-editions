@@ -6,40 +6,41 @@
   "note": "Bengali overlay rendered from the v2 engine's Bangla fact lines (fact_lines) and sanitised v2 questions. Figures, dates, names and money are rendered in authentic Bengali: Bangla digits, Bangla month names, Taka as টাকা/কোটি/লাখ, and Bengali transliterations of proper nouns. Source publication names stay as in English. English fallback is disabled for this overlay (english_fallback_allowed is false).",
   "stories": {
     "CA01": {
-      "headline": "RMG exports see slight decline amid unrest; overall নভেম্বর exports rise ৩%",
+      "headline": "অস্থিরতার মধ্যে আরএমজি রপ্তানি সামান্য কমেছে; নভেম্বরে সামগ্রিক রপ্তানি ৩% বেড়েছে",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/24/bangladesh-export.jpg",
-      "summary": "figures released রপ্তানি (Export) Promotion Bureau (EPB) ( ) (১ ডিসেম্বর ২০২৬)। Mahmud Hasan Khan, রাষ্ট্রপতি বাংলাদেশ Garment Manufacturers Exporters Association (BGMEA), told: ৯০০ (২ ডিসেম্বর ২০২৬) (১; ২৮)। According EPB, বাংলাদেশ exported garment products worth global বাজার: ৩.১৩ বিলিয়ন (২ ডিসেম্বর ২০২৬) (৩.১৪)।",
+      "summary": "নভেম্বরে রপ্তানি ৩% বেড়েছে। বিজিএমইএ সভাপতি মাহমুদ হাসান খান দ্য বিজনেস স্ট্যান্ডার্ডকে বলেন, নভেম্বরে সাম্প্রতিক শ্রম অসন্তোষে শিল্পের প্রায় ৯০০টি কারখানায় ১ থেকে ২৮ দিন উৎপাদন ব্যাহত হয়েছে। ইপিবির তথ্য অনুযায়ী, নভেম্বরে বাংলাদেশ বিশ্ববাজারে ৩.১৩ বিলিয়ন ডলারের পোশাক পণ্য রপ্তানি করেছে, যা গত বছরের একই মাসে ছিল ৩.১৪ বিলিয়ন ডলার। নভেম্বরে পোশাক রপ্তানি ০.৪০% কমেছে।",
       "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "figures released রপ্তানি (Export) Promotion Bureau (EPB) ( ) (১ ডিসেম্বর ২০২৬)। Mahmud Hasan Khan, রাষ্ট্রপতি বাংলাদেশ Garment Manufacturers Exporters Association (BGMEA), told: ৯০০ (২ ডিসেম্বর ২০২৬) (১; ২৮)। According EPB, বাংলাদেশ exported garment products worth global বাজার: ৩.১৩ বিলিয়ন (২ ডিসেম্বর ২০২৬) (৩.১৪)।",
+      "exam_facts": "নভেম্বরে রপ্তানি ৩% বেড়েছে। বিজিএমইএ সভাপতি মাহমুদ হাসান খান দ্য বিজনেস স্ট্যান্ডার্ডকে বলেন, নভেম্বরে সাম্প্রতিক শ্রম অসন্তোষে শিল্পের প্রায় ৯০০টি কারখানায় ১ থেকে ২৮ দিন উৎপাদন ব্যাহত হয়েছে। ইপিবির তথ্য অনুযায়ী, নভেম্বরে বাংলাদেশ বিশ্ববাজারে ৩.১৩ বিলিয়ন ডলারের পোশাক পণ্য রপ্তানি করেছে, যা গত বছরের একই মাসে ছিল ৩.১৪ বিলিয়ন ডলার। নভেম্বরে পোশাক রপ্তানি ০.৪০% কমেছে।",
       "key_people": "",
-      "figures": "১; ৯০০ (২ ডিসেম্বর ২০২৬); ৩.১৩ billion (২ ডিসেম্বর ২০২৬); ৩ % (২ ডিসেম্বর ২০২৬); ০.৪০ % (২ ডিসেম্বর ২০২৬)",
-      "one_liner": "রপ্তানি Promotion Bureau ১ ডিসেম্বর ২০২৬।",
+      "figures": "৩%; ৯০০; ৩.১৩ বিলিয়ন ডলার; ০.৪০%",
+      "one_liner": "নভেম্বরে রপ্তানি ৩% বেড়েছে। বিজিএমইএ সভাপতি মাহমুদ হাসান খান দ্য বিজনেস স্ট্যান্ডার্ডকে বলেন, নভেম্বরে সাম্প্রতিক শ্রম অসন্তোষে শিল্পের প্রায় ৯০০টি কারখানায় ১ থেকে ২৮ দিন উৎপাদন ব্যাহত হয়েছে।",
       "key_facts": [
         {
-          "label": "figures were released by the Export Promotion Bureau (EPB) ( )",
-          "value": "১",
-          "original": "figures released রপ্তানি (Export) Promotion Bureau (EPB) ( ) (১ ডিসেম্বর ২০২৬)।"
+          "label": "রপ্তানি কত বেড়েছে?",
+          "value": "৩%",
+          "original": "নভেম্বরে রপ্তানি ৩% বেড়েছে।"
         },
         {
-          "label": "Mahmud Hasan Khan, president of the Bangladesh Garment Manufacturers and Exporters Association…",
-          "value": "৯০০",
-          "original": "Mahmud Hasan Khan, রাষ্ট্রপতি বাংলাদেশ Garment Manufacturers Exporters Association (BGMEA), told: ৯০০ (২ ডিসেম্বর ২০২৬) (১; ২৮)।"
+          "label": "কতটি কারখানায় উৎপাদন ব্যাহত হয়েছে?",
+          "value": "প্রায় ৯০০",
+          "original": "বিজিএমইএ সভাপতি মাহমুদ হাসান খান দ্য বিজনেস স্ট্যান্ডার্ডকে বলেন, নভেম্বরে সাম্প্রতিক শ্রম অসন্তোষে শিল্পের প্রায় ৯০০টি কারখানায় ১ থেকে ২৮ দিন উৎপাদন ব্যাহত হয়েছে।"
         },
         {
-          "label": "According to the EPB, Bangladesh exported garment products worth to the global…",
-          "value": "৩.১৩ billion",
-          "original": "According EPB, বাংলাদেশ exported garment products worth global বাজার: ৩.১৩ বিলিয়ন (২ ডিসেম্বর ২০২৬) (৩.১৪)।"
+          "label": "পোশাক পণ্য কত?",
+          "value": "৩.১৩ বিলিয়ন ডলার",
+          "original": "ইপিবির তথ্য অনুযায়ী, নভেম্বরে বাংলাদেশ বিশ্ববাজারে ৩.১৩ বিলিয়ন ডলারের পোশাক পণ্য রপ্তানি করেছে, যা গত বছরের একই মাসে ছিল ৩.১৪ বিলিয়ন ডলার।"
         },
         {
-          "label": "RMG exports see slight decline amid unrest; overall নভেম্বর exports rise",
-          "value": "৩ %",
-          "original": "figures released রপ্তানি (Export) Promotion Bureau (EPB) ( ) (১ ডিসেম্বর ২০২৬)। Mahmud Hasan Khan, রাষ্ট্রপতি বাংলাদেশ Garment Manufacturers Exporters Association (BGMEA), told: ৯০০ (২ ডিসেম্বর ২০২৬) (১; ২৮)। According EPB, বাংলাদেশ exported garment products worth global বাজার: ৩.১৩ বিলিয়ন (২ ডিসেম্বর ২০২৬) (৩.১৪)।"
+          "label": "পোশাক রপ্তানি কত কমেছে?",
+          "value": "০.৪০%",
+          "original": "নভেম্বরে পোশাক রপ্তানি ০.৪০% কমেছে।"
         }
       ],
       "what_happened": [
-        "figures released রপ্তানি (Export) Promotion Bureau (EPB) ( ) (১ ডিসেম্বর ২০২৬)।",
-        "Mahmud Hasan Khan, রাষ্ট্রপতি বাংলাদেশ Garment Manufacturers Exporters Association (BGMEA), told: ৯০০ (২ ডিসেম্বর ২০২৬) (১; ২৮)।",
-        "According EPB, বাংলাদেশ exported garment products worth global বাজার: ৩.১৩ বিলিয়ন (২ ডিসেম্বর ২০২৬) (৩.১৪)।"
+        "নভেম্বরে রপ্তানি ৩% বেড়েছে।",
+        "বিজিএমইএ সভাপতি মাহমুদ হাসান খান দ্য বিজনেস স্ট্যান্ডার্ডকে বলেন, নভেম্বরে সাম্প্রতিক শ্রম অসন্তোষে শিল্পের প্রায় ৯০০টি কারখানায় ১ থেকে ২৮ দিন উৎপাদন ব্যাহত হয়েছে।",
+        "ইপিবির তথ্য অনুযায়ী, নভেম্বরে বাংলাদেশ বিশ্ববাজারে ৩.১৩ বিলিয়ন ডলারের পোশাক পণ্য রপ্তানি করেছে, যা গত বছরের একই মাসে ছিল ৩.১৪ বিলিয়ন ডলার।",
+        "নভেম্বরে পোশাক রপ্তানি ০.৪০% কমেছে।"
       ],
       "exam_qa": [
         {
@@ -53,11 +54,11 @@
       ],
       "recall_cards": [
         {
-          "cloze": "figures released রপ্তানি (Export) Promotion Bureau (EPB) ( ) (______ ডিসেম্বর ২০২৬)।",
-          "answer": "১"
+          "cloze": "নভেম্বরে রপ্তানি ______ বেড়েছে।",
+          "answer": "৩%"
         },
         {
-          "cloze": "Mahmud Hasan Khan, রাষ্ট্রপতি বাংলাদেশ Garment Manufacturers Exporters Association (BGMEA), told: ______ (২ ডিসেম্বর ২০২৬) (১; ২৮)।",
+          "cloze": "বিজিএমইএ সভাপতি মাহমুদ হাসান খান দ্য বিজনেস স্ট্যান্ডার্ডকে বলেন, নভেম্বরে সাম্প্রতিক শ্রম অসন্তোষে শিল্পের প্রায় ______টি কারখানায় ১ থেকে ২৮ দিন উৎপাদন ব্যাহত হয়েছে।",
           "answer": "৯০০"
         }
       ],
@@ -68,43 +69,45 @@
         "amid",
         "unrest"
       ],
-      "detail": "RMG exports see slight decline amid unrest; overall নভেম্বর exports rise ৩% (২ ডিসেম্বর ২০২৬)। figures released রপ্তানি (Export) Promotion Bureau (EPB) ( ) (১ ডিসেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: Mahmud Hasan Khan, রাষ্ট্রপতি বাংলাদেশ Garment Manufacturers Exporters Association (BGMEA), told: ৯০০ (২ ডিসেম্বর ২০২৬) (১; ২৮)।"
+      "detail": "নভেম্বরে রপ্তানি ৩% বেড়েছে। বিজিএমইএ সভাপতি মাহমুদ হাসান খান দ্য বিজনেস স্ট্যান্ডার্ডকে বলেন, নভেম্বরে সাম্প্রতিক শ্রম অসন্তোষে শিল্পের প্রায় ৯০০টি কারখানায় ১ থেকে ২৮ দিন উৎপাদন ব্যাহত হয়েছে। ইপিবির তথ্য অনুযায়ী, নভেম্বরে বাংলাদেশ বিশ্ববাজারে ৩.১৩ বিলিয়ন ডলারের পোশাক পণ্য রপ্তানি করেছে, যা গত বছরের একই মাসে ছিল ৩.১৪ বিলিয়ন ডলার। নভেম্বরে পোশাক রপ্তানি ০.৪০% কমেছে।"
     },
     "CA02": {
-      "headline": "Govt approves টাকা ৩৫৫bn fuel imports",
+      "headline": "জ্বালানি আমদানি ৩৫৫ বিলিয়ন টাকা অনুমোদন",
       "image_url": "",
-      "summary": "সরকার greenlighted জ্বালানি আমদানি worth more than secure supplies ২০২৭, including: ৩৫৫.৮ বিলিয়ন (২ ডিসেম্বর ২০২৬) (১.৪)। সরকার two packages gas oil containing sulphur Jet -১: ০.০০৫ শতাংশ (২ ডিসেম্বর ২০২৬)। Separately, committee cleared তিন fertiliser আমদানি: urea Saudi Arabia’s SABIC: ৪০,০০০ টন (২ ডিসেম্বর ২০২৬) (২.১; ৪৫০০০)।",
+      "summary": "সরকার ২০২৭ সালের সরবরাহ নিশ্চিত করতে ৩৫৫.৮ বিলিয়ন টাকার বেশি জ্বালানি আমদানিতে সবুজ সংকেত দিয়েছে, যার মধ্যে সৌদি আরব ও সংযুক্ত আরব আমিরাত থেকে ১.৪ মিলিয়ন টন অপরিশোধিত তেল রয়েছে। সরকার ০.০০৫ শতাংশ সালফারযুক্ত গ্যাস অয়েল ও জেট এ-১-এর দুটি প্যাকেজ অনুমোদন করেছে। আলাদাভাবে, কমিটি তিনটি সার আমদানি অনুমোদন করেছে, যার মধ্যে সৌদি আরবের সাবিক থেকে ৪০,০০০ টন ইউরিয়া রয়েছে। ইস্টার্ন রিফাইনারি পিএলসি সরকার-টু-সরকার চুক্তির আওতায় ২০২৭ সালে সৌদি আরামকো থেকে ৭৯.৫৯ বিলিয়ন টাকায় ৭০০,০০০ টন অ্যারাবিয়ান লাইট ক্রুড কিনবে।",
       "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "সরকার greenlighted জ্বালানি আমদানি worth more than secure supplies ২০২৭, including: ৩৫৫.৮ বিলিয়ন (২ ডিসেম্বর ২০২৬) (১.৪)। সরকার two packages gas oil containing sulphur Jet -১: ০.০০৫ শতাংশ (২ ডিসেম্বর ২০২৬)। Separately, committee cleared তিন fertiliser আমদানি: urea Saudi Arabia’s SABIC: ৪০,০০০ টন (২ ডিসেম্বর ২০২৬) (২.১; ৪৫০০০)।",
+      "exam_facts": "সরকার জ্বালানি আমদানি ৩৫৫ বিলিয়ন টাকা অনুমোদন করেছে। সরকার জ্বালানি আমদানি ৩৫৫.৮ বিলিয়ন টাকা অনুমোদন করেছে। সরকার ০.০০৫ শতাংশ সালফারযুক্ত গ্যাস অয়েল ও জেট এ-১-এর দুটি প্যাকেজ অনুমোদন করেছে। সরকার সার আমদানি ৪০,০০০ টন অনুমোদন করেছে। ইস্টার্ন রিফাইনারি ৭০০,০০০ টন অ্যারাবিয়ান লাইট ক্রুড কিনবে।",
       "key_people": "",
-      "figures": "৩৫৫.৮ billion (২ ডিসেম্বর ২০২৬); ০.০০৫ percent (২ ডিসেম্বর ২০২৬); ৪০,০০০ tonnes (২ ডিসেম্বর ২০২৬); ৩৫৫ (২ ডিসেম্বর ২০২৬); ৭০০,০০০ tonnes (২ ডিসেম্বর ২০২৬)",
-      "one_liner": "সরকার জ্বালানি আমদানি ২০২৭ ৩৫৫.৮ বিলিয়ন (২ ডিসেম্বর ২০২৬) ১.৪।",
+      "figures": "৩৫৫ বিলিয়ন টাকা; ৩৫৫.৮ বিলিয়ন টাকা; ০.০০৫ শতাংশ; ৪০,০০০ টন; ৭০০,০০০ টন",
+      "one_liner": "সরকার ২০২৭ সালের সরবরাহ নিশ্চিত করতে ৩৫৫.৮ বিলিয়ন টাকার বেশি জ্বালানি আমদানিতে সবুজ সংকেত দিয়েছে, যার মধ্যে সৌদি আরব ও সংযুক্ত আরব আমিরাত থেকে ১.৪ মিলিয়ন টন অপরিশোধিত তেল রয়েছে।",
       "key_facts": [
         {
-          "label": "government has greenlighted fuel imports worth more than to secure supplies for…",
-          "value": "৩৫৫.৮ billion",
-          "original": "সরকার greenlighted জ্বালানি আমদানি worth more than secure supplies ২০২৭, including: ৩৫৫.৮ বিলিয়ন (২ ডিসেম্বর ২০২৬) (১.৪)।"
+          "label": "জ্বালানি আমদানি কত?",
+          "value": "৩৫৫.৮ বিলিয়ন টাকা",
+          "original": "সরকার ২০২৭ সালের সরবরাহ নিশ্চিত করতে ৩৫৫.৮ বিলিয়ন টাকার বেশি জ্বালানি আমদানিতে সবুজ সংকেত দিয়েছে, যার মধ্যে সৌদি আরব ও সংযুক্ত আরব আমিরাত থেকে ১.৪ মিলিয়ন টন অপরিশোধিত তেল রয়েছে।"
         },
         {
-          "label": "government approved two packages for gas oil containing sulphur and Jet A-১",
-          "value": "০.০০৫ percent",
-          "original": "সরকার two packages gas oil containing sulphur Jet -১: ০.০০৫ শতাংশ (২ ডিসেম্বর ২০২৬)।"
+          "label": "সালফার কত?",
+          "value": "০.০০৫ শতাংশ",
+          "original": "সরকার ০.০০৫ শতাংশ সালফারযুক্ত গ্যাস অয়েল ও জেট এ-১-এর দুটি প্যাকেজ অনুমোদন করেছে।"
         },
         {
-          "label": "Separately, the committee cleared three fertiliser imports: of urea from Saudi Arabia’s…",
-          "value": "৪০,০০০ tonnes",
-          "original": "Separately, committee cleared তিন fertiliser আমদানি: urea Saudi Arabia’s SABIC: ৪০,০০০ টন (২ ডিসেম্বর ২০২৬) (২.১; ৪৫০০০)।"
+          "label": "সার আমদানি কত?",
+          "value": "৪০,০০০ টন",
+          "original": "সরকার সার আমদানি ৪০,০০০ টন অনুমোদন করেছে।"
         },
         {
-          "label": "Government approves bn fuel imports, including ১.৪mn tonnes of crude oil for…",
-          "value": "৩৫৫",
-          "original": "সরকার greenlighted জ্বালানি আমদানি worth more than secure supplies ২০২৭, including: ৩৫৫.৮ বিলিয়ন (২ ডিসেম্বর ২০২৬) (১.৪)। সরকার two packages gas oil containing sulphur Jet -১: ০.০০৫ শতাংশ (২ ডিসেম্বর ২০২৬)। Separately, committee cleared তিন fertiliser আমদানি: urea Saudi Arabia’s SABIC: ৪০,০০০ টন (২ ডিসেম্বর ২০২৬) (২.১; ৪৫০০০)।"
+          "label": "ইস্টার্ন রিফাইনারি কত টন অ্যারাবিয়ান লাইট ক্রুড কিনবে?",
+          "value": "৭০০,০০০ টন",
+          "original": "ইস্টার্ন রিফাইনারি পিএলসি সরকার-টু-সরকার চুক্তির আওতায় ২০২৭ সালে সৌদি আরামকো থেকে ৭৯.৫৯ বিলিয়ন টাকায় ৭০০,০০০ টন অ্যারাবিয়ান লাইট ক্রুড কিনবে।"
         }
       ],
       "what_happened": [
-        "সরকার greenlighted জ্বালানি আমদানি worth more than secure supplies ২০২৭, including: ৩৫৫.৮ বিলিয়ন (২ ডিসেম্বর ২০২৬) (১.৪)।",
-        "সরকার two packages gas oil containing sulphur Jet -১: ০.০০৫ শতাংশ (২ ডিসেম্বর ২০২৬)।",
-        "Separately, committee cleared তিন fertiliser আমদানি: urea Saudi Arabia’s SABIC: ৪০,০০০ টন (২ ডিসেম্বর ২০২৬) (২.১; ৪৫০০০)।"
+        "সরকার জ্বালানি আমদানি ৩৫৫ বিলিয়ন টাকা অনুমোদন করেছে।",
+        "সরকার জ্বালানি আমদানি ৩৫৫.৮ বিলিয়ন টাকা অনুমোদন করেছে।",
+        "সরকার ০.০০৫ শতাংশ সালফারযুক্ত গ্যাস অয়েল ও জেট এ-১-এর দুটি প্যাকেজ অনুমোদন করেছে।",
+        "সরকার সার আমদানি ৪০,০০০ টন অনুমোদন করেছে।",
+        "ইস্টার্ন রিফাইনারি ৭০০,০০০ টন অ্যারাবিয়ান লাইট ক্রুড কিনবে।"
       ],
       "exam_qa": [
         {
@@ -118,12 +121,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "সরকার greenlighted জ্বালানি আমদানি worth more than secure supplies ______ including: ৩৫৫.৮ বিলিয়ন (২ ডিসেম্বর ২০২৬) (১.৪)।",
-          "answer": "২০২৭,"
+          "cloze": "সরকার জ্বালানি আমদানি ______ অনুমোদন করেছে।",
+          "answer": "৩৫৫ বিলিয়ন টাকা"
         },
         {
-          "cloze": "সরকার two packages gas oil containing sulphur Jet -______: ০.০০৫ শতাংশ (২ ডিসেম্বর ২০২৬)।",
-          "answer": "১"
+          "cloze": "সরকার জ্বালানি আমদানি ______ অনুমোদন করেছে।",
+          "answer": "৩৫৫.৮ বিলিয়ন টাকা"
         }
       ],
       "keywords": [
@@ -133,43 +136,38 @@
         "fuel",
         "imports"
       ],
-      "detail": "Govt approves টাকা ৩৫৫bn fuel imports (২ ডিসেম্বর ২০২৬)। সরকার greenlighted জ্বালানি আমদানি worth more than secure supplies ২০২৭, including: ৩৫৫.৮ বিলিয়ন (২ ডিসেম্বর ২০২৬) (১.৪)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: সরকার two packages gas oil containing sulphur Jet -১: ০.০০৫ শতাংশ (২ ডিসেম্বর ২০২৬)।"
+      "detail": "সরকার জ্বালানি আমদানি ৩৫৫ বিলিয়ন টাকা অনুমোদন করেছে। সরকার জ্বালানি আমদানি ৩৫৫.৮ বিলিয়ন টাকা অনুমোদন করেছে। সরকার ০.০০৫ শতাংশ সালফারযুক্ত গ্যাস অয়েল ও জেট এ-১-এর দুটি প্যাকেজ অনুমোদন করেছে। সরকার সার আমদানি ৪০,০০০ টন অনুমোদন করেছে। ইস্টার্ন রিফাইনারি ৭০০,০০০ টন অ্যারাবিয়ান লাইট ক্রুড কিনবে।"
     },
     "CA03": {
-      "headline": "Bangladesh Bank sells $১৪৪m from reserves to restrain rising dollar rate",
+      "headline": "ডলারের দর ঠেকাতে রিজার্ভ থেকে ১৪৪ মিলিয়ন ডলার বিক্রি করেছে বাংলাদেশ ব্যাংক",
       "image_url": "",
-      "summary": "বাংলাদেশ ব্যাংক (Bangladesh Bank) sells m রিজার্ভ restrain rising dollar হার: ১৪৪ মার্কিন ডলার। বাংলাদেশ ব্যাংক ( ডিসেম্বর) sold $১৪৪ million বৈদেশিক মুদ্রা রিজার্ভ contain: ২ (১২৬)। Monday, বাংলাদেশ ব্যাংক sold dollars commercial ব্যাংকগুলো মাধ্যমে auction: ১২৪.৪৯।",
+      "summary": "বাংলাদেশ ব্যাংক আজ (২ ডিসেম্বর) বৈদেশিক মুদ্রার রিজার্ভ থেকে ১৪৪ মিলিয়ন ডলার বিক্রি করেছে, যাতে ডলারের দর নিয়ন্ত্রণে রাখা যায়; ডলারের দর এর আগে ১২৬ টাকা ছাড়িয়ে গিয়েছিল। সোমবার বাংলাদেশ ব্যাংক নিলামের মাধ্যমে বাণিজ্যিক ব্যাংকগুলোর কাছে প্রতি ডলার ১২৪.৪৯ টাকা দরে ডলার বিক্রি করেছে। এক সপ্তাহে ডলারের দর ১ টাকা বেড়েছে, যার ফলে বাংলাদেশ ব্যাংক পাঁচটি বাণিজ্যিক ব্যাংকের সঙ্গে সরকারি ঋণপত্রের (এলসি) সম্ভাব্য অর্থপ্রদান জটিলতা নিয়ে আলোচনা করেছে। কেন্দ্রীয় বৈদেশিক মুদ্রার রিজার্ভ ২৯.১২ বিলিয়ন ডলারে দাঁড়িয়েছে।",
       "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "বাংলাদেশ ব্যাংক (Bangladesh Bank) sells m রিজার্ভ restrain rising dollar হার: ১৪৪ মার্কিন ডলার। বাংলাদেশ ব্যাংক ( ডিসেম্বর) sold $১৪৪ million বৈদেশিক মুদ্রা রিজার্ভ contain: ২ (১২৬)। Monday, বাংলাদেশ ব্যাংক sold dollars commercial ব্যাংকগুলো মাধ্যমে auction: ১২৪.৪৯।",
+      "exam_facts": "বাংলাদেশ ব্যাংক ১৪৪ মিলিয়ন ডলার বিক্রি করেছে। ডলারের দর ১২৪.৪৯ টাকায় দাঁড়িয়েছে। কেন্দ্রীয় বৈদেশিক মুদ্রার রিজার্ভ ২৯.১২ বিলিয়ন ডলারে দাঁড়িয়েছে।",
       "key_people": "",
-      "figures": "১৪৪ USD; ২; ১২৪.৪৯; ১; ২৯.১২ billion",
-      "one_liner": "বাংলাদেশ ব্যাংক m রিজার্ভ হার ১৪৪ মার্কিন ডলার ২ ডিসেম্বর ২০২৬।",
+      "figures": "১৪৪ মিলিয়ন ডলার; ১২৪.৪৯ টাকা; ১ টাকা; ২৯.১২ বিলিয়ন ডলার",
+      "one_liner": "বাংলাদেশ ব্যাংক আজ (২ ডিসেম্বর) বৈদেশিক মুদ্রার রিজার্ভ থেকে ১৪৪ মিলিয়ন ডলার বিক্রি করেছে, যাতে ডলারের দর নিয়ন্ত্রণে রাখা যায়; ডলারের দর এর আগে ১২৬ টাকা ছাড়িয়ে গিয়েছিল। সোমবার বাংলাদেশ ব্যাংক নিলামের মাধ্যমে বাণিজ্যিক ব্যাংকগুলোর কাছে প্রতি ডলার ১২৪.৪৯ টাকা দরে ডলার বিক্রি করেছে।",
       "key_facts": [
         {
-          "label": "Bangladesh Bank sells m from reserves to restrain rising dollar rate",
-          "value": "১৪৪ USD",
-          "original": "বাংলাদেশ ব্যাংক (Bangladesh Bank) sells m রিজার্ভ restrain rising dollar হার: ১৪৪ মার্কিন ডলার।"
+          "label": "ডলার বিক্রি কত?",
+          "value": "১৪৪ মিলিয়ন ডলার",
+          "original": "বাংলাদেশ ব্যাংক ১৪৪ মিলিয়ন ডলার বিক্রি করেছে।"
         },
         {
-          "label": "Bangladesh Bank ( ডিসেম্বর) sold $১৪৪ million from its foreign exchange reserves…",
-          "value": "২",
-          "original": "বাংলাদেশ ব্যাংক ( ডিসেম্বর) sold $১৪৪ million বৈদেশিক মুদ্রা রিজার্ভ contain: ২ (১২৬)।"
+          "label": "ডলারের দর কত?",
+          "value": "১২৪.৪৯ টাকা",
+          "original": "ডলারের দর ১২৪.৪৯ টাকায় দাঁড়িয়েছে।"
         },
         {
-          "label": "On Monday, the Bangladesh Bank sold dollars to commercial banks through an…",
-          "value": "১২৪.৪৯",
-          "original": "Monday, বাংলাদেশ ব্যাংক sold dollars commercial ব্যাংকগুলো মাধ্যমে auction: ১২৪.৪৯।"
-        },
-        {
-          "label": "dollar rate rose by in a week, prompting Bangladesh Bank to discuss…",
-          "value": "১",
-          "original": "বাংলাদেশ ব্যাংক (Bangladesh Bank) sells m রিজার্ভ restrain rising dollar হার: ১৪৪ মার্কিন ডলার। বাংলাদেশ ব্যাংক ( ডিসেম্বর) sold $১৪৪ million বৈদেশিক মুদ্রা রিজার্ভ contain: ২ (১২৬)। Monday, বাংলাদেশ ব্যাংক sold dollars commercial ব্যাংকগুলো মাধ্যমে auction: ১২৪.৪৯।"
+          "label": "কেন্দ্রীয় বৈদেশিক মুদ্রার রিজার্ভ কত?",
+          "value": "২৯.১২ বিলিয়ন ডলার",
+          "original": "কেন্দ্রীয় বৈদেশিক মুদ্রার রিজার্ভ ২৯.১২ বিলিয়ন ডলারে দাঁড়িয়েছে।"
         }
       ],
       "what_happened": [
-        "বাংলাদেশ ব্যাংক (Bangladesh Bank) sells m রিজার্ভ restrain rising dollar হার: ১৪৪ মার্কিন ডলার।",
-        "বাংলাদেশ ব্যাংক ( ডিসেম্বর) sold $১৪৪ million বৈদেশিক মুদ্রা রিজার্ভ contain: ২ (১২৬)।",
-        "Monday, বাংলাদেশ ব্যাংক sold dollars commercial ব্যাংকগুলো মাধ্যমে auction: ১২৪.৪৯।"
+        "বাংলাদেশ ব্যাংক ১৪৪ মিলিয়ন ডলার বিক্রি করেছে।",
+        "ডলারের দর ১২৪.৪৯ টাকায় দাঁড়িয়েছে।",
+        "কেন্দ্রীয় বৈদেশিক মুদ্রার রিজার্ভ ২৯.১২ বিলিয়ন ডলারে দাঁড়িয়েছে।"
       ],
       "exam_qa": [
         {
@@ -178,17 +176,17 @@
         },
         {
           "q": "Bangladesh Bank sells $______m from reserves to restrain rising dollar rate — Which number goes in the blank?",
-          "a": "১৪৪ USD"
+          "a": "১৪৪ million"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "বাংলাদেশ ব্যাংক (Bangladesh Bank) sells m রিজার্ভ restrain rising dollar হার: ______ মার্কিন ডলার।",
-          "answer": "১৪৪"
+          "cloze": "বাংলাদেশ ব্যাংক ______ বিক্রি করেছে।",
+          "answer": "১৪৪ মিলিয়ন ডলার"
         },
         {
-          "cloze": "বাংলাদেশ ব্যাংক ( ডিসেম্বর) sold $______ million বৈদেশিক মুদ্রা রিজার্ভ contain: ২ (১২৬)।",
-          "answer": "১৪৪"
+          "cloze": "ডলারের দর ______য় দাঁড়িয়েছে।",
+          "answer": "১২৪.৪৯ টাকা"
         }
       ],
       "keywords": [
@@ -198,43 +196,40 @@
         "১৪৪m",
         "reserves"
       ],
-      "detail": "Bangladesh Bank sells $১৪৪m from reserves to restrain rising dollar rate (২ ডিসেম্বর ২০২৬)। বাংলাদেশ ব্যাংক (Bangladesh Bank) sells m রিজার্ভ restrain rising dollar হার: ১৪৪ মার্কিন ডলার। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: বাংলাদেশ ব্যাংক ( ডিসেম্বর) sold $১৪৪ million বৈদেশিক মুদ্রা রিজার্ভ contain: ২ (১২৬)।"
+      "detail": "বাংলাদেশ ব্যাংক ১৪৪ মিলিয়ন ডলার বিক্রি করেছে। ডলারের দর ১২৪.৪৯ টাকায় দাঁড়িয়েছে। কেন্দ্রীয় বৈদেশিক মুদ্রার রিজার্ভ ২৯.১২ বিলিয়ন ডলারে দাঁড়িয়েছে।"
     },
     "CA04": {
       "headline": "ত্রিপুরার পৌর নির্বাচনে বিজেপির বড় জয়, সন্ত্রাসের অভিযোগ কংগ্রেসের",
       "image_url": "",
-      "summary": "গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)। গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয় (২ ডিসেম্বর ২০২৬) (২)। ২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি (৩ ডিসেম্বর ২০২৬) (২০১৮)।",
+      "summary": "গত ২৭ নভেম্বর ত্রিপুরার ২১টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়। গতকাল ২ ডিসেম্বর নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয়। ২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি। রাজধানী আগরতলা পৌর নিগমের ৫১টি ওয়ার্ডের মধ্যে ৪৯টিতে জয় পেয়েছে বিজেপি। রাজ্যের ২১টি পৌরসভার ৩৪৫টি ওয়ার্ডের মধ্যে ৩২৬টিতেই জয় পেয়েছে দলটি।",
       "why_it_matters": "প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।",
-      "exam_facts": "গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)। গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয় (২ ডিসেম্বর ২০২৬) (২)। ২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি (৩ ডিসেম্বর ২০২৬) (২০১৮)।",
+      "exam_facts": "গত ২৭ নভেম্বর ত্রিপুরার ২১টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়। গতকাল ২ ডিসেম্বর নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয়। ২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি। রাজধানী আগরতলা পৌর নিগমের ৫১টি ওয়ার্ডের মধ্যে ৪৯টিতে জয় পেয়েছে বিজেপি। রাজ্যের ২১টি পৌরসভার ৩৪৫টি ওয়ার্ডের মধ্যে ৩২৬টিতেই জয় পেয়েছে দলটি।",
       "key_people": "",
-      "figures": "২১ (২৭ নভেম্বর ২০২৬); ২; ২০১৮; ৫১ (৩ ডিসেম্বর ২০২৬); ২১ (৩ ডিসেম্বর ২০২৬)",
-      "one_liner": "গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)।",
+      "figures": "২১; ৫১; ২১",
+      "one_liner": "গত ২৭ নভেম্বর ত্রিপুরার ২১টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়। গতকাল ২ ডিসেম্বর নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয়।",
       "key_facts": [
         {
-          "label": "গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়",
-          "value": "২১",
-          "original": "গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)।"
+          "label": "এটি কবে প্রকাশিত হয়েছে?",
+          "value": "৩ ডিসেম্বর ২০২৬",
+          "original": "গত ২৭ নভেম্বর ত্রিপুরার ২১টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়। গতকাল ২ ডিসেম্বর নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয়।"
         },
         {
-          "label": "গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয়",
-          "value": "২",
-          "original": "গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয় (২ ডিসেম্বর ২০২৬) (২)।"
+          "label": "কতটি ওয়ার্ডে বিজেপি জয় পেয়েছে?",
+          "value": "৩২৬",
+          "original": "রাজ্যের ২১টি পৌরসভার ৩৪৫টি ওয়ার্ডের মধ্যে ৩২৬টিতেই জয় পেয়েছে দলটি।"
         },
         {
-          "label": "২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি",
-          "value": "২০১৮",
-          "original": "২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি (৩ ডিসেম্বর ২০২৬) (২০১৮)।"
-        },
-        {
-          "label": "রাজধানী আগরতলা পৌর নিগমের টি ওয়ার্ডের মধ্যে ৪৯টিতে জয় পেয়েছে বিজেপি",
-          "value": "৫১",
-          "original": "গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)। গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয় (২ ডিসেম্বর ২০২৬) (২)। ২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি (৩ ডিসেম্বর ২০২৬) (২০১৮)।"
+          "label": "আগরতলা পৌর নিগমের কতটি ওয়ার্ডে বিজেপি জয় পেয়েছে?",
+          "value": "৪৯",
+          "original": "রাজধানী আগরতলা পৌর নিগমের ৫১টি ওয়ার্ডের মধ্যে ৪৯টিতে জয় পেয়েছে বিজেপি।"
         }
       ],
       "what_happened": [
-        "গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)।",
-        "গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয় (২ ডিসেম্বর ২০২৬) (২)।",
-        "২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি (৩ ডিসেম্বর ২০২৬) (২০১৮)।"
+        "গত ২৭ নভেম্বর ত্রিপুরার ২১টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়।",
+        "গতকাল ২ ডিসেম্বর নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয়।",
+        "২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি।",
+        "রাজধানী আগরতলা পৌর নিগমের ৫১টি ওয়ার্ডের মধ্যে ৪৯টিতে জয় পেয়েছে বিজেপি।",
+        "রাজ্যের ২১টি পৌরসভার ৩৪৫টি ওয়ার্ডের মধ্যে ৩২৬টিতেই জয় পেয়েছে দলটি।"
       ],
       "exam_qa": [
         {
@@ -248,11 +243,11 @@
       ],
       "recall_cards": [
         {
-          "cloze": "গত ত্রিপুরার টি পৌরসভার ______টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)।",
-          "answer": "৩৪৫"
+          "cloze": "গত ২৭ নভেম্বর ত্রিপুরার ______টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়।",
+          "answer": "২১"
         },
         {
-          "cloze": "গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয় (______ ডিসেম্বর ২০২৬) (২)।",
+          "cloze": "গতকাল ______ ডিসেম্বর নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয়।",
           "answer": "২"
         }
       ],
@@ -263,43 +258,44 @@
         "সন্ত্রাসের",
         "অভিযোগ"
       ],
-      "detail": "ত্রিপুরার পৌর নির্বাচনে বিজেপির বড় জয়, সন্ত্রাসের অভিযোগ কংগ্রেসের (৩ ডিসেম্বর ২০২৬)। গত ত্রিপুরার টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়: ২১ (২৭ নভেম্বর ২০২৬) (২৭; ২১)। [পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ। মনে রাখুন: গতকাল নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয় (২ ডিসেম্বর ২০২৬) (২)।"
+      "detail": "গত ২৭ নভেম্বর ত্রিপুরার ২১টি পৌরসভার ৩৪৫টি ওয়ার্ডে নির্বাচন অনুষ্ঠিত হয়। গতকাল ২ ডিসেম্বর নির্বাচনের ভোট গণনা ও ফল ঘোষণা করা হয়। ২০১৮ সালের বিধানসভা নির্বাচনে বামফ্রন্টকে পরাজিত করে ক্ষমতায় আসে বিজেপি। রাজধানী আগরতলা পৌর নিগমের ৫১টি ওয়ার্ডের মধ্যে ৪৯টিতে জয় পেয়েছে বিজেপি। রাজ্যের ২১টি পৌরসভার ৩৪৫টি ওয়ার্ডের মধ্যে ৩২৬টিতেই জয় পেয়েছে দলটি।"
     },
     "CA05": {
-      "headline": "Ctg records ১০৮ new HIV cases in a year",
+      "headline": "চট্টগ্রামে এক বছরে নতুন ১০৮টি এইচআইভি শনাক্ত",
       "image_url": "",
-      "summary": "Anti-Retroviral Therapy Centre Chattogram Medical College Hospital tested people between নভেম্বর ২০২৫: ৩,০৩২ (১ ডিসেম্বর ২০২৬)। tally included men general population, ১৪ রোহিঙ্গা men, ১৫ male returnees: ২১ (১ ডিসেম্বর ২০২৬)। Twelve people - men two women -- died HIV-related causes Chattogram: ১০ (১ ডিসেম্বর ২০২৬)।",
+      "summary": "চট্টগ্রামে এইচআইভি শনাক্তের সংখ্যা দ্রুত বেড়েছে — অক্টোবর পর্যন্ত এক বছরে ১০৮ জন পজিটিভ হয়েছেন, আগের ১২ মাসে যা ছিল ৭৫ জন। চট্টগ্রাম মেডিকেল কলেজ হাসপাতালের অ্যান্টি-রেট্রোভাইরাল থেরাপি কেন্দ্র ২০২৫ সালের নভেম্বর থেকে ২০২৬ সালের অক্টোবরের মধ্যে ৩,০৩২ জনকে পরীক্ষা করেছে। বছরটিতে চট্টগ্রামে এইচআইভি-জনিত কারণে ১২ জন মারা গেছেন — ১০ জন পুরুষ ও ২ জন নারী। শনাক্ত হওয়া ১৫ জন নারীর মধ্যে ১৩ জন সংক্রমিত সঙ্গীর কাছ থেকে ভাইরাসটি পেয়েছিলেন।",
       "why_it_matters": "বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।",
-      "exam_facts": "Anti-Retroviral Therapy Centre Chattogram Medical College Hospital tested people between নভেম্বর ২০২৫: ৩,০৩২ (১ ডিসেম্বর ২০২৬)। tally included men general population, ১৪ রোহিঙ্গা men, ১৫ male returnees: ২১ (১ ডিসেম্বর ২০২৬)। Twelve people - men two women -- died HIV-related causes Chattogram: ১০ (১ ডিসেম্বর ২০২৬)।",
+      "exam_facts": "চট্টগ্রামে এইচআইভি শনাক্তের সংখ্যা দ্রুত বেড়েছে — অক্টোবর পর্যন্ত এক বছরে ১০৮ জন পজিটিভ হয়েছেন, আগের ১২ মাসে যা ছিল ৭৫ জন। চট্টগ্রাম মেডিকেল কলেজ হাসপাতালের অ্যান্টি-রেট্রোভাইরাল থেরাপি কেন্দ্র ২০২৫ সালের নভেম্বর থেকে ২০২৬ সালের অক্টোবরের মধ্যে ৩,০৩২ জনকে পরীক্ষা করেছে। বছরটিতে চট্টগ্রামে এইচআইভি-জনিত কারণে ১২ জন মারা গেছেন — ১০ জন পুরুষ ও ২ জন নারী। শনাক্ত হওয়া ১৫ জন নারীর মধ্যে ১৩ জন সংক্রমিত সঙ্গীর কাছ থেকে ভাইরাসটি পেয়েছিলেন।",
       "key_people": "",
-      "figures": "৩,০৩২ (১ ডিসেম্বর ২০২৬); ২১ (১ ডিসেম্বর ২০২৬); ১০ (১ ডিসেম্বর ২০২৬); ১০৮ (১ ডিসেম্বর ২০২৬); ১৫ (১ ডিসেম্বর ২০২৬)",
-      "one_liner": "Anti-Retroviral Therapy Centre Chattogram Medical College Hospital নভেম্বর ২০২৫ ৩,০৩২ ১ ডিসেম্বর ২০২৬।",
+      "figures": "১০৮; ৩,০৩২; ২১; ১০; ১৫",
+      "one_liner": "চট্টগ্রামে এইচআইভি শনাক্তের সংখ্যা দ্রুত বেড়েছে — অক্টোবর পর্যন্ত এক বছরে ১০৮ জন পজিটিভ হয়েছেন, আগের ১২ মাসে যা ছিল ৭৫ জন। চট্টগ্রাম মেডিকেল কলেজ হাসপাতালের অ্যান্টি-রেট্রোভাইরাল থেরাপি কেন্দ্র ২০২৫ সালের নভেম্বর থেকে ২০২৬ সালের অক্টোবরের মধ্যে ৩,০৩২ জনকে পরীক্ষা করেছে।",
       "key_facts": [
         {
-          "label": "Anti-Retroviral Therapy Centre at Chattogram Medical College Hospital tested people between নভেম্বর…",
-          "value": "৩,০৩২",
-          "original": "Anti-Retroviral Therapy Centre Chattogram Medical College Hospital tested people between নভেম্বর ২০২৫: ৩,০৩২ (১ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "tally also included men from the general population, ১৪ Rohingya men, ১৫…",
-          "value": "২১",
-          "original": "tally included men general population, ১৪ রোহিঙ্গা men, ১৫ male returnees: ২১ (১ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Twelve people - men and two women -- died from HIV-related causes…",
-          "value": "১০",
-          "original": "Twelve people - men two women -- died HIV-related causes Chattogram: ১০ (১ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Chattogram has recorded a sharp rise in HIV diagnoses, with people testing…",
+          "label": "কতজন পজিটিভ হয়েছেন?",
           "value": "১০৮",
-          "original": "Anti-Retroviral Therapy Centre Chattogram Medical College Hospital tested people between নভেম্বর ২০২৫: ৩,০৩২ (১ ডিসেম্বর ২০২৬)। tally included men general population, ১৪ রোহিঙ্গা men, ১৫ male returnees: ২১ (১ ডিসেম্বর ২০২৬)। Twelve people - men two women -- died HIV-related causes Chattogram: ১০ (১ ডিসেম্বর ২০২৬)।"
+          "original": "চট্টগ্রামে এইচআইভি শনাক্তের সংখ্যা দ্রুত বেড়েছে — অক্টোবর পর্যন্ত এক বছরে ১০৮ জন পজিটিভ হয়েছেন, আগের ১২ মাসে যা ছিল ৭৫ জন।"
+        },
+        {
+          "label": "কতজন মানুষ?",
+          "value": "৩,০৩২",
+          "original": "চট্টগ্রাম মেডিকেল কলেজ হাসপাতালের অ্যান্টি-রেট্রোভাইরাল থেরাপি কেন্দ্র ২০২৫ সালের নভেম্বর থেকে ২০২৬ সালের অক্টোবরের মধ্যে ৩,০৩২ জনকে পরীক্ষা করেছে।"
+        },
+        {
+          "label": "কতজন নারী শনাক্ত হয়েছেন?",
+          "value": "১৫",
+          "original": "শনাক্ত হওয়া ১৫ জন নারীর মধ্যে ১৩ জন সংক্রমিত সঙ্গীর কাছ থেকে ভাইরাসটি পেয়েছিলেন।"
+        },
+        {
+          "label": "কতজন মারা গেছেন?",
+          "value": "১২",
+          "original": "বছরটিতে চট্টগ্রামে এইচআইভি-জনিত কারণে ১২ জন মারা গেছেন — ১০ জন পুরুষ ও ২ জন নারী।"
         }
       ],
       "what_happened": [
-        "Anti-Retroviral Therapy Centre Chattogram Medical College Hospital tested people between নভেম্বর ২০২৫: ৩,০৩২ (১ ডিসেম্বর ২০২৬)।",
-        "tally included men general population, ১৪ রোহিঙ্গা men, ১৫ male returnees: ২১ (১ ডিসেম্বর ২০২৬)।",
-        "Twelve people - men two women -- died HIV-related causes Chattogram: ১০ (১ ডিসেম্বর ২০২৬)।"
+        "চট্টগ্রামে এইচআইভি শনাক্তের সংখ্যা দ্রুত বেড়েছে — অক্টোবর পর্যন্ত এক বছরে ১০৮ জন পজিটিভ হয়েছেন, আগের ১২ মাসে যা ছিল ৭৫ জন।",
+        "চট্টগ্রাম মেডিকেল কলেজ হাসপাতালের অ্যান্টি-রেট্রোভাইরাল থেরাপি কেন্দ্র ২০২৫ সালের নভেম্বর থেকে ২০২৬ সালের অক্টোবরের মধ্যে ৩,০৩২ জনকে পরীক্ষা করেছে।",
+        "বছরটিতে চট্টগ্রামে এইচআইভি-জনিত কারণে ১২ জন মারা গেছেন — ১০ জন পুরুষ ও ২ জন নারী।",
+        "শনাক্ত হওয়া ১৫ জন নারীর মধ্যে ১৩ জন সংক্রমিত সঙ্গীর কাছ থেকে ভাইরাসটি পেয়েছিলেন।"
       ],
       "exam_qa": [
         {
@@ -313,12 +309,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "Anti-Retroviral Therapy Centre Chattogram Medical College Hospital tested people between নভেম্বর ______: ৩,০৩২ (১ ডিসেম্বর ২০২৬)।",
-          "answer": "২০২৫"
+          "cloze": "চট্টগ্রামে এইচআইভি শনাক্তের সংখ্যা দ্রুত বেড়েছে — অক্টোবর পর্যন্ত এক বছরে ______ জন পজিটিভ হয়েছেন, আগের ১২ মাসে যা ছিল ৭৫ জন।",
+          "answer": "১০৮"
         },
         {
-          "cloze": "tally included men general population, ______ রোহিঙ্গা men, ১৫ male returnees: ২১ (১ ডিসেম্বর ২০২৬)।",
-          "answer": "১৪"
+          "cloze": "চট্টগ্রাম মেডিকেল কলেজ হাসপাতালের অ্যান্টি-রেট্রোভাইরাল থেরাপি কেন্দ্র ২০২৫ সালের নভেম্বর থেকে ২০২৬ সালের অক্টোবরের মধ্যে ______ জনকে পরীক্ষা করেছে।",
+          "answer": "৩,০৩২"
         }
       ],
       "keywords": [
@@ -326,43 +322,26 @@
         "cases",
         "year"
       ],
-      "detail": "Ctg records ১০৮ new HIV cases in a year (১ ডিসেম্বর ২০২৬)। Anti-Retroviral Therapy Centre Chattogram Medical College Hospital tested people between নভেম্বর ২০২৫: ৩,০৩২ (১ ডিসেম্বর ২০২৬)। [পটভূমি] বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস। মনে রাখুন: tally included men general population, ১৪ রোহিঙ্গা men, ১৫ male returnees: ২১ (১ ডিসেম্বর ২০২৬)।"
+      "detail": "চট্টগ্রামে এইচআইভি শনাক্তের সংখ্যা দ্রুত বেড়েছে — অক্টোবর পর্যন্ত এক বছরে ১০৮ জন পজিটিভ হয়েছেন, আগের ১২ মাসে যা ছিল ৭৫ জন। চট্টগ্রাম মেডিকেল কলেজ হাসপাতালের অ্যান্টি-রেট্রোভাইরাল থেরাপি কেন্দ্র ২০২৫ সালের নভেম্বর থেকে ২০২৬ সালের অক্টোবরের মধ্যে ৩,০৩২ জনকে পরীক্ষা করেছে। বছরটিতে চট্টগ্রামে এইচআইভি-জনিত কারণে ১২ জন মারা গেছেন — ১০ জন পুরুষ ও ২ জন নারী। শনাক্ত হওয়া ১৫ জন নারীর মধ্যে ১৩ জন সংক্রমিত সঙ্গীর কাছ থেকে ভাইরাসটি পেয়েছিলেন।"
     },
     "CA06": {
-      "headline": "Coetze breaks ৪৮s barrier in ১০০m backstroke record",
+      "headline": "১০০ মিটার ব্যাকস্ট্রোকে ৪৮ সেকেন্ডের বাধা ভেঙে বিশ্বরেকর্ড গড়লেন কোয়েটজে",
       "image_url": "",
-      "summary": "Commonwealth Games ২০২৬ - Swimming - Tollcross International Swimming Centre, Glasgow, Scotland, Britain -: ১০০ (২৯ জুলাই ২০২৬)। South Africa's Pieter Coetze smashed men's metres backstroke world রেকর্ড day two: ১০০ (২ ডিসেম্বর ২০২৬) (৪৮)। Coetze clocked seconds win gold, slicing ০.২৭ seconds off previous রেকর্ড: ৪৭.৮৯ (২ ডিসেম্বর ২০২৬) (৪৮.১৬; ২০২৫)।",
+      "summary": "১০০ মিটার ব্যাকস্ট্রোকে ৪৮ সেকেন্ডের বাধা ভেঙে বিশ্বরেকর্ড গড়লেন কোয়েটজে। কোয়েটজে ৪৭.৮৯ সেকেন্ড সময় নিয়েছে।",
       "why_it_matters": "বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।",
-      "exam_facts": "Commonwealth Games ২০২৬ - Swimming - Tollcross International Swimming Centre, Glasgow, Scotland, Britain -: ১০০ (২৯ জুলাই ২০২৬)। South Africa's Pieter Coetze smashed men's metres backstroke world রেকর্ড day two: ১০০ (২ ডিসেম্বর ২০২৬) (৪৮)। Coetze clocked seconds win gold, slicing ০.২৭ seconds off previous রেকর্ড: ৪৭.৮৯ (২ ডিসেম্বর ২০২৬) (৪৮.১৬; ২০২৫)।",
+      "exam_facts": "কোয়েটজে ৪৭.৮৯ সেকেন্ড সময় নিয়েছে।",
       "key_people": "",
-      "figures": "১০০ (২৯ জুলাই ২০২৬); ১০০ (২ ডিসেম্বর ২০২৬); ৪৭.৮৯ (২ ডিসেম্বর ২০২৬); ৫০ (২ ডিসেম্বর ২০২৬)",
-      "one_liner": "Commonwealth Games ২০২৬ Swimming Tollcross International Swimming Centre Glasgow Scotland Britain ১০০ ২৯ জুলাই ২০২৬।",
+      "figures": "১০০; ১০০; ৪৭.৮৯; ৫০; ১০০",
+      "one_liner": "১০০ মিটার ব্যাকস্ট্রোকে ৪৮ সেকেন্ডের বাধা ভেঙে বিশ্বরেকর্ড গড়লেন কোয়েটজে। কোয়েটজে ৪৭.৮৯ সেকেন্ড সময় নিয়েছে।",
       "key_facts": [
         {
-          "label": "Commonwealth Games ২০২৬ - Swimming - Tollcross International Swimming Centre, Glasgow, Scotland,…",
-          "value": "১০০",
-          "original": "Commonwealth Games ২০২৬ - Swimming - Tollcross International Swimming Centre, Glasgow, Scotland, Britain -: ১০০ (২৯ জুলাই ২০২৬)।"
-        },
-        {
-          "label": "South Africa's Pieter Coetze smashed the men's metres backstroke world record on…",
-          "value": "১০০",
-          "original": "South Africa's Pieter Coetze smashed men's metres backstroke world রেকর্ড day two: ১০০ (২ ডিসেম্বর ২০২৬) (৪৮)।"
-        },
-        {
-          "label": "Coetze clocked seconds to win gold, slicing ০.২৭ seconds off the previous…",
-          "value": "৪৭.৮৯",
-          "original": "Coetze clocked seconds win gold, slicing ০.২৭ seconds off previous রেকর্ড: ৪৭.৮৯ (২ ডিসেম্বর ২০২৬) (৪৮.১৬; ২০২৫)।"
-        },
-        {
-          "label": "Coetze, who won six medals including three golds at this year's Commonwealth…",
-          "value": "৫০",
-          "original": "Commonwealth Games ২০২৬ - Swimming - Tollcross International Swimming Centre, Glasgow, Scotland, Britain -: ১০০ (২৯ জুলাই ২০২৬)। South Africa's Pieter Coetze smashed men's metres backstroke world রেকর্ড day two: ১০০ (২ ডিসেম্বর ২০২৬) (৪৮)। Coetze clocked seconds win gold, slicing ০.২৭ seconds off previous রেকর্ড: ৪৭.৮৯ (২ ডিসেম্বর ২০২৬) (৪৮.১৬; ২০২৫)।"
+          "label": "কোয়েটজের সময় কত?",
+          "value": "৪৭.৮৯ সেকেন্ড",
+          "original": "কোয়েটজে ৪৭.৮৯ সেকেন্ড সময় নিয়েছে।"
         }
       ],
       "what_happened": [
-        "Commonwealth Games ২০২৬ - Swimming - Tollcross International Swimming Centre, Glasgow, Scotland, Britain -: ১০০ (২৯ জুলাই ২০২৬)।",
-        "South Africa's Pieter Coetze smashed men's metres backstroke world রেকর্ড day two: ১০০ (২ ডিসেম্বর ২০২৬) (৪৮)।",
-        "Coetze clocked seconds win gold, slicing ০.২৭ seconds off previous রেকর্ড: ৪৭.৮৯ (২ ডিসেম্বর ২০২৬) (৪৮.১৬; ২০২৫)।"
+        "কোয়েটজে ৪৭.৮৯ সেকেন্ড সময় নিয়েছে।"
       ],
       "exam_qa": [
         {
@@ -371,17 +350,13 @@
         },
         {
           "q": "Commonwealth Games ২০২৬ - Swimming - Tollcross International Swimming Centre, Glasgow, Scotland, Britain - জুলাই ২৯, ২০২৬ South Africa's Pieter Coetze in action during the men's ______m backstroke final. — Which number goes in the blank?",
-          "a": "১০০"
+          "a": "১০০ metres"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Commonwealth Games ______ - Swimming - Tollcross International Swimming Centre, Glasgow, Scotland, Britain -: ১০০ (২৯ জুলাই ২০২৬)।",
-          "answer": "২০২৬"
-        },
-        {
-          "cloze": "South Africa's Pieter Coetze smashed men's metres backstroke world রেকর্ড day two: ______ (২ ডিসেম্বর ২০২৬) (৪৮)।",
-          "answer": "১০০"
+          "cloze": "কোয়েটজে ______ সেকেন্ড সময় নিয়েছে।",
+          "answer": "৪৭.৮৯"
         }
       ],
       "keywords": [
@@ -391,43 +366,27 @@
         "১০০m",
         "backstroke"
       ],
-      "detail": "Coetze breaks ৪৮s barrier in ১০০m backstroke record (২ ডিসেম্বর ২০২৬)। Commonwealth Games ২০২৬ - Swimming - Tollcross International Swimming Centre, Glasgow, Scotland, Britain -: ১০০ (২৯ জুলাই ২০২৬)। [পটভূমি] বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে। মনে রাখুন: South Africa's Pieter Coetze smashed men's metres backstroke world রেকর্ড day two: ১০০ (২ ডিসেম্বর ২০২৬) (৪৮)।"
+      "detail": "কোয়েটজে ৪৭.৮৯ সেকেন্ড সময় নিয়েছে।"
     },
     "CA07": {
-      "headline": "National University publishes honours first-year results in record ৪৩ working days",
+      "headline": "জাতীয় বিশ্ববিদ্যালয় রেকর্ড ৪৩ কার্যদিবসে অনার্স প্রথম বর্ষের ফল প্রকাশ করেছে",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/02/2nd_dec_pr_18.jpg",
-      "summary": "results published ( ), marking university's দ্রুততম-ever publication honours-স্তর examination (২ ডিসেম্বর ২০২৬) (৪)। National University publishes honours first-বছর results রেকর্ড days: ৪৩ (২ ডিসেম্বর ২০২৬)। National University published results ২০২৫ honours first-বছর examinations মধ্যে: ৪৩ (২ ডিসেম্বর ২০২৬) (৮৬.১৯)।",
+      "summary": "জাতীয় বিশ্ববিদ্যালয় রেকর্ড ৪৩ কার্যদিবসে অনার্স প্রথম বর্ষের ফল প্রকাশ করেছে। ফলাফল আজ (২ ডিসেম্বর) বিকাল ৪টায় প্রকাশিত হয়েছে, যা অনার্স পর্যায়ের পরীক্ষার ফল প্রকাশে বিশ্ববিদ্যালয়ের দ্রুততম প্রকাশ। সম্মিলিত প্রচেষ্টায় মাত্র ৪৩ কার্যদিবসে ফল প্রকাশ করা সম্ভব হয়েছে, যা বিশ্ববিদ্যালয়ের জন্য অভূতপূর্ব অর্জন। দেশের ৩৪৩টি কেন্দ্রে ৮৭৭টি কলেজের নিয়মিত, অনিয়মিত ও মানোন্নয়ন পরীক্ষার্থীসহ মোট ৪,২০,১৬৪ জন শিক্ষার্থী পরীক্ষায় অংশ নিয়েছে।",
       "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
-      "exam_facts": "results published ( ), marking university's দ্রুততম-ever publication honours-স্তর examination (২ ডিসেম্বর ২০২৬) (৪)। National University publishes honours first-বছর results রেকর্ড days: ৪৩ (২ ডিসেম্বর ২০২৬)। National University published results ২০২৫ honours first-বছর examinations মধ্যে: ৪৩ (২ ডিসেম্বর ২০২৬) (৮৬.১৯)।",
+      "exam_facts": "জাতীয় বিশ্ববিদ্যালয় রেকর্ড ৪৩ কার্যদিবসে অনার্স প্রথম বর্ষের ফল প্রকাশ করেছে। দেশের ৩৪৩টি কেন্দ্রে ৮৭৭টি কলেজের নিয়মিত, অনিয়মিত ও মানোন্নয়ন পরীক্ষার্থীসহ মোট ৪,২০,১৬৪ জন শিক্ষার্থী পরীক্ষায় অংশ নিয়েছে।",
       "key_people": "",
-      "figures": "৪; ৪৩ (২ ডিসেম্বর ২০২৬); ৪,২০,১৬৪ (২ ডিসেম্বর ২০২৬)",
-      "one_liner": "(২ ডিসেম্বর ২০২৬) ৪।",
+      "figures": "৪৩; ৪৩; ৪৩; ৪,২০,১৬৪",
+      "one_liner": "জাতীয় বিশ্ববিদ্যালয় রেকর্ড ৪৩ কার্যদিবসে অনার্স প্রথম বর্ষের ফল প্রকাশ করেছে। দেশের ৩৪৩টি কেন্দ্রে ৮৭৭টি কলেজের নিয়মিত, অনিয়মিত ও মানোন্নয়ন পরীক্ষার্থীসহ মোট ৪,২০,১৬৪ জন শিক্ষার্থী পরীক্ষায় অংশ নিয়েছে।",
       "key_facts": [
         {
-          "label": "results were published at ( ), marking the university's fastest-ever publication of…",
-          "value": "৪",
-          "original": "results published ( ), marking university's দ্রুততম-ever publication honours-স্তর examination (২ ডিসেম্বর ২০২৬) (৪)।"
-        },
-        {
-          "label": "National University publishes honours first-year results in record working days",
-          "value": "৪৩",
-          "original": "National University publishes honours first-বছর results রেকর্ড days: ৪৩ (২ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "National University has published the results of its ২০২৫ honours first-year examinations…",
-          "value": "৪৩",
-          "original": "National University published results ২০২৫ honours first-বছর examinations মধ্যে: ৪৩ (২ ডিসেম্বর ২০২৬) (৮৬.১৯)।"
-        },
-        {
-          "label": "Through collective efforts, we have been able to publish the results in…",
-          "value": "৪৩",
-          "original": "results published ( ), marking university's দ্রুততম-ever publication honours-স্তর examination (২ ডিসেম্বর ২০২৬) (৪)। National University publishes honours first-বছর results রেকর্ড days: ৪৩ (২ ডিসেম্বর ২০২৬)। National University published results ২০২৫ honours first-বছর examinations মধ্যে: ৪৩ (২ ডিসেম্বর ২০২৬) (৮৬.১৯)।"
+          "label": "কতজন শিক্ষার্থী পরীক্ষায় অংশ নিয়েছে?",
+          "value": "৪,২০,১৬৪",
+          "original": "দেশের ৩৪৩টি কেন্দ্রে ৮৭৭টি কলেজের নিয়মিত, অনিয়মিত ও মানোন্নয়ন পরীক্ষার্থীসহ মোট ৪,২০,১৬৪ জন শিক্ষার্থী পরীক্ষায় অংশ নিয়েছে।"
         }
       ],
       "what_happened": [
-        "results published ( ), marking university's দ্রুততম-ever publication honours-স্তর examination (২ ডিসেম্বর ২০২৬) (৪)।",
-        "National University publishes honours first-বছর results রেকর্ড days: ৪৩ (২ ডিসেম্বর ২০২৬)।",
-        "National University published results ২০২৫ honours first-বছর examinations মধ্যে: ৪৩ (২ ডিসেম্বর ২০২৬) (৮৬.১৯)।"
+        "জাতীয় বিশ্ববিদ্যালয় রেকর্ড ৪৩ কার্যদিবসে অনার্স প্রথম বর্ষের ফল প্রকাশ করেছে।",
+        "দেশের ৩৪৩টি কেন্দ্রে ৮৭৭টি কলেজের নিয়মিত, অনিয়মিত ও মানোন্নয়ন পরীক্ষার্থীসহ মোট ৪,২০,১৬৪ জন শিক্ষার্থী পরীক্ষায় অংশ নিয়েছে।"
       ],
       "exam_qa": [
         {
@@ -441,12 +400,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "results published ( ), marking university's দ্রুততম-ever publication honours-স্তর examination (______ ডিসেম্বর ২০২৬) (৪)।",
-          "answer": "২"
+          "cloze": "জাতীয় বিশ্ববিদ্যালয় রেকর্ড ______ কার্যদিবসে অনার্স প্রথম বর্ষের ফল প্রকাশ করেছে।",
+          "answer": "৪৩"
         },
         {
-          "cloze": "National University publishes honours first-বছর results রেকর্ড days: ______ (২ ডিসেম্বর ২০২৬)।",
-          "answer": "৪৩"
+          "cloze": "দেশের ৩৪৩টি কেন্দ্রে ৮৭৭টি কলেজের নিয়মিত, অনিয়মিত ও মানোন্নয়ন পরীক্ষার্থীসহ মোট ______ জন শিক্ষার্থী পরীক্ষায় অংশ নিয়েছে।",
+          "answer": "৪,২০,১৬৪"
         }
       ],
       "keywords": [
@@ -456,43 +415,26 @@
         "honours",
         "first"
       ],
-      "detail": "National University publishes honours first-year results in record ৪৩ working days (২ ডিসেম্বর ২০২৬)। results published ( ), marking university's দ্রুততম-ever publication honours-স্তর examination (২ ডিসেম্বর ২০২৬) (৪)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: National University publishes honours first-বছর results রেকর্ড days: ৪৩ (২ ডিসেম্বর ২০২৬)।"
+      "detail": "জাতীয় বিশ্ববিদ্যালয় রেকর্ড ৪৩ কার্যদিবসে অনার্স প্রথম বর্ষের ফল প্রকাশ করেছে। দেশের ৩৪৩টি কেন্দ্রে ৮৭৭টি কলেজের নিয়মিত, অনিয়মিত ও মানোন্নয়ন পরীক্ষার্থীসহ মোট ৪,২০,১৬৪ জন শিক্ষার্থী পরীক্ষায় অংশ নিয়েছে।"
     },
     "CA08": {
-      "headline": "Climate change makes record-breaking El Nino ৬ times more likely: study",
+      "headline": "জলবায়ু পরিবর্তন রেকর্ড-ভাঙা এল নিনো ৬ গুণ বেশি সম্ভাব্য করেছে: গবেষণা",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2023/09/29/oasis_1x.jpg",
-      "summary": "জলবায়ু পরিবর্তন makes রেকর্ড-breaking El Nino times more likely: study: ৬ (২ ডিসেম্বর ২০২৬)। Human-caused জলবায়ু পরিবর্তন made potentially রেকর্ড-breaking ২০২৬ El Niño about six times (২ ডিসেম্বর ২০২৬)। If current forecasts materialise, ২০২৬- event become strongest El Niño: ২৭ (২ ডিসেম্বর ২০২৬) (১৯৮২; ৮৩)।",
+      "summary": "জলবায়ু পরিবর্তন রেকর্ড-ভাঙা এল নিনো ৬ গুণ বেশি সম্ভাব্য করেছে: গবেষণা। মেলবোর্ন বিশ্ববিদ্যালয়ের বুধবার প্রকাশিত এক বিবৃতি অনুযায়ী, এই গবেষণাটিই প্রথম কোনো একক এল নিনো ঘটনার শক্তিকে মানব কার্যকলাপ থেকে নির্গত গ্রিনহাউস গ্যাসের কারণে বৈশ্বিক উষ্ণায়নের সঙ্গে নিশ্চিতভাবে যুক্ত করেছে।",
       "why_it_matters": "জলবায়ু ও দুর্যোগ সংক্রান্ত তথ্য পরিবেশ ও ভূগোল অংশে জিজ্ঞাসা করা হয়।",
-      "exam_facts": "জলবায়ু পরিবর্তন makes রেকর্ড-breaking El Nino times more likely: study: ৬ (২ ডিসেম্বর ২০২৬)। Human-caused জলবায়ু পরিবর্তন made potentially রেকর্ড-breaking ২০২৬ El Niño about six times (২ ডিসেম্বর ২০২৬)। If current forecasts materialise, ২০২৬- event become strongest El Niño: ২৭ (২ ডিসেম্বর ২০২৬) (১৯৮২; ৮৩)।",
+      "exam_facts": "জলবায়ু পরিবর্তন রেকর্ড-ভাঙা এল নিনো ৬ গুণ বেশি সম্ভাব্য করেছে: গবেষণা।",
       "key_people": "",
-      "figures": "৬ (২ ডিসেম্বর ২০২৬); ২০২৬; ২৭ (২ ডিসেম্বর ২০২৬); ২,০০০ (২ ডিসেম্বর ২০২৬)",
-      "one_liner": "জলবায়ু পরিবর্তন El Nino ৬ ২ ডিসেম্বর ২০২৬।",
+      "figures": "৬; ২,০০০",
+      "one_liner": "জলবায়ু পরিবর্তন রেকর্ড-ভাঙা এল নিনো ৬ গুণ বেশি সম্ভাব্য করেছে: গবেষণা।",
       "key_facts": [
         {
-          "label": "Climate change makes record-breaking El Nino times more likely: study",
-          "value": "৬",
-          "original": "জলবায়ু পরিবর্তন makes রেকর্ড-breaking El Nino times more likely: study: ৬ (২ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Human-caused climate change has made the potentially record-breaking ২০২৬ El Niño about…",
-          "value": "২০২৬",
-          "original": "Human-caused জলবায়ু পরিবর্তন made potentially রেকর্ড-breaking ২০২৬ El Niño about six times (২ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "If current forecasts materialise, the ২০২৬- event could become the strongest El…",
-          "value": "২৭",
-          "original": "If current forecasts materialise, ২০২৬- event become strongest El Niño: ২৭ (২ ডিসেম্বর ২০২৬) (১৯৮২; ৮৩)।"
-        },
-        {
-          "label": "study is the first to confidently attribute the strength of an individual…",
-          "value": "২ ডিসেম্বর ২০২৬",
-          "original": "জলবায়ু পরিবর্তন makes রেকর্ড-breaking El Nino times more likely: study: ৬ (২ ডিসেম্বর ২০২৬)। Human-caused জলবায়ু পরিবর্তন made potentially রেকর্ড-breaking ২০২৬ El Niño about six times (২ ডিসেম্বর ২০২৬)। If current forecasts materialise, ২০২৬- event become strongest El Niño: ২৭ (২ ডিসেম্বর ২০২৬) (১৯৮২; ৮৩)।"
+          "label": "জলবায়ু পরিবর্তন এল নিনোকে কত গুণ বেশি সম্ভাব্য করে?",
+          "value": "৬ গুণ",
+          "original": "জলবায়ু পরিবর্তন রেকর্ড-ভাঙা এল নিনো ৬ গুণ বেশি সম্ভাব্য করেছে: গবেষণা।"
         }
       ],
       "what_happened": [
-        "জলবায়ু পরিবর্তন makes রেকর্ড-breaking El Nino times more likely: study: ৬ (২ ডিসেম্বর ২০২৬)।",
-        "Human-caused জলবায়ু পরিবর্তন made potentially রেকর্ড-breaking ২০২৬ El Niño about six times (২ ডিসেম্বর ২০২৬)।",
-        "If current forecasts materialise, ২০২৬- event become strongest El Niño: ২৭ (২ ডিসেম্বর ২০২৬) (১৯৮২; ৮৩)।"
+        "জলবায়ু পরিবর্তন রেকর্ড-ভাঙা এল নিনো ৬ গুণ বেশি সম্ভাব্য করেছে: গবেষণা।"
       ],
       "exam_qa": [
         {
@@ -506,12 +448,8 @@
       ],
       "recall_cards": [
         {
-          "cloze": "জলবায়ু পরিবর্তন makes রেকর্ড-breaking El Nino times more likely: study: ______ (২ ডিসেম্বর ২০২৬)।",
+          "cloze": "জলবায়ু পরিবর্তন রেকর্ড-ভাঙা এল নিনো ______ গুণ বেশি সম্ভাব্য করেছে: গবেষণা।",
           "answer": "৬"
-        },
-        {
-          "cloze": "Human-caused জলবায়ু পরিবর্তন made potentially রেকর্ড-breaking ______ El Niño about six times (২ ডিসেম্বর ২০২৬)।",
-          "answer": "২০২৬"
         }
       ],
       "keywords": [
@@ -521,43 +459,38 @@
         "record",
         "breaking"
       ],
-      "detail": "Climate change makes record-breaking El Nino ৬ times more likely: study (২ ডিসেম্বর ২০২৬)। জলবায়ু পরিবর্তন makes রেকর্ড-breaking El Nino times more likely: study: ৬ (২ ডিসেম্বর ২০২৬)। [পটভূমি] জলবায়ু ও দুর্যোগ সংক্রান্ত তথ্য পরিবেশ ও ভূগোল অংশে জিজ্ঞাসা করা হয়। মনে রাখুন: Human-caused জলবায়ু পরিবর্তন made potentially রেকর্ড-breaking ২০২৬ El Niño about six times (২ ডিসেম্বর ২০২৬)।"
+      "detail": "জলবায়ু পরিবর্তন রেকর্ড-ভাঙা এল নিনো ৬ গুণ বেশি সম্ভাব্য করেছে: গবেষণা।"
     },
     "CA09": {
-      "headline": "Nasdaq futures fall as AI rebound loses steam",
+      "headline": "এআই প্রত্যাবর্তন গতি হারানোয় নাসড্যাক ফিউচার্স কমেছে",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/02/69b72a8b-1290-44b5-869f-7694882af922.png",
-      "summary": "Futures Nasdaq led losses Wednesday ( ) recent recovery: ১০০ (২ ডিসেম্বর ২০২৬)। অন্যান্য movers, Rocket কোম্পানিগুলো gained পরে S&P Dow Jones Indices mortgage: ৬.৪ % (৪ ডিসেম্বর ২০২৬) (৫০০)। AI-linked stocks retreat Nasdaq futures fall ০.৭১%, investors reassessing Federal রিজার্ভ হার: ১০০ (২ ডিসেম্বর ২০২৬)।",
+      "summary": "ডিসেম্বরে রকেট কোম্পানিজ ৬.৪% বেড়েছে। চিপ জায়ান্ট এনভিডিয়া ১.৭% কমেছে। কানেক্টিভিটি সমাধান প্রদানকারী ক্রেডো প্রযুক্তি ১০.৪% কমেছে।",
       "why_it_matters": "বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।",
-      "exam_facts": "Futures Nasdaq led losses Wednesday ( ) recent recovery: ১০০ (২ ডিসেম্বর ২০২৬)। অন্যান্য movers, Rocket কোম্পানিগুলো gained পরে S&P Dow Jones Indices mortgage: ৬.৪ % (৪ ডিসেম্বর ২০২৬) (৫০০)। AI-linked stocks retreat Nasdaq futures fall ০.৭১%, investors reassessing Federal রিজার্ভ হার: ১০০ (২ ডিসেম্বর ২০২৬)।",
+      "exam_facts": "ডিসেম্বরে রকেট কোম্পানিজ ৬.৪% বেড়েছে। চিপ জায়ান্ট এনভিডিয়া ১.৭% কমেছে। কানেক্টিভিটি সমাধান প্রদানকারী ক্রেডো প্রযুক্তি ১০.৪% কমেছে।",
       "key_people": "",
-      "figures": "১০০ (২ ডিসেম্বর ২০২৬); ৬.৪ % (৪ ডিসেম্বর ২০২৬); ১০.৪ % (২ ডিসেম্বর ২০২৬); ৩.৫ % (২ ডিসেম্বর ২০২৬)",
-      "one_liner": "Futures Nasdaq Wednesday ১০০ ২ ডিসেম্বর ২০২৬।",
+      "figures": "১০০; ৬.৪%; ১০০; ১.৭%; ১০.৪%",
+      "one_liner": "এআই-সম্পর্কিত শেয়ারের সাম্প্রতিক পুনরুদ্ধার থেমে যাওয়া এবং ফেডারেল রিজার্ভের সুদের হার বাড়ানোর সম্ভাবনা পুনর্বিবেচনার মধ্যে বুধবার (২ ডিসেম্বর) নাসড্যাক ১০০-এর ফিউচার্স কমেছে।",
       "key_facts": [
         {
-          "label": "Futures for the Nasdaq led losses on Wednesday ( ) as a…",
-          "value": "১০০",
-          "original": "Futures Nasdaq led losses Wednesday ( ) recent recovery: ১০০ (২ ডিসেম্বর ২০২৬)।"
+          "label": "রকেট কোম্পানিজ কত বেড়েছে?",
+          "value": "৬.৪%",
+          "original": "ডিসেম্বরে রকেট কোম্পানিজ ৬.৪% বেড়েছে।"
         },
         {
-          "label": "Among other movers, Rocket Companies gained after S&P Dow Jones Indices said…",
-          "value": "৬.৪ %",
-          "original": "অন্যান্য movers, Rocket কোম্পানিগুলো gained পরে S&P Dow Jones Indices mortgage: ৬.৪ % (৪ ডিসেম্বর ২০২৬) (৫০০)।"
+          "label": "চিপ জায়ান্ট এনভিডিয়া কত কমেছে?",
+          "value": "১.৭%",
+          "original": "চিপ জায়ান্ট এনভিডিয়া ১.৭% কমেছে।"
         },
         {
-          "label": "AI-linked stocks retreat as Nasdaq futures fall ০.৭১%, with investors reassessing Federal…",
-          "value": "১০০",
-          "original": "AI-linked stocks retreat Nasdaq futures fall ০.৭১%, investors reassessing Federal রিজার্ভ হার: ১০০ (২ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Connectivity solutions provider Credo Technology fell after the company reported second-quarter results",
-          "value": "১০.৪ %",
-          "original": "Futures Nasdaq led losses Wednesday ( ) recent recovery: ১০০ (২ ডিসেম্বর ২০২৬)। অন্যান্য movers, Rocket কোম্পানিগুলো gained পরে S&P Dow Jones Indices mortgage: ৬.৪ % (৪ ডিসেম্বর ২০২৬) (৫০০)। AI-linked stocks retreat Nasdaq futures fall ০.৭১%, investors reassessing Federal রিজার্ভ হার: ১০০ (২ ডিসেম্বর ২০২৬)।"
+          "label": "কানেক্টিভিটি সমাধান প্রদানকারী ক্রেডো প্রযুক্তি কত কমেছে?",
+          "value": "১০.৪%",
+          "original": "কানেক্টিভিটি সমাধান প্রদানকারী ক্রেডো প্রযুক্তি ১০.৪% কমেছে।"
         }
       ],
       "what_happened": [
-        "Futures Nasdaq led losses Wednesday ( ) recent recovery: ১০০ (২ ডিসেম্বর ২০২৬)।",
-        "অন্যান্য movers, Rocket কোম্পানিগুলো gained পরে S&P Dow Jones Indices mortgage: ৬.৪ % (৪ ডিসেম্বর ২০২৬) (৫০০)।",
-        "AI-linked stocks retreat Nasdaq futures fall ০.৭১%, investors reassessing Federal রিজার্ভ হার: ১০০ (২ ডিসেম্বর ২০২৬)।"
+        "ডিসেম্বরে রকেট কোম্পানিজ ৬.৪% বেড়েছে।",
+        "চিপ জায়ান্ট এনভিডিয়া ১.৭% কমেছে।",
+        "কানেক্টিভিটি সমাধান প্রদানকারী ক্রেডো প্রযুক্তি ১০.৪% কমেছে।"
       ],
       "exam_qa": [
         {
@@ -571,12 +504,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "Futures Nasdaq led losses Wednesday ( ) recent recovery: ______ (২ ডিসেম্বর ২০২৬)।",
-          "answer": "১০০"
+          "cloze": "ডিসেম্বরে রকেট কোম্পানিজ ______ বেড়েছে।",
+          "answer": "৬.৪%"
         },
         {
-          "cloze": "অন্যান্য movers, Rocket কোম্পানিগুলো gained পরে S&P Dow Jones Indices mortgage: ______ % (৪ ডিসেম্বর ২০২৬) (৫০০)।",
-          "answer": "৬.৪"
+          "cloze": "চিপ জায়ান্ট এনভিডিয়া ______ কমেছে।",
+          "answer": "১.৭%"
         }
       ],
       "keywords": [
@@ -586,43 +519,44 @@
         "rebound",
         "loses"
       ],
-      "detail": "Nasdaq futures fall as AI rebound loses steam (২ ডিসেম্বর ২০২৬)। Futures Nasdaq led losses Wednesday ( ) recent recovery: ১০০ (২ ডিসেম্বর ২০২৬)। [পটভূমি] বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস। মনে রাখুন: অন্যান্য movers, Rocket কোম্পানিগুলো gained পরে S&P Dow Jones Indices mortgage: ৬.৪ % (৪ ডিসেম্বর ২০২৬) (৫০০)।"
+      "detail": "ডিসেম্বরে রকেট কোম্পানিজ ৬.৪% বেড়েছে। চিপ জায়ান্ট এনভিডিয়া ১.৭% কমেছে। কানেক্টিভিটি সমাধান প্রদানকারী ক্রেডো প্রযুক্তি ১০.৪% কমেছে।"
     },
     "CA10": {
-      "headline": "Bangladesh slips to ১৩৪th on UN Human Development Index",
+      "headline": "জাতিসংঘের মানব উন্নয়ন সূচকে বাংলাদেশ ১৩৪তম স্থানে নেমেছে",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2023/01/25/2023-01-24t183514z_2_lynxmpej0n007_rtroptp_4_ukraine-crisis-russia-food-un.jpg",
-      "summary": "FILE PHOTO: জাতিসংঘ (United Nations) headquarters building pictured though window (১৫ আগস্ট ২০১৪)। Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development Shared Path: ০.৬৮১ (১ ডিসেম্বর ২০২৬) (০.০০৩; ০.৬৭৮)। বাংলাদেশের Human Development Index (HDI) score improved ২০২৫, but দেশ slipped one: ১৩৪ (২ ডিসেম্বর ২০২৬) (১৯৩)।",
-      "why_it_matters": "জাতীয় পুরস্কার ও প্রতিষ্ঠান সংক্রান্ত তথ্য সাধারণ জ্ঞান অংশে আসে।",
-      "exam_facts": "FILE PHOTO: জাতিসংঘ (United Nations) headquarters building pictured though window (১৫ আগস্ট ২০১৪)। Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development Shared Path: ০.৬৮১ (১ ডিসেম্বর ২০২৬) (০.০০৩; ০.৬৭৮)। বাংলাদেশের Human Development Index (HDI) score improved ২০২৫, but দেশ slipped one: ১৩৪ (২ ডিসেম্বর ২০২৬) (১৯৩)।",
+      "summary": "আজ (১ ডিসেম্বর) প্রকাশিত ‘থ্রাইভিং টুগেদার’ শীর্ষক মানব উন্নয়ন প্রতিবেদন ২০২৬ অনুযায়ী বাংলাদেশের এইচডিআই স্কোর ০.৬৮১, ২০২৪ সালের ০.৬৭৮ থেকে ০.০০৩ পয়েন্ট বেশি। ২০২৫ সালে বাংলাদেশের মানব উন্নয়ন সূচকের (এইচডিআই) স্কোর বেড়েছে, তবে ১৯৩টি দেশ ও অঞ্চলের মধ্যে এক ধাপ পিছিয়ে ১৩৪তম হয়েছে দেশটি; জাতিসংঘ উন্নয়ন কর্মসূচির (ইউএনডিপি) সর্বশেষ প্রতিবেদন অনুযায়ী বাংলাদেশ এখনো মাঝারি মানব উন্নয়ন শ্রেণিতে রয়েছে। ২০১৯ সালে বাংলাদেশ ও ভারতের এইচডিআই স্কোর একই ছিল—০.৬৫১; এর আগে ১৯৯০ সাল থেকে বাংলাদেশ প্রতিবেশী ভারতের পেছনে ছিল। ২০২২ সালে ভারত আবার বাংলাদেশকে ছাড়িয়ে যায়—ভারতের স্কোর ০.৬৭৬, বাংলাদেশের ০.৬৭৪।",
+      "why_it_matters": "বাংলাদেশের উন্নয়ন ও মানব উন্নয়ন সূচক সংক্রান্ত তথ্য সাধারণ জ্ঞান অংশে আসে।",
+      "exam_facts": "আজ (১ ডিসেম্বর) প্রকাশিত ‘থ্রাইভিং টুগেদার’ শীর্ষক মানব উন্নয়ন প্রতিবেদন ২০২৬ অনুযায়ী বাংলাদেশের এইচডিআই স্কোর ০.৬৮১, ২০২৪ সালের ০.৬৭৮ থেকে ০.০০৩ পয়েন্ট বেশি। ২০২৫ সালে বাংলাদেশের মানব উন্নয়ন সূচকের (এইচডিআই) স্কোর বেড়েছে, তবে ১৯৩টি দেশ ও অঞ্চলের মধ্যে এক ধাপ পিছিয়ে ১৩৪তম হয়েছে দেশটি; জাতিসংঘ উন্নয়ন কর্মসূচির (ইউএনডিপি) সর্বশেষ প্রতিবেদন অনুযায়ী বাংলাদেশ এখনো মাঝারি মানব উন্নয়ন শ্রেণিতে রয়েছে। ২০১৯ সালে বাংলাদেশ ও ভারতের এইচডিআই স্কোর একই ছিল—০.৬৫১; এর আগে ১৯৯০ সাল থেকে বাংলাদেশ প্রতিবেশী ভারতের পেছনে ছিল। ২০২২ সালে ভারত আবার বাংলাদেশকে ছাড়িয়ে যায়—ভারতের স্কোর ০.৬৭৬, বাংলাদেশের ০.৬৭৪।",
       "key_people": "",
-      "figures": "১৫; ০.৬৮১ (১ ডিসেম্বর ২০২৬); ১৩৪ (২ ডিসেম্বর ২০২৬); ০.৬৫১ (২ ডিসেম্বর ২০২৬); ০.৬৭৬ (২ ডিসেম্বর ২০২৬)",
-      "one_liner": "FILE PHOTO জাতিসংঘ ১৫ আগস্ট ২০১৪।",
+      "figures": "০.৬৮১; ১৯৩; ০.৬৫১; ০.৬৭৬",
+      "one_liner": "আজ (১ ডিসেম্বর) প্রকাশিত ‘থ্রাইভিং টুগেদার’ শীর্ষক মানব উন্নয়ন প্রতিবেদন ২০২৬ অনুযায়ী বাংলাদেশের এইচডিআই স্কোর ০.৬৮১, ২০২৪ সালের ০.৬৭৮ থেকে ০.০০৩ পয়েন্ট বেশি।",
       "key_facts": [
         {
-          "label": "FILE PHOTO: The United Nations headquarters building is pictured though a window…",
-          "value": "১৫",
-          "original": "FILE PHOTO: জাতিসংঘ (United Nations) headquarters building pictured though window (১৫ আগস্ট ২০১৪)।"
-        },
-        {
-          "label": "Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development on a…",
+          "label": "এইচডিআই স্কোর কত?",
           "value": "০.৬৮১",
-          "original": "Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development Shared Path: ০.৬৮১ (১ ডিসেম্বর ২০২৬) (০.০০৩; ০.৬৭৮)।"
+          "original": "আজ (১ ডিসেম্বর) প্রকাশিত ‘থ্রাইভিং টুগেদার’ শীর্ষক মানব উন্নয়ন প্রতিবেদন ২০২৬ অনুযায়ী বাংলাদেশের এইচডিআই স্কোর ০.৬৮১, ২০২৪ সালের ০.৬৭৮ থেকে ০.০০৩ পয়েন্ট বেশি।"
         },
         {
-          "label": "Bangladesh's Human Development Index (HDI) score improved in ২০২৫, but the country…",
-          "value": "১৩৪",
-          "original": "বাংলাদেশের Human Development Index (HDI) score improved ২০২৫, but দেশ slipped one: ১৩৪ (২ ডিসেম্বর ২০২৬) (১৯৩)।"
+          "label": "কতটি দেশ ও অঞ্চলের?",
+          "value": "১৯৩",
+          "original": "২০২৫ সালে বাংলাদেশের মানব উন্নয়ন সূচকের (এইচডিআই) স্কোর বেড়েছে, তবে ১৯৩টি দেশ ও অঞ্চলের মধ্যে এক ধাপ পিছিয়ে ১৩৪তম হয়েছে দেশটি; জাতিসংঘ উন্নয়ন কর্মসূচির (ইউএনডিপি) সর্বশেষ প্রতিবেদন অনুযায়ী বাংলাদেশ এখনো মাঝারি মানব উন্নয়ন শ্রেণিতে রয়েছে।"
         },
         {
-          "label": "Bangladesh and India had recorded identical HDI scores of in ২০১৯, after…",
+          "label": "এইচডিআইর স্কোর কত?",
           "value": "০.৬৫১",
-          "original": "FILE PHOTO: জাতিসংঘ (United Nations) headquarters building pictured though window (১৫ আগস্ট ২০১৪)। Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development Shared Path: ০.৬৮১ (১ ডিসেম্বর ২০২৬) (০.০০৩; ০.৬৭৮)। বাংলাদেশের Human Development Index (HDI) score improved ২০২৫, but দেশ slipped one: ১৩৪ (২ ডিসেম্বর ২০২৬) (১৯৩)।"
+          "original": "২০১৯ সালে বাংলাদেশ ও ভারতের এইচডিআই স্কোর একই ছিল—০.৬৫১; এর আগে ১৯৯০ সাল থেকে বাংলাদেশ প্রতিবেশী ভারতের পেছনে ছিল।"
+        },
+        {
+          "label": "ভারতের স্কোর কত?",
+          "value": "০.৬৭৬",
+          "original": "২০২২ সালে ভারত আবার বাংলাদেশকে ছাড়িয়ে যায়—ভারতের স্কোর ০.৬৭৬, বাংলাদেশের ০.৬৭৪।"
         }
       ],
       "what_happened": [
-        "FILE PHOTO: জাতিসংঘ (United Nations) headquarters building pictured though window (১৫ আগস্ট ২০১৪)।",
-        "Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development Shared Path: ০.৬৮১ (১ ডিসেম্বর ২০২৬) (০.০০৩; ০.৬৭৮)।",
-        "বাংলাদেশের Human Development Index (HDI) score improved ২০২৫, but দেশ slipped one: ১৩৪ (২ ডিসেম্বর ২০২৬) (১৯৩)।"
+        "আজ (১ ডিসেম্বর) প্রকাশিত ‘থ্রাইভিং টুগেদার’ শীর্ষক মানব উন্নয়ন প্রতিবেদন ২০২৬ অনুযায়ী বাংলাদেশের এইচডিআই স্কোর ০.৬৮১, ২০২৪ সালের ০.৬৭৮ থেকে ০.০০৩ পয়েন্ট বেশি।",
+        "২০২৫ সালে বাংলাদেশের মানব উন্নয়ন সূচকের (এইচডিআই) স্কোর বেড়েছে, তবে ১৯৩টি দেশ ও অঞ্চলের মধ্যে এক ধাপ পিছিয়ে ১৩৪তম হয়েছে দেশটি; জাতিসংঘ উন্নয়ন কর্মসূচির (ইউএনডিপি) সর্বশেষ প্রতিবেদন অনুযায়ী বাংলাদেশ এখনো মাঝারি মানব উন্নয়ন শ্রেণিতে রয়েছে।",
+        "২০১৯ সালে বাংলাদেশ ও ভারতের এইচডিআই স্কোর একই ছিল—০.৬৫১; এর আগে ১৯৯০ সাল থেকে বাংলাদেশ প্রতিবেশী ভারতের পেছনে ছিল।",
+        "২০২২ সালে ভারত আবার বাংলাদেশকে ছাড়িয়ে যায়—ভারতের স্কোর ০.৬৭৬, বাংলাদেশের ০.৬৭৪।"
       ],
       "exam_qa": [
         {
@@ -636,12 +570,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "FILE PHOTO: জাতিসংঘ (United Nations) headquarters building pictured though window (______ আগস্ট ২০১৪)।",
-          "answer": "১৫"
+          "cloze": "আজ (১ ডিসেম্বর) প্রকাশিত ‘থ্রাইভিং টুগেদার’ শীর্ষক মানব উন্নয়ন প্রতিবেদন ২০২৬ অনুযায়ী বাংলাদেশের এইচডিআই স্কোর ______, ২০২৪ সালের ০.৬৭৮ থেকে ০.০০৩ পয়েন্ট বেশি।",
+          "answer": "০.৬৮১"
         },
         {
-          "cloze": "Human Development Report ______ titled Thriving Together: Advancing Human Development Shared Path: ০.৬৮১ (১ ডিসেম্বর ২০২৬) (০.০০৩; ০.৬৭৮)।",
-          "answer": "২০২৬,"
+          "cloze": "২০২৫ সালে বাংলাদেশের মানব উন্নয়ন সূচকের (এইচডিআই) স্কোর বেড়েছে, তবে ______টি দেশ ও অঞ্চলের মধ্যে এক ধাপ পিছিয়ে ১৩৪তম হয়েছে দেশটি; জাতিসংঘ উন্নয়ন কর্মসূচির (ইউএনডিপি) সর্বশেষ প্রতিবেদন অনুযায়ী বাংলাদেশ এখনো মাঝারি মানব উন্নয়ন শ্রেণিতে রয়েছে।",
+          "answer": "১৯৩"
         }
       ],
       "keywords": [
@@ -651,43 +585,45 @@
         "human",
         "development"
       ],
-      "detail": "Bangladesh slips to ১৩৪th on UN Human Development Index (২ ডিসেম্বর ২০২৬)। FILE PHOTO: জাতিসংঘ (United Nations) headquarters building pictured though window (১৫ আগস্ট ২০১৪)। [পটভূমি] জাতীয় পুরস্কার ও প্রতিষ্ঠান সংক্রান্ত তথ্য সাধারণ জ্ঞান অংশে আসে। মনে রাখুন: Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development Shared Path: ০.৬৮১ (১ ডিসেম্বর ২০২৬) (০.০০৩; ০.৬৭৮)।"
+      "detail": "আজ (১ ডিসেম্বর) প্রকাশিত ‘থ্রাইভিং টুগেদার’ শীর্ষক মানব উন্নয়ন প্রতিবেদন ২০২৬ অনুযায়ী বাংলাদেশের এইচডিআই স্কোর ০.৬৮১, ২০২৪ সালের ০.৬৭৮ থেকে ০.০০৩ পয়েন্ট বেশি। ২০২৫ সালে বাংলাদেশের মানব উন্নয়ন সূচকের (এইচডিআই) স্কোর বেড়েছে, তবে ১৯৩টি দেশ ও অঞ্চলের মধ্যে এক ধাপ পিছিয়ে ১৩৪তম হয়েছে দেশটি; জাতিসংঘ উন্নয়ন কর্মসূচির (ইউএনডিপি) সর্বশেষ প্রতিবেদন অনুযায়ী বাংলাদেশ এখনো মাঝারি মানব উন্নয়ন শ্রেণিতে রয়েছে। ২০১৯ সালে বাংলাদেশ ও ভারতের এইচডিআই স্কোর একই ছিল—০.৬৫১; এর আগে ১৯৯০ সাল থেকে বাংলাদেশ প্রতিবেশী ভারতের পেছনে ছিল। ২০২২ সালে ভারত আবার বাংলাদেশকে ছাড়িয়ে যায়—ভারতের স্কোর ০.৬৭৬, বাংলাদেশের ০.৬৭৪।"
     },
     "CA11": {
-      "headline": "ADB approves $৩৫০ million financing package to modernise education",
+      "headline": "শিক্ষা আধুনিকায়নে ৩৫০ মিলিয়ন ডলারের অর্থায়ন প্যাকেজ অনুমোদন করল এডিবি",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/09/29/classroom.jpeg",
-      "summary": "Asian Development ব্যাংক (ADB) financing package help বাংলাদেশ provide more: ৩৫০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (২১)। কর্মসূচি will modernise teaching practices upgrade skills teachers, education leaders: ৮.৫২ লাখ (২ ডিসেম্বর ২০২৬)। package comprises results-based ঋণ $৫০ million grant Global Partnership: ৩০০ মিলিয়ন (৩ ডিসেম্বর ২০২৬)।",
+      "summary": "এডিবি ৩৫০ মিলিয়ন ডলারের অর্থায়ন প্যাকেজ অনুমোদন করেছে। এডিবির আজ (২ ডিসেম্বর) দেওয়া এক বিবৃতি অনুযায়ী, এই কর্মসূচি সারা দেশে ৮.৫২ লাখ শিক্ষক, শিক্ষা নেতা ও ব্যবস্থাপকের শিক্ষাদান পদ্ধতি আধুনিকায়ন ও দক্ষতা উন্নয়ন করবে। এই প্যাকেজে রয়েছে ৩০০ মিলিয়ন ডলারের ফলাফলভিত্তিক ঋণ এবং গ্লোবাল পার্টনারশিপ ফর এডুকেশনের ৫০ মিলিয়ন ডলার অনুদান। কমপক্ষে ৩৫,০০০ জন মাধ্যমিক শিক্ষা শিক্ষক ও ৬০,০০০ জন সরকারি প্রাথমিক বিদ্যালয়ের শিক্ষক মিশ্র পেশাগত উন্নয়ন প্রশিক্ষণ নেবেন। জাতীয় মাধ্যমিক শিক্ষা সমাপনীর হার ১০ শতাংশ বাড়ানোর পরিকল্পনা রয়েছে।",
       "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
-      "exam_facts": "Asian Development ব্যাংক (ADB) financing package help বাংলাদেশ provide more: ৩৫০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (২১)। কর্মসূচি will modernise teaching practices upgrade skills teachers, education leaders: ৮.৫২ লাখ (২ ডিসেম্বর ২০২৬)। package comprises results-based ঋণ $৫০ million grant Global Partnership: ৩০০ মিলিয়ন (৩ ডিসেম্বর ২০২৬)।",
+      "exam_facts": "এডিবি অর্থায়ন প্যাকেজ ৩৫০ মিলিয়ন ডলার অনুমোদন করেছে। এডিবির আজ (২ ডিসেম্বর) দেওয়া এক বিবৃতি অনুযায়ী, এই কর্মসূচি সারা দেশে ৮.৫২ লাখ শিক্ষক, শিক্ষা নেতা ও ব্যবস্থাপকের শিক্ষাদান পদ্ধতি আধুনিকায়ন ও দক্ষতা উন্নয়ন করবে। এই প্যাকেজে রয়েছে ৩০০ মিলিয়ন ডলারের ফলাফলভিত্তিক ঋণ এবং গ্লোবাল পার্টনারশিপ ফর এডুকেশনের ৫০ মিলিয়ন ডলার অনুদান। কমপক্ষে ৩৫,০০০ জন মাধ্যমিক শিক্ষা শিক্ষক ও ৬০,০০০ জন সরকারি প্রাথমিক বিদ্যালয়ের শিক্ষক মিশ্র পেশাগত উন্নয়ন প্রশিক্ষণ নেবেন। জাতীয় মাধ্যমিক শিক্ষা সমাপনীর হার ১০ শতাংশ বাড়ানোর পরিকল্পনা রয়েছে।",
       "key_people": "",
-      "figures": "৩৫০ million (৩ ডিসেম্বর ২০২৬); ৮.৫২ lakh (২ ডিসেম্বর ২০২৬); ৩০০ million (৩ ডিসেম্বর ২০২৬); ৩৫,০০০ (৩ ডিসেম্বর ২০২৬); ১০ percent (৩ ডিসেম্বর ২০২৬)",
-      "one_liner": "Asian Development ব্যাংক বাংলাদেশ ৩৫০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) ২১।",
+      "figures": "৩৫০ মিলিয়ন ডলার; ৮.৫২ লাখ; ৩০০ মিলিয়ন ডলার; ৩৫,০০০; ১০ শতাংশ",
+      "one_liner": "এডিবি ৩৫০ মিলিয়ন ডলারের অর্থায়ন প্যাকেজ অনুমোদন করেছে। এডিবির আজ (২ ডিসেম্বর) দেওয়া এক বিবৃতি অনুযায়ী, এই কর্মসূচি সারা দেশে ৮.৫২ লাখ শিক্ষক, শিক্ষা নেতা ও ব্যবস্থাপকের শিক্ষাদান পদ্ধতি আধুনিকায়ন ও দক্ষতা উন্নয়ন করবে।",
       "key_facts": [
         {
-          "label": "Asian Development Bank (ADB) has approved a financing package to help Bangladesh…",
-          "value": "৩৫০ million",
-          "original": "Asian Development ব্যাংক (ADB) financing package help বাংলাদেশ provide more: ৩৫০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (২১)।"
+          "label": "অর্থায়ন প্যাকেজ কত?",
+          "value": "৩৫০ মিলিয়ন ডলার",
+          "original": "এডিবি অর্থায়ন প্যাকেজ ৩৫০ মিলিয়ন ডলার অনুমোদন করেছে।"
         },
         {
-          "label": "programme will also modernise teaching practices and upgrade the skills of teachers,…",
-          "value": "৮.৫২ lakh",
-          "original": "কর্মসূচি will modernise teaching practices upgrade skills teachers, education leaders: ৮.৫২ লাখ (২ ডিসেম্বর ২০২৬)।"
+          "label": "কতজন শিক্ষক, শিক্ষা নেতা?",
+          "value": "৮.৫২ লাখ",
+          "original": "এডিবির আজ (২ ডিসেম্বর) দেওয়া এক বিবৃতি অনুযায়ী, এই কর্মসূচি সারা দেশে ৮.৫২ লাখ শিক্ষক, শিক্ষা নেতা ও ব্যবস্থাপকের শিক্ষাদান পদ্ধতি আধুনিকায়ন ও দক্ষতা উন্নয়ন করবে।"
         },
         {
-          "label": "package comprises a results-based loan and a $৫০ million grant from the…",
-          "value": "৩০০ million",
-          "original": "package comprises results-based ঋণ $৫০ million grant Global Partnership: ৩০০ মিলিয়ন (৩ ডিসেম্বর ২০২৬)।"
+          "label": "ফলাফলভিত্তিক ঋণ কত?",
+          "value": "৩০০ মিলিয়ন ডলার",
+          "original": "এই প্যাকেজে রয়েছে ৩০০ মিলিয়ন ডলারের ফলাফলভিত্তিক ঋণ এবং গ্লোবাল পার্টনারশিপ ফর এডুকেশনের ৫০ মিলিয়ন ডলার অনুদান।"
         },
         {
-          "label": "At least secondary education teachers and ৬০,০০০ government primary school teachers will…",
-          "value": "৩৫,০০০",
-          "original": "Asian Development ব্যাংক (ADB) financing package help বাংলাদেশ provide more: ৩৫০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (২১)। কর্মসূচি will modernise teaching practices upgrade skills teachers, education leaders: ৮.৫২ লাখ (২ ডিসেম্বর ২০২৬)। package comprises results-based ঋণ $৫০ million grant Global Partnership: ৩০০ মিলিয়ন (৩ ডিসেম্বর ২০২৬)।"
+          "label": "কতজন মাধ্যমিক শিক্ষা শিক্ষক?",
+          "value": "কমপক্ষে ৩৫,০০০",
+          "original": "কমপক্ষে ৩৫,০০০ জন মাধ্যমিক শিক্ষা শিক্ষক ও ৬০,০০০ জন সরকারি প্রাথমিক বিদ্যালয়ের শিক্ষক মিশ্র পেশাগত উন্নয়ন প্রশিক্ষণ নেবেন।"
         }
       ],
       "what_happened": [
-        "Asian Development ব্যাংক (ADB) financing package help বাংলাদেশ provide more: ৩৫০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (২১)।",
-        "কর্মসূচি will modernise teaching practices upgrade skills teachers, education leaders: ৮.৫২ লাখ (২ ডিসেম্বর ২০২৬)।",
-        "package comprises results-based ঋণ $৫০ million grant Global Partnership: ৩০০ মিলিয়ন (৩ ডিসেম্বর ২০২৬)।"
+        "এডিবি ৩৫০ মিলিয়ন ডলারের অর্থায়ন প্যাকেজ অনুমোদন করেছে।",
+        "এডিবির আজ (২ ডিসেম্বর) দেওয়া এক বিবৃতি অনুযায়ী, এই কর্মসূচি সারা দেশে ৮.৫২ লাখ শিক্ষক, শিক্ষা নেতা ও ব্যবস্থাপকের শিক্ষাদান পদ্ধতি আধুনিকায়ন ও দক্ষতা উন্নয়ন করবে।",
+        "এই প্যাকেজে রয়েছে ৩০০ মিলিয়ন ডলারের ফলাফলভিত্তিক ঋণ এবং গ্লোবাল পার্টনারশিপ ফর এডুকেশনের ৫০ মিলিয়ন ডলার অনুদান।",
+        "কমপক্ষে ৩৫,০০০ জন মাধ্যমিক শিক্ষা শিক্ষক ও ৬০,০০০ জন সরকারি প্রাথমিক বিদ্যালয়ের শিক্ষক মিশ্র পেশাগত উন্নয়ন প্রশিক্ষণ নেবেন।",
+        "জাতীয় মাধ্যমিক শিক্ষা সমাপনীর হার ১০ শতাংশ বাড়ানোর পরিকল্পনা রয়েছে।"
       ],
       "exam_qa": [
         {
@@ -701,12 +637,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "Asian Development ব্যাংক (ADB) financing package help বাংলাদেশ provide more: ______ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (২১)।",
-          "answer": "৩৫০"
+          "cloze": "এডিবি অর্থায়ন প্যাকেজ ______ অনুমোদন করেছে।",
+          "answer": "৩৫০ মিলিয়ন ডলার"
         },
         {
-          "cloze": "কর্মসূচি will modernise teaching practices upgrade skills teachers, education leaders: ______ লাখ (২ ডিসেম্বর ২০২৬)।",
-          "answer": "৮.৫২"
+          "cloze": "এডিবির আজ (২ ডিসেম্বর) দেওয়া এক বিবৃতি অনুযায়ী, এই কর্মসূচি সারা দেশে ______ শিক্ষক, শিক্ষা নেতা ও ব্যবস্থাপকের শিক্ষাদান পদ্ধতি আধুনিকায়ন ও দক্ষতা উন্নয়ন করবে।",
+          "answer": "৮.৫২ লাখ"
         }
       ],
       "keywords": [
@@ -716,43 +652,26 @@
         "package",
         "modernise"
       ],
-      "detail": "ADB approves $৩৫০ million financing package to modernise education (৩ ডিসেম্বর ২০২৬)। Asian Development ব্যাংক (ADB) financing package help বাংলাদেশ provide more: ৩৫০ মিলিয়ন (৩ ডিসেম্বর ২০২৬) (২১)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: কর্মসূচি will modernise teaching practices upgrade skills teachers, education leaders: ৮.৫২ লাখ (২ ডিসেম্বর ২০২৬)।"
+      "detail": "এডিবি ৩৫০ মিলিয়ন ডলারের অর্থায়ন প্যাকেজ অনুমোদন করেছে। এডিবির আজ (২ ডিসেম্বর) দেওয়া এক বিবৃতি অনুযায়ী, এই কর্মসূচি সারা দেশে ৮.৫২ লাখ শিক্ষক, শিক্ষা নেতা ও ব্যবস্থাপকের শিক্ষাদান পদ্ধতি আধুনিকায়ন ও দক্ষতা উন্নয়ন করবে। এই প্যাকেজে রয়েছে ৩০০ মিলিয়ন ডলারের ফলাফলভিত্তিক ঋণ এবং গ্লোবাল পার্টনারশিপ ফর এডুকেশনের ৫০ মিলিয়ন ডলার অনুদান। কমপক্ষে ৩৫,০০০ জন মাধ্যমিক শিক্ষা শিক্ষক ও ৬০,০০০ জন সরকারি প্রাথমিক বিদ্যালয়ের শিক্ষক মিশ্র পেশাগত উন্নয়ন প্রশিক্ষণ নেবেন। জাতীয় মাধ্যমিক শিক্ষা সমাপনীর হার ১০ শতাংশ বাড়ানোর পরিকল্পনা রয়েছে।"
     },
     "CA12": {
-      "headline": "Consensual sex followed by failure to marry is not a crime: High Court",
+      "headline": "সম্মতিতে যৌন সম্পর্কের পর বিয়ে না হলে তা অপরাধ নয়: হাইকোর্ট",
       "image_url": "",
-      "summary": "হাইকোর্ট (High Court) made these observations verdict dismissing writ petition challenging (৯)। আদালত laid down principles ensure proper interpretation application Section: ১০ (৯)। result dismissal, Section ৯B আইন (law) remains valid।",
+      "summary": "সম্মতিতে যৌন সম্পর্কের পর বিয়ে না হলে তা অপরাধ নয় বলে হাইকোর্ট রায় দিয়েছে। ধারা ৯বি-এর সঠিক ব্যাখ্যা ও প্রয়োগ নিশ্চিত করতে আদালত ১০টি নীতি নির্ধারণ করেছে। নারী ও শিশু নির্যাতন দমন (সংশোধন) আইনে যুক্ত ধারা ৯বি-এর বৈধতা চ্যালেঞ্জ করে করা রিট আবেদন খারিজ করে হাইকোর্ট এই পর্যবেক্ষণ দিয়েছে।",
       "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
-      "exam_facts": "হাইকোর্ট (High Court) made these observations verdict dismissing writ petition challenging (৯)। আদালত laid down principles ensure proper interpretation application Section: ১০ (৯)। result dismissal, Section ৯B আইন (law) remains valid।",
+      "exam_facts": "ধারা ৯বি-এর সঠিক ব্যাখ্যা ও প্রয়োগ নিশ্চিত করতে আদালত ১০টি নীতি নির্ধারণ করেছে।",
       "key_people": "",
-      "figures": "৯; ১০; ১৬",
-      "one_liner": "হাইকোর্ট ৯।",
+      "figures": "১০; ১০; ১৬",
+      "one_liner": "সম্মতিতে যৌন সম্পর্কের পর বিয়ে না হলে তা অপরাধ নয় বলে হাইকোর্ট রায় দিয়েছে। ধারা ৯বি-এর সঠিক ব্যাখ্যা ও প্রয়োগ নিশ্চিত করতে আদালত ১০টি নীতি নির্ধারণ করেছে।",
       "key_facts": [
         {
-          "label": "High Court made these observations in its verdict dismissing a writ petition…",
-          "value": "৯",
-          "original": "হাইকোর্ট (High Court) made these observations verdict dismissing writ petition challenging (৯)।"
-        },
-        {
-          "label": "court also laid down principles to ensure the proper interpretation and application…",
+          "label": "নীতি কতটি?",
           "value": "১০",
-          "original": "আদালত laid down principles ensure proper interpretation application Section: ১০ (৯)।"
-        },
-        {
-          "label": "As a result of the dismissal, Section ৯B of the law remains…",
-          "value": "৯",
-          "original": "result dismissal, Section ৯B আইন (law) remains valid।"
-        },
-        {
-          "label": "However, Ishrat Hasan, lawyer for the writ petitioner, told Prothom Alo that…",
-          "value": "১০",
-          "original": "হাইকোর্ট (High Court) made these observations verdict dismissing writ petition challenging (৯)। আদালত laid down principles ensure proper interpretation application Section: ১০ (৯)। result dismissal, Section ৯B আইন (law) remains valid।"
+          "original": "ধারা ৯বি-এর সঠিক ব্যাখ্যা ও প্রয়োগ নিশ্চিত করতে আদালত ১০টি নীতি নির্ধারণ করেছে।"
         }
       ],
       "what_happened": [
-        "হাইকোর্ট (High Court) made these observations verdict dismissing writ petition challenging (৯)।",
-        "আদালত laid down principles ensure proper interpretation application Section: ১০ (৯)।",
-        "result dismissal, Section ৯B আইন (law) remains valid।"
+        "ধারা ৯বি-এর সঠিক ব্যাখ্যা ও প্রয়োগ নিশ্চিত করতে আদালত ১০টি নীতি নির্ধারণ করেছে।"
       ],
       "exam_qa": [
         {
@@ -766,11 +685,7 @@
       ],
       "recall_cards": [
         {
-          "cloze": "হাইকোর্ট (High Court) made these observations verdict dismissing writ petition challenging (______)।",
-          "answer": "৯"
-        },
-        {
-          "cloze": "আদালত laid down principles ensure proper interpretation application Section: ______ (৯)।",
+          "cloze": "ধারা ৯বি-এর সঠিক ব্যাখ্যা ও প্রয়োগ নিশ্চিত করতে আদালত ______টি নীতি নির্ধারণ করেছে।",
           "answer": "১০"
         }
       ],
@@ -781,43 +696,32 @@
         "marry",
         "crime"
       ],
-      "detail": "Consensual sex followed by failure to marry is not a crime: High Court (২ ডিসেম্বর ২০২৬)। হাইকোর্ট (High Court) made these observations verdict dismissing writ petition challenging (৯)। [পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়। মনে রাখুন: আদালত laid down principles ensure proper interpretation application Section: ১০ (৯)।"
+      "detail": "ধারা ৯বি-এর সঠিক ব্যাখ্যা ও প্রয়োগ নিশ্চিত করতে আদালত ১০টি নীতি নির্ধারণ করেছে।"
     },
     "CA13": {
-      "headline": "Rooppur gets final uranium shipment, secures ২ years' fuel for both units",
+      "headline": "রূপপুরে চূড়ান্ত ইউরেনিয়াম চালান পৌঁছেছে, দুই ইউনিটের দুই বছরের জ্বালানি নিশ্চিত হয়েছে",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/23/rooppur_1.jpg",
-      "summary": "latest consignment reached project site Pabna ( ), completing planned (১ ডিসেম্বর ২০২৬) (৬; ২)। Unit ১ supplied -৩২০ megawatts national grid ৩১ hours, starting: ৩০০ (২৩ নভেম্বর ২০২৬) (১০; ২০)। Rooppur পারমাণবিক বিদ্যুৎ Plant secured enough জ্বালানি both units operate: ১০ (২ ডিসেম্বর ২০২৬)।",
+      "summary": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র রাশিয়া থেকে ১০ম ও চূড়ান্ত ইউরেনিয়াম জ্বালানি চালান পৌঁছানোর পর দুই ইউনিটেরই আগামী দুই বছর চলার মতো যথেষ্ট জ্বালানি নিশ্চিত করেছে। ২৩ নভেম্বর ইউনিট ১ সকাল ১০টা ২০ মিনিট থেকে ৩১ ঘণ্টা জাতীয় গ্রিডে ৩০০-৩২০ মেগাওয়াট বিদ্যুৎ সরবরাহ করেছে। এর আগে ১৭ নভেম্বর ইউনিটটি প্রথমবারের মতো জাতীয় গ্রিডে ৩৫০ মেগাওয়াট বিদ্যুৎ সরবরাহ করে।",
       "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
-      "exam_facts": "latest consignment reached project site Pabna ( ), completing planned (১ ডিসেম্বর ২০২৬) (৬; ২)। Unit ১ supplied -৩২০ megawatts national grid ৩১ hours, starting: ৩০০ (২৩ নভেম্বর ২০২৬) (১০; ২০)। Rooppur পারমাণবিক বিদ্যুৎ Plant secured enough জ্বালানি both units operate: ১০ (২ ডিসেম্বর ২০২৬)।",
+      "exam_facts": "ইউনিট ৩০০ থেকে ৩২০ মেগাওয়াটের মধ্যে রয়েছে। এর আগে ১৭ নভেম্বর ইউনিটটি প্রথমবারের মতো জাতীয় গ্রিডে ৩৫০ মেগাওয়াট বিদ্যুৎ সরবরাহ করে।",
       "key_people": "",
-      "figures": "৬; ৩০০ (২৩ নভেম্বর ২০২৬); ১০ (২ ডিসেম্বর ২০২৬); ১; ৩৫০ MW (১৭ নভেম্বর ২০২৬)",
-      "one_liner": "Pabna (১ ডিসেম্বর ২০২৬) ৬; ২।",
+      "figures": "৩০০; ৩৫০ মেগাওয়াট",
+      "one_liner": "রূপপুরে চূড়ান্ত ইউরেনিয়াম চালান পৌঁছেছে, দুই ইউনিটের দুই বছরের জ্বালানি নিশ্চিত হয়েছে। ২৩ নভেম্বর ইউনিট ১ সকাল ১০টা ২০ মিনিট থেকে ৩১ ঘণ্টা জাতীয় গ্রিডে ৩০০-৩২০ মেগাওয়াট বিদ্যুৎ সরবরাহ করেছে।",
       "key_facts": [
         {
-          "label": "latest consignment reached the project site in Pabna at ( ), completing…",
-          "value": "৬",
-          "original": "latest consignment reached project site Pabna ( ), completing planned (১ ডিসেম্বর ২০২৬) (৬; ২)।"
+          "label": "সরবরাহকৃত পরিমাণ কত?",
+          "value": "৩৫০ মেগাওয়াট",
+          "original": "এর আগে ১৭ নভেম্বর ইউনিটটি প্রথমবারের মতো জাতীয় গ্রিডে ৩৫০ মেগাওয়াট বিদ্যুৎ সরবরাহ করে।"
         },
         {
-          "label": "On, Unit ১ supplied -৩২০ megawatts to the national grid for ৩১…",
-          "value": "৩০০",
-          "original": "Unit ১ supplied -৩২০ megawatts national grid ৩১ hours, starting: ৩০০ (২৩ নভেম্বর ২০২৬) (১০; ২০)।"
-        },
-        {
-          "label": "Rooppur Nuclear Power Plant has secured enough fuel for both units to…",
-          "value": "১০",
-          "original": "Rooppur পারমাণবিক বিদ্যুৎ Plant secured enough জ্বালানি both units operate: ১০ (২ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Meanwhile, Unit ১ continues trial power generation and supplies electricity to the…",
-          "value": "১",
-          "original": "latest consignment reached project site Pabna ( ), completing planned (১ ডিসেম্বর ২০২৬) (৬; ২)। Unit ১ supplied -৩২০ megawatts national grid ৩১ hours, starting: ৩০০ (২৩ নভেম্বর ২০২৬) (১০; ২০)। Rooppur পারমাণবিক বিদ্যুৎ Plant secured enough জ্বালানি both units operate: ১০ (২ ডিসেম্বর ২০২৬)।"
+          "label": "দুই ইউনিটের জ্বালানি কতদিন চলবে?",
+          "value": "২ বছর",
+          "original": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্র রাশিয়া থেকে ১০ম ও চূড়ান্ত ইউরেনিয়াম জ্বালানি চালান পৌঁছানোর পর দুই ইউনিটেরই আগামী দুই বছর চলার মতো যথেষ্ট জ্বালানি নিশ্চিত করেছে।"
         }
       ],
       "what_happened": [
-        "latest consignment reached project site Pabna ( ), completing planned (১ ডিসেম্বর ২০২৬) (৬; ২)।",
-        "Unit ১ supplied -৩২০ megawatts national grid ৩১ hours, starting: ৩০০ (২৩ নভেম্বর ২০২৬) (১০; ২০)।",
-        "Rooppur পারমাণবিক বিদ্যুৎ Plant secured enough জ্বালানি both units operate: ১০ (২ ডিসেম্বর ২০২৬)।"
+        "ইউনিট ৩০০ থেকে ৩২০ মেগাওয়াটের মধ্যে রয়েছে।",
+        "এর আগে ১৭ নভেম্বর ইউনিটটি প্রথমবারের মতো জাতীয় গ্রিডে ৩৫০ মেগাওয়াট বিদ্যুৎ সরবরাহ করে।"
       ],
       "exam_qa": [
         {
@@ -831,12 +735,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "latest consignment reached project site Pabna ( ), completing planned (______ ডিসেম্বর ২০২৬) (৬; ২)।",
-          "answer": "১"
+          "cloze": "ইউনিট ______ থেকে ৩২০ মেগাওয়াটের মধ্যে রয়েছে।",
+          "answer": "৩০০"
         },
         {
-          "cloze": "Unit ______ supplied -৩২০ megawatts national grid ৩১ hours, starting: ৩০০ (২৩ নভেম্বর ২০২৬) (১০; ২০)।",
-          "answer": "১"
+          "cloze": "এর আগে ______ নভেম্বর ইউনিটটি প্রথমবারের মতো জাতীয় গ্রিডে ৩৫০ মেগাওয়াট বিদ্যুৎ সরবরাহ করে।",
+          "answer": "১৭"
         }
       ],
       "keywords": [
@@ -846,43 +750,27 @@
         "uranium",
         "shipment"
       ],
-      "detail": "Rooppur gets final uranium shipment, secures ২ years' fuel for both units (২ ডিসেম্বর ২০২৬)। latest consignment reached project site Pabna ( ), completing planned (১ ডিসেম্বর ২০২৬) (৬; ২)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: Unit ১ supplied -৩২০ megawatts national grid ৩১ hours, starting: ৩০০ (২৩ নভেম্বর ২০২৬) (১০; ২০)।"
+      "detail": "ইউনিট ৩০০ থেকে ৩২০ মেগাওয়াটের মধ্যে রয়েছে। এর আগে ১৭ নভেম্বর ইউনিটটি প্রথমবারের মতো জাতীয় গ্রিডে ৩৫০ মেগাওয়াট বিদ্যুৎ সরবরাহ করে।"
     },
     "CA14": {
-      "headline": "Expertise, coordination vital for trade, tariff management: Commerce secretary",
+      "headline": "বাণিজ্য ও শুল্ক ব্যবস্থাপনায় দক্ষতা ও সমন্বয় জরুরি: বাণিজ্যসচিব",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/03/image-452909-1796285059.jpg",
-      "summary": "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed importance expertise (৩ ডিসেম্বর ২০২৬)। Highlighting দেশের low tax- -জিডিপি (GDP) ratio, commerce secretary বাংলাদেশের ratio currently: ৭ (৩ ডিসেম্বর ২০২৬) (৮; ৪০)। secretary chief guest validation workshop integrated (৩ ডিসেম্বর ২০২৬) (২০২৩)।",
+      "summary": "বাণিজ্যসচিব শরফ উদ্দিন আহমেদ চৌধুরী আজ (৩ ডিসেম্বর) বাণিজ্য ও শুল্ক ব্যবস্থাপনায় দক্ষতা ও আন্তঃসংস্থা সমন্বয়ের গুরুত্বের ওপর জোর দেন, খাতটিকে অত্যন্ত গতিশীল ও প্রযুক্তিগত বলে বর্ণনা করেন। দেশের নিম্ন কর-জিডিপি অনুপাতের কথা তুলে ধরে বাণিজ্যসচিব বলেন, বাংলাদেশের অনুপাত বর্তমানে প্রায় ৭-৮%, যেখানে ডেনমার্কের মতো দেশে তা ৪০%-এর বেশি। ড. রাজ্জাক বলেন, ৩০০ জনের বেশি বিনিয়োগকারীর মতামতের ভিত্তিতে করা গবেষণায় ক্ষুদ্র ও মাঝারি উদ্যোগ (এসএমই) রক্ষা ও রপ্তানিমুখী বিনিয়োগ বাড়ানোর কৌশল চিহ্নিত করার ওপর জোর দেওয়া হয়েছে।",
       "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
-      "exam_facts": "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed importance expertise (৩ ডিসেম্বর ২০২৬)। Highlighting দেশের low tax- -জিডিপি (GDP) ratio, commerce secretary বাংলাদেশের ratio currently: ৭ (৩ ডিসেম্বর ২০২৬) (৮; ৪০)। secretary chief guest validation workshop integrated (৩ ডিসেম্বর ২০২৬) (২০২৩)।",
+      "exam_facts": "অনুপাত ৭ থেকে ৮% এর মধ্যে রয়েছে। ড. রাজ্জাক বলেন, ৩০০ জনের বেশি বিনিয়োগকারীর মতামতের ভিত্তিতে করা গবেষণায় ক্ষুদ্র ও মাঝারি উদ্যোগ (এসএমই) রক্ষা ও রপ্তানিমুখী বিনিয়োগ বাড়ানোর কৌশল চিহ্নিত করার ওপর জোর দেওয়া হয়েছে।",
       "key_people": "",
-      "figures": "৩; ৭ (৩ ডিসেম্বর ২০২৬); ২০২৩; ২০ % (৩ ডিসেম্বর ২০২৬); ৩০০ (৩ ডিসেম্বর ২০২৬)",
-      "one_liner": "Commerce Secretary Sharf Uddin Ahmed Choudhury ৩ ডিসেম্বর ২০২৬।",
+      "figures": "৭; ২০%; ৩০০",
+      "one_liner": "বাণিজ্য ও শুল্ক ব্যবস্থাপনায় দক্ষতা ও সমন্বয় জরুরি: বাণিজ্যসচিব। দেশের নিম্ন কর-জিডিপি অনুপাতের কথা তুলে ধরে বাণিজ্যসচিব বলেন, বাংলাদেশের অনুপাত বর্তমানে প্রায় ৭-৮%, যেখানে ডেনমার্কের মতো দেশে তা ৪০%-এর বেশি।",
       "key_facts": [
         {
-          "label": "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed the importance of…",
-          "value": "৩",
-          "original": "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed importance expertise (৩ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Highlighting the country's low tax-to-GDP ratio, the commerce secretary said Bangladesh's ratio…",
-          "value": "৭",
-          "original": "Highlighting দেশের low tax- -জিডিপি (GDP) ratio, commerce secretary বাংলাদেশের ratio currently: ৭ (৩ ডিসেম্বর ২০২৬) (৮; ৪০)।"
-        },
-        {
-          "label": "secretary was speaking as the chief guest at a validation workshop on…",
-          "value": "২০২৩",
-          "original": "secretary chief guest validation workshop integrated (৩ ডিসেম্বর ২০২৬) (২০২৩)।"
-        },
-        {
-          "label": "\"Raising it above in the context of Bangladesh is still a distant…",
-          "value": "২০ %",
-          "original": "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed importance expertise (৩ ডিসেম্বর ২০২৬)। Highlighting দেশের low tax- -জিডিপি (GDP) ratio, commerce secretary বাংলাদেশের ratio currently: ৭ (৩ ডিসেম্বর ২০২৬) (৮; ৪০)। secretary chief guest validation workshop integrated (৩ ডিসেম্বর ২০২৬) (২০২৩)।"
+          "label": "কতজন বিনিয়োগকারী?",
+          "value": "৩০০-এর বেশি",
+          "original": "ড. রাজ্জাক বলেন, ৩০০ জনের বেশি বিনিয়োগকারীর মতামতের ভিত্তিতে করা গবেষণায় ক্ষুদ্র ও মাঝারি উদ্যোগ (এসএমই) রক্ষা ও রপ্তানিমুখী বিনিয়োগ বাড়ানোর কৌশল চিহ্নিত করার ওপর জোর দেওয়া হয়েছে।"
         }
       ],
       "what_happened": [
-        "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed importance expertise (৩ ডিসেম্বর ২০২৬)।",
-        "Highlighting দেশের low tax- -জিডিপি (GDP) ratio, commerce secretary বাংলাদেশের ratio currently: ৭ (৩ ডিসেম্বর ২০২৬) (৮; ৪০)।",
-        "secretary chief guest validation workshop integrated (৩ ডিসেম্বর ২০২৬) (২০২৩)।"
+        "অনুপাত ৭ থেকে ৮% এর মধ্যে রয়েছে।",
+        "ড. রাজ্জাক বলেন, ৩০০ জনের বেশি বিনিয়োগকারীর মতামতের ভিত্তিতে করা গবেষণায় ক্ষুদ্র ও মাঝারি উদ্যোগ (এসএমই) রক্ষা ও রপ্তানিমুখী বিনিয়োগ বাড়ানোর কৌশল চিহ্নিত করার ওপর জোর দেওয়া হয়েছে।"
       ],
       "exam_qa": [
         {
@@ -896,12 +784,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed importance expertise (______ ডিসেম্বর ২০২৬)।",
-          "answer": "৩"
+          "cloze": "অনুপাত ______ থেকে ৮% এর মধ্যে রয়েছে।",
+          "answer": "৭"
         },
         {
-          "cloze": "Highlighting দেশের low tax- -জিডিপি (GDP) ratio, commerce secretary বাংলাদেশের ratio currently: ______ (৩ ডিসেম্বর ২০২৬) (৮; ৪০)।",
-          "answer": "৭"
+          "cloze": "ড. রাজ্জাক বলেন, ______ জনের বেশি বিনিয়োগকারীর মতামতের ভিত্তিতে করা গবেষণায় ক্ষুদ্র ও মাঝারি উদ্যোগ (এসএমই) রক্ষা ও রপ্তানিমুখী বিনিয়োগ বাড়ানোর কৌশল চিহ্নিত করার ওপর জোর দেওয়া হয়েছে।",
+          "answer": "৩০০"
         }
       ],
       "keywords": [
@@ -911,38 +799,47 @@
         "trade",
         "tariff"
       ],
-      "detail": "Expertise, coordination vital for trade, tariff management: Commerce secretary (৩ ডিসেম্বর ২০২৬)। Commerce Secretary Sharf Uddin Ahmed Choudhury ( ) stressed importance expertise (৩ ডিসেম্বর ২০২৬)। [পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়। মনে রাখুন: Highlighting দেশের low tax- -জিডিপি (GDP) ratio, commerce secretary বাংলাদেশের ratio currently: ৭ (৩ ডিসেম্বর ২০২৬) (৮; ৪০)।"
+      "detail": "অনুপাত ৭ থেকে ৮% এর মধ্যে রয়েছে। ড. রাজ্জাক বলেন, ৩০০ জনের বেশি বিনিয়োগকারীর মতামতের ভিত্তিতে করা গবেষণায় ক্ষুদ্র ও মাঝারি উদ্যোগ (এসএমই) রক্ষা ও রপ্তানিমুখী বিনিয়োগ বাড়ানোর কৌশল চিহ্নিত করার ওপর জোর দেওয়া হয়েছে।"
     },
     "CA15": {
-      "headline": "Putting Bangladesh trade interests first",
+      "headline": "বাংলাদেশের বাণিজ্য স্বার্থ সবার আগে",
       "image_url": "",
-      "summary": "It is safe to say that the present trade scenario with the US is less than ideal for Bangladesh. Despite surging imports from the United States by over ৩২% in the last fiscal year, committing to ...",
-      "why_it_matters": "মতামত: It is safe to say that the present trade scenario with the US is less than ideal for Bangladesh. Despite surging imports from the United States by over ৩২% in the last fiscal year, committing to ...",
-      "exam_facts": "It is safe to say that the present trade scenario with the US is less than ideal for Bangladesh. Despite surging imports from the United States by over ৩২% in the last fiscal year, committing to ...",
+      "summary": "এটা নিরাপদে বলা যায়, যুক্তরাষ্ট্রের সঙ্গে বর্তমান বাণিজ্য পরিস্থিতি বাংলাদেশের জন্য আদর্শের চেয়ে কম। গত অর্থবছরে যুক্তরাষ্ট্র থেকে আমদানি ৩২% এর বেশি বেড়েছে।",
+      "why_it_matters": "মতামত: এটা নিরাপদে বলা যায়, যুক্তরাষ্ট্রের সঙ্গে বর্তমান বাণিজ্য পরিস্থিতি বাংলাদেশের জন্য আদর্শের চেয়ে কম। গত অর্থবছরে যুক্তরাষ্ট্র থেকে আমদানি ৩২% এর বেশি বেড়েছে।",
+      "exam_facts": "এটা নিরাপদে বলা যায়, যুক্তরাষ্ট্রের সঙ্গে বর্তমান বাণিজ্য পরিস্থিতি বাংলাদেশের জন্য আদর্শের চেয়ে কম। গত অর্থবছরে যুক্তরাষ্ট্র থেকে আমদানি ৩২% এর বেশি বেড়েছে।",
       "key_people": "",
       "figures": "প্রকাশিত ১ ডিসেম্বর ২০২৬.",
-      "one_liner": "US Bangladesh।",
+      "one_liner": "এটা নিরাপদে বলা যায়, যুক্তরাষ্ট্রের সঙ্গে বর্তমান বাণিজ্য পরিস্থিতি বাংলাদেশের জন্য আদর্শের চেয়ে কম। গত অর্থবছরে যুক্তরাষ্ট্র থেকে আমদানি ৩২% এর বেশি বেড়েছে।",
       "key_facts": [
         {
-          "label": "মতামত",
-          "value": "Dhaka Tribune",
-          "original": "It is safe to say that the present trade scenario with the US is less than ideal for Bangladesh. Despite surging imports from the United States by over ৩২% in the last fiscal year, committing to ..."
+          "label": "মতামতটি কোথায় প্রকাশিত হয়েছে?",
+          "value": "ঢাকা ট্রিবিউন",
+          "original": "এটা নিরাপদে বলা যায়, যুক্তরাষ্ট্রের সঙ্গে বর্তমান বাণিজ্য পরিস্থিতি বাংলাদেশের জন্য আদর্শের চেয়ে কম। গত অর্থবছরে যুক্তরাষ্ট্র থেকে আমদানি ৩২% এর বেশি বেড়েছে।"
         }
       ],
       "what_happened": [
-        "It is safe to say that the present trade scenario with the US is less than ideal for Bangladesh. Despite surging imports from the United States by over ৩২% in the last fiscal year, committing to ..."
+        "এটা নিরাপদে বলা যায়, যুক্তরাষ্ট্রের সঙ্গে বর্তমান বাণিজ্য পরিস্থিতি বাংলাদেশের জন্য আদর্শের চেয়ে কম। গত অর্থবছরে যুক্তরাষ্ট্র থেকে আমদানি ৩২% এর বেশি বেড়েছে।"
       ],
       "exam_qa": [
         {
-          "q": "এই সম্পাদকীয়ের মূল বক্তব্য কী?",
-          "a": "It is safe to say that the present trade scenario with the US is less than ideal for Bangladesh. Despite surging imports from the United States by over ৩২% in the last fiscal year, committing to ..."
+          "q": "এই সম্পাদকীয়টি কোন বিষয়ে?",
+          "a": "বাংলাদেশের বাণিজ্য স্বার্থ সবার আগে"
         },
         {
           "q": "কোন প্রকাশনা এই সম্পাদকীয়টি প্রকাশ করেছে?",
           "a": "Dhaka Tribune"
         }
       ],
-      "recall_cards": [],
+      "recall_cards": [
+        {
+          "cloze": "এই সম্পাদকীয়ের মূল বক্তব্য ______।",
+          "answer": "It is safe to say that the present trade scenario with the US is less than ideal for Bangladesh. Despite surging imports from the United States by over ৩২% in the last fiscal year."
+        },
+        {
+          "cloze": "এই সম্পাদকীয়টি প্রকাশ করেছে ______।",
+          "answer": "Dhaka Tribune"
+        }
+      ],
       "keywords": [
         "putting",
         "bangladesh",
@@ -950,7 +847,7 @@
         "interests",
         "first"
       ],
-      "detail": "It is safe to say that the present trade scenario with the US is less than ideal for Bangladesh. Despite surging imports from the United States by over ৩২% in the last fiscal year, committing to ..."
+      "detail": "এটা নিরাপদে বলা যায়, যুক্তরাষ্ট্রের সঙ্গে বর্তমান বাণিজ্য পরিস্থিতি বাংলাদেশের জন্য আদর্শের চেয়ে কম। গত অর্থবছরে যুক্তরাষ্ট্র থেকে আমদানি ৩২% এর বেশি বেড়েছে।"
     }
   },
   "mcqs": {
@@ -1097,10 +994,10 @@
     "15": {
       "question": "Bangladesh Bank sells $______m from reserves to restrain rising dollar rate — Which number goes in the blank?",
       "options": {
-        "A": "১৩০ USD",
-        "B": "১৫০ USD",
-        "C": "১৪৪ USD",
-        "D": "১৬০ USD"
+        "A": "১৩০ million",
+        "B": "১৫০ million",
+        "C": "১৪৪ million",
+        "D": "১৬০ million"
       },
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },
@@ -1127,10 +1024,10 @@
     "18": {
       "question": "Commonwealth Games ২০২৬ - Swimming - Tollcross International Swimming Centre, Glasgow, Scotland, Britain - জুলাই ২৯, ২০২৬ South Africa's Pieter Coetze in action during the men's ______m backstroke final. — Which number goes in the blank?",
       "options": {
-        "A": "৯০",
-        "B": "১১০",
-        "C": "১০০",
-        "D": "১২০"
+        "A": "৯০ metres",
+        "B": "১১০ metres",
+        "C": "১০০ metres",
+        "D": "১২০ metres"
       },
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },
@@ -1185,12 +1082,12 @@
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },
     "24": {
-      "question": "On ২৩ নভেম্বর, Unit ১ supplied ______-৩২০ megawatts to the national grid for ৩১ hours, starting at ১০:২০am. — Which number goes in the blank?",
+      "question": "Earlier, on ১৭ নভেম্বর, the unit supplied ______MW to the national grid for the first time. — Which number goes in the blank?",
       "options": {
-        "A": "৩০০",
-        "B": "২৯০",
-        "C": "৩১০",
-        "D": "৩২০"
+        "A": "৩৫০ MW",
+        "B": "৩৪০ MW",
+        "C": "৩৬০ MW",
+        "D": "৩৭০ MW"
       },
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },

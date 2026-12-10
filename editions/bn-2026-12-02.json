@@ -6,40 +6,41 @@
   "note": "Bengali overlay rendered from the v2 engine's Bangla fact lines (fact_lines) and sanitised v2 questions. Figures, dates, names and money are rendered in authentic Bengali: Bangla digits, Bangla month names, Taka as টাকা/কোটি/লাখ, and Bengali transliterations of proper nouns. Source publication names stay as in English. English fallback is disabled for this overlay (english_fallback_allowed is false).",
   "stories": {
     "CA01": {
-      "headline": "RMG exports see slight decline amid unrest; overall নভেম্বর exports rise ৩%",
+      "headline": "অস্থিরতার মধ্যে আরএমজি রপ্তানি সামান্য কমেছে; নভেম্বরে সামগ্রিক রপ্তানি ৩% বেড়েছে",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/24/bangladesh-export.jpg",
-      "summary": "figures released রপ্তানি (Export) Promotion Bureau (EPB) ( ) (১ ডিসেম্বর ২০২৬)। Mahmud Hasan Khan, রাষ্ট্রপতি বাংলাদেশ Garment Manufacturers Exporters Association (BGMEA), told: ৯০০ (১ ডিসেম্বর ২০২৬) (২৮)। According EPB, বাংলাদেশ exported garment products worth global বাজার: ৩.১৩ বিলিয়ন (১ ডিসেম্বর ২০২৬) (৩.১৪)।",
+      "summary": "নভেম্বরে রপ্তানি ৩% বেড়েছে। বিজিএমইএ সভাপতি মাহমুদ হাসান খান দ্য বিজনেস স্ট্যান্ডার্ডকে বলেন, নভেম্বরে সাম্প্রতিক শ্রম অসন্তোষে শিল্পের প্রায় ৯০০টি কারখানায় ১ থেকে ২৮ দিন উৎপাদন ব্যাহত হয়েছে। ইপিবির তথ্য অনুযায়ী, নভেম্বরে বাংলাদেশ বিশ্ববাজারে ৩.১৩ বিলিয়ন ডলারের পোশাক পণ্য রপ্তানি করেছে, যা গত বছরের একই মাসে ছিল ৩.১৪ বিলিয়ন ডলার। নভেম্বরে পোশাক রপ্তানি ০.৪০% কমেছে।",
       "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "figures released রপ্তানি (Export) Promotion Bureau (EPB) ( ) (১ ডিসেম্বর ২০২৬)। Mahmud Hasan Khan, রাষ্ট্রপতি বাংলাদেশ Garment Manufacturers Exporters Association (BGMEA), told: ৯০০ (১ ডিসেম্বর ২০২৬) (২৮)। According EPB, বাংলাদেশ exported garment products worth global বাজার: ৩.১৩ বিলিয়ন (১ ডিসেম্বর ২০২৬) (৩.১৪)।",
+      "exam_facts": "নভেম্বরে রপ্তানি ৩% বেড়েছে। বিজিএমইএ সভাপতি মাহমুদ হাসান খান দ্য বিজনেস স্ট্যান্ডার্ডকে বলেন, নভেম্বরে সাম্প্রতিক শ্রম অসন্তোষে শিল্পের প্রায় ৯০০টি কারখানায় ১ থেকে ২৮ দিন উৎপাদন ব্যাহত হয়েছে। ইপিবির তথ্য অনুযায়ী, নভেম্বরে বাংলাদেশ বিশ্ববাজারে ৩.১৩ বিলিয়ন ডলারের পোশাক পণ্য রপ্তানি করেছে, যা গত বছরের একই মাসে ছিল ৩.১৪ বিলিয়ন ডলার। নভেম্বরে পোশাক রপ্তানি ০.৪০% কমেছে।",
       "key_people": "",
-      "figures": "১; ৯০০ (১ ডিসেম্বর ২০২৬); ৩.১৩ billion (১ ডিসেম্বর ২০২৬); ৩ % (১ ডিসেম্বর ২০২৬); ০.৪০ % (১ ডিসেম্বর ২০২৬)",
-      "one_liner": "রপ্তানি Promotion Bureau ১ ডিসেম্বর ২০২৬।",
+      "figures": "৩%; ৯০০; ৩.১৩ বিলিয়ন ডলার; ০.৪০%",
+      "one_liner": "নভেম্বরে রপ্তানি ৩% বেড়েছে। বিজিএমইএ সভাপতি মাহমুদ হাসান খান দ্য বিজনেস স্ট্যান্ডার্ডকে বলেন, নভেম্বরে সাম্প্রতিক শ্রম অসন্তোষে শিল্পের প্রায় ৯০০টি কারখানায় ১ থেকে ২৮ দিন উৎপাদন ব্যাহত হয়েছে।",
       "key_facts": [
         {
-          "label": "figures were released by the Export Promotion Bureau (EPB) ( )",
-          "value": "১",
-          "original": "figures released রপ্তানি (Export) Promotion Bureau (EPB) ( ) (১ ডিসেম্বর ২০২৬)।"
+          "label": "রপ্তানি কত বেড়েছে?",
+          "value": "৩%",
+          "original": "নভেম্বরে রপ্তানি ৩% বেড়েছে।"
         },
         {
-          "label": "Mahmud Hasan Khan, president of the Bangladesh Garment Manufacturers and Exporters Association…",
-          "value": "৯০০",
-          "original": "Mahmud Hasan Khan, রাষ্ট্রপতি বাংলাদেশ Garment Manufacturers Exporters Association (BGMEA), told: ৯০০ (১ ডিসেম্বর ২০২৬) (২৮)।"
+          "label": "কতটি কারখানায় উৎপাদন ব্যাহত হয়েছে?",
+          "value": "প্রায় ৯০০",
+          "original": "বিজিএমইএ সভাপতি মাহমুদ হাসান খান দ্য বিজনেস স্ট্যান্ডার্ডকে বলেন, নভেম্বরে সাম্প্রতিক শ্রম অসন্তোষে শিল্পের প্রায় ৯০০টি কারখানায় ১ থেকে ২৮ দিন উৎপাদন ব্যাহত হয়েছে।"
         },
         {
-          "label": "According to the EPB, Bangladesh exported garment products worth to the global…",
-          "value": "৩.১৩ billion",
-          "original": "According EPB, বাংলাদেশ exported garment products worth global বাজার: ৩.১৩ বিলিয়ন (১ ডিসেম্বর ২০২৬) (৩.১৪)।"
+          "label": "পোশাক পণ্য কত?",
+          "value": "৩.১৩ বিলিয়ন ডলার",
+          "original": "ইপিবির তথ্য অনুযায়ী, নভেম্বরে বাংলাদেশ বিশ্ববাজারে ৩.১৩ বিলিয়ন ডলারের পোশাক পণ্য রপ্তানি করেছে, যা গত বছরের একই মাসে ছিল ৩.১৪ বিলিয়ন ডলার।"
         },
         {
-          "label": "RMG exports see slight decline amid unrest; overall নভেম্বর exports rise",
-          "value": "৩ %",
-          "original": "figures released রপ্তানি (Export) Promotion Bureau (EPB) ( ) (১ ডিসেম্বর ২০২৬)। Mahmud Hasan Khan, রাষ্ট্রপতি বাংলাদেশ Garment Manufacturers Exporters Association (BGMEA), told: ৯০০ (১ ডিসেম্বর ২০২৬) (২৮)। According EPB, বাংলাদেশ exported garment products worth global বাজার: ৩.১৩ বিলিয়ন (১ ডিসেম্বর ২০২৬) (৩.১৪)।"
+          "label": "পোশাক রপ্তানি কত কমেছে?",
+          "value": "০.৪০%",
+          "original": "নভেম্বরে পোশাক রপ্তানি ০.৪০% কমেছে।"
         }
       ],
       "what_happened": [
-        "figures released রপ্তানি (Export) Promotion Bureau (EPB) ( ) (১ ডিসেম্বর ২০২৬)।",
-        "Mahmud Hasan Khan, রাষ্ট্রপতি বাংলাদেশ Garment Manufacturers Exporters Association (BGMEA), told: ৯০০ (১ ডিসেম্বর ২০২৬) (২৮)।",
-        "According EPB, বাংলাদেশ exported garment products worth global বাজার: ৩.১৩ বিলিয়ন (১ ডিসেম্বর ২০২৬) (৩.১৪)।"
+        "নভেম্বরে রপ্তানি ৩% বেড়েছে।",
+        "বিজিএমইএ সভাপতি মাহমুদ হাসান খান দ্য বিজনেস স্ট্যান্ডার্ডকে বলেন, নভেম্বরে সাম্প্রতিক শ্রম অসন্তোষে শিল্পের প্রায় ৯০০টি কারখানায় ১ থেকে ২৮ দিন উৎপাদন ব্যাহত হয়েছে।",
+        "ইপিবির তথ্য অনুযায়ী, নভেম্বরে বাংলাদেশ বিশ্ববাজারে ৩.১৩ বিলিয়ন ডলারের পোশাক পণ্য রপ্তানি করেছে, যা গত বছরের একই মাসে ছিল ৩.১৪ বিলিয়ন ডলার।",
+        "নভেম্বরে পোশাক রপ্তানি ০.৪০% কমেছে।"
       ],
       "exam_qa": [
         {
@@ -53,11 +54,11 @@
       ],
       "recall_cards": [
         {
-          "cloze": "figures released রপ্তানি (Export) Promotion Bureau (EPB) ( ) (______ ডিসেম্বর ২০২৬)।",
-          "answer": "১"
+          "cloze": "নভেম্বরে রপ্তানি ______ বেড়েছে।",
+          "answer": "৩%"
         },
         {
-          "cloze": "Mahmud Hasan Khan, রাষ্ট্রপতি বাংলাদেশ Garment Manufacturers Exporters Association (BGMEA), told: ______ (১ ডিসেম্বর ২০২৬) (২৮)।",
+          "cloze": "বিজিএমইএ সভাপতি মাহমুদ হাসান খান দ্য বিজনেস স্ট্যান্ডার্ডকে বলেন, নভেম্বরে সাম্প্রতিক শ্রম অসন্তোষে শিল্পের প্রায় ______টি কারখানায় ১ থেকে ২৮ দিন উৎপাদন ব্যাহত হয়েছে।",
           "answer": "৯০০"
         }
       ],
@@ -68,43 +69,38 @@
         "amid",
         "unrest"
       ],
-      "detail": "RMG exports see slight decline amid unrest; overall নভেম্বর exports rise ৩% (১ ডিসেম্বর ২০২৬)। figures released রপ্তানি (Export) Promotion Bureau (EPB) ( ) (১ ডিসেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: Mahmud Hasan Khan, রাষ্ট্রপতি বাংলাদেশ Garment Manufacturers Exporters Association (BGMEA), told: ৯০০ (১ ডিসেম্বর ২০২৬) (২৮)।"
+      "detail": "নভেম্বরে রপ্তানি ৩% বেড়েছে। বিজিএমইএ সভাপতি মাহমুদ হাসান খান দ্য বিজনেস স্ট্যান্ডার্ডকে বলেন, নভেম্বরে সাম্প্রতিক শ্রম অসন্তোষে শিল্পের প্রায় ৯০০টি কারখানায় ১ থেকে ২৮ দিন উৎপাদন ব্যাহত হয়েছে। ইপিবির তথ্য অনুযায়ী, নভেম্বরে বাংলাদেশ বিশ্ববাজারে ৩.১৩ বিলিয়ন ডলারের পোশাক পণ্য রপ্তানি করেছে, যা গত বছরের একই মাসে ছিল ৩.১৪ বিলিয়ন ডলার। নভেম্বরে পোশাক রপ্তানি ০.৪০% কমেছে।"
     },
     "CA02": {
-      "headline": "GDP growth overstated by up to ১.১৩ percentage points annually under AL rule: Titumir",
+      "headline": "আওয়ামী লীগ আমলে জিডিপি প্রবৃদ্ধি বছরে ১.১৩ শতাংশ পর্যন্ত বেশি দেখানো হয়েছে: তিতুমীর",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/29/titumir_1.jpg",
-      "summary": "\" narrative অর্থনৈতিক development constructed during that period based questionable data,\" (১ ডিসেম্বর ২০২৬)। জিডিপি (GDP) প্রবৃদ্ধি overstated up percentage points annually অধীনে AL rule: Titumir: ১.১৩ শতাংশ (১ ডিসেম্বর ২০২৬)। বাংলাদেশের জিডিপি প্রবৃদ্ধি size অর্থনীতি overstated মাধ্যমে statistical manipulation: ১৫ (১ ডিসেম্বর ২০২৬) (১৬)।",
+      "summary": "জিডিপি প্রবৃদ্ধি ১.১৩ শতাংশ পয়েন্ট পর্যন্ত বেশি দেখানো হয়েছিল। তিনি রপ্তানি উন্নয়ন ব্যুরো (ইপিবি) ও কাস্টমসের দেওয়া রপ্তানি পরিসংখ্যান এবং বাংলাদেশ ব্যাংকে নথিভুক্ত প্রকৃত রপ্তানি আয়ের মধ্যে প্রায় ১০ বিলিয়ন ডলারের অসঙ্গতির কথা উল্লেখ করেন। বাংলাদেশ পরিসংখ্যান ব্যুরোর (বিবিএস) তথ্য অনুযায়ী, দারিদ্র্যের হার ২০১০ সালের ৩১.৫% থেকে ২০১৬ সালে ২৪.৩%-এ নেমেছে, তবে পরের বছরগুলোতে কমার গতি ধীর হয়েছে।",
       "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "\" narrative অর্থনৈতিক development constructed during that period based questionable data,\" (১ ডিসেম্বর ২০২৬)। জিডিপি (GDP) প্রবৃদ্ধি overstated up percentage points annually অধীনে AL rule: Titumir: ১.১৩ শতাংশ (১ ডিসেম্বর ২০২৬)। বাংলাদেশের জিডিপি প্রবৃদ্ধি size অর্থনীতি overstated মাধ্যমে statistical manipulation: ১৫ (১ ডিসেম্বর ২০২৬) (১৬)।",
+      "exam_facts": "জিডিপি প্রবৃদ্ধি ১.১৩ শতাংশ পর্যন্ত বেশি দেখানো হয়েছিল। অসঙ্গতি ১০ বিলিয়ন ডলারে দাঁড়িয়েছে। বাংলাদেশ পরিসংখ্যান ব্যুরোর (বিবিএস) তথ্য অনুযায়ী, দারিদ্র্যের হার ২০১০ সালের ৩১.৫% থেকে ২০১৬ সালে ২৪.৩%-এ নেমেছে, তবে পরের বছরগুলোতে কমার গতি ধীর হয়েছে।",
       "key_people": "",
-      "figures": "১; ১.১৩ percent (১ ডিসেম্বর ২০২৬); ১৫ (১ ডিসেম্বর ২০২৬); ১০ billion (১ ডিসেম্বর ২০২৬); ৩১.৫ % (১ ডিসেম্বর ২০২৬)",
-      "one_liner": "অর্থনৈতিক ১ ডিসেম্বর ২০২৬।",
+      "figures": "১.১৩ শতাংশ; ১৫; ১০ বিলিয়ন ডলার; ৩১.৫%",
+      "one_liner": "জিডিপি প্রবৃদ্ধি ১.১৩ শতাংশ পয়েন্ট পর্যন্ত বেশি দেখানো হয়েছিল। তিনি রপ্তানি উন্নয়ন ব্যুরো (ইপিবি) ও কাস্টমসের দেওয়া রপ্তানি পরিসংখ্যান এবং বাংলাদেশ ব্যাংকে নথিভুক্ত প্রকৃত রপ্তানি আয়ের মধ্যে প্রায় ১০ বিলিয়ন ডলারের অসঙ্গতির কথা উল্লেখ করেন।",
       "key_facts": [
         {
-          "label": "\"The narrative of economic development constructed during that period was based on…",
-          "value": "১",
-          "original": "\" narrative অর্থনৈতিক development constructed during that period based questionable data,\" (১ ডিসেম্বর ২০২৬)।"
+          "label": "জিডিপি প্রবৃদ্ধি কত বেশি দেখানো হয়েছিল?",
+          "value": "সর্বোচ্চ ১.১৩ শতাংশ পয়েন্ট",
+          "original": "জিডিপি প্রবৃদ্ধি ১.১৩ শতাংশ পর্যন্ত বেশি দেখানো হয়েছিল।"
         },
         {
-          "label": "GDP growth overstated by up to percentage points annually under AL rule:…",
-          "value": "১.১৩ percent",
-          "original": "জিডিপি (GDP) প্রবৃদ্ধি overstated up percentage points annually অধীনে AL rule: Titumir: ১.১৩ শতাংশ (১ ডিসেম্বর ২০২৬)।"
+          "label": "অসঙ্গতি কত?",
+          "value": "প্রায় ১০ বিলিয়ন ডলার",
+          "original": "অসঙ্গতি ১০ বিলিয়ন ডলারে দাঁড়িয়েছে।"
         },
         {
-          "label": "Bangladesh's GDP growth and the size of its economy were overstated through…",
-          "value": "১৫",
-          "original": "বাংলাদেশের জিডিপি প্রবৃদ্ধি size অর্থনীতি overstated মাধ্যমে statistical manipulation: ১৫ (১ ডিসেম্বর ২০২৬) (১৬)।"
-        },
-        {
-          "label": "He pointed to a discrepancy of nearly between export figures reported by…",
-          "value": "১০ billion",
-          "original": "\" narrative অর্থনৈতিক development constructed during that period based questionable data,\" (১ ডিসেম্বর ২০২৬)। জিডিপি (GDP) প্রবৃদ্ধি overstated up percentage points annually অধীনে AL rule: Titumir: ১.১৩ শতাংশ (১ ডিসেম্বর ২০২৬)। বাংলাদেশের জিডিপি প্রবৃদ্ধি size অর্থনীতি overstated মাধ্যমে statistical manipulation: ১৫ (১ ডিসেম্বর ২০২৬) (১৬)।"
+          "label": "২০১০ সালে দারিদ্র্যের হার কত ছিল?",
+          "value": "৩১.৫%",
+          "original": "বাংলাদেশ পরিসংখ্যান ব্যুরোর (বিবিএস) তথ্য অনুযায়ী, দারিদ্র্যের হার ২০১০ সালের ৩১.৫% থেকে ২০১৬ সালে ২৪.৩%-এ নেমেছে, তবে পরের বছরগুলোতে কমার গতি ধীর হয়েছে।"
         }
       ],
       "what_happened": [
-        "\" narrative অর্থনৈতিক development constructed during that period based questionable data,\" (১ ডিসেম্বর ২০২৬)।",
-        "জিডিপি (GDP) প্রবৃদ্ধি overstated up percentage points annually অধীনে AL rule: Titumir: ১.১৩ শতাংশ (১ ডিসেম্বর ২০২৬)।",
-        "বাংলাদেশের জিডিপি প্রবৃদ্ধি size অর্থনীতি overstated মাধ্যমে statistical manipulation: ১৫ (১ ডিসেম্বর ২০২৬) (১৬)।"
+        "জিডিপি প্রবৃদ্ধি ১.১৩ শতাংশ পর্যন্ত বেশি দেখানো হয়েছিল।",
+        "অসঙ্গতি ১০ বিলিয়ন ডলারে দাঁড়িয়েছে।",
+        "বাংলাদেশ পরিসংখ্যান ব্যুরোর (বিবিএস) তথ্য অনুযায়ী, দারিদ্র্যের হার ২০১০ সালের ৩১.৫% থেকে ২০১৬ সালে ২৪.৩%-এ নেমেছে, তবে পরের বছরগুলোতে কমার গতি ধীর হয়েছে।"
       ],
       "exam_qa": [
         {
@@ -118,12 +114,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "\" narrative অর্থনৈতিক development constructed during that period based questionable data,\" (______ ডিসেম্বর ২০২৬)।",
-          "answer": "১"
+          "cloze": "জিডিপি প্রবৃদ্ধি ______ পর্যন্ত বেশি দেখানো হয়েছিল।",
+          "answer": "১.১৩ শতাংশ"
         },
         {
-          "cloze": "জিডিপি (GDP) প্রবৃদ্ধি overstated up percentage points annually অধীনে AL rule: Titumir: ______ শতাংশ (১ ডিসেম্বর ২০২৬)।",
-          "answer": "১.১৩"
+          "cloze": "অসঙ্গতি ______ে দাঁড়িয়েছে।",
+          "answer": "১০ বিলিয়ন ডলার"
         }
       ],
       "keywords": [
@@ -133,43 +129,44 @@
         "points",
         "annually"
       ],
-      "detail": "GDP growth overstated by up to ১.১৩ percentage points annually under AL rule: Titumir (১ ডিসেম্বর ২০২৬)। \" narrative অর্থনৈতিক development constructed during that period based questionable data,\" (১ ডিসেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: জিডিপি (GDP) প্রবৃদ্ধি overstated up percentage points annually অধীনে AL rule: Titumir: ১.১৩ শতাংশ (১ ডিসেম্বর ২০২৬)।"
+      "detail": "জিডিপি প্রবৃদ্ধি ১.১৩ শতাংশ পর্যন্ত বেশি দেখানো হয়েছিল। অসঙ্গতি ১০ বিলিয়ন ডলারে দাঁড়িয়েছে। বাংলাদেশ পরিসংখ্যান ব্যুরোর (বিবিএস) তথ্য অনুযায়ী, দারিদ্র্যের হার ২০১০ সালের ৩১.৫% থেকে ২০১৬ সালে ২৪.৩%-এ নেমেছে, তবে পরের বছরগুলোতে কমার গতি ধীর হয়েছে।"
     },
     "CA03": {
-      "headline": "Remittances edge up ১.৮% to $২.৯৪b in নভেম্বর",
+      "headline": "নভেম্বরে রেমিট্যান্স ১.৮% বেড়ে ২.৯৪ বিলিয়ন ডলার",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/11/25/remittance_0.png",
-      "summary": "According latest বাংলাদেশ ব্যাংক (Bangladesh Bank) data, বৈদেশিক মুদ্রা রিজার্ভ অধীনে: ২৯.২৮ বিলিয়ন (২৬ নভেম্বর ২০২৬) (৬)। বছর earlier, , রিজার্ভ অধীনে BPM৬ $৩১.১৪ billion gross terms: ২৬.৪২ বিলিয়ন (২৬ নভেম্বর ২০২৫)। বাংলাদেশ ব্যাংক data show that monthly রেমিট্যান্স inflows exceeded each first: ৩ বিলিয়ন (১ ডিসেম্বর ২০২৬)।",
+      "summary": "নভেম্বরে রেমিট্যান্স ১.৮% বেড়ে ২.৯৪ বিলিয়ন ডলার হয়েছে। বাংলাদেশ ব্যাংকের সর্বশেষ তথ্য অনুযায়ী, ২৬ নভেম্বর আন্তর্জাতিক মুদ্রা তহবিলের বিপিএম৬ হিসাব পদ্ধতিতে বৈদেশিক মুদ্রার রিজার্ভ ২৯.২৮ বিলিয়ন ডলার ছিল। মাসিক রেমিট্যান্স ৩ বিলিয়ন ডলার ছাড়িয়েছে। মার্চে প্রবাসী বাংলাদেশিরা রেকর্ড ৩.৭৫ বিলিয়ন ডলার পাঠিয়েছে। ২০২৫-২৬ অর্থবছরে প্রবাসী বাংলাদেশিরা রেকর্ড ৩৫.৫৯ বিলিয়ন ডলার পাঠিয়েছে, যা আগের সব বার্ষিক পরিসংখ্যান ছাড়িয়ে গেছে।",
       "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "According latest বাংলাদেশ ব্যাংক (Bangladesh Bank) data, বৈদেশিক মুদ্রা রিজার্ভ অধীনে: ২৯.২৮ বিলিয়ন (২৬ নভেম্বর ২০২৬) (৬)। বছর earlier, , রিজার্ভ অধীনে BPM৬ $৩১.১৪ billion gross terms: ২৬.৪২ বিলিয়ন (২৬ নভেম্বর ২০২৫)। বাংলাদেশ ব্যাংক data show that monthly রেমিট্যান্স inflows exceeded each first: ৩ বিলিয়ন (১ ডিসেম্বর ২০২৬)।",
+      "exam_facts": "নভেম্বরে বৈদেশিক মুদ্রার রিজার্ভ ২৯.২৮ বিলিয়ন ডলারে দাঁড়িয়েছে। মাসিক রেমিট্যান্স ৩ বিলিয়ন ডলার ছাড়িয়েছে। মার্চে প্রবাসী বাংলাদেশিরা রেকর্ড ৩.৭৫ বিলিয়ন ডলার পাঠিয়েছে। প্রবাসী বাংলাদেশিরা রেকর্ড ৩৫.৫৯ বিলিয়ন ডলার পাঠিয়েছে।",
       "key_people": "",
-      "figures": "২৯.২৮ billion (২৬ নভেম্বর ২০২৬); ২৬.৪২ billion (২৬ নভেম্বর ২০২৫); ৩ billion (১ ডিসেম্বর ২০২৬); ৩.৭৫ billion (১ ডিসেম্বর ২০২৬); ৩৫.৫৯ billion (১ ডিসেম্বর ২০২৬)",
-      "one_liner": "According বাংলাদেশ ব্যাংক বৈদেশিক মুদ্রা রিজার্ভ অধীনে ২৯.২৮ বিলিয়ন (২৬ নভেম্বর ২০২৬) ৬।",
+      "figures": "২৯.২৮ বিলিয়ন ডলার; ২৬.৪২ বিলিয়ন ডলার; ৩ বিলিয়ন ডলার; ৩.৭৫ বিলিয়ন ডলার; ৩৫.৫৯ বিলিয়ন ডলার",
+      "one_liner": "নভেম্বরে রেমিট্যান্স ১.৮% বেড়ে ২.৯৪ বিলিয়ন ডলার হয়েছে। বাংলাদেশ ব্যাংকের সর্বশেষ তথ্য অনুযায়ী, ২৬ নভেম্বর আন্তর্জাতিক মুদ্রা তহবিলের বিপিএম৬ হিসাব পদ্ধতিতে বৈদেশিক মুদ্রার রিজার্ভ ২৯.২৮ বিলিয়ন ডলার ছিল।",
       "key_facts": [
         {
-          "label": "According to the latest Bangladesh Bank data, foreign exchange reserves stood at…",
-          "value": "২৯.২৮ billion",
-          "original": "According latest বাংলাদেশ ব্যাংক (Bangladesh Bank) data, বৈদেশিক মুদ্রা রিজার্ভ অধীনে: ২৯.২৮ বিলিয়ন (২৬ নভেম্বর ২০২৬) (৬)।"
+          "label": "নভেম্বরে রেমিট্যান্স কত হয়েছে?",
+          "value": "২.৯৪ বিলিয়ন ডলার",
+          "original": "নভেম্বরে রেমিট্যান্স ১.৮% বেড়ে ২.৯৪ বিলিয়ন ডলার হয়েছে।"
         },
         {
-          "label": "year earlier, on, reserves were under BPM৬ and $৩১.১৪ billion in gross…",
-          "value": "২৬.৪২ billion",
-          "original": "বছর earlier, , রিজার্ভ অধীনে BPM৬ $৩১.১৪ billion gross terms: ২৬.৪২ বিলিয়ন (২৬ নভেম্বর ২০২৫)।"
+          "label": "বৈদেশিক মুদ্রার রিজার্ভ কত?",
+          "value": "২৯.২৮ বিলিয়ন ডলার",
+          "original": "নভেম্বরে বৈদেশিক মুদ্রার রিজার্ভ ২৯.২৮ বিলিয়ন ডলারে দাঁড়িয়েছে।"
         },
         {
-          "label": "Bangladesh Bank data show that monthly remittance inflows exceeded in each of…",
-          "value": "৩ billion",
-          "original": "বাংলাদেশ ব্যাংক data show that monthly রেমিট্যান্স inflows exceeded each first: ৩ বিলিয়ন (১ ডিসেম্বর ২০২৬)।"
+          "label": "মাসিক রেমিট্যান্স কত?",
+          "value": "৩ বিলিয়ন ডলার",
+          "original": "মাসিক রেমিট্যান্স ৩ বিলিয়ন ডলার ছাড়িয়েছে।"
         },
         {
-          "label": "In মার্চ, expatriate Bangladeshis sent a record, the highest monthly remittance inflow…",
-          "value": "৩.৭৫ billion",
-          "original": "According latest বাংলাদেশ ব্যাংক (Bangladesh Bank) data, বৈদেশিক মুদ্রা রিজার্ভ অধীনে: ২৯.২৮ বিলিয়ন (২৬ নভেম্বর ২০২৬) (৬)। বছর earlier, , রিজার্ভ অধীনে BPM৬ $৩১.১৪ billion gross terms: ২৬.৪২ বিলিয়ন (২৬ নভেম্বর ২০২৫)। বাংলাদেশ ব্যাংক data show that monthly রেমিট্যান্স inflows exceeded each first: ৩ বিলিয়ন (১ ডিসেম্বর ২০২৬)।"
+          "label": "প্রবাসী বাংলাদেশিরা কত পাঠিয়েছে?",
+          "value": "৩.৭৫ বিলিয়ন ডলার",
+          "original": "মার্চে প্রবাসী বাংলাদেশিরা রেকর্ড ৩.৭৫ বিলিয়ন ডলার পাঠিয়েছে।"
         }
       ],
       "what_happened": [
-        "According latest বাংলাদেশ ব্যাংক (Bangladesh Bank) data, বৈদেশিক মুদ্রা রিজার্ভ অধীনে: ২৯.২৮ বিলিয়ন (২৬ নভেম্বর ২০২৬) (৬)।",
-        "বছর earlier, , রিজার্ভ অধীনে BPM৬ $৩১.১৪ billion gross terms: ২৬.৪২ বিলিয়ন (২৬ নভেম্বর ২০২৫)।",
-        "বাংলাদেশ ব্যাংক data show that monthly রেমিট্যান্স inflows exceeded each first: ৩ বিলিয়ন (১ ডিসেম্বর ২০২৬)।"
+        "নভেম্বরে বৈদেশিক মুদ্রার রিজার্ভ ২৯.২৮ বিলিয়ন ডলারে দাঁড়িয়েছে।",
+        "মাসিক রেমিট্যান্স ৩ বিলিয়ন ডলার ছাড়িয়েছে।",
+        "মার্চে প্রবাসী বাংলাদেশিরা রেকর্ড ৩.৭৫ বিলিয়ন ডলার পাঠিয়েছে।",
+        "প্রবাসী বাংলাদেশিরা রেকর্ড ৩৫.৫৯ বিলিয়ন ডলার পাঠিয়েছে।"
       ],
       "exam_qa": [
         {
@@ -183,12 +180,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "According latest বাংলাদেশ ব্যাংক (Bangladesh Bank) data, বৈদেশিক মুদ্রা রিজার্ভ অধীনে: ______ বিলিয়ন (২৬ নভেম্বর ২০২৬) (৬)।",
-          "answer": "২৯.২৮"
+          "cloze": "নভেম্বরে বৈদেশিক মুদ্রার রিজার্ভ ______ে দাঁড়িয়েছে।",
+          "answer": "২৯.২৮ বিলিয়ন ডলার"
         },
         {
-          "cloze": "বছর earlier, , রিজার্ভ অধীনে BPM______ $৩১.১৪ billion gross terms: ২৬.৪২ বিলিয়ন (২৬ নভেম্বর ২০২৫)।",
-          "answer": "৬"
+          "cloze": "মাসিক রেমিট্যান্স ______ ছাড়িয়েছে।",
+          "answer": "৩ বিলিয়ন ডলার"
         }
       ],
       "keywords": [
@@ -196,43 +193,33 @@
         "edge",
         "নভেম্বর"
       ],
-      "detail": "Remittances edge up ১.৮% to $২.৯৪b in নভেম্বর (১ ডিসেম্বর ২০২৬)। According latest বাংলাদেশ ব্যাংক (Bangladesh Bank) data, বৈদেশিক মুদ্রা রিজার্ভ অধীনে: ২৯.২৮ বিলিয়ন (২৬ নভেম্বর ২০২৬) (৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: বছর earlier, , রিজার্ভ অধীনে BPM৬ $৩১.১৪ billion gross terms: ২৬.৪২ বিলিয়ন (২৬ নভেম্বর ২০২৫)।"
+      "detail": "নভেম্বরে বৈদেশিক মুদ্রার রিজার্ভ ২৯.২৮ বিলিয়ন ডলারে দাঁড়িয়েছে। মাসিক রেমিট্যান্স ৩ বিলিয়ন ডলার ছাড়িয়েছে। মার্চে প্রবাসী বাংলাদেশিরা রেকর্ড ৩.৭৫ বিলিয়ন ডলার পাঠিয়েছে। প্রবাসী বাংলাদেশিরা রেকর্ড ৩৫.৫৯ বিলিয়ন ডলার পাঠিয়েছে।"
     },
     "CA04": {
-      "headline": "Spain's conservatives win election, expected to rule with far right",
+      "headline": "স্পেনের নির্বাচনে রক্ষণশীলদের জয়, কট্টর ডানপন্থীদের সঙ্গে সরকার গড়ার সম্ভাবনা",
       "image_url": "",
-      "summary": "Spain's opposition People's Party leader Alberto Nunez Feijoo waves supporters party's (২৯ নভেম্বর ২০২৬)। centre-right People's Party won Spain's নির্বাচন Sunday form: ২০ (৩০ নভেম্বর ২০২৬)। প্রধানমন্ত্রী Pedro Sanchez, who governed fragile minority coalitions since ২০১৮ (৩০ নভেম্বর ২০২৬)।",
+      "summary": "স্বরাষ্ট্র মন্ত্রণালয়ের তথ্য অনুযায়ী, ৯৯.৭ শতাংশ ভোট গণনা শেষে পিপলস পার্টি ১৩৪টি আসন এবং ভক্স ৫২টি আসন পাবে বলে পূর্বাভাস দেওয়া হয়েছে। মধ্য-ডানপন্থী পিপলস পার্টি রোববার স্পেনের নির্বাচনে জিতেছে এবং কট্টর ডানপন্থী ভক্সের সঙ্গে সংখ্যাগরিষ্ঠ জোট সরকার গড়বে বলে আশা করা হচ্ছে, যার ফলে বিংশ শতাব্দীর স্বৈরশাসক ফ্রান্সিসকো ফ্রাঙ্কোর পর প্রথমবারের মতো কট্টর ডানপন্থীরা কেন্দ্রীয় সরকারে আসছে। ক্ষমতাসীন সমাজতন্ত্রীরা ১১৬টি আসন পাবে বলে পূর্বাভাস দেওয়া হয়েছে।",
       "why_it_matters": "প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।",
-      "exam_facts": "Spain's opposition People's Party leader Alberto Nunez Feijoo waves supporters party's (২৯ নভেম্বর ২০২৬)। centre-right People's Party won Spain's নির্বাচন Sunday form: ২০ (৩০ নভেম্বর ২০২৬)। প্রধানমন্ত্রী Pedro Sanchez, who governed fragile minority coalitions since ২০১৮ (৩০ নভেম্বর ২০২৬)।",
+      "exam_facts": "স্বরাষ্ট্র মন্ত্রণালয়ের তথ্য অনুযায়ী, ৯৯.৭ শতাংশ ভোট গণনা শেষে পিপলস পার্টি ১৩৪টি আসন এবং ভক্স ৫২টি আসন পাবে বলে পূর্বাভাস দেওয়া হয়েছে। মধ্য-ডানপন্থী পিপলস পার্টি রোববার স্পেনের নির্বাচনে জিতেছে এবং কট্টর ডানপন্থী ভক্সের সঙ্গে সংখ্যাগরিষ্ঠ জোট সরকার গড়বে বলে আশা করা হচ্ছে, যার ফলে বিংশ শতাব্দীর স্বৈরশাসক ফ্রান্সিসকো ফ্রাঙ্কোর পর প্রথমবারের মতো কট্টর ডানপন্থীরা কেন্দ্রীয় সরকারে আসছে। ক্ষমতাসীন সমাজতন্ত্রীরা ১১৬টি আসন পাবে বলে পূর্বাভাস দেওয়া হয়েছে।",
       "key_people": "",
-      "figures": "২৯; ২০ (৩০ নভেম্বর ২০২৬); ২০১৮; ৯৯.৭ percent (৩০ নভেম্বর ২০২৬); ১১৬ (৩০ নভেম্বর ২০২৬)",
-      "one_liner": "Spain's People's Party Alberto Nunez Feijoo ২৯ নভেম্বর ২০২৬।",
+      "figures": "৯৯.৭ শতাংশ; ১১৬",
+      "one_liner": "স্পেনের নির্বাচনে রক্ষণশীলদের জয়, কট্টর ডানপন্থীদের সঙ্গে সরকার গড়ার সম্ভাবনা। স্বরাষ্ট্র মন্ত্রণালয়ের তথ্য অনুযায়ী, ৯৯.৭ শতাংশ ভোট গণনা শেষে পিপলস পার্টি ১৩৪টি আসন এবং ভক্স ৫২টি আসন পাবে বলে পূর্বাভাস দেওয়া হয়েছে।",
       "key_facts": [
         {
-          "label": "Spain's opposition People's Party leader Alberto Nunez Feijoo waves to supporters at…",
-          "value": "২৯",
-          "original": "Spain's opposition People's Party leader Alberto Nunez Feijoo waves supporters party's (২৯ নভেম্বর ২০২৬)।"
+          "label": "ভোট কত?",
+          "value": "৯৯.৭ শতাংশ",
+          "original": "স্বরাষ্ট্র মন্ত্রণালয়ের তথ্য অনুযায়ী, ৯৯.৭ শতাংশ ভোট গণনা শেষে পিপলস পার্টি ১৩৪টি আসন এবং ভক্স ৫২টি আসন পাবে বলে পূর্বাভাস দেওয়া হয়েছে।"
         },
         {
-          "label": "centre-right People's Party won Spain's election on Sunday and is expected to…",
-          "value": "২০",
-          "original": "centre-right People's Party won Spain's নির্বাচন Sunday form: ২০ (৩০ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Prime Minister Pedro Sanchez, who has governed with fragile minority coalitions since…",
-          "value": "২০১৮",
-          "original": "প্রধানমন্ত্রী Pedro Sanchez, who governed fragile minority coalitions since ২০১৮ (৩০ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "With per cent of votes counted, the People's Party was projected to…",
-          "value": "৯৯.৭ percent",
-          "original": "Spain's opposition People's Party leader Alberto Nunez Feijoo waves supporters party's (২৯ নভেম্বর ২০২৬)। centre-right People's Party won Spain's নির্বাচন Sunday form: ২০ (৩০ নভেম্বর ২০২৬)। প্রধানমন্ত্রী Pedro Sanchez, who governed fragile minority coalitions since ২০১৮ (৩০ নভেম্বর ২০২৬)।"
+          "label": "কতটি আসন?",
+          "value": "১১৬",
+          "original": "ক্ষমতাসীন সমাজতন্ত্রীরা ১১৬টি আসন পাবে বলে পূর্বাভাস দেওয়া হয়েছে।"
         }
       ],
       "what_happened": [
-        "Spain's opposition People's Party leader Alberto Nunez Feijoo waves supporters party's (২৯ নভেম্বর ২০২৬)।",
-        "centre-right People's Party won Spain's নির্বাচন Sunday form: ২০ (৩০ নভেম্বর ২০২৬)।",
-        "প্রধানমন্ত্রী Pedro Sanchez, who governed fragile minority coalitions since ২০১৮ (৩০ নভেম্বর ২০২৬)।"
+        "স্বরাষ্ট্র মন্ত্রণালয়ের তথ্য অনুযায়ী, ৯৯.৭ শতাংশ ভোট গণনা শেষে পিপলস পার্টি ১৩৪টি আসন এবং ভক্স ৫২টি আসন পাবে বলে পূর্বাভাস দেওয়া হয়েছে।",
+        "মধ্য-ডানপন্থী পিপলস পার্টি রোববার স্পেনের নির্বাচনে জিতেছে এবং কট্টর ডানপন্থী ভক্সের সঙ্গে সংখ্যাগরিষ্ঠ জোট সরকার গড়বে বলে আশা করা হচ্ছে, যার ফলে বিংশ শতাব্দীর স্বৈরশাসক ফ্রান্সিসকো ফ্রাঙ্কোর পর প্রথমবারের মতো কট্টর ডানপন্থীরা কেন্দ্রীয় সরকারে আসছে।",
+        "ক্ষমতাসীন সমাজতন্ত্রীরা ১১৬টি আসন পাবে বলে পূর্বাভাস দেওয়া হয়েছে।"
       ],
       "exam_qa": [
         {
@@ -246,12 +233,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "Spain's opposition People's Party leader Alberto Nunez Feijoo waves supporters party's (______ নভেম্বর ২০২৬)।",
-          "answer": "২৯"
+          "cloze": "স্বরাষ্ট্র মন্ত্রণালয়ের তথ্য অনুযায়ী, ______ ভোট গণনা শেষে পিপলস পার্টি ১৩৪টি আসন এবং ভক্স ৫২টি আসন পাবে বলে পূর্বাভাস দেওয়া হয়েছে।",
+          "answer": "৯৯.৭ শতাংশ"
         },
         {
-          "cloze": "centre-right People's Party won Spain's নির্বাচন Sunday form: ______ (৩০ নভেম্বর ২০২৬)।",
-          "answer": "২০"
+          "cloze": "ক্ষমতাসীন সমাজতন্ত্রীরা ______টি আসন পাবে বলে পূর্বাভাস দেওয়া হয়েছে।",
+          "answer": "১১৬"
         }
       ],
       "keywords": [
@@ -261,43 +248,32 @@
         "expected",
         "rule"
       ],
-      "detail": "Spain's conservatives win election, expected to rule with far right (৩০ নভেম্বর ২০২৬)। Spain's opposition People's Party leader Alberto Nunez Feijoo waves supporters party's (২৯ নভেম্বর ২০২৬)। [পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ। মনে রাখুন: centre-right People's Party won Spain's নির্বাচন Sunday form: ২০ (৩০ নভেম্বর ২০২৬)।"
+      "detail": "স্বরাষ্ট্র মন্ত্রণালয়ের তথ্য অনুযায়ী, ৯৯.৭ শতাংশ ভোট গণনা শেষে পিপলস পার্টি ১৩৪টি আসন এবং ভক্স ৫২টি আসন পাবে বলে পূর্বাভাস দেওয়া হয়েছে। মধ্য-ডানপন্থী পিপলস পার্টি রোববার স্পেনের নির্বাচনে জিতেছে এবং কট্টর ডানপন্থী ভক্সের সঙ্গে সংখ্যাগরিষ্ঠ জোট সরকার গড়বে বলে আশা করা হচ্ছে, যার ফলে বিংশ শতাব্দীর স্বৈরশাসক ফ্রান্সিসকো ফ্রাঙ্কোর পর প্রথমবারের মতো কট্টর ডানপন্থীরা কেন্দ্রীয় সরকারে আসছে। ক্ষমতাসীন সমাজতন্ত্রীরা ১১৬টি আসন পাবে বলে পূর্বাভাস দেওয়া হয়েছে।"
     },
     "CA05": {
-      "headline": "Indian parliament's lower house approves bill to expand legislatures in win for Modi",
+      "headline": "আইনসভা সম্প্রসারণের বিল অনুমোদন করল ভারতের সংসদের নিম্নকক্ষ, মোদির জয়",
       "image_url": "",
-      "summary": "India's প্রধানমন্ত্রী Narendra Modi attends joint press statement Nepal's প্রধানমন্ত্রী (২৩ নভেম্বর ২০২৬)। bill would increase size সংসদ (parliament) nearly seats pave: ৮৫০। Once implemented, legislation will increase size সংসদ nearly members: ৮৫০ (৫৪৩)।",
+      "summary": "বিলটি সংসদের আকার প্রায় ৮৫০ আসনে বাড়াবে এবং নারীদের এক-তৃতীয়াংশ আসন পাওয়ার পথ খুলে দেবে। দেশের সবচেয়ে জনবহুল রাজ্য উত্তর প্রদেশের আইনসভা ৪০৩ থেকে বেড়ে ৬০৫ সদস্যের হবে।",
       "why_it_matters": "প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।",
-      "exam_facts": "India's প্রধানমন্ত্রী Narendra Modi attends joint press statement Nepal's প্রধানমন্ত্রী (২৩ নভেম্বর ২০২৬)। bill would increase size সংসদ (parliament) nearly seats pave: ৮৫০। Once implemented, legislation will increase size সংসদ nearly members: ৮৫০ (৫৪৩)।",
+      "exam_facts": "বিলটি সংসদের আকার প্রায় ৮৫০ আসনে বাড়াবে এবং নারীদের এক-তৃতীয়াংশ আসন পাওয়ার পথ খুলে দেবে। দেশের সবচেয়ে জনবহুল রাজ্য উত্তর প্রদেশের আইনসভা ৪০৩ থেকে বেড়ে ৬০৫ সদস্যের হবে।",
       "key_people": "",
-      "figures": "২৩; ৮৫০; ৫৪৮ million",
-      "one_liner": "India's প্রধানমন্ত্রী Narendra Modi Nepal's প্রধানমন্ত্রী ২৩ নভেম্বর ২০২৬।",
+      "figures": "৮৫০; ৮৫০; ৬০৫",
+      "one_liner": "বিলটি সংসদের আকার প্রায় ৮৫০ আসনে বাড়াবে এবং নারীদের এক-তৃতীয়াংশ আসন পাওয়ার পথ খুলে দেবে। দেশের সবচেয়ে জনবহুল রাজ্য উত্তর প্রদেশের আইনসভা ৪০৩ থেকে বেড়ে ৬০৫ সদস্যের হবে।",
       "key_facts": [
         {
-          "label": "India's Prime Minister Narendra Modi attends a joint press statement with Nepal's…",
-          "value": "২৩",
-          "original": "India's প্রধানমন্ত্রী Narendra Modi attends joint press statement Nepal's প্রধানমন্ত্রী (২৩ নভেম্বর ২০২৬)।"
+          "label": "কতটি আসন?",
+          "value": "প্রায় ৮৫০",
+          "original": "বিলটি সংসদের আকার প্রায় ৮৫০ আসনে বাড়াবে এবং নারীদের এক-তৃতীয়াংশ আসন পাওয়ার পথ খুলে দেবে।"
         },
         {
-          "label": "bill would increase the size of the parliament to nearly seats and…",
-          "value": "৮৫০",
-          "original": "bill would increase size সংসদ (parliament) nearly seats pave: ৮৫০।"
-        },
-        {
-          "label": "Once implemented, the legislation will increase the size of parliament to nearly…",
-          "value": "৮৫০",
-          "original": "Once implemented, legislation will increase size সংসদ nearly members: ৮৫০ (৫৪৩)।"
-        },
-        {
-          "label": "It has defended the expansion, saying the allocation of seats among states…",
-          "value": "৫৪৮ million",
-          "original": "India's প্রধানমন্ত্রী Narendra Modi attends joint press statement Nepal's প্রধানমন্ত্রী (২৩ নভেম্বর ২০২৬)। bill would increase size সংসদ (parliament) nearly seats pave: ৮৫০। Once implemented, legislation will increase size সংসদ nearly members: ৮৫০ (৫৪৩)।"
+          "label": "আইনসভা কতটি?",
+          "value": "৬০৫",
+          "original": "দেশের সবচেয়ে জনবহুল রাজ্য উত্তর প্রদেশের আইনসভা ৪০৩ থেকে বেড়ে ৬০৫ সদস্যের হবে।"
         }
       ],
       "what_happened": [
-        "India's প্রধানমন্ত্রী Narendra Modi attends joint press statement Nepal's প্রধানমন্ত্রী (২৩ নভেম্বর ২০২৬)।",
-        "bill would increase size সংসদ (parliament) nearly seats pave: ৮৫০।",
-        "Once implemented, legislation will increase size সংসদ nearly members: ৮৫০ (৫৪৩)।"
+        "বিলটি সংসদের আকার প্রায় ৮৫০ আসনে বাড়াবে এবং নারীদের এক-তৃতীয়াংশ আসন পাওয়ার পথ খুলে দেবে।",
+        "দেশের সবচেয়ে জনবহুল রাজ্য উত্তর প্রদেশের আইনসভা ৪০৩ থেকে বেড়ে ৬০৫ সদস্যের হবে।"
       ],
       "exam_qa": [
         {
@@ -311,12 +287,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "India's প্রধানমন্ত্রী Narendra Modi attends joint press statement Nepal's প্রধানমন্ত্রী (______ নভেম্বর ২০২৬)।",
-          "answer": "২৩"
+          "cloze": "বিলটি সংসদের আকার প্রায় ______ আসনে বাড়াবে এবং নারীদের এক-তৃতীয়াংশ আসন পাওয়ার পথ খুলে দেবে।",
+          "answer": "৮৫০"
         },
         {
-          "cloze": "bill would increase size সংসদ (parliament) nearly seats pave: ______।",
-          "answer": "৮৫০"
+          "cloze": "দেশের সবচেয়ে জনবহুল রাজ্য উত্তর প্রদেশের আইনসভা ৪০৩ থেকে বেড়ে ______ সদস্যের হবে।",
+          "answer": "৬০৫"
         }
       ],
       "keywords": [
@@ -326,43 +302,38 @@
         "house",
         "approves"
       ],
-      "detail": "Indian parliament's lower house approves bill to expand legislatures in win for Modi (১ ডিসেম্বর ২০২৬)। India's প্রধানমন্ত্রী Narendra Modi attends joint press statement Nepal's প্রধানমন্ত্রী (২৩ নভেম্বর ২০২৬)। [পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ। মনে রাখুন: bill would increase size সংসদ (parliament) nearly seats pave: ৮৫০।"
+      "detail": "বিলটি সংসদের আকার প্রায় ৮৫০ আসনে বাড়াবে এবং নারীদের এক-তৃতীয়াংশ আসন পাওয়ার পথ খুলে দেবে। দেশের সবচেয়ে জনবহুল রাজ্য উত্তর প্রদেশের আইনসভা ৪০৩ থেকে বেড়ে ৬০৫ সদস্যের হবে।"
     },
     "CA06": {
-      "headline": "Bangladesh secures $৬২.৯mn COP৩১ climate grants",
+      "headline": "সিওপি৩১-এ জলবায়ু অনুদান হিসেবে ৬২.৯ মিলিয়ন ডলারের প্রতিশ্রুতি পেল বাংলাদেশ",
       "image_url": "",
-      "summary": "People cross flooded street tricycle following torrential rain Dhaka, বাংলাদেশ (১২ জুলাই ২০২৬)। According বিশ্বব্যাংক (World Bank) estimates, বাংলাদেশ, one দেশগুলো that contributed least: ১৫.২ বিলিয়ন (৩০ নভেম্বর ২০২৬)। বাংলাদেশ will receive grant euros ($৩২.৯ million) Global Shield: ৩০ মিলিয়ন (৩০ নভেম্বর ২০২৬)।",
+      "summary": "বাংলাদেশ সিওপি৩১-এ জলবায়ু অনুদান হিসেবে ৬২.৯ মিলিয়ন ডলারের প্রতিশ্রুতি পেয়েছে। বিশ্বব্যাংকের হিসাব অনুযায়ী, বৈশ্বিক উষ্ণায়নের জন্য কার্বন নিঃসরণ বৃদ্ধিতে সবচেয়ে কম অবদান রাখা দেশগুলোর একটি হয়েও বাংলাদেশ জলবায়ুজনিত প্রভাবে বছরে প্রায় ১৫.২ বিলিয়ন ডলারের অর্থনৈতিক ক্ষতির মুখে পড়ে। বাংলাদেশ গ্লোবাল শিল্ড অ্যাগেইনস্ট ক্লাইমেট রিস্কস থেকে ৩০ মিলিয়ন ইউরো (৩২.৯ মিলিয়ন ডলার) অনুদানও পাবে।",
       "why_it_matters": "আন্তর্জাতিক সংস্থার সিদ্ধান্ত বাংলাদেশের অর্থনীতি ও কূটনীতির সঙ্গে যুক্ত বলে পরীক্ষায় আসে।",
-      "exam_facts": "People cross flooded street tricycle following torrential rain Dhaka, বাংলাদেশ (১২ জুলাই ২০২৬)। According বিশ্বব্যাংক (World Bank) estimates, বাংলাদেশ, one দেশগুলো that contributed least: ১৫.২ বিলিয়ন (৩০ নভেম্বর ২০২৬)। বাংলাদেশ will receive grant euros ($৩২.৯ million) Global Shield: ৩০ মিলিয়ন (৩০ নভেম্বর ২০২৬)।",
+      "exam_facts": "জলবায়ু অনুদান ৬২.৯ মিলিয়ন ডলারে দাঁড়িয়েছে। বিশ্বব্যাংকের হিসাব অনুযায়ী, বৈশ্বিক উষ্ণায়নের জন্য কার্বন নিঃসরণ বৃদ্ধিতে সবচেয়ে কম অবদান রাখা দেশগুলোর একটি হয়েও বাংলাদেশ জলবায়ুজনিত প্রভাবে বছরে প্রায় ১৫.২ বিলিয়ন ডলারের অর্থনৈতিক ক্ষতির মুখে পড়ে। বাংলাদেশ গ্লোবাল শিল্ড অ্যাগেইনস্ট ক্লাইমেট রিস্কস থেকে ৩০ মিলিয়ন ইউরো (৩২.৯ মিলিয়ন ডলার) অনুদানও পাবে।",
       "key_people": "",
-      "figures": "১২; ১৫.২ billion (৩০ নভেম্বর ২০২৬); ৩০ million (৩০ নভেম্বর ২০২৬); ২০ million (৩০ নভেম্বর ২০২৬); ৬২.৯ USD (৩০ নভেম্বর ২০২৬)",
-      "one_liner": "People Dhaka বাংলাদেশ ১২ জুলাই ২০২৬।",
+      "figures": "৬২.৯ মিলিয়ন ডলার; ১৫.২ বিলিয়ন ডলার; ৩০ মিলিয়ন; ২০ মিলিয়ন",
+      "one_liner": "বাংলাদেশ সিওপি৩১-এ জলবায়ু অনুদান হিসেবে ৬২.৯ মিলিয়ন ডলারের প্রতিশ্রুতি পেয়েছে। বিশ্বব্যাংকের হিসাব অনুযায়ী, বৈশ্বিক উষ্ণায়নের জন্য কার্বন নিঃসরণ বৃদ্ধিতে সবচেয়ে কম অবদান রাখা দেশগুলোর একটি হয়েও বাংলাদেশ জলবায়ুজনিত প্রভাবে বছরে প্রায় ১৫.২ বিলিয়ন ডলারের অর্থনৈতিক ক্ষতির মুখে পড়ে।",
       "key_facts": [
         {
-          "label": "People cross a flooded street on tricycle following torrential rain in Dhaka,…",
-          "value": "১২",
-          "original": "People cross flooded street tricycle following torrential rain Dhaka, বাংলাদেশ (১২ জুলাই ২০২৬)।"
+          "label": "জলবায়ু অনুদান কত?",
+          "value": "৬২.৯ মিলিয়ন ডলার",
+          "original": "বাংলাদেশ সিওপি৩১-এ জলবায়ু অনুদান হিসেবে ৬২.৯ মিলিয়ন ডলারের প্রতিশ্রুতি পেয়েছে।"
         },
         {
-          "label": "According to World Bank estimates, Bangladesh, one of the countries that has…",
-          "value": "১৫.২ billion",
-          "original": "According বিশ্বব্যাংক (World Bank) estimates, বাংলাদেশ, one দেশগুলো that contributed least: ১৫.২ বিলিয়ন (৩০ নভেম্বর ২০২৬)।"
+          "label": "বার্ষিক অর্থনৈতিক ক্ষতি কত?",
+          "value": "প্রায় ১৫.২ বিলিয়ন ডলার",
+          "original": "বিশ্বব্যাংকের হিসাব অনুযায়ী, বৈশ্বিক উষ্ণায়নের জন্য কার্বন নিঃসরণ বৃদ্ধিতে সবচেয়ে কম অবদান রাখা দেশগুলোর একটি হয়েও বাংলাদেশ জলবায়ুজনিত প্রভাবে বছরে প্রায় ১৫.২ বিলিয়ন ডলারের অর্থনৈতিক ক্ষতির মুখে পড়ে।"
         },
         {
-          "label": "Bangladesh will also receive a grant of euros ($৩২.৯ million) from the…",
-          "value": "৩০ million",
-          "original": "বাংলাদেশ will receive grant euros ($৩২.৯ million) Global Shield: ৩০ মিলিয়ন (৩০ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Mintoo said Bangladesh could receive a further euros, taking total funding to…",
-          "value": "২০ million",
-          "original": "People cross flooded street tricycle following torrential rain Dhaka, বাংলাদেশ (১২ জুলাই ২০২৬)। According বিশ্বব্যাংক (World Bank) estimates, বাংলাদেশ, one দেশগুলো that contributed least: ১৫.২ বিলিয়ন (৩০ নভেম্বর ২০২৬)। বাংলাদেশ will receive grant euros ($৩২.৯ million) Global Shield: ৩০ মিলিয়ন (৩০ নভেম্বর ২০২৬)।"
+          "label": "গ্লোবাল শিল্ড থেকে অনুদান কত?",
+          "value": "৩০ মিলিয়ন ইউরো",
+          "original": "বাংলাদেশ গ্লোবাল শিল্ড অ্যাগেইনস্ট ক্লাইমেট রিস্কস থেকে ৩০ মিলিয়ন ইউরো (৩২.৯ মিলিয়ন ডলার) অনুদানও পাবে।"
         }
       ],
       "what_happened": [
-        "People cross flooded street tricycle following torrential rain Dhaka, বাংলাদেশ (১২ জুলাই ২০২৬)।",
-        "According বিশ্বব্যাংক (World Bank) estimates, বাংলাদেশ, one দেশগুলো that contributed least: ১৫.২ বিলিয়ন (৩০ নভেম্বর ২০২৬)।",
-        "বাংলাদেশ will receive grant euros ($৩২.৯ million) Global Shield: ৩০ মিলিয়ন (৩০ নভেম্বর ২০২৬)।"
+        "বাংলাদেশ সিওপি৩১-এ জলবায়ু অনুদান হিসেবে ৬২.৯ মিলিয়ন ডলারের প্রতিশ্রুতি পেয়েছে।",
+        "বিশ্বব্যাংকের হিসাব অনুযায়ী, বৈশ্বিক উষ্ণায়নের জন্য কার্বন নিঃসরণ বৃদ্ধিতে সবচেয়ে কম অবদান রাখা দেশগুলোর একটি হয়েও বাংলাদেশ জলবায়ুজনিত প্রভাবে বছরে প্রায় ১৫.২ বিলিয়ন ডলারের অর্থনৈতিক ক্ষতির মুখে পড়ে।",
+        "বাংলাদেশ গ্লোবাল শিল্ড অ্যাগেইনস্ট ক্লাইমেট রিস্কস থেকে ৩০ মিলিয়ন ইউরো (৩২.৯ মিলিয়ন ডলার) অনুদানও পাবে।"
       ],
       "exam_qa": [
         {
@@ -376,11 +347,11 @@
       ],
       "recall_cards": [
         {
-          "cloze": "People cross flooded street tricycle following torrential rain Dhaka, বাংলাদেশ (______ জুলাই ২০২৬)।",
-          "answer": "১২"
+          "cloze": "জলবায়ু অনুদান ______ে দাঁড়িয়েছে।",
+          "answer": "৬২.৯ মিলিয়ন ডলার"
         },
         {
-          "cloze": "According বিশ্বব্যাংক (World Bank) estimates, বাংলাদেশ, one দেশগুলো that contributed least: ______ বিলিয়ন (৩০ নভেম্বর ২০২৬)।",
+          "cloze": "বিশ্বব্যাংকের হিসাব অনুযায়ী, বৈশ্বিক উষ্ণায়নের জন্য কার্বন নিঃসরণ বৃদ্ধিতে সবচেয়ে কম অবদান রাখা দেশগুলোর একটি হয়েও বাংলাদেশ জলবায়ুজনিত প্রভাবে বছরে প্রায় ______ বিলিয়ন ডলারের অর্থনৈতিক ক্ষতির মুখে পড়ে।",
           "answer": "১৫.২"
         }
       ],
@@ -391,43 +362,34 @@
         "climate",
         "grants"
       ],
-      "detail": "Bangladesh secures $৬২.৯mn COP৩১ climate grants (৩০ নভেম্বর ২০২৬)। People cross flooded street tricycle following torrential rain Dhaka, বাংলাদেশ (১২ জুলাই ২০২৬)। [পটভূমি] আন্তর্জাতিক সংস্থার সিদ্ধান্ত বাংলাদেশের অর্থনীতি ও কূটনীতির সঙ্গে যুক্ত বলে পরীক্ষায় আসে। মনে রাখুন: According বিশ্বব্যাংক (World Bank) estimates, বাংলাদেশ, one দেশগুলো that contributed least: ১৫.২ বিলিয়ন (৩০ নভেম্বর ২০২৬)।"
+      "detail": "বাংলাদেশ সিওপি৩১-এ জলবায়ু অনুদান হিসেবে ৬২.৯ মিলিয়ন ডলারের প্রতিশ্রুতি পেয়েছে। বিশ্বব্যাংকের হিসাব অনুযায়ী, বৈশ্বিক উষ্ণায়নের জন্য কার্বন নিঃসরণ বৃদ্ধিতে সবচেয়ে কম অবদান রাখা দেশগুলোর একটি হয়েও বাংলাদেশ জলবায়ুজনিত প্রভাবে বছরে প্রায় ১৫.২ বিলিয়ন ডলারের অর্থনৈতিক ক্ষতির মুখে পড়ে। বাংলাদেশ গ্লোবাল শিল্ড অ্যাগেইনস্ট ক্লাইমেট রিস্কস থেকে ৩০ মিলিয়ন ইউরো (৩২.৯ মিলিয়ন ডলার) অনুদানও পাবে।"
     },
     "CA07": {
-      "headline": "No one will be elected without votes, vows EC's Sanaullah",
+      "headline": "ভোট ছাড়া কেউ নির্বাচিত হবে না, নির্বাচন কমিশনার সানাউল্লাহর প্রতিশ্রুতি",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/30/received_1373855391368651.jpeg",
-      "summary": "commission will show no leniency towards electoral malpractice or partisan conduct, ( (৩০ নভেম্বর ২০২৬)। Referring নির্বাচন-related legal disputes, Sanaullah petitions filed: ৫০ (৩০ নভেম্বর ২০২৬) (২৭)। দেশগুলো allowed expatriates ভোট national elections, only ২৩: ৯৮ (৩০ নভেম্বর ২০২৬)।",
+      "summary": "নির্বাচন-সংক্রান্ত আইনি বিরোধের প্রসঙ্গে সানাউল্লাহ বলেন, নির্বাচন নিয়ে আদালতে প্রায় ৫০টি আবেদন জমা পড়েছে, যার মধ্যে ২৭টি ক্ষমতাসীন দলের। কমিশন নির্বাচনী অনিয়ম বা পক্ষপাতমূলক আচরণের প্রতি কোনো নমনীয়তা দেখাবে না বলে আজ (৩০ নভেম্বর) ঢাকার আগারগাঁওয়ে নির্বাচন কমিশন ভবনে রাজনৈতিক দলগুলোর সঙ্গে বৈঠকে তিনি বলেন। তিনি বলেন, প্রায় ৯৮টি দেশ প্রবাসীদের জাতীয় নির্বাচনে ভোট দেওয়ার সুযোগ দেয়, আর মাত্র ২৩টি দেশ স্থানীয় সরকার নির্বাচনে এই সুবিধা দেয়।",
       "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
-      "exam_facts": "commission will show no leniency towards electoral malpractice or partisan conduct, ( (৩০ নভেম্বর ২০২৬)। Referring নির্বাচন-related legal disputes, Sanaullah petitions filed: ৫০ (৩০ নভেম্বর ২০২৬) (২৭)। দেশগুলো allowed expatriates ভোট national elections, only ২৩: ৯৮ (৩০ নভেম্বর ২০২৬)।",
+      "exam_facts": "নির্বাচন কমিশনার ব্রিগেডিয়ার জেনারেল (অব.) আবুল ফজল মো. সানাউল্লাহ প্রতিশ্রুতি দিয়েছেন, ভোট ছাড়া কোনো প্রার্থীকে নির্বাচনে জিততে দেওয়া হবে না এবং নির্বাচনী অনিয়ম ও পক্ষপাত রোধে নির্বাচন কমিশন সব প্রয়োজনীয় ব্যবস্থা নেবে বলে রাজনৈতিক দলগুলোকে আশ্বস্ত করেছেন।",
       "key_people": "",
-      "figures": "৩০; ৫০ (৩০ নভেম্বর ২০২৬); ৯৮ (৩০ নভেম্বর ২০২৬)",
-      "one_liner": "EC's Sanaullah।",
+      "figures": "৫০; ৯৮",
+      "one_liner": "নির্বাচন-সংক্রান্ত আইনি বিরোধের প্রসঙ্গে সানাউল্লাহ বলেন, নির্বাচন নিয়ে আদালতে প্রায় ৫০টি আবেদন জমা পড়েছে, যার মধ্যে ২৭টি ক্ষমতাসীন দলের। কমিশন নির্বাচনী অনিয়ম বা পক্ষপাতমূলক আচরণের প্রতি কোনো নমনীয়তা দেখাবে না বলে আজ (৩০ নভেম্বর) ঢাকার আগারগাঁওয়ে নির্বাচন কমিশন ভবনে রাজনৈতিক দলগুলোর সঙ্গে বৈঠকে তিনি বলেন।",
       "key_facts": [
         {
-          "label": "commission will show no leniency towards electoral malpractice or partisan conduct, he…",
-          "value": "৩০",
-          "original": "commission will show no leniency towards electoral malpractice or partisan conduct, ( (৩০ নভেম্বর ২০২৬)।"
+          "label": "কতটি আবেদন জমা পড়েছে?",
+          "value": "প্রায় ৫০",
+          "original": "নির্বাচন-সংক্রান্ত আইনি বিরোধের প্রসঙ্গে সানাউল্লাহ বলেন, নির্বাচন নিয়ে আদালতে প্রায় ৫০টি আবেদন জমা পড়েছে, যার মধ্যে ২৭টি ক্ষমতাসীন দলের।"
         },
         {
-          "label": "Referring to election-related legal disputes, Sanaullah said around petitions had been filed…",
-          "value": "৫০",
-          "original": "Referring নির্বাচন-related legal disputes, Sanaullah petitions filed: ৫০ (৩০ নভেম্বর ২০২৬) (২৭)।"
-        },
-        {
-          "label": "He said around countries allowed expatriates to vote in national elections, while…",
-          "value": "৯৮",
-          "original": "দেশগুলো allowed expatriates ভোট national elections, only ২৩: ৯৮ (৩০ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Election Commissioner Brigadier General (retd) Abul Fazal Md Sanaullah has pledged that…",
-          "value": "৩০ নভেম্বর ২০২৬",
-          "original": "commission will show no leniency towards electoral malpractice or partisan conduct, ( (৩০ নভেম্বর ২০২৬)। Referring নির্বাচন-related legal disputes, Sanaullah petitions filed: ৫০ (৩০ নভেম্বর ২০২৬) (২৭)। দেশগুলো allowed expatriates ভোট national elections, only ২৩: ৯৮ (৩০ নভেম্বর ২০২৬)।"
+          "label": "কতটি দেশ প্রবাসীদের জাতীয় নির্বাচনে ভোট দেওয়ার সুযোগ দেয়?",
+          "value": "প্রায় ৯৮",
+          "original": "তিনি বলেন, প্রায় ৯৮টি দেশ প্রবাসীদের জাতীয় নির্বাচনে ভোট দেওয়ার সুযোগ দেয়, আর মাত্র ২৩টি দেশ স্থানীয় সরকার নির্বাচনে এই সুবিধা দেয়।"
         }
       ],
       "what_happened": [
-        "commission will show no leniency towards electoral malpractice or partisan conduct, ( (৩০ নভেম্বর ২০২৬)।",
-        "Referring নির্বাচন-related legal disputes, Sanaullah petitions filed: ৫০ (৩০ নভেম্বর ২০২৬) (২৭)।",
-        "দেশগুলো allowed expatriates ভোট national elections, only ২৩: ৯৮ (৩০ নভেম্বর ২০২৬)।"
+        "নির্বাচন-সংক্রান্ত আইনি বিরোধের প্রসঙ্গে সানাউল্লাহ বলেন, নির্বাচন নিয়ে আদালতে প্রায় ৫০টি আবেদন জমা পড়েছে, যার মধ্যে ২৭টি ক্ষমতাসীন দলের।",
+        "কমিশন নির্বাচনী অনিয়ম বা পক্ষপাতমূলক আচরণের প্রতি কোনো নমনীয়তা দেখাবে না বলে আজ (৩০ নভেম্বর) ঢাকার আগারগাঁওয়ে নির্বাচন কমিশন ভবনে রাজনৈতিক দলগুলোর সঙ্গে বৈঠকে তিনি বলেন।",
+        "তিনি বলেন, প্রায় ৯৮টি দেশ প্রবাসীদের জাতীয় নির্বাচনে ভোট দেওয়ার সুযোগ দেয়, আর মাত্র ২৩টি দেশ স্থানীয় সরকার নির্বাচনে এই সুবিধা দেয়।",
+        "নির্বাচন কমিশনার ব্রিগেডিয়ার জেনারেল (অব.) আবুল ফজল মো. সানাউল্লাহ প্রতিশ্রুতি দিয়েছেন, ভোট ছাড়া কোনো প্রার্থীকে নির্বাচনে জিততে দেওয়া হবে না এবং নির্বাচনী অনিয়ম ও পক্ষপাত রোধে নির্বাচন কমিশন সব প্রয়োজনীয় ব্যবস্থা নেবে বলে রাজনৈতিক দলগুলোকে আশ্বস্ত করেছেন।"
       ],
       "exam_qa": [
         {
@@ -441,12 +403,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "commission will show no leniency towards electoral malpractice or partisan conduct, ( (______ নভেম্বর ২০২৬)।",
-          "answer": "৩০"
+          "cloze": "নির্বাচন-সংক্রান্ত আইনি বিরোধের প্রসঙ্গে সানাউল্লাহ বলেন, নির্বাচন নিয়ে আদালতে প্রায় ______টি আবেদন জমা পড়েছে, যার মধ্যে ২৭টি ক্ষমতাসীন দলের।",
+          "answer": "৫০"
         },
         {
-          "cloze": "Referring নির্বাচন-related legal disputes, Sanaullah petitions filed: ______ (৩০ নভেম্বর ২০২৬) (২৭)।",
-          "answer": "৫০"
+          "cloze": "কমিশন নির্বাচনী অনিয়ম বা পক্ষপাতমূলক আচরণের প্রতি কোনো নমনীয়তা দেখাবে না বলে আজ (______ নভেম্বর) ঢাকার আগারগাঁওয়ে নির্বাচন কমিশন ভবনে রাজনৈতিক দলগুলোর সঙ্গে বৈঠকে তিনি বলেন।",
+          "answer": "৩০"
         }
       ],
       "keywords": [
@@ -456,43 +418,39 @@
         "vows",
         "ec's"
       ],
-      "detail": "No one will be elected without votes, vows EC's Sanaullah (৩০ নভেম্বর ২০২৬)। commission will show no leniency towards electoral malpractice or partisan conduct, ( (৩০ নভেম্বর ২০২৬)। [পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়। মনে রাখুন: Referring নির্বাচন-related legal disputes, Sanaullah petitions filed: ৫০ (৩০ নভেম্বর ২০২৬) (২৭)।"
+      "detail": "নির্বাচন-সংক্রান্ত আইনি বিরোধের প্রসঙ্গে সানাউল্লাহ বলেন, নির্বাচন নিয়ে আদালতে প্রায় ৫০টি আবেদন জমা পড়েছে, যার মধ্যে ২৭টি ক্ষমতাসীন দলের। কমিশন নির্বাচনী অনিয়ম বা পক্ষপাতমূলক আচরণের প্রতি কোনো নমনীয়তা দেখাবে না বলে আজ (৩০ নভেম্বর) ঢাকার আগারগাঁওয়ে নির্বাচন কমিশন ভবনে রাজনৈতিক দলগুলোর সঙ্গে বৈঠকে তিনি বলেন। তিনি বলেন, প্রায় ৯৮টি দেশ প্রবাসীদের জাতীয় নির্বাচনে ভোট দেওয়ার সুযোগ দেয়, আর মাত্র ২৩টি দেশ স্থানীয় সরকার নির্বাচনে এই সুবিধা দেয়। নির্বাচন কমিশনার ব্রিগেডিয়ার জেনারেল (অব.) আবুল ফজল মো. সানাউল্লাহ প্রতিশ্রুতি দিয়েছেন, ভোট ছাড়া কোনো প্রার্থীকে নির্বাচনে জিততে দেওয়া হবে না এবং নির্বাচনী অনিয়ম ও পক্ষপাত রোধে নির্বাচন কমিশন সব প্রয়োজনীয় ব্যবস্থা নেবে বলে রাজনৈতিক দলগুলোকে আশ্বস্ত করেছেন।"
     },
     "CA08": {
-      "headline": "Mongla Port sets record in cargo handling, profits টাকা১০০.৭৫cr",
+      "headline": "পণ্য পরিবহনে রেকর্ড গড়ল মোংলা বন্দর, মুনাফা ১০০.৭৫ কোটি টাকা",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/01/image-452287-1796131888.jpg",
-      "summary": "th founding anniversary Port Day Mongla Port celebrated ( ): ৭৬ (১ ডিসেম্বর ২০২৬)। Established , then Chalna Port, port began journey years ago: ৭৬ (১ ডিসেম্বর ১৯৫০)। Mongla Port sets রেকর্ড cargo handling, profits cr: ১০০.৭৫ (১ ডিসেম্বর ২০২৬)।",
+      "summary": "পণ্য পরিবহনে রেকর্ড গড়ল মোংলা বন্দর, মুনাফা ১০০.৭৫ কোটি টাকা। মোংলা বন্দরের ৭৬তম প্রতিষ্ঠাবার্ষিকী ও বন্দর দিবস আজ (১ ডিসেম্বর) বিভিন্ন কর্মসূচির মধ্য দিয়ে উদযাপিত হয়েছে। ১৯৫০ সালের ১ ডিসেম্বর তৎকালীন চালনা বন্দর হিসেবে প্রতিষ্ঠিত হয়ে ৭৬ বছর আগে যাত্রা শুরু করে বন্দরটি। ৩৪৭.৮৭ কোটি টাকার লক্ষ্যের বিপরীতে কর্তৃপক্ষ ৪০৭.০৬ কোটি টাকা আয় করেছে।",
       "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
-      "exam_facts": "th founding anniversary Port Day Mongla Port celebrated ( ): ৭৬ (১ ডিসেম্বর ২০২৬)। Established , then Chalna Port, port began journey years ago: ৭৬ (১ ডিসেম্বর ১৯৫০)। Mongla Port sets রেকর্ড cargo handling, profits cr: ১০০.৭৫ (১ ডিসেম্বর ২০২৬)।",
+      "exam_facts": "মোংলা বন্দরের নিট মুনাফা ১০০.৭৫ কোটি টাকায় দাঁড়িয়েছে। মোংলা বন্দরের ৭৬তম প্রতিষ্ঠাবার্ষিকী ও বন্দর দিবস আজ (১ ডিসেম্বর) বিভিন্ন কর্মসূচির মধ্য দিয়ে উদযাপিত হয়েছে। ১৯৫০ সালের ১ ডিসেম্বর তৎকালীন চালনা বন্দর হিসেবে প্রতিষ্ঠিত হয়ে ৭৬ বছর আগে যাত্রা শুরু করে বন্দরটি। ৩৪৭.৮৭ কোটি টাকার লক্ষ্যের বিপরীতে কর্তৃপক্ষ ৪০৭.০৬ কোটি টাকা আয় করেছে।",
       "key_people": "",
-      "figures": "৭৬ (১ ডিসেম্বর ২০২৬); ৭৬ (১ ডিসেম্বর ১৯৫০); ১০০.৭৫ (১ ডিসেম্বর ২০২৬); ২৬ (১ ডিসেম্বর ২০২৬); ৩৪৭.৮৭ crore (১ ডিসেম্বর ২০২৬)",
-      "one_liner": "Port Day Mongla Port ৭৬ ১ ডিসেম্বর ২০২৬।",
+      "figures": "১০০.৭৫ কোটি টাকা; ৭৬; ৩৪৭.৮৭ কোটি",
+      "one_liner": "পণ্য পরিবহনে রেকর্ড গড়ল মোংলা বন্দর, মুনাফা ১০০.৭৫ কোটি টাকা। মোংলা বন্দরের ৭৬তম প্রতিষ্ঠাবার্ষিকী ও বন্দর দিবস আজ (১ ডিসেম্বর) বিভিন্ন কর্মসূচির মধ্য দিয়ে উদযাপিত হয়েছে।",
       "key_facts": [
         {
-          "label": "th founding anniversary and Port Day of Mongla Port were celebrated (…",
-          "value": "৭৬",
-          "original": "th founding anniversary Port Day Mongla Port celebrated ( ): ৭৬ (১ ডিসেম্বর ২০২৬)।"
+          "label": "এটি কবে প্রকাশিত হয়েছে?",
+          "value": "১ ডিসেম্বর ২০২৬",
+          "original": "মোংলা বন্দরের নিট মুনাফা ১০০.৭৫ কোটি টাকায় দাঁড়িয়েছে। মোংলা বন্দরের ৭৬তম প্রতিষ্ঠাবার্ষিকী ও বন্দর দিবস আজ (১ ডিসেম্বর) বিভিন্ন কর্মসূচির মধ্য দিয়ে উদযাপিত হয়েছে।"
         },
         {
-          "label": "Established on, as the then Chalna Port, the port began its journey…",
-          "value": "৭৬",
-          "original": "Established , then Chalna Port, port began journey years ago: ৭৬ (১ ডিসেম্বর ১৯৫০)।"
+          "label": "মোংলা বন্দরের মুনাফা কত?",
+          "value": "১০০.৭৫ কোটি টাকা",
+          "original": "পণ্য পরিবহনে রেকর্ড গড়ল মোংলা বন্দর, মুনাফা ১০০.৭৫ কোটি টাকা।"
         },
         {
-          "label": "Mongla Port sets record in cargo handling, profits cr",
-          "value": "১০০.৭৫",
-          "original": "Mongla Port sets রেকর্ড cargo handling, profits cr: ১০০.৭৫ (১ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Mongla Port, the country's second-largest seaport, has achieved significant growth in cargo…",
-          "value": "২৬",
-          "original": "th founding anniversary Port Day Mongla Port celebrated ( ): ৭৬ (১ ডিসেম্বর ২০২৬)। Established , then Chalna Port, port began journey years ago: ৭৬ (১ ডিসেম্বর ১৯৫০)। Mongla Port sets রেকর্ড cargo handling, profits cr: ১০০.৭৫ (১ ডিসেম্বর ২০২৬)।"
+          "label": "বন্দর কর্তৃপক্ষ কত টাকা আয় করেছে?",
+          "value": "৪০৭.০৬ কোটি টাকা",
+          "original": "৩৪৭.৮৭ কোটি টাকার লক্ষ্যের বিপরীতে কর্তৃপক্ষ ৪০৭.০৬ কোটি টাকা আয় করেছে।"
         }
       ],
       "what_happened": [
-        "th founding anniversary Port Day Mongla Port celebrated ( ): ৭৬ (১ ডিসেম্বর ২০২৬)।",
-        "Established , then Chalna Port, port began journey years ago: ৭৬ (১ ডিসেম্বর ১৯৫০)।",
-        "Mongla Port sets রেকর্ড cargo handling, profits cr: ১০০.৭৫ (১ ডিসেম্বর ২০২৬)।"
+        "মোংলা বন্দরের নিট মুনাফা ১০০.৭৫ কোটি টাকায় দাঁড়িয়েছে।",
+        "মোংলা বন্দরের ৭৬তম প্রতিষ্ঠাবার্ষিকী ও বন্দর দিবস আজ (১ ডিসেম্বর) বিভিন্ন কর্মসূচির মধ্য দিয়ে উদযাপিত হয়েছে।",
+        "১৯৫০ সালের ১ ডিসেম্বর তৎকালীন চালনা বন্দর হিসেবে প্রতিষ্ঠিত হয়ে ৭৬ বছর আগে যাত্রা শুরু করে বন্দরটি।",
+        "৩৪৭.৮৭ কোটি টাকার লক্ষ্যের বিপরীতে কর্তৃপক্ষ ৪০৭.০৬ কোটি টাকা আয় করেছে।"
       ],
       "exam_qa": [
         {
@@ -500,17 +458,17 @@
           "a": "[পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।"
         },
         {
-          "q": "The ______th founding anniversary and Port Day of Mongla Port were celebrated today (১ ডিসেম্বর) with various programmes. — Which number goes in the blank?",
-          "a": "৭৬"
+          "q": "৭৬th founding anniversary and Port Day of Mongla Port were celebrated ( ) with কী (১ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "The ৭৬th founding anniversary and Port Day of Mongla Port were celebrated today (১ ডিসেম্বর) with various programmes."
         }
       ],
       "recall_cards": [
         {
-          "cloze": "th founding anniversary Port Day Mongla Port celebrated ( ): ______ (১ ডিসেম্বর ২০২৬)।",
-          "answer": "৭৬"
+          "cloze": "মোংলা বন্দরের নিট মুনাফা ______য় দাঁড়িয়েছে।",
+          "answer": "১০০.৭৫ কোটি টাকা"
         },
         {
-          "cloze": "Established , then Chalna Port, port began journey years ago: ______ (১ ডিসেম্বর ১৯৫০)।",
+          "cloze": "মোংলা বন্দরের ______তম প্রতিষ্ঠাবার্ষিকী ও বন্দর দিবস আজ (১ ডিসেম্বর) বিভিন্ন কর্মসূচির মধ্য দিয়ে উদযাপিত হয়েছে।",
           "answer": "৭৬"
         }
       ],
@@ -521,43 +479,32 @@
         "record",
         "cargo"
       ],
-      "detail": "Mongla Port sets record in cargo handling, profits টাকা১০০.৭৫cr (১ ডিসেম্বর ২০২৬)। th founding anniversary Port Day Mongla Port celebrated ( ): ৭৬ (১ ডিসেম্বর ২০২৬)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: Established , then Chalna Port, port began journey years ago: ৭৬ (১ ডিসেম্বর ১৯৫০)।"
+      "detail": "মোংলা বন্দরের নিট মুনাফা ১০০.৭৫ কোটি টাকায় দাঁড়িয়েছে। মোংলা বন্দরের ৭৬তম প্রতিষ্ঠাবার্ষিকী ও বন্দর দিবস আজ (১ ডিসেম্বর) বিভিন্ন কর্মসূচির মধ্য দিয়ে উদযাপিত হয়েছে। ১৯৫০ সালের ১ ডিসেম্বর তৎকালীন চালনা বন্দর হিসেবে প্রতিষ্ঠিত হয়ে ৭৬ বছর আগে যাত্রা শুরু করে বন্দরটি। ৩৪৭.৮৭ কোটি টাকার লক্ষ্যের বিপরীতে কর্তৃপক্ষ ৪০৭.০৬ কোটি টাকা আয় করেছে।"
     },
     "CA09": {
-      "headline": "Record heatwaves trigger unprecedented drop in global river, reservoir levels: Study",
+      "headline": "রেকর্ড তাপপ্রবাহে বিশ্বজুড়ে নদী ও জলাধারের পানির স্তরে নজিরবিহীন পতন: গবেষণা",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/30/image-451630-1796006774.jpeg",
-      "summary": "grim picture emerged comprehensive study titled \"Abrupt surface water decline during: ৩৯৪ (২৬ নভেম্বর ২০২৬) (২০২৩; ২০২৪)। idea study originated during preparation World Meteorological Organization's (WMO) (৩০ নভেম্বর ২০২৬) (২০২৪)। study found that South America alone accounted total global reduction: ৭০.৪ % (৩০ নভেম্বর ২০২৬)।",
-      "why_it_matters": "বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।",
-      "exam_facts": "grim picture emerged comprehensive study titled \"Abrupt surface water decline during: ৩৯৪ (২৬ নভেম্বর ২০২৬) (২০২৩; ২০২৪)। idea study originated during preparation World Meteorological Organization's (WMO) (৩০ নভেম্বর ২০২৬) (২০২৪)। study found that South America alone accounted total global reduction: ৭০.৪ % (৩০ নভেম্বর ২০২৬)।",
+      "summary": "গবেষণায় দেখা গেছে, নদীর প্রবাহের মোট বৈশ্বিক হ্রাসের ৭০.৪%-ই দক্ষিণ আমেরিকার একার। পানি তাপমাত্রা ৪০ ডিগ্রি সেলসিয়াস ছাড়িয়েছে।",
+      "why_it_matters": "জলবায়ু ও দুর্যোগ সংক্রান্ত তথ্য পরিবেশ ও ভূগোল অংশে জিজ্ঞাসা করা হয়।",
+      "exam_facts": "গবেষণায় দেখা গেছে, নদীর প্রবাহের মোট বৈশ্বিক হ্রাসের ৭০.৪%-ই দক্ষিণ আমেরিকার একার। পানি তাপমাত্রা ৪০ ডিগ্রি সেলসিয়াস ছাড়িয়েছে।",
       "key_people": "",
-      "figures": "৩৯৪ (২৬ নভেম্বর ২০২৬); ২০২৪; ৭০.৪ % (৩০ নভেম্বর ২০২৬); ৪০ (৩০ নভেম্বর ২০২৬); ২০২৩",
-      "one_liner": "\"Abrupt ৩৯৪ (২৬ নভেম্বর ২০২৬) ২০২৩; ২০২৪।",
+      "figures": "৭০.৪%; ৪০ ডিগ্রি সেলসিয়াস",
+      "one_liner": "গবেষণায় দেখা গেছে, নদীর প্রবাহের মোট বৈশ্বিক হ্রাসের ৭০.৪%-ই দক্ষিণ আমেরিকার একার। পানি তাপমাত্রা ৪০ ডিগ্রি সেলসিয়াস ছাড়িয়েছে।",
       "key_facts": [
         {
-          "label": "This grim picture emerged in a comprehensive study titled \"Abrupt surface water…",
-          "value": "৩৯৪",
-          "original": "grim picture emerged comprehensive study titled \"Abrupt surface water decline during: ৩৯৪ (২৬ নভেম্বর ২০২৬) (২০২৩; ২০২৪)।"
+          "label": "দক্ষিণ আমেরিকার অংশ কত?",
+          "value": "৭০.৪%",
+          "original": "গবেষণায় দেখা গেছে, নদীর প্রবাহের মোট বৈশ্বিক হ্রাসের ৭০.৪%-ই দক্ষিণ আমেরিকার একার।"
         },
         {
-          "label": "idea for the study originated during the preparation of the World Meteorological…",
-          "value": "২০২৪",
-          "original": "idea study originated during preparation World Meteorological Organization's (WMO) (৩০ নভেম্বর ২০২৬) (২০২৪)।"
-        },
-        {
-          "label": "study found that South America alone accounted for of the total global…",
-          "value": "৭০.৪ %",
-          "original": "study found that South America alone accounted total global reduction: ৭০.৪ % (৩০ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Due to severe drought in the autumn of ২০২৩, water levels in…",
-          "value": "৪০",
-          "original": "grim picture emerged comprehensive study titled \"Abrupt surface water decline during: ৩৯৪ (২৬ নভেম্বর ২০২৬) (২০২৩; ২০২৪)। idea study originated during preparation World Meteorological Organization's (WMO) (৩০ নভেম্বর ২০২৬) (২০২৪)। study found that South America alone accounted total global reduction: ৭০.৪ % (৩০ নভেম্বর ২০২৬)।"
+          "label": "পানি তাপমাত্রা কত?",
+          "value": "৪০ ডিগ্রি সেলসিয়াস",
+          "original": "পানি তাপমাত্রা ৪০ ডিগ্রি সেলসিয়াস ছাড়িয়েছে।"
         }
       ],
       "what_happened": [
-        "grim picture emerged comprehensive study titled \"Abrupt surface water decline during: ৩৯৪ (২৬ নভেম্বর ২০২৬) (২০২৩; ২০২৪)।",
-        "idea study originated during preparation World Meteorological Organization's (WMO) (৩০ নভেম্বর ২০২৬) (২০২৪)।",
-        "study found that South America alone accounted total global reduction: ৭০.৪ % (৩০ নভেম্বর ২০২৬)।"
+        "গবেষণায় দেখা গেছে, নদীর প্রবাহের মোট বৈশ্বিক হ্রাসের ৭০.৪%-ই দক্ষিণ আমেরিকার একার।",
+        "পানি তাপমাত্রা ৪০ ডিগ্রি সেলসিয়াস ছাড়িয়েছে।"
       ],
       "exam_qa": [
         {
@@ -565,18 +512,18 @@
           "a": "[পটভূমি] বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।"
         },
         {
-          "q": "This grim picture emerged in a comprehensive study titled \"Abrupt surface water decline during ২০২৩–২০২৪ record warming\", published on ২৬ নভেম্বর in Volume ______ of the international scientific journal Science. — Which number goes in the blank?",
-          "a": "৩৯৪"
+          "q": "This grim picture emerged in a comprehensive study titled \"Abrupt surface water decline during কী (২৬ নভেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "This grim picture emerged in a comprehensive study titled \"Abrupt surface water decline during ২০২৩–২০২৪ record warming\", published on ২৬ নভেম্বর in Volume ৩৯৪ of the international scientific journal Science."
         }
       ],
       "recall_cards": [
         {
-          "cloze": "grim picture emerged comprehensive study titled \"Abrupt surface water decline during: ______ (২৬ নভেম্বর ২০২৬) (২০২৩; ২০২৪)।",
-          "answer": "৩৯৪"
+          "cloze": "গবেষণায় দেখা গেছে, নদীর প্রবাহের মোট বৈশ্বিক হ্রাসের ______-ই দক্ষিণ আমেরিকার একার।",
+          "answer": "৭০.৪%"
         },
         {
-          "cloze": "idea study originated during preparation World Meteorological Organization's (WMO) (______ নভেম্বর ২০২৬) (২০২৪)।",
-          "answer": "৩০"
+          "cloze": "পানি তাপমাত্রা ______ ছাড়িয়েছে।",
+          "answer": "৪০ ডিগ্রি সেলসিয়াস"
         }
       ],
       "keywords": [
@@ -586,43 +533,27 @@
         "unprecedented",
         "drop"
       ],
-      "detail": "Record heatwaves trigger unprecedented drop in global river, reservoir levels: Study (৩০ নভেম্বর ২০২৬)। grim picture emerged comprehensive study titled \"Abrupt surface water decline during: ৩৯৪ (২৬ নভেম্বর ২০২৬) (২০২৩; ২০২৪)। [পটভূমি] বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে। মনে রাখুন: idea study originated during preparation World Meteorological Organization's (WMO) (৩০ নভেম্বর ২০২৬) (২০২৪)।"
+      "detail": "গবেষণায় দেখা গেছে, নদীর প্রবাহের মোট বৈশ্বিক হ্রাসের ৭০.৪%-ই দক্ষিণ আমেরিকার একার। পানি তাপমাত্রা ৪০ ডিগ্রি সেলসিয়াস ছাড়িয়েছে।"
     },
     "CA10": {
-      "headline": "Court orders freezing of টাকা৫৫cr assets linked to Kazi Zafarullah, family",
+      "headline": "কাজী জাফরুল্লাহ ও পরিবারের সঙ্গে যুক্ত ৫৫ কোটি টাকার সম্পদ জব্দের নির্দেশ দিল আদালত",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/01/05/kazi_zafarullah.jpeg",
-      "summary": "Dhaka Metropolitan Senior Special Judge Mohammad Shahjahan Kabir passed order ( ) following (৩০ নভেম্বর ২০২৬)। আদালত ordered freezing those assets following application filed অধীনে: ৫৬৩ (৫ অক্টোবর ২০২৬)। According ACC's findings, assets worth found হিসাব Kazi: ১২.০৩ কোটি (১ ডিসেম্বর ২০২৬)।",
+      "summary": "আদালত কাজী জাফরুল্লাহ ও পরিবারের সঙ্গে যুক্ত ৫৫ কোটি টাকার সম্পদ জব্দের নির্দেশ দিয়েছে। দুদকের তথ্য অনুযায়ী, কাজী জাফরউল্লাহর নামে কমিউনিটি ব্যাংকের করপোরেট শাখা ও স্ট্যান্ডার্ড ব্যাংকের বনানী শাখায় রাখা হিসাবগুলোতে ১২.০৩ কোটি টাকার সম্পদ পাওয়া গেছে। তাদের বড় ছেলে কাজী ওমর জাফরের ১২.২০ কোটি টাকার সম্পদ রয়েছে, আর ছোট ছেলে কাজী রায়হান জাফরের রয়েছে ১২.৪৪ কোটি টাকা।",
       "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
-      "exam_facts": "Dhaka Metropolitan Senior Special Judge Mohammad Shahjahan Kabir passed order ( ) following (৩০ নভেম্বর ২০২৬)। আদালত ordered freezing those assets following application filed অধীনে: ৫৬৩ (৫ অক্টোবর ২০২৬)। According ACC's findings, assets worth found হিসাব Kazi: ১২.০৩ কোটি (১ ডিসেম্বর ২০২৬)।",
+      "exam_facts": "দুদকের তথ্য অনুযায়ী, কাজী জাফরউল্লাহর নামে কমিউনিটি ব্যাংকের করপোরেট শাখা ও স্ট্যান্ডার্ড ব্যাংকের বনানী শাখায় রাখা হিসাবগুলোতে ১২.০৩ কোটি টাকার সম্পদ পাওয়া গেছে। তাদের বড় ছেলে কাজী ওমর জাফরের ১২.২০ কোটি টাকার সম্পদ রয়েছে, আর ছোট ছেলে কাজী রায়হান জাফরের রয়েছে ১২.৪৪ কোটি টাকা।",
       "key_people": "",
-      "figures": "৩০; ৫৬৩ (৫ অক্টোবর ২০২৬); ১২.০৩ crore (১ ডিসেম্বর ২০২৬); ১২.২০ crore (১ ডিসেম্বর ২০২৬)",
-      "one_liner": "Dhaka Metropolitan Senior Special Judge Mohammad Shahjahan Kabir ৩০ নভেম্বর ২০২৬।",
+      "figures": "১২.০৩ কোটি টাকা; ১২.২০ কোটি টাকা; ১২.০৩ কোটি টাকা",
+      "one_liner": "আদালত কাজী জাফরুল্লাহ ও পরিবারের সঙ্গে যুক্ত ৫৫ কোটি টাকার সম্পদ জব্দের নির্দেশ দিয়েছে। দুদকের তথ্য অনুযায়ী, কাজী জাফরউল্লাহর নামে কমিউনিটি ব্যাংকের করপোরেট শাখা ও স্ট্যান্ডার্ড ব্যাংকের বনানী শাখায় রাখা হিসাবগুলোতে ১২.০৩ কোটি টাকার সম্পদ পাওয়া গেছে।",
       "key_facts": [
         {
-          "label": "Dhaka Metropolitan Senior Special Judge Mohammad Shahjahan Kabir passed the order (…",
-          "value": "৩০",
-          "original": "Dhaka Metropolitan Senior Special Judge Mohammad Shahjahan Kabir passed order ( ) following (৩০ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "On, the court ordered the freezing of those assets following an application…",
-          "value": "৫৬৩",
-          "original": "আদালত ordered freezing those assets following application filed অধীনে: ৫৬৩ (৫ অক্টোবর ২০২৬)।"
-        },
-        {
-          "label": "According to the ACC's findings, assets worth were found in accounts held…",
-          "value": "১২.০৩ crore",
-          "original": "According ACC's findings, assets worth found হিসাব Kazi: ১২.০৩ কোটি (১ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Their eldest son, Kazi Omar Zafar, has assets worth, while their younger…",
-          "value": "১২.২০ crore",
-          "original": "Dhaka Metropolitan Senior Special Judge Mohammad Shahjahan Kabir passed order ( ) following (৩০ নভেম্বর ২০২৬)। আদালত ordered freezing those assets following application filed অধীনে: ৫৬৩ (৫ অক্টোবর ২০২৬)। According ACC's findings, assets worth found হিসাব Kazi: ১২.০৩ কোটি (১ ডিসেম্বর ২০২৬)।"
+          "label": "সম্পদ কত?",
+          "value": "১২.০৩ কোটি টাকা",
+          "original": "দুদকের তথ্য অনুযায়ী, কাজী জাফরউল্লাহর নামে কমিউনিটি ব্যাংকের করপোরেট শাখা ও স্ট্যান্ডার্ড ব্যাংকের বনানী শাখায় রাখা হিসাবগুলোতে ১২.০৩ কোটি টাকার সম্পদ পাওয়া গেছে।"
         }
       ],
       "what_happened": [
-        "Dhaka Metropolitan Senior Special Judge Mohammad Shahjahan Kabir passed order ( ) following (৩০ নভেম্বর ২০২৬)।",
-        "আদালত ordered freezing those assets following application filed অধীনে: ৫৬৩ (৫ অক্টোবর ২০২৬)।",
-        "According ACC's findings, assets worth found হিসাব Kazi: ১২.০৩ কোটি (১ ডিসেম্বর ২০২৬)।"
+        "দুদকের তথ্য অনুযায়ী, কাজী জাফরউল্লাহর নামে কমিউনিটি ব্যাংকের করপোরেট শাখা ও স্ট্যান্ডার্ড ব্যাংকের বনানী শাখায় রাখা হিসাবগুলোতে ১২.০৩ কোটি টাকার সম্পদ পাওয়া গেছে।",
+        "তাদের বড় ছেলে কাজী ওমর জাফরের ১২.২০ কোটি টাকার সম্পদ রয়েছে, আর ছোট ছেলে কাজী রায়হান জাফরের রয়েছে ১২.৪৪ কোটি টাকা।"
       ],
       "exam_qa": [
         {
@@ -636,12 +567,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "Dhaka Metropolitan Senior Special Judge Mohammad Shahjahan Kabir passed order ( ) following (______ নভেম্বর ২০২৬)।",
-          "answer": "৩০"
+          "cloze": "দুদকের তথ্য অনুযায়ী, কাজী জাফরউল্লাহর নামে কমিউনিটি ব্যাংকের করপোরেট শাখা ও স্ট্যান্ডার্ড ব্যাংকের বনানী শাখায় রাখা হিসাবগুলোতে ______র সম্পদ পাওয়া গেছে।",
+          "answer": "১২.০৩ কোটি টাকা"
         },
         {
-          "cloze": "আদালত ordered freezing those assets following application filed অধীনে: ______ (৫ অক্টোবর ২০২৬)।",
-          "answer": "৫৬৩"
+          "cloze": "তাদের বড় ছেলে কাজী ওমর জাফরের ______র সম্পদ রয়েছে, আর ছোট ছেলে কাজী রায়হান জাফরের রয়েছে ১২.৪৪ কোটি টাকা।",
+          "answer": "১২.২০ কোটি টাকা"
         }
       ],
       "keywords": [
@@ -651,43 +582,32 @@
         "tk৫৫cr",
         "assets"
       ],
-      "detail": "Court orders freezing of টাকা৫৫cr assets linked to Kazi Zafarullah, family (১ ডিসেম্বর ২০২৬)। Dhaka Metropolitan Senior Special Judge Mohammad Shahjahan Kabir passed order ( ) following (৩০ নভেম্বর ২০২৬)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: আদালত ordered freezing those assets following application filed অধীনে: ৫৬৩ (৫ অক্টোবর ২০২৬)।"
+      "detail": "দুদকের তথ্য অনুযায়ী, কাজী জাফরউল্লাহর নামে কমিউনিটি ব্যাংকের করপোরেট শাখা ও স্ট্যান্ডার্ড ব্যাংকের বনানী শাখায় রাখা হিসাবগুলোতে ১২.০৩ কোটি টাকার সম্পদ পাওয়া গেছে। তাদের বড় ছেলে কাজী ওমর জাফরের ১২.২০ কোটি টাকার সম্পদ রয়েছে, আর ছোট ছেলে কাজী রায়হান জাফরের রয়েছে ১২.৪৪ কোটি টাকা।"
     },
     "CA11": {
-      "headline": "Rooppur power plant: Final shipment arrives; ২ years’ worth of nuclear fuel in stock",
+      "headline": "রূপপুর বিদ্যুৎকেন্দ্র: চূড়ান্ত চালান পৌঁছেছে; ২ বছরের পারমাণবিক জ্বালানি মজুত আছে",
       "image_url": "",
-      "summary": "electricity supplied grid first time (১৭ নভেম্বর ২০২৬) (৩; ১৬)। Rooppur বিদ্যুৎ plant: Final shipment arrives; years’ worth পারমাণবিক জ্বালানি stock: ২ (১ ডিসেম্বর ২০২৬)। remaining two shipments carried জ্বালানি assemblies, which will be used first refuelling: ৪৮ (১ ডিসেম্বর ২০২৬)।",
+      "summary": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রের জন্য রাশিয়া থেকে আনা পারমাণবিক জ্বালানির দশম ও চূড়ান্ত চালান প্রকল্প এলাকায় পৌঁছেছে। কর্তৃপক্ষ বলেছে, রূপপুর বিদ্যুৎকেন্দ্রে এখন আগামী দুই বছর চলার মতো যথেষ্ট জ্বালানি মজুত আছে। ১৭ নভেম্বর বিকেল ৩টা ১৬ মিনিটে প্রথমবারের মতো গ্রিডে বিদ্যুৎ সরবরাহ করা হয়। বাকি দুটি চালানে ৪৮টি জ্বালানি অ্যাসেম্বলি আনা হয়েছে, যা ইউনিট ১-এর প্রথম জ্বালানি পুনর্ভরণে ব্যবহার করা হবে।",
       "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
-      "exam_facts": "electricity supplied grid first time (১৭ নভেম্বর ২০২৬) (৩; ১৬)। Rooppur বিদ্যুৎ plant: Final shipment arrives; years’ worth পারমাণবিক জ্বালানি stock: ২ (১ ডিসেম্বর ২০২৬)। remaining two shipments carried জ্বালানি assemblies, which will be used first refuelling: ৪৮ (১ ডিসেম্বর ২০২৬)।",
+      "exam_facts": "১৭ নভেম্বর বিকেল ৩টা ১৬ মিনিটে প্রথমবারের মতো গ্রিডে বিদ্যুৎ সরবরাহ করা হয়। বাকি দুটি চালানে ৪৮টি জ্বালানি অ্যাসেম্বলি আনা হয়েছে, যা ইউনিট ১-এর প্রথম জ্বালানি পুনর্ভরণে ব্যবহার করা হবে।",
       "key_people": "",
-      "figures": "৩; ২ (১ ডিসেম্বর ২০২৬); ৪৮ (১ ডিসেম্বর ২০২৬); ২০২৩; ১ (১ ডিসেম্বর ২০২৬)",
-      "one_liner": "(১৭ নভেম্বর ২০২৬) ৩; ১৬।",
+      "figures": "২; ৪৮",
+      "one_liner": "রূপপুর পারমাণবিক বিদ্যুৎকেন্দ্রের জন্য রাশিয়া থেকে আনা পারমাণবিক জ্বালানির দশম ও চূড়ান্ত চালান প্রকল্প এলাকায় পৌঁছেছে। কর্তৃপক্ষ বলেছে, রূপপুর বিদ্যুৎকেন্দ্রে এখন আগামী দুই বছর চলার মতো যথেষ্ট জ্বালানি মজুত আছে।",
       "key_facts": [
         {
-          "label": "At on, electricity was supplied to the grid for the first time",
-          "value": "৩",
-          "original": "electricity supplied grid first time (১৭ নভেম্বর ২০২৬) (৩; ১৬)।"
-        },
-        {
-          "label": "Rooppur power plant: Final shipment arrives; years’ worth of nuclear fuel in…",
-          "value": "২",
-          "original": "Rooppur বিদ্যুৎ plant: Final shipment arrives; years’ worth পারমাণবিক জ্বালানি stock: ২ (১ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "remaining two shipments carried fuel assemblies, which will be used for the…",
+          "label": "কতটি জ্বালানি অ্যাসেম্বলি আনা?",
           "value": "৪৮",
-          "original": "remaining two shipments carried জ্বালানি assemblies, which will be used first refuelling: ৪৮ (১ ডিসেম্বর ২০২৬)।"
+          "original": "বাকি দুটি চালানে ৪৮টি জ্বালানি অ্যাসেম্বলি আনা হয়েছে, যা ইউনিট ১-এর প্রথম জ্বালানি পুনর্ভরণে ব্যবহার করা হবে।"
         },
         {
-          "label": "Earlier, after the first shipment of nuclear fuel arrived at the project…",
-          "value": "২০২৩",
-          "original": "electricity supplied grid first time (১৭ নভেম্বর ২০২৬) (৩; ১৬)। Rooppur বিদ্যুৎ plant: Final shipment arrives; years’ worth পারমাণবিক জ্বালানি stock: ২ (১ ডিসেম্বর ২০২৬)। remaining two shipments carried জ্বালানি assemblies, which will be used first refuelling: ৪৮ (১ ডিসেম্বর ২০২৬)।"
+          "label": "জ্বালানি কতদিন চলবে?",
+          "value": "২ বছর",
+          "original": "কর্তৃপক্ষ বলেছে, রূপপুর বিদ্যুৎকেন্দ্রে এখন আগামী দুই বছর চলার মতো যথেষ্ট জ্বালানি মজুত আছে।"
         }
       ],
       "what_happened": [
-        "electricity supplied grid first time (১৭ নভেম্বর ২০২৬) (৩; ১৬)।",
-        "Rooppur বিদ্যুৎ plant: Final shipment arrives; years’ worth পারমাণবিক জ্বালানি stock: ২ (১ ডিসেম্বর ২০২৬)।",
-        "remaining two shipments carried জ্বালানি assemblies, which will be used first refuelling: ৪৮ (১ ডিসেম্বর ২০২৬)।"
+        "১৭ নভেম্বর বিকেল ৩টা ১৬ মিনিটে প্রথমবারের মতো গ্রিডে বিদ্যুৎ সরবরাহ করা হয়।",
+        "বাকি দুটি চালানে ৪৮টি জ্বালানি অ্যাসেম্বলি আনা হয়েছে, যা ইউনিট ১-এর প্রথম জ্বালানি পুনর্ভরণে ব্যবহার করা হবে।"
       ],
       "exam_qa": [
         {
@@ -701,12 +621,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "electricity supplied grid first time (______ নভেম্বর ২০২৬) (৩; ১৬)।",
+          "cloze": "______ নভেম্বর বিকেল ৩টা ১৬ মিনিটে প্রথমবারের মতো গ্রিডে বিদ্যুৎ সরবরাহ করা হয়।",
           "answer": "১৭"
         },
         {
-          "cloze": "Rooppur বিদ্যুৎ plant: Final shipment arrives; years’ worth পারমাণবিক জ্বালানি stock: ______ (১ ডিসেম্বর ২০২৬)।",
-          "answer": "২"
+          "cloze": "বাকি দুটি চালানে ______টি জ্বালানি অ্যাসেম্বলি আনা হয়েছে, যা ইউনিট ১-এর প্রথম জ্বালানি পুনর্ভরণে ব্যবহার করা হবে।",
+          "answer": "৪৮"
         }
       ],
       "keywords": [
@@ -716,43 +636,44 @@
         "final",
         "shipment"
       ],
-      "detail": "Rooppur power plant: Final shipment arrives; ২ years’ worth of nuclear fuel in stock (১ ডিসেম্বর ২০২৬)। electricity supplied grid first time (১৭ নভেম্বর ২০২৬) (৩; ১৬)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: Rooppur বিদ্যুৎ plant: Final shipment arrives; years’ worth পারমাণবিক জ্বালানি stock: ২ (১ ডিসেম্বর ২০২৬)।"
+      "detail": "১৭ নভেম্বর বিকেল ৩টা ১৬ মিনিটে প্রথমবারের মতো গ্রিডে বিদ্যুৎ সরবরাহ করা হয়। বাকি দুটি চালানে ৪৮টি জ্বালানি অ্যাসেম্বলি আনা হয়েছে, যা ইউনিট ১-এর প্রথম জ্বালানি পুনর্ভরণে ব্যবহার করা হবে।"
     },
     "CA12": {
-      "headline": "Bangladesh slips one place to ১৩৪th on UN Human Development Index",
+      "headline": "জাতিসংঘের মানব উন্নয়ন সূচকে এক ধাপ পিছিয়ে ১৩৪তম স্থানে বাংলাদেশ",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2023/01/25/2023-01-24t183514z_2_lynxmpej0n007_rtroptp_4_ukraine-crisis-russia-food-un.jpg",
-      "summary": "FILE PHOTO: জাতিসংঘ (United Nations) headquarters building pictured though window (১৫ আগস্ট ২০১৪)। Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development Shared Path: ০.৬৮১ (১ ডিসেম্বর ২০২৬) (০.০০৩; ০.৬৭৮)। বাংলাদেশের Human Development Index (HDI) score improved ২০২৫, but দেশ slipped one: ১৩৪ (১ ডিসেম্বর ২০২৬) (১৯৩)।",
-      "why_it_matters": "জাতীয় পুরস্কার ও প্রতিষ্ঠান সংক্রান্ত তথ্য সাধারণ জ্ঞান অংশে আসে।",
-      "exam_facts": "FILE PHOTO: জাতিসংঘ (United Nations) headquarters building pictured though window (১৫ আগস্ট ২০১৪)। Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development Shared Path: ০.৬৮১ (১ ডিসেম্বর ২০২৬) (০.০০৩; ০.৬৭৮)। বাংলাদেশের Human Development Index (HDI) score improved ২০২৫, but দেশ slipped one: ১৩৪ (১ ডিসেম্বর ২০২৬) (১৯৩)।",
+      "summary": "আজ (১ ডিসেম্বর) প্রকাশিত ‘থ্রাইভিং টুগেদার’ শীর্ষক মানব উন্নয়ন প্রতিবেদন ২০২৬ অনুযায়ী বাংলাদেশের এইচডিআই স্কোর ০.৬৮১, ২০২৪ সালের ০.৬৭৮ থেকে ০.০০৩ পয়েন্ট বেশি। ২০২৫ সালে বাংলাদেশের মানব উন্নয়ন সূচকের (এইচডিআই) স্কোর বেড়েছে, তবে ১৯৩টি দেশ ও অঞ্চলের মধ্যে এক ধাপ পিছিয়ে ১৩৪তম হয়েছে দেশটি; জাতিসংঘ উন্নয়ন কর্মসূচির (ইউএনডিপি) সর্বশেষ প্রতিবেদন অনুযায়ী বাংলাদেশ এখনো মাঝারি মানব উন্নয়ন শ্রেণিতে রয়েছে। ২০১৯ সালে বাংলাদেশ ও ভারতের এইচডিআই স্কোর একই ছিল—০.৬৫১; এর আগে ১৯৯০ সাল থেকে বাংলাদেশ প্রতিবেশী ভারতের পেছনে ছিল। ২০২২ সালে ভারত আবার বাংলাদেশকে ছাড়িয়ে যায়—ভারতের স্কোর ০.৬৭৬, বাংলাদেশের ০.৬৭৪।",
+      "why_it_matters": "বাংলাদেশের উন্নয়ন ও মানব উন্নয়ন সূচক সংক্রান্ত তথ্য সাধারণ জ্ঞান অংশে আসে।",
+      "exam_facts": "আজ (১ ডিসেম্বর) প্রকাশিত ‘থ্রাইভিং টুগেদার’ শীর্ষক মানব উন্নয়ন প্রতিবেদন ২০২৬ অনুযায়ী বাংলাদেশের এইচডিআই স্কোর ০.৬৮১, ২০২৪ সালের ০.৬৭৮ থেকে ০.০০৩ পয়েন্ট বেশি। ২০২৫ সালে বাংলাদেশের মানব উন্নয়ন সূচকের (এইচডিআই) স্কোর বেড়েছে, তবে ১৯৩টি দেশ ও অঞ্চলের মধ্যে এক ধাপ পিছিয়ে ১৩৪তম হয়েছে দেশটি; জাতিসংঘ উন্নয়ন কর্মসূচির (ইউএনডিপি) সর্বশেষ প্রতিবেদন অনুযায়ী বাংলাদেশ এখনো মাঝারি মানব উন্নয়ন শ্রেণিতে রয়েছে। ২০১৯ সালে বাংলাদেশ ও ভারতের এইচডিআই স্কোর একই ছিল—০.৬৫১; এর আগে ১৯৯০ সাল থেকে বাংলাদেশ প্রতিবেশী ভারতের পেছনে ছিল। ২০২২ সালে ভারত আবার বাংলাদেশকে ছাড়িয়ে যায়—ভারতের স্কোর ০.৬৭৬, বাংলাদেশের ০.৬৭৪।",
       "key_people": "",
-      "figures": "১৫; ০.৬৮১ (১ ডিসেম্বর ২০২৬); ১৩৪ (১ ডিসেম্বর ২০২৬); ০.৬৫১ (১ ডিসেম্বর ২০২৬); ০.৬৭৬ (১ ডিসেম্বর ২০২৬)",
-      "one_liner": "FILE PHOTO জাতিসংঘ ১৫ আগস্ট ২০১৪।",
+      "figures": "০.৬৮১; ১৯৩; ০.৬৫১; ০.৬৭৬",
+      "one_liner": "আজ (১ ডিসেম্বর) প্রকাশিত ‘থ্রাইভিং টুগেদার’ শীর্ষক মানব উন্নয়ন প্রতিবেদন ২০২৬ অনুযায়ী বাংলাদেশের এইচডিআই স্কোর ০.৬৮১, ২০২৪ সালের ০.৬৭৮ থেকে ০.০০৩ পয়েন্ট বেশি।",
       "key_facts": [
         {
-          "label": "FILE PHOTO: The United Nations headquarters building is pictured though a window…",
-          "value": "১৫",
-          "original": "FILE PHOTO: জাতিসংঘ (United Nations) headquarters building pictured though window (১৫ আগস্ট ২০১৪)।"
-        },
-        {
-          "label": "Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development on a…",
+          "label": "এইচডিআই স্কোর কত?",
           "value": "০.৬৮১",
-          "original": "Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development Shared Path: ০.৬৮১ (১ ডিসেম্বর ২০২৬) (০.০০৩; ০.৬৭৮)।"
+          "original": "আজ (১ ডিসেম্বর) প্রকাশিত ‘থ্রাইভিং টুগেদার’ শীর্ষক মানব উন্নয়ন প্রতিবেদন ২০২৬ অনুযায়ী বাংলাদেশের এইচডিআই স্কোর ০.৬৮১, ২০২৪ সালের ০.৬৭৮ থেকে ০.০০৩ পয়েন্ট বেশি।"
         },
         {
-          "label": "Bangladesh's Human Development Index (HDI) score improved in ২০২৫, but the country…",
-          "value": "১৩৪",
-          "original": "বাংলাদেশের Human Development Index (HDI) score improved ২০২৫, but দেশ slipped one: ১৩৪ (১ ডিসেম্বর ২০২৬) (১৯৩)।"
+          "label": "কতটি দেশ ও অঞ্চলের?",
+          "value": "১৯৩",
+          "original": "২০২৫ সালে বাংলাদেশের মানব উন্নয়ন সূচকের (এইচডিআই) স্কোর বেড়েছে, তবে ১৯৩টি দেশ ও অঞ্চলের মধ্যে এক ধাপ পিছিয়ে ১৩৪তম হয়েছে দেশটি; জাতিসংঘ উন্নয়ন কর্মসূচির (ইউএনডিপি) সর্বশেষ প্রতিবেদন অনুযায়ী বাংলাদেশ এখনো মাঝারি মানব উন্নয়ন শ্রেণিতে রয়েছে।"
         },
         {
-          "label": "Bangladesh and India had recorded identical HDI scores of in ২০১৯, after…",
+          "label": "এইচডিআইর স্কোর কত?",
           "value": "০.৬৫১",
-          "original": "FILE PHOTO: জাতিসংঘ (United Nations) headquarters building pictured though window (১৫ আগস্ট ২০১৪)। Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development Shared Path: ০.৬৮১ (১ ডিসেম্বর ২০২৬) (০.০০৩; ০.৬৭৮)। বাংলাদেশের Human Development Index (HDI) score improved ২০২৫, but দেশ slipped one: ১৩৪ (১ ডিসেম্বর ২০২৬) (১৯৩)।"
+          "original": "২০১৯ সালে বাংলাদেশ ও ভারতের এইচডিআই স্কোর একই ছিল—০.৬৫১; এর আগে ১৯৯০ সাল থেকে বাংলাদেশ প্রতিবেশী ভারতের পেছনে ছিল।"
+        },
+        {
+          "label": "ভারতের স্কোর কত?",
+          "value": "০.৬৭৬",
+          "original": "২০২২ সালে ভারত আবার বাংলাদেশকে ছাড়িয়ে যায়—ভারতের স্কোর ০.৬৭৬, বাংলাদেশের ০.৬৭৪।"
         }
       ],
       "what_happened": [
-        "FILE PHOTO: জাতিসংঘ (United Nations) headquarters building pictured though window (১৫ আগস্ট ২০১৪)।",
-        "Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development Shared Path: ০.৬৮১ (১ ডিসেম্বর ২০২৬) (০.০০৩; ০.৬৭৮)।",
-        "বাংলাদেশের Human Development Index (HDI) score improved ২০২৫, but দেশ slipped one: ১৩৪ (১ ডিসেম্বর ২০২৬) (১৯৩)।"
+        "আজ (১ ডিসেম্বর) প্রকাশিত ‘থ্রাইভিং টুগেদার’ শীর্ষক মানব উন্নয়ন প্রতিবেদন ২০২৬ অনুযায়ী বাংলাদেশের এইচডিআই স্কোর ০.৬৮১, ২০২৪ সালের ০.৬৭৮ থেকে ০.০০৩ পয়েন্ট বেশি।",
+        "২০২৫ সালে বাংলাদেশের মানব উন্নয়ন সূচকের (এইচডিআই) স্কোর বেড়েছে, তবে ১৯৩টি দেশ ও অঞ্চলের মধ্যে এক ধাপ পিছিয়ে ১৩৪তম হয়েছে দেশটি; জাতিসংঘ উন্নয়ন কর্মসূচির (ইউএনডিপি) সর্বশেষ প্রতিবেদন অনুযায়ী বাংলাদেশ এখনো মাঝারি মানব উন্নয়ন শ্রেণিতে রয়েছে।",
+        "২০১৯ সালে বাংলাদেশ ও ভারতের এইচডিআই স্কোর একই ছিল—০.৬৫১; এর আগে ১৯৯০ সাল থেকে বাংলাদেশ প্রতিবেশী ভারতের পেছনে ছিল।",
+        "২০২২ সালে ভারত আবার বাংলাদেশকে ছাড়িয়ে যায়—ভারতের স্কোর ০.৬৭৬, বাংলাদেশের ০.৬৭৪।"
       ],
       "exam_qa": [
         {
@@ -766,12 +687,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "FILE PHOTO: জাতিসংঘ (United Nations) headquarters building pictured though window (______ আগস্ট ২০১৪)।",
-          "answer": "১৫"
+          "cloze": "আজ (১ ডিসেম্বর) প্রকাশিত ‘থ্রাইভিং টুগেদার’ শীর্ষক মানব উন্নয়ন প্রতিবেদন ২০২৬ অনুযায়ী বাংলাদেশের এইচডিআই স্কোর ______, ২০২৪ সালের ০.৬৭৮ থেকে ০.০০৩ পয়েন্ট বেশি।",
+          "answer": "০.৬৮১"
         },
         {
-          "cloze": "Human Development Report ______ titled Thriving Together: Advancing Human Development Shared Path: ০.৬৮১ (১ ডিসেম্বর ২০২৬) (০.০০৩; ০.৬৭৮)।",
-          "answer": "২০২৬,"
+          "cloze": "২০২৫ সালে বাংলাদেশের মানব উন্নয়ন সূচকের (এইচডিআই) স্কোর বেড়েছে, তবে ______টি দেশ ও অঞ্চলের মধ্যে এক ধাপ পিছিয়ে ১৩৪তম হয়েছে দেশটি; জাতিসংঘ উন্নয়ন কর্মসূচির (ইউএনডিপি) সর্বশেষ প্রতিবেদন অনুযায়ী বাংলাদেশ এখনো মাঝারি মানব উন্নয়ন শ্রেণিতে রয়েছে।",
+          "answer": "১৯৩"
         }
       ],
       "keywords": [
@@ -781,43 +702,44 @@
         "১৩৪th",
         "human"
       ],
-      "detail": "Bangladesh slips one place to ১৩৪th on UN Human Development Index (১ ডিসেম্বর ২০২৬)। FILE PHOTO: জাতিসংঘ (United Nations) headquarters building pictured though window (১৫ আগস্ট ২০১৪)। [পটভূমি] জাতীয় পুরস্কার ও প্রতিষ্ঠান সংক্রান্ত তথ্য সাধারণ জ্ঞান অংশে আসে। মনে রাখুন: Human Development Report ২০২৬, titled Thriving Together: Advancing Human Development Shared Path: ০.৬৮১ (১ ডিসেম্বর ২০২৬) (০.০০৩; ০.৬৭৮)।"
+      "detail": "আজ (১ ডিসেম্বর) প্রকাশিত ‘থ্রাইভিং টুগেদার’ শীর্ষক মানব উন্নয়ন প্রতিবেদন ২০২৬ অনুযায়ী বাংলাদেশের এইচডিআই স্কোর ০.৬৮১, ২০২৪ সালের ০.৬৭৮ থেকে ০.০০৩ পয়েন্ট বেশি। ২০২৫ সালে বাংলাদেশের মানব উন্নয়ন সূচকের (এইচডিআই) স্কোর বেড়েছে, তবে ১৯৩টি দেশ ও অঞ্চলের মধ্যে এক ধাপ পিছিয়ে ১৩৪তম হয়েছে দেশটি; জাতিসংঘ উন্নয়ন কর্মসূচির (ইউএনডিপি) সর্বশেষ প্রতিবেদন অনুযায়ী বাংলাদেশ এখনো মাঝারি মানব উন্নয়ন শ্রেণিতে রয়েছে। ২০১৯ সালে বাংলাদেশ ও ভারতের এইচডিআই স্কোর একই ছিল—০.৬৫১; এর আগে ১৯৯০ সাল থেকে বাংলাদেশ প্রতিবেশী ভারতের পেছনে ছিল। ২০২২ সালে ভারত আবার বাংলাদেশকে ছাড়িয়ে যায়—ভারতের স্কোর ০.৬৭৬, বাংলাদেশের ০.৬৭৪।"
     },
     "CA13": {
-      "headline": "Bangladesh targets ৫,০০০MW solar power by মার্চ ২০২৭: Energy minister",
+      "headline": "২০২৭ সালের মার্চের মধ্যে ৫,০০০ মেগাওয়াট সৌরবিদ্যুৎ উৎপাদনের লক্ষ্য বাংলাদেশের: জ্বালানিমন্ত্রী",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/30/30th_nov_pr_16.jpg",
-      "summary": "Hasan Mehedi, member secretary বাংলাদেশ Group Ecology Development (BWGED): ৩৩৭ (৩০ নভেম্বর ২০২৬)। বাংলাদেশ targets solar বিদ্যুৎ মার্চ ২০২৭: জ্বালানি মন্ত্রী: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)। বাংলাদেশ aims add solar electricity national grid মার্চ ২০২৭: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)।",
+      "summary": "বাংলাদেশ ওয়ার্কিং গ্রুপ অন ইকোলজি অ্যান্ড ডেভেলপমেন্টের (বিডব্লিউজিইডি) সদস্য সচিব হাসান মেহেদী সোমবার (৩০ নভেম্বর) ঢাকায় সমাপনী অধিবেশনে ৩৩৭ জন প্রতিনিধির পক্ষে ঘোষণাপত্রটি উপস্থাপন করেন। বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদমন্ত্রী ইকবাল হাসান মাহমুদ চতুর্থ বাংলাদেশ এনার্জি কনফারেন্স ২০২৬-এর সমাপনী অধিবেশনে বলেন, ২০২৭ সালের মার্চের মধ্যে বাংলাদেশ জাতীয় গ্রিডে ৫,০০০ মেগাওয়াট সৌরবিদ্যুৎ যোগ করার লক্ষ্য নিয়েছে। হাসান মেহেদী বলেন, সরকারি তহবিল থেকে ওই লক্ষ্যের মাত্র ২৫% অর্থায়ন করতেও বছরে কমপক্ষে ৬,৫০০ কোটি টাকা বরাদ্দ লাগবে। প্রতিনিধিরা আসন্ন জ্বালানি বাজেটের কমপক্ষে ৪০% নবায়নযোগ্য জ্বালানির দিকে দেওয়ার এবং অগ্রিম অর্থায়নের জন্য বাংলাদেশ ব্যাংকে ৫,০০০ কোটি টাকার একটি ঘূর্ণায়মান তহবিল গঠনের আহ্বান জানিয়েছেন।",
       "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
-      "exam_facts": "Hasan Mehedi, member secretary বাংলাদেশ Group Ecology Development (BWGED): ৩৩৭ (৩০ নভেম্বর ২০২৬)। বাংলাদেশ targets solar বিদ্যুৎ মার্চ ২০২৭: জ্বালানি মন্ত্রী: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)। বাংলাদেশ aims add solar electricity national grid মার্চ ২০২৭: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)।",
+      "exam_facts": "প্রতিনিধিরা আগামী জ্বালানি বাজেটের কমপক্ষে ৪০% নবায়নযোগ্য জ্বালানিতে বরাদ্দের দাবি জানিয়েছেন, পাশাপাশি অগ্রিম অর্থায়নের জন্য বাংলাদেশ ব্যাংকে ৫,০০০ কোটি টাকার একটি ঘূর্ণায়মান তহবিল গঠনের দাবি জানিয়েছেন।",
       "key_people": "",
-      "figures": "৩৩৭ (৩০ নভেম্বর ২০২৬); ৫,০০০ MW (৩০ নভেম্বর ২০২৬); ২৫ % (৩০ নভেম্বর ২০২৬); ৪০ % (৩০ নভেম্বর ২০২৬)",
-      "one_liner": "Hasan Mehedi বাংলাদেশ Group Ecology Development ৩৩৭ ৩০ নভেম্বর ২০২৬।",
+      "figures": "৫,০০০ মেগাওয়াট; ৩৩৭; ৫,০০০ মেগাওয়াট; ২৫%; ৪০%",
+      "one_liner": "২০২৭ সালের মার্চের মধ্যে ৫,০০০ মেগাওয়াট সৌরবিদ্যুৎ উৎপাদনের লক্ষ্য বাংলাদেশের: জ্বালানিমন্ত্রী। বাংলাদেশ ওয়ার্কিং গ্রুপ অন ইকোলজি অ্যান্ড ডেভেলপমেন্টের (বিডব্লিউজিইডি) সদস্য সচিব হাসান মেহেদী সোমবার (৩০ নভেম্বর) ঢাকায় সমাপনী অধিবেশনে ৩৩৭ জন প্রতিনিধির পক্ষে ঘোষণাপত্রটি উপস্থাপন করেন।",
       "key_facts": [
         {
-          "label": "Hasan Mehedi, member secretary of the Bangladesh Working Group on Ecology and…",
+          "label": "কতজন প্রতিনিধির পক্ষে ঘোষণাপত্রটি?",
           "value": "৩৩৭",
-          "original": "Hasan Mehedi, member secretary বাংলাদেশ Group Ecology Development (BWGED): ৩৩৭ (৩০ নভেম্বর ২০২৬)।"
+          "original": "বাংলাদেশ ওয়ার্কিং গ্রুপ অন ইকোলজি অ্যান্ড ডেভেলপমেন্টের (বিডব্লিউজিইডি) সদস্য সচিব হাসান মেহেদী সোমবার (৩০ নভেম্বর) ঢাকায় সমাপনী অধিবেশনে ৩৩৭ জন প্রতিনিধির পক্ষে ঘোষণাপত্রটি উপস্থাপন করেন।"
         },
         {
-          "label": "Bangladesh targets solar power by মার্চ ২০২৭: Energy minister",
-          "value": "৫,০০০ MW",
-          "original": "বাংলাদেশ targets solar বিদ্যুৎ মার্চ ২০২৭: জ্বালানি মন্ত্রী: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)।"
+          "label": "বাংলাদেশের লক্ষ্য কত?",
+          "value": "৫,০০০ মেগাওয়াট",
+          "original": "বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদমন্ত্রী ইকবাল হাসান মাহমুদ চতুর্থ বাংলাদেশ এনার্জি কনফারেন্স ২০২৬-এর সমাপনী অধিবেশনে বলেন, ২০২৭ সালের মার্চের মধ্যে বাংলাদেশ জাতীয় গ্রিডে ৫,০০০ মেগাওয়াট সৌরবিদ্যুৎ যোগ করার লক্ষ্য নিয়েছে।"
         },
         {
-          "label": "Bangladesh aims to add of solar electricity to the national grid by…",
-          "value": "৫,০০০ MW",
-          "original": "বাংলাদেশ aims add solar electricity national grid মার্চ ২০২৭: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)।"
+          "label": "অর্থায়ন কত?",
+          "value": "২৫%",
+          "original": "হাসান মেহেদী বলেন, সরকারি তহবিল থেকে ওই লক্ষ্যের মাত্র ২৫% অর্থায়ন করতেও বছরে কমপক্ষে ৬,৫০০ কোটি টাকা বরাদ্দ লাগবে।"
         },
         {
-          "label": "Hasan Mehedi said financing even of that target through public funds would…",
-          "value": "২৫ %",
-          "original": "Hasan Mehedi, member secretary বাংলাদেশ Group Ecology Development (BWGED): ৩৩৭ (৩০ নভেম্বর ২০২৬)। বাংলাদেশ targets solar বিদ্যুৎ মার্চ ২০২৭: জ্বালানি মন্ত্রী: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)। বাংলাদেশ aims add solar electricity national grid মার্চ ২০২৭: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)।"
+          "label": "প্রতিনিধিরা কী দাবি জানিয়েছে?",
+          "value": "কমপক্ষে ৪০%",
+          "original": "প্রতিনিধিরা আগামী জ্বালানি বাজেটের কমপক্ষে ৪০% নবায়নযোগ্য জ্বালানিতে বরাদ্দের দাবি জানিয়েছেন, পাশাপাশি অগ্রিম অর্থায়নের জন্য বাংলাদেশ ব্যাংকে ৫,০০০ কোটি টাকার একটি ঘূর্ণায়মান তহবিল গঠনের দাবি জানিয়েছেন।"
         }
       ],
       "what_happened": [
-        "Hasan Mehedi, member secretary বাংলাদেশ Group Ecology Development (BWGED): ৩৩৭ (৩০ নভেম্বর ২০২৬)।",
-        "বাংলাদেশ targets solar বিদ্যুৎ মার্চ ২০২৭: জ্বালানি মন্ত্রী: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)।",
-        "বাংলাদেশ aims add solar electricity national grid মার্চ ২০২৭: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)।"
+        "বাংলাদেশ ওয়ার্কিং গ্রুপ অন ইকোলজি অ্যান্ড ডেভেলপমেন্টের (বিডব্লিউজিইডি) সদস্য সচিব হাসান মেহেদী সোমবার (৩০ নভেম্বর) ঢাকায় সমাপনী অধিবেশনে ৩৩৭ জন প্রতিনিধির পক্ষে ঘোষণাপত্রটি উপস্থাপন করেন।",
+        "বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদমন্ত্রী ইকবাল হাসান মাহমুদ চতুর্থ বাংলাদেশ এনার্জি কনফারেন্স ২০২৬-এর সমাপনী অধিবেশনে বলেন, ২০২৭ সালের মার্চের মধ্যে বাংলাদেশ জাতীয় গ্রিডে ৫,০০০ মেগাওয়াট সৌরবিদ্যুৎ যোগ করার লক্ষ্য নিয়েছে।",
+        "হাসান মেহেদী বলেন, সরকারি তহবিল থেকে ওই লক্ষ্যের মাত্র ২৫% অর্থায়ন করতেও বছরে কমপক্ষে ৬,৫০০ কোটি টাকা বরাদ্দ লাগবে।",
+        "প্রতিনিধিরা আগামী জ্বালানি বাজেটের কমপক্ষে ৪০% নবায়নযোগ্য জ্বালানিতে বরাদ্দের দাবি জানিয়েছেন, পাশাপাশি অগ্রিম অর্থায়নের জন্য বাংলাদেশ ব্যাংকে ৫,০০০ কোটি টাকার একটি ঘূর্ণায়মান তহবিল গঠনের দাবি জানিয়েছেন।"
       ],
       "exam_qa": [
         {
@@ -831,12 +753,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "Hasan Mehedi, member secretary বাংলাদেশ Group Ecology Development (BWGED): ______ (৩০ নভেম্বর ২০২৬)।",
+          "cloze": "বাংলাদেশ ওয়ার্কিং গ্রুপ অন ইকোলজি অ্যান্ড ডেভেলপমেন্টের (বিডব্লিউজিইডি) সদস্য সচিব হাসান মেহেদী সোমবার (৩০ নভেম্বর) ঢাকায় সমাপনী অধিবেশনে ______ জন প্রতিনিধির পক্ষে ঘোষণাপত্রটি উপস্থাপন করেন।",
           "answer": "৩৩৭"
         },
         {
-          "cloze": "বাংলাদেশ targets solar বিদ্যুৎ মার্চ ______: জ্বালানি মন্ত্রী: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)।",
-          "answer": "২০২৭"
+          "cloze": "হাসান মেহেদী বলেন, সরকারি তহবিল থেকে ওই লক্ষ্যের মাত্র ______ অর্থায়ন করতেও বছরে কমপক্ষে ৬,৫০০ কোটি টাকা বরাদ্দ লাগবে।",
+          "answer": "২৫%"
         }
       ],
       "keywords": [
@@ -846,43 +768,30 @@
         "solar",
         "power"
       ],
-      "detail": "Bangladesh targets ৫,০০০MW solar power by মার্চ ২০২৭: Energy minister (৩০ নভেম্বর ২০২৬)। Hasan Mehedi, member secretary বাংলাদেশ Group Ecology Development (BWGED): ৩৩৭ (৩০ নভেম্বর ২০২৬)। [পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক। মনে রাখুন: বাংলাদেশ targets solar বিদ্যুৎ মার্চ ২০২৭: জ্বালানি মন্ত্রী: ৫,০০০ মেগাওয়াট (৩০ নভেম্বর ২০২৬)।"
+      "detail": "বাংলাদেশ ওয়ার্কিং গ্রুপ অন ইকোলজি অ্যান্ড ডেভেলপমেন্টের (বিডব্লিউজিইডি) সদস্য সচিব হাসান মেহেদী সোমবার (৩০ নভেম্বর) ঢাকায় সমাপনী অধিবেশনে ৩৩৭ জন প্রতিনিধির পক্ষে ঘোষণাপত্রটি উপস্থাপন করেন। বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদমন্ত্রী ইকবাল হাসান মাহমুদ চতুর্থ বাংলাদেশ এনার্জি কনফারেন্স ২০২৬-এর সমাপনী অধিবেশনে বলেন, ২০২৭ সালের মার্চের মধ্যে বাংলাদেশ জাতীয় গ্রিডে ৫,০০০ মেগাওয়াট সৌরবিদ্যুৎ যোগ করার লক্ষ্য নিয়েছে। হাসান মেহেদী বলেন, সরকারি তহবিল থেকে ওই লক্ষ্যের মাত্র ২৫% অর্থায়ন করতেও বছরে কমপক্ষে ৬,৫০০ কোটি টাকা বরাদ্দ লাগবে। প্রতিনিধিরা আগামী জ্বালানি বাজেটের কমপক্ষে ৪০% নবায়নযোগ্য জ্বালানিতে বরাদ্দের দাবি জানিয়েছেন, পাশাপাশি অগ্রিম অর্থায়নের জন্য বাংলাদেশ ব্যাংকে ৫,০০০ কোটি টাকার একটি ঘূর্ণায়মান তহবিল গঠনের দাবি জানিয়েছেন।"
     },
     "CA14": {
-      "headline": "Ganges treaty must be revised to include guarantee clause: Asif Nazrul",
+      "headline": "গঙ্গা চুক্তি সংশোধন করে গ্যারান্টি ধারা যুক্ত করতে হবে: আসিফ নজরুল",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/01/asif_nazrul.png",
-      "summary": "Nazrul made remarks seminar আয়োজিত Purbapor Dhaka University ( (১ ডিসেম্বর ২০২৬)। seminar Dhaka University, proposed joint management common: ৫৪ (১ ডিসেম্বর ২০২৬)। Former interim সরকার আইন (law) উপদেষ্টা Asif Nazrul called revising Ganges water-sharing: ৫৪ (১ ডিসেম্বর ২০২৬)।",
+      "summary": "ঢাকা বিশ্ববিদ্যালয়ে এক সেমিনারে বক্তব্য রাখতে গিয়ে তিনি শুষ্ক মৌসুমের ঘাটতি মোকাবিলা ও নদীর বাস্তুতন্ত্র রক্ষায় নেপালে উজানে পানি সংরক্ষণসহ ৫৪টি অভিন্ন নদীর যৌথ ব্যবস্থাপনার প্রস্তাব দেন। আজ (১ ডিসেম্বর) ঢাকা বিশ্ববিদ্যালয়ে পূর্বাপর আয়োজিত এক সেমিনারে তিনি এসব কথা বলেন। সাবেক অন্তর্বর্তী সরকারের আইন উপদেষ্টা আসিফ নজরুল শুষ্ক মৌসুমে বাংলাদেশের জন্য ন্যূনতম প্রবাহের নিশ্চয়তা দিতে গঙ্গা পানিবণ্টন চুক্তি সংশোধনের আহ্বান জানিয়েছেন। তিনি বলেন, পানি প্রত্যাহারের বিরুদ্ধে পাকিস্তান প্রথম ১৯৫৬ সালে প্রতিবাদ করে এবং ১৯৬১ সালে আনুষ্ঠানিকভাবে প্রতিবাদ জানায়।",
       "why_it_matters": "আন্তর্জাতিক সংস্থার সিদ্ধান্ত বাংলাদেশের অর্থনীতি ও কূটনীতির সঙ্গে যুক্ত বলে পরীক্ষায় আসে।",
-      "exam_facts": "Nazrul made remarks seminar আয়োজিত Purbapor Dhaka University ( (১ ডিসেম্বর ২০২৬)। seminar Dhaka University, proposed joint management common: ৫৪ (১ ডিসেম্বর ২০২৬)। Former interim সরকার আইন (law) উপদেষ্টা Asif Nazrul called revising Ganges water-sharing: ৫৪ (১ ডিসেম্বর ২০২৬)।",
+      "exam_facts": "তিনি বলেন, রাষ্ট্রপতি জিয়াউর রহমানের সময়ে স্বাক্ষরিত ১৯৭৭ সালের চুক্তিতে গ্যারান্টি ধারা ছিল।",
       "key_people": "",
-      "figures": "১; ৫৪ (১ ডিসেম্বর ২০২৬); ১৯৫৬; ১৯৭৭",
-      "one_liner": "Nazrul আয়োজিত Purbapor Dhaka University (১ ডিসেম্বর ২০২৬।",
+      "figures": "৫৪; ৫৪",
+      "one_liner": "গঙ্গা চুক্তি সংশোধন করে গ্যারান্টি ধারা যুক্ত করতে হবে: আসিফ নজরুল। ঢাকা বিশ্ববিদ্যালয়ে এক সেমিনারে বক্তব্য রাখতে গিয়ে তিনি শুষ্ক মৌসুমের ঘাটতি মোকাবিলা ও নদীর বাস্তুতন্ত্র রক্ষায় নেপালে উজানে পানি সংরক্ষণসহ ৫৪টি অভিন্ন নদীর যৌথ ব্যবস্থাপনার প্রস্তাব দেন।",
       "key_facts": [
         {
-          "label": "Nazrul made the remarks at a seminar organised by Purbapor at Dhaka…",
-          "value": "১",
-          "original": "Nazrul made remarks seminar আয়োজিত Purbapor Dhaka University ( (১ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Speaking at a seminar at Dhaka University, he proposed joint management of…",
+          "label": "কতটি অভিন্ন নদীর যৌথ ব্যবস্থাপনা?",
           "value": "৫৪",
-          "original": "seminar Dhaka University, proposed joint management common: ৫৪ (১ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Former interim government law adviser Asif Nazrul has called for revising the…",
-          "value": "৫৪",
-          "original": "Former interim সরকার আইন (law) উপদেষ্টা Asif Nazrul called revising Ganges water-sharing: ৫৪ (১ ডিসেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Pakistan first protested against water diversion in ১৯৫৬ and formally lodged a…",
-          "value": "১৯৫৬",
-          "original": "Nazrul made remarks seminar আয়োজিত Purbapor Dhaka University ( (১ ডিসেম্বর ২০২৬)। seminar Dhaka University, proposed joint management common: ৫৪ (১ ডিসেম্বর ২০২৬)। Former interim সরকার আইন (law) উপদেষ্টা Asif Nazrul called revising Ganges water-sharing: ৫৪ (১ ডিসেম্বর ২০২৬)।"
+          "original": "ঢাকা বিশ্ববিদ্যালয়ে এক সেমিনারে বক্তব্য রাখতে গিয়ে তিনি শুষ্ক মৌসুমের ঘাটতি মোকাবিলা ও নদীর বাস্তুতন্ত্র রক্ষায় নেপালে উজানে পানি সংরক্ষণসহ ৫৪টি অভিন্ন নদীর যৌথ ব্যবস্থাপনার প্রস্তাব দেন।"
         }
       ],
       "what_happened": [
-        "Nazrul made remarks seminar আয়োজিত Purbapor Dhaka University ( (১ ডিসেম্বর ২০২৬)।",
-        "seminar Dhaka University, proposed joint management common: ৫৪ (১ ডিসেম্বর ২০২৬)।",
-        "Former interim সরকার আইন (law) উপদেষ্টা Asif Nazrul called revising Ganges water-sharing: ৫৪ (১ ডিসেম্বর ২০২৬)।"
+        "ঢাকা বিশ্ববিদ্যালয়ে এক সেমিনারে বক্তব্য রাখতে গিয়ে তিনি শুষ্ক মৌসুমের ঘাটতি মোকাবিলা ও নদীর বাস্তুতন্ত্র রক্ষায় নেপালে উজানে পানি সংরক্ষণসহ ৫৪টি অভিন্ন নদীর যৌথ ব্যবস্থাপনার প্রস্তাব দেন।",
+        "আজ (১ ডিসেম্বর) ঢাকা বিশ্ববিদ্যালয়ে পূর্বাপর আয়োজিত এক সেমিনারে তিনি এসব কথা বলেন।",
+        "সাবেক অন্তর্বর্তী সরকারের আইন উপদেষ্টা আসিফ নজরুল শুষ্ক মৌসুমে বাংলাদেশের জন্য ন্যূনতম প্রবাহের নিশ্চয়তা দিতে গঙ্গা পানিবণ্টন চুক্তি সংশোধনের আহ্বান জানিয়েছেন।",
+        "তিনি বলেন, পানি প্রত্যাহারের বিরুদ্ধে পাকিস্তান প্রথম ১৯৫৬ সালে প্রতিবাদ করে এবং ১৯৬১ সালে আনুষ্ঠানিকভাবে প্রতিবাদ জানায়।",
+        "তিনি বলেন, রাষ্ট্রপতি জিয়াউর রহমানের সময়ে স্বাক্ষরিত ১৯৭৭ সালের চুক্তিতে গ্যারান্টি ধারা ছিল।"
       ],
       "exam_qa": [
         {
@@ -896,12 +805,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "Nazrul made remarks seminar আয়োজিত Purbapor Dhaka University ( (______ ডিসেম্বর ২০২৬)।",
-          "answer": "১"
+          "cloze": "ঢাকা বিশ্ববিদ্যালয়ে এক সেমিনারে বক্তব্য রাখতে গিয়ে তিনি শুষ্ক মৌসুমের ঘাটতি মোকাবিলা ও নদীর বাস্তুতন্ত্র রক্ষায় নেপালে উজানে পানি সংরক্ষণসহ ______টি অভিন্ন নদীর যৌথ ব্যবস্থাপনার প্রস্তাব দেন।",
+          "answer": "৫৪"
         },
         {
-          "cloze": "seminar Dhaka University, proposed joint management common: ______ (১ ডিসেম্বর ২০২৬)।",
-          "answer": "৫৪"
+          "cloze": "আজ (______ ডিসেম্বর) ঢাকা বিশ্ববিদ্যালয়ে পূর্বাপর আয়োজিত এক সেমিনারে তিনি এসব কথা বলেন।",
+          "answer": "১"
         }
       ],
       "keywords": [
@@ -911,38 +820,47 @@
         "revised",
         "include"
       ],
-      "detail": "Ganges treaty must be revised to include guarantee clause: Asif Nazrul (১ ডিসেম্বর ২০২৬)। Nazrul made remarks seminar আয়োজিত Purbapor Dhaka University ( (১ ডিসেম্বর ২০২৬)। [পটভূমি] আন্তর্জাতিক সংস্থার সিদ্ধান্ত বাংলাদেশের অর্থনীতি ও কূটনীতির সঙ্গে যুক্ত বলে পরীক্ষায় আসে। মনে রাখুন: seminar Dhaka University, proposed joint management common: ৫৪ (১ ডিসেম্বর ২০২৬)।"
+      "detail": "ঢাকা বিশ্ববিদ্যালয়ে এক সেমিনারে বক্তব্য রাখতে গিয়ে তিনি শুষ্ক মৌসুমের ঘাটতি মোকাবিলা ও নদীর বাস্তুতন্ত্র রক্ষায় নেপালে উজানে পানি সংরক্ষণসহ ৫৪টি অভিন্ন নদীর যৌথ ব্যবস্থাপনার প্রস্তাব দেন। আজ (১ ডিসেম্বর) ঢাকা বিশ্ববিদ্যালয়ে পূর্বাপর আয়োজিত এক সেমিনারে তিনি এসব কথা বলেন। সাবেক অন্তর্বর্তী সরকারের আইন উপদেষ্টা আসিফ নজরুল শুষ্ক মৌসুমে বাংলাদেশের জন্য ন্যূনতম প্রবাহের নিশ্চয়তা দিতে গঙ্গা পানিবণ্টন চুক্তি সংশোধনের আহ্বান জানিয়েছেন। তিনি বলেন, পানি প্রত্যাহারের বিরুদ্ধে পাকিস্তান প্রথম ১৯৫৬ সালে প্রতিবাদ করে এবং ১৯৬১ সালে আনুষ্ঠানিকভাবে প্রতিবাদ জানায়। তিনি বলেন, রাষ্ট্রপতি জিয়াউর রহমানের সময়ে স্বাক্ষরিত ১৯৭৭ সালের চুক্তিতে গ্যারান্টি ধারা ছিল।"
     },
     "CA15": {
-      "headline": "Bangladesh should rethink its approach to sharing river water with India",
+      "headline": "ভারতের সঙ্গে নদীর পানি ভাগাভাগির পদ্ধতি নতুন করে ভাবা উচিত বাংলাদেশের",
       "image_url": "",
-      "summary": "The ৩০-year Ganges Water Sharing Treaty (GWT) is set to expire on ডিসেম্বর ১২ this year. As yet, there has been no progress in either extending the current treaty (with or without changes) or signing ...",
-      "why_it_matters": "মতামত: The ৩০-year Ganges Water Sharing Treaty (GWT) is set to expire on ডিসেম্বর ১২ this year. As yet, there has been no progress in either extending the current treaty (with or without changes) or signing ...",
-      "exam_facts": "The ৩০-year Ganges Water Sharing Treaty (GWT) is set to expire on ডিসেম্বর ১২ this year. As yet, there has been no progress in either extending the current treaty (with or without changes) or signing ...",
+      "summary": "৩০ বছরের গঙ্গা পানিবণ্টন চুক্তির (জিডব্লিউটি) মেয়াদ এ বছর ১২ ডিসেম্বর শেষ হচ্ছে। এখনো বর্তমান চুক্তিটি (পরিবর্তনসহ বা পরিবর্তন ছাড়া) বাড়ানোর বিষয়ে কোনো অগ্রগতি হয়নি।",
+      "why_it_matters": "মতামত: ৩০ বছরের গঙ্গা পানিবণ্টন চুক্তির (জিডব্লিউটি) মেয়াদ এ বছর ১২ ডিসেম্বর শেষ হচ্ছে। এখনো বর্তমান চুক্তিটি (পরিবর্তনসহ বা পরিবর্তন ছাড়া) বাড়ানোর বিষয়ে কোনো অগ্রগতি হয়নি।",
+      "exam_facts": "৩০ বছরের গঙ্গা পানিবণ্টন চুক্তির (জিডব্লিউটি) মেয়াদ এ বছর ১২ ডিসেম্বর শেষ হচ্ছে।",
       "key_people": "",
       "figures": "প্রকাশিত ৩০ নভেম্বর ২০২৬.",
-      "one_liner": "Ganges Water Sharing Treaty ডিসেম্বর ১২।",
+      "one_liner": "৩০ বছরের গঙ্গা পানিবণ্টন চুক্তির (জিডব্লিউটি) মেয়াদ এ বছর ১২ ডিসেম্বর শেষ হচ্ছে। এখনো বর্তমান চুক্তিটি (পরিবর্তনসহ বা পরিবর্তন ছাড়া) বাড়ানোর বিষয়ে কোনো অগ্রগতি হয়নি।",
       "key_facts": [
         {
-          "label": "মতামত",
-          "value": "The Daily Star",
-          "original": "The ৩০-year Ganges Water Sharing Treaty (GWT) is set to expire on ডিসেম্বর ১২ this year. As yet, there has been no progress in either extending the current treaty (with or without changes) or signing ..."
+          "label": "মতামতটি কোথায় প্রকাশিত হয়েছে?",
+          "value": "দ্য ডেইলি স্টার",
+          "original": "৩০ বছরের গঙ্গা পানিবণ্টন চুক্তির (জিডব্লিউটি) মেয়াদ এ বছর ১২ ডিসেম্বর শেষ হচ্ছে।"
         }
       ],
       "what_happened": [
-        "The ৩০-year Ganges Water Sharing Treaty (GWT) is set to expire on ডিসেম্বর ১২ this year. As yet, there has been no progress in either extending the current treaty (with or without changes) or signing ..."
+        "৩০ বছরের গঙ্গা পানিবণ্টন চুক্তির (জিডব্লিউটি) মেয়াদ এ বছর ১২ ডিসেম্বর শেষ হচ্ছে।"
       ],
       "exam_qa": [
         {
-          "q": "এই সম্পাদকীয়ের মূল বক্তব্য কী?",
-          "a": "The ৩০-year Ganges Water Sharing Treaty (GWT) is set to expire on ডিসেম্বর ১২ this year. As yet, there has been no progress in either extending the current treaty (with or without changes) or signing ..."
+          "q": "এই সম্পাদকীয়টি কোন বিষয়ে?",
+          "a": "ভারতের সঙ্গে নদীর পানি ভাগাভাগির পদ্ধতি নতুন করে ভাবা উচিত বাংলাদেশের"
         },
         {
           "q": "কোন প্রকাশনা এই সম্পাদকীয়টি প্রকাশ করেছে?",
           "a": "The Daily Star"
         }
       ],
-      "recall_cards": [],
+      "recall_cards": [
+        {
+          "cloze": "এই সম্পাদকীয়ের মূল বক্তব্য ______।",
+          "answer": "The ৩০-year Ganges Water Sharing Treaty (GWT) is set to expire on ডিসেম্বর ১২ this year. As yet, there has been no progress in either extending the current treaty (with or without changes)."
+        },
+        {
+          "cloze": "এই সম্পাদকীয়টি প্রকাশ করেছে ______।",
+          "answer": "The Daily Star"
+        }
+      ],
       "keywords": [
         "bangladesh",
         "rethink",
@@ -950,7 +868,7 @@
         "sharing",
         "river"
       ],
-      "detail": "The ৩০-year Ganges Water Sharing Treaty (GWT) is set to expire on ডিসেম্বর ১২ this year. As yet, there has been no progress in either extending the current treaty (with or without changes) or signing ..."
+      "detail": "৩০ বছরের গঙ্গা পানিবণ্টন চুক্তির (জিডব্লিউটি) মেয়াদ এ বছর ১২ ডিসেম্বর শেষ হচ্ছে।"
     }
   },
   "mcqs": {
@@ -1105,12 +1023,12 @@
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },
     "16": {
-      "question": "The centre-right People's Party won Spain's election on Sunday and is expected to form a majority coalition with hard-right Vox, bringing the far right into central government for the first time since ______th-century dictator Francisco Franco. — Which number goes in the blank?",
+      "question": "With ______ per cent of votes counted, the People's Party was projected to win ১৩৪ seats with Vox winning ৫২, according to the interior ministry. — Which number goes in the blank?",
       "options": {
-        "A": "১০",
-        "B": "৩০",
-        "C": "৪০",
-        "D": "২০"
+        "A": "৮৯.৭ percent",
+        "B": "১০৯.৭ percent",
+        "C": "১২৪.৬ percent",
+        "D": "৯৯.৭ percent"
       },
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },
@@ -1145,7 +1063,7 @@
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },
     "20": {
-      "question": "The ______th founding anniversary and Port Day of Mongla Port were celebrated today (১ ডিসেম্বর) with various programmes. — Which number goes in the blank?",
+      "question": "Established on ১ ডিসেম্বর ১৯৫০, as the then Chalna Port, the port began its journey ______ years ago. — Which number goes in the blank?",
       "options": {
         "A": "৭০",
         "B": "৯০",
@@ -1155,22 +1073,22 @@
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },
     "21": {
-      "question": "This grim picture emerged in a comprehensive study titled \"Abrupt surface water decline during ২০২৩–২০২৪ record warming\", published on ২৬ নভেম্বর in Volume ______ of the international scientific journal Science. — Which number goes in the blank?",
+      "question": "The study found that South America alone accounted for ______% of the total global reduction in river streamflow. — Which number goes in the blank?",
       "options": {
-        "A": "৩৯৪",
-        "B": "৩৮০",
-        "C": "৪০০",
-        "D": "৪১০"
+        "A": "৭০.৪ %",
+        "B": "৬৩.৪ %",
+        "C": "৭৭.৪ %",
+        "D": "৮৮.০ %"
       },
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },
     "22": {
-      "question": "On অক্টোবর ৫, the court ordered the freezing of those assets following an application filed under Permission Petition No. ______/২০২৬. — Which number goes in the blank?",
+      "question": "According to the ACC's findings, assets worth টাকা______ crore were found in accounts held by Kazi Zafarullah at the corporate branch of Community Bank and the Banani branch of Standard Bank. — Which number goes in the blank?",
       "options": {
-        "A": "৫৬৩",
-        "B": "৫৫০",
-        "C": "৫৭০",
-        "D": "৫৮০"
+        "A": "১২.০৩ crore",
+        "B": "১০.৮৩ crore",
+        "C": "১৩.২৩ crore",
+        "D": "১৫.০৪ crore"
       },
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },
