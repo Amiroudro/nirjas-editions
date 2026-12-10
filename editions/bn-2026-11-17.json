@@ -1,1173 +1,1050 @@
 {
-  "edition_date": "2026-11-17",
-  "status": "published",
-  "language": "bn",
-  "english_fallback_allowed": false,
-  "note": "Bengali overlay rendered from the v2 engine's Bangla fact lines (fact_lines) and sanitised v2 questions. Figures, dates, names and money are rendered in authentic Bengali: Bangla digits, Bangla month names, Taka as টাকা/কোটি/লাখ, and Bengali transliterations of proper nouns. Source publication names stay as in English. English fallback is disabled for this overlay (english_fallback_allowed is false).",
-  "stories": {
-    "CA01": {
-      "headline": "Bangladesh Bank sells $১০০m from reserves through auction",
-      "summary": "বাংলাদেশ ব্যাংক ১৬ নভেম্বর নিলামের মাধ্যমে প্রতি ডলার ১২৪.৫০ টাকা দরে রিজার্ভ থেকে ১০০ মিলিয়ন ডলার বিক্রি করেছে, এতে বিনিময় হারে কিছুটা নিম্নমুখী চাপ পড়েছে। গত বৃহস্পতিবার (১২ নভেম্বর) নিলামে ২০০ মিলিয়ন ডলার বিক্রির পর হার কিছুটা কমেছিল।",
-      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "বাংলাদেশ ব্যাংক (Bangladesh Bank) sold বৈদেশিক মুদ্রা রিজার্ভ টাকা ১২৪.৫০ dollar মাধ্যমে: ১০০ মিলিয়ন (১৬ নভেম্বর ২০২৬)। হার eased somewhat পরে বাংলাদেশ ব্যাংক sold মাধ্যমে auction last Thursday ( ): ২০০ মিলিয়ন (১২ নভেম্বর ২০২৬)। বাংলাদেশ ব্যাংক sells m রিজার্ভ মাধ্যমে auction: ১০০ মার্কিন ডলার (১৬ নভেম্বর ২০২৬)।",
-      "key_people": "",
-      "figures": "১০০ million (১৬ নভেম্বর ২০২৬); ২০০ million (১২ নভেম্বর ২০২৬); ১০০ USD (১৬ নভেম্বর ২০২৬); ১২৪.৯০ (১৬ নভেম্বর ২০২৬); ১২৪.৫০ (১৬ নভেম্বর ২০২৬)",
-      "one_liner": "১৬ নভেম্বর বাংলাদেশ ব্যাংক নিলামের মাধ্যমে রিজার্ভ থেকে ১০০ মিলিয়ন ডলার বিক্রি করেছে, প্রতি ডলার ১২৪.৫০ টাকা দরে।",
-      "key_facts": [
-        {
-          "label": "Bangladesh Bank sold from its foreign exchange reserves at টাকা১২৪.৫০ per dollar…",
-          "value": "১০০ million",
-          "original": "বাংলাদেশ ব্যাংক (Bangladesh Bank) sold বৈদেশিক মুদ্রা রিজার্ভ টাকা ১২৪.৫০ dollar মাধ্যমে: ১০০ মিলিয়ন (১৬ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "rate eased somewhat after Bangladesh Bank sold through an auction last Thursday…",
-          "value": "২০০ million",
-          "original": "হার eased somewhat পরে বাংলাদেশ ব্যাংক sold মাধ্যমে auction last Thursday ( ): ২০০ মিলিয়ন (১২ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Bangladesh Bank sells m from reserves through auction",
-          "value": "১০০ USD",
-          "original": "বাংলাদেশ ব্যাংক sells m রিজার্ভ মাধ্যমে auction: ১০০ মার্কিন ডলার (১৬ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Remittance houses had sold dollars to commercial banks at per dollar in…",
-          "value": "১২৪.৯০",
-          "original": "বাংলাদেশ ব্যাংক (Bangladesh Bank) sold বৈদেশিক মুদ্রা রিজার্ভ টাকা ১২৪.৫০ dollar মাধ্যমে: ১০০ মিলিয়ন (১৬ নভেম্বর ২০২৬)। হার eased somewhat পরে বাংলাদেশ ব্যাংক sold মাধ্যমে auction last Thursday ( ): ২০০ মিলিয়ন (১২ নভেম্বর ২০২৬)। বাংলাদেশ ব্যাংক sells m রিজার্ভ মাধ্যমে auction: ১০০ মার্কিন ডলার (১৬ নভেম্বর ২০২৬)।"
-        }
-      ],
-      "what_happened": [
-        "বাংলাদেশ ব্যাংক (Bangladesh Bank) sold বৈদেশিক মুদ্রা রিজার্ভ টাকা ১২৪.৫০ dollar মাধ্যমে: ১০০ মিলিয়ন (১৬ নভেম্বর ২০২৬)।",
-        "হার eased somewhat পরে বাংলাদেশ ব্যাংক sold মাধ্যমে auction last Thursday ( ): ২০০ মিলিয়ন (১২ নভেম্বর ২০২৬)।",
-        "বাংলাদেশ ব্যাংক sells m রিজার্ভ মাধ্যমে auction: ১০০ মার্কিন ডলার (১৬ নভেম্বর ২০২৬)।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
-        },
-        {
-          "q": "Bangladesh Bank sold from its foreign exchange reserves at টাকা১২৪.৫০ per dollar through an কত (১৬ নভেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "১০০ million"
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "বাংলাদেশ ব্যাংক (Bangladesh Bank) sold বৈদেশিক মুদ্রা রিজার্ভ টাকা ______ dollar মাধ্যমে: ১০০ মিলিয়ন (১৬ নভেম্বর ২০২৬)।",
-          "answer": "১২৪.৫০"
-        },
-        {
-          "cloze": "হার eased somewhat পরে বাংলাদেশ ব্যাংক sold মাধ্যমে auction last Thursday ( ): ______ মিলিয়ন (১২ নভেম্বর ২০২৬)।",
-          "answer": "২০০"
-        }
-      ],
-      "keywords": [
-        "bangladesh",
-        "bank",
-        "sells",
-        "১০০m",
-        "reserves"
-      ],
-      "detail": "Bangladesh Bank sells $১০০m from reserves through auction (১৬ নভেম্বর ২০২৬)। বাংলাদেশ ব্যাংক (Bangladesh Bank) sold বৈদেশিক মুদ্রা রিজার্ভ টাকা ১২৪.৫০ dollar মাধ্যমে: ১০০ মিলিয়ন (১৬ নভেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: হার eased somewhat পরে বাংলাদেশ ব্যাংক sold মাধ্যমে auction last Thursday ( ): ২০০ মিলিয়ন (১২ নভেম্বর ২০২৬)।"
+ "edition_date": "2026-11-17",
+ "status": "published",
+ "language": "bn",
+ "english_fallback_allowed": false,
+ "note": "Bengali overlay rendered from the v2 engine's Bangla fact lines (fact_lines) and sanitised v2 questions. Figures, dates, names and money are rendered in authentic Bengali: Bangla digits, Bangla month names, Taka as টাকা/কোটি/লাখ, and Bengali transliterations of proper nouns. Source publication names stay as in English. English fallback is disabled for this overlay (english_fallback_allowed is false).",
+ "stories": {
+  "CA01": {
+   "headline": "রিজার্ভ থেকে নিলামের মাধ্যমে ১০০ মিলিয়ন ডলার বিক্রি করল বাংলাদেশ ব্যাংক",
+   "image_url": "",
+   "summary": "আজ (১৬ নভেম্বর) নিলামের মাধ্যমে বাংলাদেশ ব্যাংক ১২৪.৫০ টাকা দরে রিজার্ভ থেকে ১০০ মিলিয়ন ডলার বিক্রি করেছে। গত বৃহস্পতিবার (১২ নভেম্বর) নিলামের মাধ্যমে বাংলাদেশ ব্যাংক ২০০ মিলিয়ন ডলার বিক্রি করার পর ডলারের দর কিছুটা কমেছিল। সকালে রেমিট্যান্স হাউসগুলো বাণিজ্যিক ব্যাংকগুলোর কাছে ১২৪.৯০ টাকা দরে ডলার বিক্রি করেছিল।",
+   "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+   "exam_facts": "আজ (১৬ নভেম্বর) নিলামের মাধ্যমে বাংলাদেশ ব্যাংক ১২৪.৫০ টাকা দরে রিজার্ভ থেকে ১০০ মিলিয়ন ডলার বিক্রি করেছে। গত বৃহস্পতিবার (১২ নভেম্বর) নিলামের মাধ্যমে বাংলাদেশ ব্যাংক ২০০ মিলিয়ন ডলার বিক্রি করার পর ডলারের দর কিছুটা কমেছিল। সকালে রেমিট্যান্স হাউসগুলো বাণিজ্যিক ব্যাংকগুলোর কাছে ১২৪.৯০ টাকা দরে ডলার বিক্রি করেছিল।",
+   "key_people": "",
+   "figures": "১০০ মিলিয়ন ডলার; ২০০ মিলিয়ন ডলার; ১২৪.৯০ টাকা",
+   "one_liner": "আজ (১৬ নভেম্বর) নিলামের মাধ্যমে বাংলাদেশ ব্যাংক ১২৪.৫০ টাকা দরে ১০০ মিলিয়ন ডলার বিক্রি করেছে। গত বৃহস্পতিবার (১২ নভেম্বর) নিলামের মাধ্যমে বাংলাদেশ ব্যাংক ২০০ মিলিয়ন ডলার বিক্রি করার পর ডলারের দর কিছুটা কমেছিল।",
+   "key_facts": [
+    {
+     "label": "বাংলাদেশ ব্যাংক কত ডলার বিক্রি করেছে?",
+     "value": "১০০ মিলিয়ন ডলার",
+     "original": "আজ (১৬ নভেম্বর) নিলামের মাধ্যমে বাংলাদেশ ব্যাংক ১২৪.৫০ টাকা দরে ১০০ মিলিয়ন ডলার বিক্রি করেছে।"
     },
-    "CA02": {
-      "headline": "Pakistan inflation to ease to ৫% to ৭% target range during ২০২৭ financial year, says central bank",
-      "summary": "পাকিস্তানের ভোক্তা মূল্যস্ফীতি ২০২৭ অর্থবছরে ধীরে ধীরে ৫% থেকে ৭% মধ্যমেয়াদি লক্ষ্য সীমার দিকে কমবে বলে ১৬ নভেম্বর দেশটির কেন্দ্রীয় ব্যাংক জানিয়েছে।",
-      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "Pakistan's consumer দাম মূল্যস্ফীতি gradually ease towards medium-term লক্ষ্য range: ৫ % (১৬ নভেম্বর ২০২৬)। Pakistan মূল্যস্ফীতি ease ৭% লক্ষ্য range during ২০২৭ financial বছর: ৫ % (১৬ নভেম্বর ২০২৬)। Real জিডিপি (GDP) প্রবৃদ্ধি will remain range ৪.৫%, ব্যাংক: ৩.৫ % (১৬ নভেম্বর ২০২৬)।",
-      "key_people": "",
-      "figures": "৫ % (১৬ নভেম্বর ২০২৬); ৩.৫ % (১৬ নভেম্বর ২০২৬); ৩.০ (১৬ নভেম্বর ২০২৬)",
-      "one_liner": "পাকিস্তানের কেন্দ্রীয় ব্যাংক জানিয়েছে, ২০২৭ অর্থবছরে দেশটির ভোক্তা মূল্যস্ফীতি ধীরে ধীরে ৫ থেকে ৭ শতাংশের মাঝারি মেয়াদি লক্ষ্যমাত্রার দিকে নামবে।",
-      "key_facts": [
-        {
-          "label": "Pakistan's consumer price inflation is expected to gradually ease towards medium-term target…",
-          "value": "৫ %",
-          "original": "Pakistan's consumer দাম মূল্যস্ফীতি gradually ease towards medium-term লক্ষ্য range: ৫ % (১৬ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Pakistan inflation to ease to to ৭% target range during ২০২৭ financial…",
-          "value": "৫ %",
-          "original": "Pakistan মূল্যস্ফীতি ease ৭% লক্ষ্য range during ২০২৭ financial বছর: ৫ % (১৬ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Real GDP growth will remain in the range of to ৪.৫%, the…",
-          "value": "৩.৫ %",
-          "original": "Real জিডিপি (GDP) প্রবৃদ্ধি will remain range ৪.৫%, ব্যাংক: ৩.৫ % (১৬ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "It projected fiscal deficit to range ⁠between – ৪.০% of the GDP",
-          "value": "৩.০",
-          "original": "Pakistan's consumer দাম মূল্যস্ফীতি gradually ease towards medium-term লক্ষ্য range: ৫ % (১৬ নভেম্বর ২০২৬)। Pakistan মূল্যস্ফীতি ease ৭% লক্ষ্য range during ২০২৭ financial বছর: ৫ % (১৬ নভেম্বর ২০২৬)। Real জিডিপি (GDP) প্রবৃদ্ধি will remain range ৪.৫%, ব্যাংক: ৩.৫ % (১৬ নভেম্বর ২০২৬)।"
-        }
-      ],
-      "what_happened": [
-        "Pakistan's consumer দাম মূল্যস্ফীতি gradually ease towards medium-term লক্ষ্য range: ৫ % (১৬ নভেম্বর ২০২৬)।",
-        "Pakistan মূল্যস্ফীতি ease ৭% লক্ষ্য range during ২০২৭ financial বছর: ৫ % (১৬ নভেম্বর ২০২৬)।",
-        "Real জিডিপি (GDP) প্রবৃদ্ধি will remain range ৪.৫%, ব্যাংক: ৩.৫ % (১৬ নভেম্বর ২০২৬)।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
-        },
-        {
-          "q": "Pakistan's consumer price inflation is expected to gradually ease towards medium-term target range of কত (১৬ নভেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "৫ %"
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "Pakistan's consumer দাম মূল্যস্ফীতি gradually ease towards medium-term লক্ষ্য range: ______ % (১৬ নভেম্বর ২০২৬)।",
-          "answer": "৫"
-        },
-        {
-          "cloze": "Pakistan মূল্যস্ফীতি ease ______% লক্ষ্য range during ২০২৭ financial বছর: ৫ % (১৬ নভেম্বর ২০২৬)।",
-          "answer": "৭"
-        }
-      ],
-      "keywords": [
-        "pakistan",
-        "inflation",
-        "ease",
-        "target",
-        "range"
-      ],
-      "detail": "Pakistan inflation to ease to ৫% to ৭% target range during ২০২৭ financial year, says central bank (১৬ নভেম্বর ২০২৬)। Pakistan's consumer দাম মূল্যস্ফীতি gradually ease towards medium-term লক্ষ্য range: ৫ % (১৬ নভেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: Pakistan মূল্যস্ফীতি ease ৭% লক্ষ্য range during ২০২৭ financial বছর: ৫ % (১৬ নভেম্বর ২০২৬)।"
-    },
-    "CA03": {
-      "headline": "ADP implementation hits record low of ৬.৫৩% in জুলাই-অক্টোবর",
-      "summary": "বাস্তবায়ন পরিবীক্ষণ ও মূল্যায়ন বিভাগের (আইএমইডি) ১৫ নভেম্বর প্রকাশিত প্রতিবেদন অনুযায়ী, মন্ত্রণালয় ও বিভাগগুলো জুলাই থেকে অক্টোবরের মধ্যে বার্ষিক উন্নয়ন বরাদ্দের বিপরীতে ২০,১৬০ কোটি টাকা ব্যয় করেছে। সরকারের বার্ষিক উন্নয়ন কর্মসূচির (এডিপি) বাস্তবায়ন হার চলতি অর্থবছরের প্রথম চার মাসে রেকর্ড সর্বনিম্ন ৬.৫৩%-এ নেমেছে, কারণ নগদ সংকট ও আগের অনুমোদিত প্রকল্পগুলোর পর্যালোচনা উন্নয়ন ব্যয় ধীর করেছে।",
-      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "According report released Implementation Monitoring Evaluation Division (IMED) (: ২০,১৬০ কোটি (১৫ নভেম্বর ২০২৬)। implementation হার সরকারের Annual Development কর্মসূচি (ADP) রেকর্ড low: ৬.৫৩ % (১৬ নভেম্বর ২০২৬)। Local সরকার Division highest implementation হার, spending, or ২০.৭৪% টাকা ৩৩,৩৭৪: ৬,৯২৪ কোটি (১৬ নভেম্বর ২০২৬)।",
-      "key_people": "",
-      "figures": "২০,১৬০ crore (১৫ নভেম্বর ২০২৬); ৬.৫৩ % (১৬ নভেম্বর ২০২৬); ৬,৯২৪ crore (১৬ নভেম্বর ২০২৬); ২.৮৮ % (১৬ নভেম্বর ২০২৬)",
-      "one_liner": "২০২৬–২৭ অর্থবছরের প্রথম চার মাসে (জুলাই–অক্টোবর) সরকারের বার্ষিক উন্নয়ন কর্মসূচির (এডিপি) বাস্তবায়ন হার রেকর্ড সর্বনিম্ন ৬.৫৩ শতাংশে নেমেছে।",
-      "key_facts": [
-        {
-          "label": "According to a report released by the Implementation Monitoring and Evaluation Division…",
-          "value": "২০,১৬০ crore",
-          "original": "According report released Implementation Monitoring Evaluation Division (IMED) (: ২০,১৬০ কোটি (১৫ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "implementation rate of the government's Annual Development Programme (ADP) fell to a…",
-          "value": "৬.৫৩ %",
-          "original": "implementation হার সরকারের Annual Development কর্মসূচি (ADP) রেকর্ড low: ৬.৫৩ % (১৬ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Local Government Division recorded the highest implementation rate, spending, or ২০.৭৪% of…",
-          "value": "৬,৯২৪ crore",
-          "original": "Local সরকার Division highest implementation হার, spending, or ২০.৭৪% টাকা ৩৩,৩৭৪: ৬,৯২৪ কোটি (১৬ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Health Education and Family Welfare Division spent just, the Ministry of Railways…",
-          "value": "২.৮৮ %",
-          "original": "According report released Implementation Monitoring Evaluation Division (IMED) (: ২০,১৬০ কোটি (১৫ নভেম্বর ২০২৬)। implementation হার সরকারের Annual Development কর্মসূচি (ADP) রেকর্ড low: ৬.৫৩ % (১৬ নভেম্বর ২০২৬)। Local সরকার Division highest implementation হার, spending, or ২০.৭৪% টাকা ৩৩,৩৭৪: ৬,৯২৪ কোটি (১৬ নভেম্বর ২০২৬)।"
-        }
-      ],
-      "what_happened": [
-        "According report released Implementation Monitoring Evaluation Division (IMED) (: ২০,১৬০ কোটি (১৫ নভেম্বর ২০২৬)।",
-        "implementation হার সরকারের Annual Development কর্মসূচি (ADP) রেকর্ড low: ৬.৫৩ % (১৬ নভেম্বর ২০২৬)।",
-        "Local সরকার Division highest implementation হার, spending, or ২০.৭৪% টাকা ৩৩,৩৭৪: ৬,৯২৪ কোটি (১৬ নভেম্বর ২০২৬)।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
-        },
-        {
-          "q": "According to a report released by the Implementation Monitoring and Evaluation Division (IMED) ( কত (১৫ নভেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "২০,১৬০ crore"
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "According report released Implementation Monitoring Evaluation Division (IMED) (: ______ কোটি (১৫ নভেম্বর ২০২৬)।",
-          "answer": "২০,১৬০"
-        },
-        {
-          "cloze": "implementation হার সরকারের Annual Development কর্মসূচি (ADP) রেকর্ড low: ______ % (১৬ নভেম্বর ২০২৬)।",
-          "answer": "৬.৫৩"
-        }
-      ],
-      "keywords": [
-        "implementation",
-        "hits",
-        "record",
-        "জুলাই",
-        "অক্টোবর"
-      ],
-      "detail": "ADP implementation hits record low of ৬.৫৩% in জুলাই-অক্টোবর (১৬ নভেম্বর ২০২৬)। According report released Implementation Monitoring Evaluation Division (IMED) (: ২০,১৬০ কোটি (১৫ নভেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: implementation হার সরকারের Annual Development কর্মসূচি (ADP) রেকর্ড low: ৬.৫৩ % (১৬ নভেম্বর ২০২৬)।"
-    },
-    "CA04": {
-      "headline": "Bangladesh's apparel exports to EU drop ১২% in জানুয়ারি-সেপ্টেম্বর; China, Vietnam gain",
-      "summary": "জানুয়ারি-সেপ্টেম্বরে ইউরোপীয় ইউনিয়নে বাংলাদেশের পোশাক রপ্তানি ১২% কমেছে; চীন ও ভিয়েতনাম এগিয়েছে। ২০২৬ সালের প্রথম নয় মাসে ইউরোপীয় ইউনিয়নে বাংলাদেশের পোশাক রপ্তানি সামগ্রিক বাজারের তুলনায় অনেক দ্রুত কমেছে, আর প্রধান প্রতিযোগীরা শক্তিশালী হওয়ায় দেশটি ইউরোপীয় ইউনিয়নের পুরো আমদানি বাজার সংকোচনের চেয়ে বেশি রপ্তানি মূল্য হারিয়েছে।",
-      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "বাংলাদেশের apparel রপ্তানি EU drop জানুয়ারি-সেপ্টেম্বর; China, Vietnam gain: ১২ % (১৬ নভেম্বর ২০২৬)। বাংলাদেশের apparel রপ্তানি ইউরোপীয় ইউনিয়ন (European Union) significantly faster than overall বাজার (১৬ নভেম্বর ২০২৬)। বাংলাদেশের apparel shipments EU declined বছর- -বছর €১৩.৪৮ billion জানুয়ারি-সেপ্টেম্বর ২০২৬: ১১.৯১ % (১৬ নভেম্বর ২০২৬)।",
-      "key_people": "",
-      "figures": "১২ % (১৬ নভেম্বর ২০২৬); ২০২৬; ১১.৯১ % (১৬ নভেম্বর ২০২৬); ৮.৮ % (১৬ নভেম্বর ২০২৬); ১.৮২ billion (১৬ নভেম্বর ২০২৬)",
-      "one_liner": "২০২৬ সালের জানুয়ারি–সেপ্টেম্বরে বাংলাদেশের পোশাক রপ্তানি ইউরোপীয় ইউনিয়নে ১১.৯১ শতাংশ কমে ১৩.৪৮ বিলিয়ন ইউরো হয়েছে।",
-      "key_facts": [
-        {
-          "label": "Bangladesh's apparel exports to EU drop in জানুয়ারি-সেপ্টেম্বর; China, Vietnam gain",
-          "value": "১২ %",
-          "original": "বাংলাদেশের apparel রপ্তানি EU drop জানুয়ারি-সেপ্টেম্বর; China, Vietnam gain: ১২ % (১৬ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Bangladesh's apparel exports to the European Union fell significantly faster than the…",
-          "value": "২০২৬",
-          "original": "বাংলাদেশের apparel রপ্তানি ইউরোপীয় ইউনিয়ন (European Union) significantly faster than overall বাজার (১৬ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Bangladesh's apparel shipments to the EU declined year-on-year to €১৩.৪৮ billion in…",
-          "value": "১১.৯১ %",
-          "original": "বাংলাদেশের apparel shipments EU declined বছর- -বছর €১৩.৪৮ billion জানুয়ারি-সেপ্টেম্বর ২০২৬: ১১.৯১ % (১৬ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Meanwhile, India, Pakistan, Turkey, Sri Lanka and Indonesia recorded export declines ranging…",
-          "value": "৮.৮ %",
-          "original": "বাংলাদেশের apparel রপ্তানি EU drop জানুয়ারি-সেপ্টেম্বর; China, Vietnam gain: ১২ % (১৬ নভেম্বর ২০২৬)। বাংলাদেশের apparel রপ্তানি ইউরোপীয় ইউনিয়ন (European Union) significantly faster than overall বাজার (১৬ নভেম্বর ২০২৬)। বাংলাদেশের apparel shipments EU declined বছর- -বছর €১৩.৪৮ billion জানুয়ারি-সেপ্টেম্বর ২০২৬: ১১.৯১ % (১৬ নভেম্বর ২০২৬)।"
-        }
-      ],
-      "what_happened": [
-        "বাংলাদেশের apparel রপ্তানি EU drop জানুয়ারি-সেপ্টেম্বর; China, Vietnam gain: ১২ % (১৬ নভেম্বর ২০২৬)।",
-        "বাংলাদেশের apparel রপ্তানি ইউরোপীয় ইউনিয়ন (European Union) significantly faster than overall বাজার (১৬ নভেম্বর ২০২৬)।",
-        "বাংলাদেশের apparel shipments EU declined বছর- -বছর €১৩.৪৮ billion জানুয়ারি-সেপ্টেম্বর ২০২৬: ১১.৯১ % (১৬ নভেম্বর ২০২৬)।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
-        },
-        {
-          "q": "Bangladesh's apparel exports to EU drop in জানুয়ারি-সেপ্টেম্বর; China, Vietnam gain কত (১৬ নভেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "১২ %"
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "বাংলাদেশের apparel রপ্তানি EU drop জানুয়ারি-সেপ্টেম্বর; China, Vietnam gain: ______ % (১৬ নভেম্বর ২০২৬)।",
-          "answer": "১২"
-        },
-        {
-          "cloze": "বাংলাদেশের apparel রপ্তানি ইউরোপীয় ইউনিয়ন (European Union) significantly faster than overall বাজার (______ নভেম্বর ২০২৬)।",
-          "answer": "১৬"
-        }
-      ],
-      "keywords": [
-        "bangladesh's",
-        "apparel",
-        "exports",
-        "drop",
-        "china"
-      ],
-      "detail": "Bangladesh's apparel exports to EU drop ১২% in জানুয়ারি-সেপ্টেম্বর; China, Vietnam gain (১৬ নভেম্বর ২০২৬)। বাংলাদেশের apparel রপ্তানি EU drop জানুয়ারি-সেপ্টেম্বর; China, Vietnam gain: ১২ % (১৬ নভেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: বাংলাদেশের apparel রপ্তানি ইউরোপীয় ইউনিয়ন (European Union) significantly faster than overall বাজার (১৬ নভেম্বর ২০২৬)।"
-    },
-    "CA05": {
-      "headline": "Bangladesh’s garment exports to EU plunge ১২%",
-      "summary": "ইউরোপীয় ইউনিয়নে বাংলাদেশের পোশাক রপ্তানি ২০২৬ সালের প্রথম নয় মাসে প্রায় ১২ শতাংশ কমেছে, যা সরবরাহকারীদের মধ্যে সবচেয়ে বড় পতন; চীন ও ভিয়েতনাম থেকে আমদানি বেড়েছে। ভারতের পতন এর পরেই সবচেয়ে বেশি, ১০.৬৯ শতাংশ, তারপর পাকিস্তানের ১০.২৯ শতাংশ।",
-      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "বাংলাদেশ’s garment রপ্তানি ইউরোপীয় ইউনিয়ন (European Union) nearly first nine মাস: ১২ শতাংশ (১৫ নভেম্বর ২০২৬)। India পরবর্তী-biggest fall, , followed Pakistan ১০.২৯ percent: ১০.৬৯ শতাংশ (১৫ নভেম্বর ২০২৬)। বাংলাদেশ’s রপ্তানি US ৬.১৪ billion dollars, according US: ৪.৫৭ শতাংশ (১৫ নভেম্বর ২০২৬)।",
-      "key_people": "",
-      "figures": "১২ percent (১৫ নভেম্বর ২০২৬); ১০.৬৯ percent (১৫ নভেম্বর ২০২৬); ৪.৫৭ percent (১৫ নভেম্বর ২০২৬); ২৩.০৮ percent (১৫ নভেম্বর ২০২৬); ৩০ percent (১৫ নভেম্বর ২০২৬)",
-      "one_liner": "২০২৬ সালের প্রথম নয় মাসে ইউরোপীয় ইউনিয়নে বাংলাদেশের পোশাক রপ্তানি প্রায় ১২ শতাংশ কমেছে — সরবরাহকারীদের মধ্যে সবচেয়ে বেশি পতন।",
-      "key_facts": [
-        {
-          "label": "Bangladesh’s garment exports to the European Union fell nearly in the first…",
-          "value": "১২ percent",
-          "original": "বাংলাদেশ’s garment রপ্তানি ইউরোপীয় ইউনিয়ন (European Union) nearly first nine মাস: ১২ শতাংশ (১৫ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "India recorded the next-biggest fall, at, followed by Pakistan at ১০.২৯ percent",
-          "value": "১০.৬৯ percent",
-          "original": "India পরবর্তী-biggest fall, , followed Pakistan ১০.২৯ percent: ১০.৬৯ শতাংশ (১৫ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Bangladesh’s exports to the US fell to ৬.১৪ billion dollars, according to…",
-          "value": "৪.৫৭ percent",
-          "original": "বাংলাদেশ’s রপ্তানি US ৬.১৪ billion dollars, according US: ৪.৫৭ শতাংশ (১৫ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "China’s fell and India’s ২৫.১৯ percent, while Vietnam, Cambodia and Indonesia recorded…",
-          "value": "২৩.০৮ percent",
-          "original": "বাংলাদেশ’s garment রপ্তানি ইউরোপীয় ইউনিয়ন (European Union) nearly first nine মাস: ১২ শতাংশ (১৫ নভেম্বর ২০২৬)। India পরবর্তী-biggest fall, , followed Pakistan ১০.২৯ percent: ১০.৬৯ শতাংশ (১৫ নভেম্বর ২০২৬)। বাংলাদেশ’s রপ্তানি US ৬.১৪ billion dollars, according US: ৪.৫৭ শতাংশ (১৫ নভেম্বর ২০২৬)।"
-        }
-      ],
-      "what_happened": [
-        "বাংলাদেশ’s garment রপ্তানি ইউরোপীয় ইউনিয়ন (European Union) nearly first nine মাস: ১২ শতাংশ (১৫ নভেম্বর ২০২৬)।",
-        "India পরবর্তী-biggest fall, , followed Pakistan ১০.২৯ percent: ১০.৬৯ শতাংশ (১৫ নভেম্বর ২০২৬)।",
-        "বাংলাদেশ’s রপ্তানি US ৬.১৪ billion dollars, according US: ৪.৫৭ শতাংশ (১৫ নভেম্বর ২০২৬)।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
-        },
-        {
-          "q": "Bangladesh’s garment exports to the European Union fell nearly in the first nine months কত (১৫ নভেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "১২ percent"
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "বাংলাদেশ’s garment রপ্তানি ইউরোপীয় ইউনিয়ন (European Union) nearly first nine মাস: ______ শতাংশ (১৫ নভেম্বর ২০২৬)।",
-          "answer": "১২"
-        },
-        {
-          "cloze": "India পরবর্তী-biggest fall, , followed Pakistan ______ percent: ১০.৬৯ শতাংশ (১৫ নভেম্বর ২০২৬)।",
-          "answer": "১০.২৯"
-        }
-      ],
-      "keywords": [
-        "bangladesh",
-        "garment",
-        "exports",
-        "plunge"
-      ],
-      "detail": "Bangladesh’s garment exports to EU plunge ১২% (১৫ নভেম্বর ২০২৬)। বাংলাদেশ’s garment রপ্তানি ইউরোপীয় ইউনিয়ন (European Union) nearly first nine মাস: ১২ শতাংশ (১৫ নভেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: India পরবর্তী-biggest fall, , followed Pakistan ১০.২৯ percent: ১০.৬৯ শতাংশ (১৫ নভেম্বর ২০২৬)।"
-    },
-    "CA06": {
-      "headline": "Trade deficit stands at $২৪.১৭b in FY২৫: Commerce minister",
-      "summary": "২০২৪-২৫ অর্থবছরে বাংলাদেশের বাণিজ্য ঘাটতি দাঁড়িয়েছে ২৪.১৭ বিলিয়ন ডলার, এর মধ্যে শুধু ভারতের সঙ্গেই ঘাটতি ৭.৮৬ বিলিয়ন ডলার বলে ১৫ নভেম্বর সংসদে জানিয়েছেন বাণিজ্যমন্ত্রী খন্দকার আব্দুল মুক্তাদির।",
-      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "বাংলাদেশের বাণিজ্য ঘাটতি অর্থবছর ২০২৪-২৫, ঘাটতি India: ২৪.১৭ বিলিয়ন (১৫ নভেম্বর ২০২৬)। বাণিজ্য ঘাটতি b FY২৫: Commerce মন্ত্রী: ২৪.১৭ মার্কিন ডলার (১৫ নভেম্বর ২০২৬)। contrast, আমদানি totalled, resulting বাণিজ্য ঘাটতি $২৪.১৭ billion,\": ৭৯.৩৬ বিলিয়ন (১৫ নভেম্বর ২০২৬)।",
-      "key_people": "",
-      "figures": "২৪.১৭ billion (১৫ নভেম্বর ২০২৬); ২৪.১৭ USD (১৫ নভেম্বর ২০২৬); ৭৯.৩৬ billion (১৫ নভেম্বর ২০২৬); ২০২ (১৫ নভেম্বর ২০২৬); ১১ (১৫ নভেম্বর ২০২৬)",
-      "one_liner": "২০২৪–২৫ অর্থবছরে বাংলাদেশের বাণিজ্য ঘাটতি দাঁড়িয়েছে ২৪.১৭ বিলিয়ন ডলার।",
-      "key_facts": [
-        {
-          "label": "Bangladesh's trade deficit stood at in the fiscal ২০২৪-২৫, with the deficit…",
-          "value": "২৪.১৭ billion",
-          "original": "বাংলাদেশের বাণিজ্য ঘাটতি অর্থবছর ২০২৪-২৫, ঘাটতি India: ২৪.১৭ বিলিয়ন (১৫ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Trade deficit stands at b in FY২৫: Commerce minister",
-          "value": "২৪.১৭ USD",
-          "original": "বাণিজ্য ঘাটতি b FY২৫: Commerce মন্ত্রী: ২৪.১৭ মার্কিন ডলার (১৫ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "In contrast, imports totalled, resulting in a trade deficit of $২৪.১৭ billion,\"…",
-          "value": "৭৯.৩৬ billion",
-          "original": "contrast, আমদানি totalled, resulting বাণিজ্য ঘাটতি $২৪.১৭ billion,\": ৭৯.৩৬ বিলিয়ন (১৫ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "During FY২৫, goods from Bangladesh were exported to destinations, the minister said",
-          "value": "২০২",
-          "original": "বাংলাদেশের বাণিজ্য ঘাটতি অর্থবছর ২০২৪-২৫, ঘাটতি India: ২৪.১৭ বিলিয়ন (১৫ নভেম্বর ২০২৬)। বাণিজ্য ঘাটতি b FY২৫: Commerce মন্ত্রী: ২৪.১৭ মার্কিন ডলার (১৫ নভেম্বর ২০২৬)। contrast, আমদানি totalled, resulting বাণিজ্য ঘাটতি $২৪.১৭ billion,\": ৭৯.৩৬ বিলিয়ন (১৫ নভেম্বর ২০২৬)।"
-        }
-      ],
-      "what_happened": [
-        "বাংলাদেশের বাণিজ্য ঘাটতি অর্থবছর ২০২৪-২৫, ঘাটতি India: ২৪.১৭ বিলিয়ন (১৫ নভেম্বর ২০২৬)।",
-        "বাণিজ্য ঘাটতি b FY২৫: Commerce মন্ত্রী: ২৪.১৭ মার্কিন ডলার (১৫ নভেম্বর ২০২৬)।",
-        "contrast, আমদানি totalled, resulting বাণিজ্য ঘাটতি $২৪.১৭ billion,\": ৭৯.৩৬ বিলিয়ন (১৫ নভেম্বর ২০২৬)।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
-        },
-        {
-          "q": "Bangladesh's trade deficit stood at in the fiscal ২০২৪-২৫, with the deficit with India কত (১৫ নভেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "২৪.১৭ billion"
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "বাংলাদেশের বাণিজ্য ঘাটতি অর্থবছর ______-২৫, ঘাটতি India: ২৪.১৭ বিলিয়ন (১৫ নভেম্বর ২০২৬)।",
-          "answer": "২০২৪"
-        },
-        {
-          "cloze": "বাণিজ্য ঘাটতি b FY______: Commerce মন্ত্রী: ২৪.১৭ মার্কিন ডলার (১৫ নভেম্বর ২০২৬)।",
-          "answer": "২৫"
-        }
-      ],
-      "keywords": [
-        "trade",
-        "deficit",
-        "stands",
-        "fy২৫",
-        "commerce"
-      ],
-      "detail": "Trade deficit stands at $২৪.১৭b in FY২৫: Commerce minister (১৫ নভেম্বর ২০২৬)। বাংলাদেশের বাণিজ্য ঘাটতি অর্থবছর ২০২৪-২৫, ঘাটতি India: ২৪.১৭ বিলিয়ন (১৫ নভেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: বাণিজ্য ঘাটতি b FY২৫: Commerce মন্ত্রী: ২৪.১৭ মার্কিন ডলার (১৫ নভেম্বর ২০২৬)।"
-    },
-    "CA07": {
-      "headline": "Bangladesh imports medicines from ৭২ countries, India tops list: Commerce minister",
-      "summary": "বাংলাদেশ ৭২টি দেশ থেকে ওষুধ আমদানি করে, ভারত তালিকার শীর্ষে রয়েছে বলে বাণিজ্যমন্ত্রী জানিয়েছেন। জামায়াতে ইসলামীর সংসদ সদস্য মো. আব্দুল গফুরের (কুষ্টিয়া-২) প্রশ্নের লিখিত জবাবে তিনি এ কথা বলেন।",
-      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "বাংলাদেশ আমদানি pharmaceutical products দেশগুলো, India topping list বৃহত্তম: ৭২ (১৫ নভেম্বর ২০২৬)। বাংলাদেশ আমদানি medicines দেশগুলো, India tops list: Commerce মন্ত্রী: ৭২ (১৫ নভেম্বর ২০২৬)। মন্ত্রী placed list top দেশগুলো which বাংলাদেশ আমদানিকৃত highest: ২০ (১৫ নভেম্বর ২০২৬)।",
-      "key_people": "",
-      "figures": "৭২ (১৫ নভেম্বর ২০২৬); ২০ (১৫ নভেম্বর ২০২৬); ২ (১৫ নভেম্বর ২০২৬); ৫৯০.৯১ crore (১৫ নভেম্বর ২০২৬)",
-      "one_liner": "বাংলাদেশ ৭২টি দেশ থেকে ঔষধ আমদানি করে।",
-      "key_facts": [
-        {
-          "label": "Bangladesh imports pharmaceutical products from countries, with India topping the list as…",
-          "value": "৭২",
-          "original": "বাংলাদেশ আমদানি pharmaceutical products দেশগুলো, India topping list বৃহত্তম: ৭২ (১৫ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Bangladesh imports medicines from countries, India tops list: Commerce minister",
-          "value": "৭২",
-          "original": "বাংলাদেশ আমদানি medicines দেশগুলো, India tops list: Commerce মন্ত্রী: ৭২ (১৫ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "minister placed a list of the top countries from which Bangladesh imported…",
-          "value": "২০",
-          "original": "মন্ত্রী placed list top দেশগুলো which বাংলাদেশ আমদানিকৃত highest: ২০ (১৫ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "He said this in a scripted reply to a question from opposition…",
-          "value": "২",
-          "original": "বাংলাদেশ আমদানি pharmaceutical products দেশগুলো, India topping list বৃহত্তম: ৭২ (১৫ নভেম্বর ২০২৬)। বাংলাদেশ আমদানি medicines দেশগুলো, India tops list: Commerce মন্ত্রী: ৭২ (১৫ নভেম্বর ২০২৬)। মন্ত্রী placed list top দেশগুলো which বাংলাদেশ আমদানিকৃত highest: ২০ (১৫ নভেম্বর ২০২৬)।"
-        }
-      ],
-      "what_happened": [
-        "বাংলাদেশ আমদানি pharmaceutical products দেশগুলো, India topping list বৃহত্তম: ৭২ (১৫ নভেম্বর ২০২৬)।",
-        "বাংলাদেশ আমদানি medicines দেশগুলো, India tops list: Commerce মন্ত্রী: ৭২ (১৫ নভেম্বর ২০২৬)।",
-        "মন্ত্রী placed list top দেশগুলো which বাংলাদেশ আমদানিকৃত highest: ২০ (১৫ নভেম্বর ২০২৬)।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
-        },
-        {
-          "q": "Bangladesh imports pharmaceutical products from countries, with India topping the list as the largest কত (১৫ নভেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "৭২"
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "বাংলাদেশ আমদানি pharmaceutical products দেশগুলো, India topping list বৃহত্তম: ______ (১৫ নভেম্বর ২০২৬)।",
-          "answer": "৭২"
-        },
-        {
-          "cloze": "বাংলাদেশ আমদানি medicines দেশগুলো, India tops list: Commerce মন্ত্রী: ______ (১৫ নভেম্বর ২০২৬)।",
-          "answer": "৭২"
-        }
-      ],
-      "keywords": [
-        "bangladesh",
-        "imports",
-        "medicines",
-        "countries",
-        "india"
-      ],
-      "detail": "Bangladesh imports medicines from ৭২ countries, India tops list: Commerce minister (১৫ নভেম্বর ২০২৬)। বাংলাদেশ আমদানি pharmaceutical products দেশগুলো, India topping list বৃহত্তম: ৭২ (১৫ নভেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: বাংলাদেশ আমদানি medicines দেশগুলো, India tops list: Commerce মন্ত্রী: ৭২ (১৫ নভেম্বর ২০২৬)।"
-    },
-    "CA08": {
-      "headline": "Bangladesh exports fruits worth $১২৬.৩৫ million in FY২৬: Commerce minister",
-      "summary": "২০২৫-২৬ অর্থবছরে বাংলাদেশ ১২৬.৩৫ মিলিয়ন ডলারের ফল রপ্তানি করেছে বলে ১৫ নভেম্বর সংসদে জানিয়েছেন বাণিজ্যমন্ত্রী খন্দকার আব্দুল মুক্তাদির। জাতীয় রপ্তানি প্রশিক্ষণ কর্মসূচি ও বার্ষিক কর্মসম্পাদন চুক্তির অংশ হিসেবে রপ্তানি উন্নয়ন ব্যুরো (ইপিবি) ১৯ অক্টোবর চাঁপাইনবাবগঞ্জে একটি সেমিনারের আয়োজন করে।",
-      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "বাংলাদেশ exported fruits worth ২০২৫-২৬ অর্থবছর, Commerce মন্ত্রী Khandaker Abdul Muktadir: ১২৬.৩৫ মিলিয়ন (১৫ নভেম্বর ২০২৬)। part National রপ্তানি (Export) Training কর্মসূচি Annual Performance চুক্তি, EPB (১৯ অক্টোবর ২০২৬)। বাংলাদেশ রপ্তানি fruits worth FY২৬: Commerce মন্ত্রী: ১২৬.৩৫ মিলিয়ন (১৫ নভেম্বর ২০২৬)।",
-      "key_people": "",
-      "figures": "১২৬.৩৫ million (১৫ নভেম্বর ২০২৬); ১৯; ২ (১৫ নভেম্বর ২০২৬)",
-      "one_liner": "২০২৫–২৬ অর্থবছরে বাংলাদেশ ১২৬.৩৫ মিলিয়ন ডলারের ফল রপ্তানি করেছে বলে বাণিজ্যমন্ত্রী ১৫ নভেম্বর সংসদে জানান।",
-      "key_facts": [
-        {
-          "label": "Bangladesh exported fruits worth in the ২০২৫-২৬ fiscal year, Commerce Minister Khandaker…",
-          "value": "১২৬.৩৫ million",
-          "original": "বাংলাদেশ exported fruits worth ২০২৫-২৬ অর্থবছর, Commerce মন্ত্রী Khandaker Abdul Muktadir: ১২৬.৩৫ মিলিয়ন (১৫ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "As part of the National Export Training Programme and Annual Performance Agreement,…",
-          "value": "১৯",
-          "original": "part National রপ্তানি (Export) Training কর্মসূচি Annual Performance চুক্তি, EPB (১৯ অক্টোবর ২০২৬)।"
-        },
-        {
-          "label": "Bangladesh exports fruits worth in FY২৬: Commerce minister",
-          "value": "১২৬.৩৫ million",
-          "original": "বাংলাদেশ রপ্তানি fruits worth FY২৬: Commerce মন্ত্রী: ১২৬.৩৫ মিলিয়ন (১৫ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "He disclosed the figure in response to a question from Dinajpur lawmaker…",
-          "value": "২",
-          "original": "বাংলাদেশ exported fruits worth ২০২৫-২৬ অর্থবছর, Commerce মন্ত্রী Khandaker Abdul Muktadir: ১২৬.৩৫ মিলিয়ন (১৫ নভেম্বর ২০২৬)। part National রপ্তানি (Export) Training কর্মসূচি Annual Performance চুক্তি, EPB (১৯ অক্টোবর ২০২৬)। বাংলাদেশ রপ্তানি fruits worth FY২৬: Commerce মন্ত্রী: ১২৬.৩৫ মিলিয়ন (১৫ নভেম্বর ২০২৬)।"
-        }
-      ],
-      "what_happened": [
-        "বাংলাদেশ exported fruits worth ২০২৫-২৬ অর্থবছর, Commerce মন্ত্রী Khandaker Abdul Muktadir: ১২৬.৩৫ মিলিয়ন (১৫ নভেম্বর ২০২৬)।",
-        "part National রপ্তানি (Export) Training কর্মসূচি Annual Performance চুক্তি, EPB (১৯ অক্টোবর ২০২৬)।",
-        "বাংলাদেশ রপ্তানি fruits worth FY২৬: Commerce মন্ত্রী: ১২৬.৩৫ মিলিয়ন (১৫ নভেম্বর ২০২৬)।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
-        },
-        {
-          "q": "Bangladesh exported fruits worth in the ২০২৫-২৬ fiscal year, Commerce Minister Khandaker Abdul Muktadir কত (১৫ নভেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "১২৬.৩৫ million"
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "বাংলাদেশ exported fruits worth ______-২৬ অর্থবছর, Commerce মন্ত্রী Khandaker Abdul Muktadir: ১২৬.৩৫ মিলিয়ন (১৫ নভেম্বর ২০২৬)।",
-          "answer": "২০২৫"
-        },
-        {
-          "cloze": "part National রপ্তানি (Export) Training কর্মসূচি Annual Performance চুক্তি, EPB (______ অক্টোবর ২০২৬)।",
-          "answer": "১৯"
-        }
-      ],
-      "keywords": [
-        "bangladesh",
-        "exports",
-        "fruits",
-        "worth",
-        "million"
-      ],
-      "detail": "Bangladesh exports fruits worth $১২৬.৩৫ million in FY২৬: Commerce minister (১৫ নভেম্বর ২০২৬)। বাংলাদেশ exported fruits worth ২০২৫-২৬ অর্থবছর, Commerce মন্ত্রী Khandaker Abdul Muktadir: ১২৬.৩৫ মিলিয়ন (১৫ নভেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: part National রপ্তানি (Export) Training কর্মসূচি Annual Performance চুক্তি, EPB (১৯ অক্টোবর ২০২৬)।"
-    },
-    "CA09": {
-      "headline": "যে ৫ কারণে এআই থেকে পাওয়া ‘মাসআলা’ গ্রহণ করা যাবে না",
-      "summary": "মালির ‘ফ্রাঙ্কো-আরব ইউনিভার্সিটি অব আফ্রিকা’র গবেষক ওমর আমের চ্যাটজিপিটি ও বার্ডের (জেমিনি) মতো কৃত্রিম বুদ্ধিমত্তা মডেলের সামনে ৩০টি ধর্মীয় প্রশ্ন রাখেন। নিবন্ধে এআই থেকে পাওয়া ধর্মীয় বিধান (‘মাসআলা’) গ্রহণযোগ্য না হওয়ার প্রধান ৫টি কারণ তুলে ধরা হয়েছে।",
-      "why_it_matters": "মনে রাখার তথ্য: যে কারণে এআই থেকে পাওয়া ‘মাসআলা’ গ্রহণ করা যাবে না: ৫ (১৬ নভেম্বর ২০২৬)।",
-      "exam_facts": "যে কারণে এআই থেকে পাওয়া ‘মাসআলা’ গ্রহণ করা যাবে না: ৫ (১৬ নভেম্বর ২০২৬)। গবেষক ওমর আমের চ্যাটজিপিটি ও বার্ডের (জেমিনি) মতো কৃত্রিম বুদ্ধিমত্তা মডেলের সামনে টি ধর্মীয়: ৩০ (১৬ নভেম্বর ২০২৬)।",
-      "key_people": "",
-      "figures": "৫ (১৬ নভেম্বর ২০২৬); ৩০ (১৬ নভেম্বর ২০২৬)",
-      "one_liner": "মালির ফ্রাঙ্কো-আরব ইউনিভার্সিটি অব আফ্রিকার গবেষক ওমর আমের চ্যাটজিপিটি ও বার্ডের মতো কৃত্রিম বুদ্ধিমত্তা মডেলের সামনে ৩০টি ধর্মীয় প্রশ্ন রাখেন।",
-      "key_facts": [
-        {
-          "label": "যে কারণে এআই থেকে পাওয়া ‘মাসআলা’ গ্রহণ করা যাবে না",
-          "value": "৫",
-          "original": "যে কারণে এআই থেকে পাওয়া ‘মাসআলা’ গ্রহণ করা যাবে না: ৫ (১৬ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "গবেষক ওমর আমের চ্যাটজিপিটি ও বার্ডের (জেমিনি) মতো artificial মডেলের সামনে টি…",
-          "value": "৩০",
-          "original": "গবেষক ওমর আমের চ্যাটজিপিটি ও বার্ডের (জেমিনি) মতো কৃত্রিম বুদ্ধিমত্তা মডেলের সামনে টি ধর্মীয়: ৩০ (১৬ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "মালির ‘ফ্রাঙ্কো-আরব ইউনিভার্সিটি অব আফ্রিকা’র গবেষক ওমর আমের চ্যাটজিপিটি ও বার্ডের (জেমিনি)…",
-          "value": "৩০",
-          "original": "যে কারণে এআই থেকে পাওয়া ‘মাসআলা’ গ্রহণ করা যাবে না: ৫ (১৬ নভেম্বর ২০২৬)। গবেষক ওমর আমের চ্যাটজিপিটি ও বার্ডের (জেমিনি) মতো কৃত্রিম বুদ্ধিমত্তা মডেলের সামনে টি ধর্মীয়: ৩০ (১৬ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "এআই-এর ধর্মীয় বিধান গ্রহণযোগ্য না হওয়ার প্রধান টি কারণ দেওয়া হলো",
-          "value": "৫",
-          "original": "যে কারণে এআই থেকে পাওয়া ‘মাসআলা’ গ্রহণ করা যাবে না: ৫ (১৬ নভেম্বর ২০২৬)। গবেষক ওমর আমের চ্যাটজিপিটি ও বার্ডের (জেমিনি) মতো কৃত্রিম বুদ্ধিমত্তা মডেলের সামনে টি ধর্মীয়: ৩০ (১৬ নভেম্বর ২০২৬)।"
-        }
-      ],
-      "what_happened": [
-        "যে কারণে এআই থেকে পাওয়া ‘মাসআলা’ গ্রহণ করা যাবে না: ৫ (১৬ নভেম্বর ২০২৬)।",
-        "গবেষক ওমর আমের চ্যাটজিপিটি ও বার্ডের (জেমিনি) মতো কৃত্রিম বুদ্ধিমত্তা মডেলের সামনে টি ধর্মীয়: ৩০ (১৬ নভেম্বর ২০২৬)।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।"
-        },
-        {
-          "q": "যে কারণে এআই থেকে পাওয়া ‘মাসআলা’ গ্রহণ করা যাবে না কত (১৬ নভেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "৫"
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "যে কারণে এআই থেকে পাওয়া ‘মাসআলা’ গ্রহণ করা যাবে না: ______ (১৬ নভেম্বর ২০২৬)।",
-          "answer": "৫"
-        },
-        {
-          "cloze": "গবেষক ওমর আমের চ্যাটজিপিটি ও বার্ডের (জেমিনি) মতো কৃত্রিম বুদ্ধিমত্তা মডেলের সামনে টি ধর্মীয়: ______ (১৬ নভেম্বর ২০২৬)।",
-          "answer": "৩০"
-        }
-      ],
-      "keywords": [
-        "কারণে",
-        "থেকে",
-        "পাওয়া",
-        "মাসআলা",
-        "গ্রহণ"
-      ],
-      "detail": "যে কারণে এআই থেকে পাওয়া ‘মাসআলা’ গ্রহণ করা যাবে না: ৫ (১৬ নভেম্বর ২০২৬)। গবেষক ওমর আমের চ্যাটজিপিটি ও বার্ডের (জেমিনি) মতো কৃত্রিম বুদ্ধিমত্তা মডেলের সামনে টি ধর্মীয়: ৩০ (১৬ নভেম্বর ২০২৬)।"
-    },
-    "CA10": {
-      "headline": "ADP spending hits historic low in four months",
-      "summary": "বাংলাদেশ জুলাই-অক্টোবরে উন্নয়ন বাজেটের মাত্র ৬.৫৩% ব্যয় করেছে, যা রেকর্ড সর্বনিম্ন; স্থানীয় সরকার বিভাগের হার সর্বোচ্চ, ২০.৭৪ শতাংশ।",
-      "why_it_matters": "মনে রাখার তথ্য: বাংলাদেশ’s Annual Development কর্মসূচি (ADP) slowest-ever start, just: ৬.৫৩ শতাংশ (১৬ নভেম্বর ২০২৬)।",
-      "exam_facts": "বাংলাদেশ’s Annual Development কর্মসূচি (ADP) slowest-ever start, just: ৬.৫৩ শতাংশ (১৬ নভেম্বর ২০২৬)। ● Local সরকার Division: ২০.৭৪ শতাংশ (১৬ নভেম্বর ২০২৬)।",
-      "key_people": "",
-      "figures": "৬.৫৩ percent (১৬ নভেম্বর ২০২৬); ২০.৭৪ percent (১৬ নভেম্বর ২০২৬); ১.৮৫ billion (১৬ নভেম্বর ২০২৬); ৬.৫৩ % (১৬ নভেম্বর ২০২৬); ৮১.৪২ billion (১৬ নভেম্বর ২০২৬)",
-      "one_liner": "২০২৬–২৭ অর্থবছরের প্রথম চার মাসে বাংলাদেশের বার্ষিক উন্নয়ন কর্মসূচির মাত্র ৬.৫৩ শতাংশ ব্যয় হয়েছে — এডিপির ইতিহাসে সবচেয়ে ধীর শুরু।",
-      "key_facts": [
-        {
-          "label": "Bangladesh’s Annual Development Programme (ADP) has recorded its slowest-ever start, with just…",
-          "value": "৬.৫৩ percent",
-          "original": "বাংলাদেশ’s Annual Development কর্মসূচি (ADP) slowest-ever start, just: ৬.৫৩ শতাংশ (১৬ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "● Local Government Division",
-          "value": "২০.৭৪ percent",
-          "original": "● Local সরকার Division: ২০.৭৪ শতাংশ (১৬ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "foreign ministry had for five projects, while the Ministry of Chittagong Hill…",
-          "value": "১.৮৫ billion",
-          "original": "বাংলাদেশ’s Annual Development কর্মসূচি (ADP) slowest-ever start, just: ৬.৫৩ শতাংশ (১৬ নভেম্বর ২০২৬)। ● Local সরকার Division: ২০.৭৪ শতাংশ (১৬ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Bangladesh spends just of development budget in জুলাই-অক্টোবর, lowest rate on record",
-          "value": "৬.৫৩ %",
-          "original": "বাংলাদেশ’s Annual Development কর্মসূচি (ADP) slowest-ever start, just: ৬.৫৩ শতাংশ (১৬ নভেম্বর ২০২৬)। ● Local সরকার Division: ২০.৭৪ শতাংশ (১৬ নভেম্বর ২০২৬)।"
-        }
-      ],
-      "what_happened": [
-        "বাংলাদেশ’s Annual Development কর্মসূচি (ADP) slowest-ever start, just: ৬.৫৩ শতাংশ (১৬ নভেম্বর ২০২৬)।",
-        "● Local সরকার Division: ২০.৭৪ শতাংশ (১৬ নভেম্বর ২০২৬)।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
-        },
-        {
-          "q": "Bangladesh’s Annual Development Programme (ADP) has recorded its slowest-ever start, with just of the কত (১৬ নভেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "৬.৫৩ percent"
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "বাংলাদেশ’s Annual Development কর্মসূচি (ADP) slowest-ever start, just: ______ শতাংশ (১৬ নভেম্বর ২০২৬)।",
-          "answer": "৬.৫৩"
-        },
-        {
-          "cloze": "● Local সরকার Division: ______ শতাংশ (১৬ নভেম্বর ২০২৬)।",
-          "answer": "২০.৭৪"
-        }
-      ],
-      "keywords": [
-        "spending",
-        "hits",
-        "historic",
-        "four",
-        "months"
-      ],
-      "detail": "বাংলাদেশ’s Annual Development কর্মসূচি (ADP) slowest-ever start, just: ৬.৫৩ শতাংশ (১৬ নভেম্বর ২০২৬)। ● Local সরকার Division: ২০.৭৪ শতাংশ (১৬ নভেম্বর ২০২৬)।"
-    },
-    "CA11": {
-      "headline": "War clouds Saudi Arabia’s post-oil future",
-      "summary": "ইন্দোনেশিয়ার নারী উলামা আন্দোলন থেকে ধর্মীয় কর্তৃত্ব পুনরুদ্ধারে বাংলাদেশ কী শিখতে পারে। এক দশকে বৈদেশিক ঋণ তিন গুণ বেড়েছে—বাংলাদেশের অর্থনীতি কতটা ঝুঁকির মুখে?",
-      "why_it_matters": "মনে রাখার তথ্য: Reclaiming religious authority: What বাংলাদেশ can learn Indonesia's women ulama movement (১৭ নভেম্বর ২০২৬)।",
-      "exam_facts": "Reclaiming religious authority: What বাংলাদেশ can learn Indonesia's women ulama movement (১৭ নভেম্বর ২০২৬)। বিদেশি debt triples decade: How vulnerable বাংলাদেশের অর্থনীতি? (১৭ নভেম্বর ২০২৬)।",
-      "key_people": "",
-      "figures": "Published ১৭ নভেম্বর ২০২৬.",
-      "one_liner": "সৌদি আরবের তেল-পরবর্তী অর্থনীতির ভবিষ্যৎ নিয়ে ১৭ নভেম্বর ২০২৬ ডেইলি স্টারে একটি প্রতিবেদন প্রকাশিত হয়।",
-      "key_facts": [
-        {
-          "label": "Reclaiming religious authority: What Bangladesh can learn from Indonesia's women ulama movement",
-          "value": "১৭ নভেম্বর ২০২৬",
-          "original": "Reclaiming religious authority: What বাংলাদেশ can learn Indonesia's women ulama movement (১৭ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Foreign debt triples in a decade: How vulnerable is Bangladesh's economy?",
-          "value": "১৭ নভেম্বর ২০২৬",
-          "original": "বিদেশি debt triples decade: How vulnerable বাংলাদেশের অর্থনীতি? (১৭ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Do Bangladesh and India still need the Ganges Treaty?",
-          "value": "১৭ নভেম্বর ২০২৬",
-          "original": "Reclaiming religious authority: What বাংলাদেশ can learn Indonesia's women ulama movement (১৭ নভেম্বর ২০২৬)। বিদেশি debt triples decade: How vulnerable বাংলাদেশের অর্থনীতি? (১৭ নভেম্বর ২০২৬)।"
-        }
-      ],
-      "what_happened": [
-        "Reclaiming religious authority: What বাংলাদেশ can learn Indonesia's women ulama movement (১৭ নভেম্বর ২০২৬)।",
-        "বিদেশি debt triples decade: How vulnerable বাংলাদেশের অর্থনীতি? (১৭ নভেম্বর ২০২৬)।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।"
-        },
-        {
-          "q": "Reclaiming religious authority: What Bangladesh can learn from Indonesia's women ulama movement কী (১৭ নভেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "Reclaiming religious authority: What Bangladesh can learn from Indonesia's women ulama movement"
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "Reclaiming religious authority: What বাংলাদেশ can learn Indonesia's women ulama movement (______ নভেম্বর ২০২৬)।",
-          "answer": "১৭"
-        },
-        {
-          "cloze": "বিদেশি debt triples decade: How vulnerable বাংলাদেশের অর্থনীতি? (______ নভেম্বর ২০২৬)।",
-          "answer": "১৭"
-        }
-      ],
-      "keywords": [
-        "clouds",
-        "saudi",
-        "arabia",
-        "post",
-        "future"
-      ],
-      "detail": "Reclaiming religious authority: What বাংলাদেশ can learn Indonesia's women ulama movement (১৭ নভেম্বর ২০২৬)। বিদেশি debt triples decade: How vulnerable বাংলাদেশের অর্থনীতি? (১৭ নভেম্বর ২০২৬)।"
-    },
-    "CA12": {
-      "headline": "COP৩১ SUMMIT: Draft deal calls for faster ‘action’ to exit fossil fuels",
-      "summary": "কপ৩১ সম্মেলন: জীবাশ্ম জ্বালানি থেকে বেরিয়ে আসতে দ্রুত ‘পদক্ষেপ’-এর আহ্বান জানিয়েছে খসড়া চুক্তি।",
-      "why_it_matters": "মনে রাখার তথ্য: COP৩১ সম্মেলন: Draft চুক্তি calls faster ‘action’ exit fossil জ্বালানি (১৭ নভেম্বর ২০২৬)।",
-      "exam_facts": "COP৩১ সম্মেলন: Draft চুক্তি calls faster ‘action’ exit fossil জ্বালানি (১৭ নভেম্বর ২০২৬)। // Copy link functionality (১৭ নভেম্বর ২০২৬)।",
-      "key_people": "",
-      "figures": "৩১",
-      "one_liner": "কপ৩১ সম্মেলনের খসড়া চুক্তিতে জীবাশ্ম জ্বালানি থেকে দ্রুত সরে আসার জন্য 'পদক্ষেপ' নেওয়ার আহ্বান জানানো হয়েছে।",
-      "key_facts": [
-        {
-          "label": "COP৩১ SUMMIT: Draft deal calls for faster ‘action’ to exit fossil fuels",
-          "value": "৩১",
-          "original": "COP৩১ সম্মেলন: Draft চুক্তি calls faster ‘action’ exit fossil জ্বালানি (১৭ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "// Copy link functionality",
-          "value": "১৭ নভেম্বর ২০২৬",
-          "original": "// Copy link functionality (১৭ নভেম্বর ২০২৬)।"
-        }
-      ],
-      "what_happened": [
-        "COP৩১ সম্মেলন: Draft চুক্তি calls faster ‘action’ exit fossil জ্বালানি (১৭ নভেম্বর ২০২৬)।",
-        "// Copy link functionality (১৭ নভেম্বর ২০২৬)।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] আন্তর্জাতিক সংস্থার সিদ্ধান্ত বাংলাদেশের অর্থনীতি ও কূটনীতির সঙ্গে যুক্ত বলে পরীক্ষায় আসে।"
-        },
-        {
-          "q": "COP৩১ SUMMIT: Draft deal calls for faster ‘action’ to exit fossil fuels কী (১৭ নভেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "COP৩১ SUMMIT: Draft deal calls for faster ‘action’ to exit fossil fuels"
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "COP______ সম্মেলন: Draft চুক্তি calls faster ‘action’ exit fossil জ্বালানি (১৭ নভেম্বর ২০২৬)।",
-          "answer": "৩১"
-        },
-        {
-          "cloze": "// Copy link functionality (______ নভেম্বর ২০২৬)।",
-          "answer": "১৭"
-        }
-      ],
-      "keywords": [
-        "cop৩১",
-        "summit",
-        "draft",
-        "deal",
-        "calls"
-      ],
-      "detail": "COP৩১ সম্মেলন: Draft চুক্তি calls faster ‘action’ exit fossil জ্বালানি (১৭ নভেম্বর ২০২৬)। // Copy link functionality (১৭ নভেম্বর ২০২৬)।"
-    },
-    "CA13": {
-      "headline": "রপ্তানি বাণিজ্যে সাইবার জালিয়াতির ঝুঁকি, সতর্ক থাকতে যেসব পরামর্শ দিল বাংলাদেশ ব্যাংক",
-      "summary": "রপ্তানি বাণিজ্যে সাইবার জালিয়াতি থেকে সতর্ক থাকার পরামর্শ দিয়েছে বাংলাদেশ ব্যাংক। ক্রেতা-বিক্রেতার মধ্যে তথ্য ও নথি আদান-প্রদানে ই-মেইল ও অন্যান্য ডিজিটাল মাধ্যম ব্যবহারের সুযোগ নিয়ে রপ্তানি নথি পরিবর্তন এবং অর্থ পরিশোধের নির্দেশনায় জালিয়াতির ঝুঁকি তৈরি হচ্ছে। এ ধরনের প্রতারণা ঠেকাতে রপ্তানিকারকদের সতর্ক থাকতে বলেছে বাংলাদেশ ব্যাংক, আর সোমবার (১৬ নভেম্বর) এ বিষয়ে বৈদেশিক মুদ্রানীতি বিভাগ একটি প্রজ্ঞাপন জারি করেছে।",
-      "why_it_matters": "মনে রাখার তথ্য: রপ্তানি বাণিজ্যে সাইবার জালিয়াতির ঝুঁকি, সতর্ক থাকতে যেসব পরামর্শ দিল বাংলাদেশ ব্যাংক (১৬ নভেম্বর ২০২৬)।",
-      "exam_facts": "রপ্তানি বাণিজ্যে সাইবার জালিয়াতির ঝুঁকি, সতর্ক থাকতে যেসব পরামর্শ দিল বাংলাদেশ ব্যাংক (১৬ নভেম্বর ২০২৬)। রপ্তানি বাণিজ্যে সাইবার জালিয়াতি থেকে সতর্ক থাকার পরামর্শ দিয়েছে বাংলাদেশ ব্যাংক (১৬ নভেম্বর ২০২৬)।",
-      "key_people": "",
-      "figures": "Published ১৬ নভেম্বর ২০২৬.",
-      "one_liner": "রপ্তানি বাণিজ্যে সাইবার জালিয়াতির ঝুঁকি, সতর্ক থাকতে যেসব পরামর্শ দিল বাংলাদেশ ব্যাংক (১৬ নভেম্বর ২০২৬)।",
-      "key_facts": [
-        {
-          "label": "export বাণিজ্যে সাইবার জালিয়াতির ঝুঁকি, সতর্ক থাকতে যেসব পরামর্শ দিল Bangladesh Bank",
-          "value": "১৬ নভেম্বর ২০২৬",
-          "original": "রপ্তানি বাণিজ্যে সাইবার জালিয়াতির ঝুঁকি, সতর্ক থাকতে যেসব পরামর্শ দিল বাংলাদেশ ব্যাংক (১৬ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "export বাণিজ্যে সাইবার জালিয়াতি থেকে সতর্ক থাকার পরামর্শ দিয়েছে Bangladesh Bank",
-          "value": "১৬ নভেম্বর ২০২৬",
-          "original": "রপ্তানি বাণিজ্যে সাইবার জালিয়াতি থেকে সতর্ক থাকার পরামর্শ দিয়েছে বাংলাদেশ ব্যাংক (১৬ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Bangladesh Bank বলছে, ই-মেইল ও অন্যান্য ডিজিটাল মাধ্যমে ক্রেতা-বিক্রেতার মধ্যে তথ্য ও…",
-          "value": "১৬ নভেম্বর ২০২৬",
-          "original": "রপ্তানি বাণিজ্যে সাইবার জালিয়াতির ঝুঁকি, সতর্ক থাকতে যেসব পরামর্শ দিল বাংলাদেশ ব্যাংক (১৬ নভেম্বর ২০২৬)। রপ্তানি বাণিজ্যে সাইবার জালিয়াতি থেকে সতর্ক থাকার পরামর্শ দিয়েছে বাংলাদেশ ব্যাংক (১৬ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "এ ধরনের প্রতারণা ঠেকাতে exportকারকদের সতর্ক থাকতে বলেছে Bangladesh Bank",
-          "value": "১৬ নভেম্বর ২০২৬",
-          "original": "রপ্তানি বাণিজ্যে সাইবার জালিয়াতির ঝুঁকি, সতর্ক থাকতে যেসব পরামর্শ দিল বাংলাদেশ ব্যাংক (১৬ নভেম্বর ২০২৬)। রপ্তানি বাণিজ্যে সাইবার জালিয়াতি থেকে সতর্ক থাকার পরামর্শ দিয়েছে বাংলাদেশ ব্যাংক (১৬ নভেম্বর ২০২৬)।"
-        }
-      ],
-      "what_happened": [
-        "রপ্তানি বাণিজ্যে সাইবার জালিয়াতির ঝুঁকি, সতর্ক থাকতে যেসব পরামর্শ দিল বাংলাদেশ ব্যাংক (১৬ নভেম্বর ২০২৬)।",
-        "রপ্তানি বাণিজ্যে সাইবার জালিয়াতি থেকে সতর্ক থাকার পরামর্শ দিয়েছে বাংলাদেশ ব্যাংক (১৬ নভেম্বর ২০২৬)।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
-        },
-        {
-          "q": "রপ্তানি বাণিজ্যে সাইবার জালিয়াতির ঝুঁকি, সতর্ক থাকতে যেসব পরামর্শ দিল বাংলাদেশ ব্যাংক কী (১৬ নভেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "রপ্তানি বাণিজ্যে সাইবার জালিয়াতির ঝুঁকি, সতর্ক থাকতে যেসব পরামর্শ দিল বাংলাদেশ ব্যাংক"
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "রপ্তানি বাণিজ্যে সাইবার জালিয়াতির ঝুঁকি, সতর্ক থাকতে যেসব পরামর্শ দিল বাংলাদেশ ব্যাংক (______ নভেম্বর ২০২৬)।",
-          "answer": "১৬"
-        },
-        {
-          "cloze": "রপ্তানি বাণিজ্যে সাইবার জালিয়াতি থেকে সতর্ক থাকার পরামর্শ দিয়েছে বাংলাদেশ ব্যাংক (______ নভেম্বর ২০২৬)।",
-          "answer": "১৬"
-        }
-      ],
-      "keywords": [
-        "রপ্তানি",
-        "বাণিজ্যে",
-        "সাইবার",
-        "জালিয়াতির",
-        "ঝুঁকি"
-      ],
-      "detail": "রপ্তানি বাণিজ্যে সাইবার জালিয়াতির ঝুঁকি, সতর্ক থাকতে যেসব পরামর্শ দিল বাংলাদেশ ব্যাংক (১৬ নভেম্বর ২০২৬)। রপ্তানি বাণিজ্যে সাইবার জালিয়াতি থেকে সতর্ক থাকার পরামর্শ দিয়েছে বাংলাদেশ ব্যাংক (১৬ নভেম্বর ২০২৬)।"
-    },
-    "CA14": {
-      "headline": "Bangladesh has millions of small firms. Why do so few become exporters?",
-      "summary": "বাংলাদেশের ২০২৪ সালের অর্থনৈতিক শুমারিতে ১১.৭ মিলিয়ন অর্থনৈতিক ইউনিট গণনা করা হয়েছে, যেখানে ৩০.৬ মিলিয়নের বেশি মানুষ কাজ করে। অনুমান, রপ্তানিকারক প্রতিষ্ঠানের হার প্রায় ২৫%, তবে বাংলাদেশ পরিসংখ্যান ব্যুরোর (বিবিএস) কোনো এসএমই-নির্দিষ্ট রপ্তানি হিসাব নেই এবং শুল্ক তথ্য প্রতিষ্ঠানের আকারের সঙ্গে নিয়মিতভাবে যুক্ত করা হয় না।",
-      "why_it_matters": "মনে রাখার তথ্য: বাংলাদেশের ২০২৪ অর্থনৈতিক Census counted অর্থনৈতিক units employing more than ৩০.৬ million people: ১১.৭ মিলিয়ন।",
-      "exam_facts": "বাংলাদেশের ২০২৪ অর্থনৈতিক Census counted অর্থনৈতিক units employing more than ৩০.৬ million people: ১১.৭ মিলিয়ন। Estimates put শেয়ার , but বাংলাদেশ Bureau Statistics (BBS) produces: ২৫ %।",
-      "key_people": "",
-      "figures": "১১.৭ million; ২৫ %; ৫২,৮৪৯; ২৮ %",
-      "one_liner": "২০২৪ সালের অর্থনৈতিক শুমারি অনুযায়ী বাংলাদেশে ১ কোটি ১৭ লাখ অর্থনৈতিক ইউনিটে ৩ কোটি ৬ লাখের বেশি মানুষ কাজ করে।",
-      "key_facts": [
-        {
-          "label": "Bangladesh's ২০২৪ Economic Census counted economic units employing more than ৩০.৬ million…",
-          "value": "১১.৭ million",
-          "original": "বাংলাদেশের ২০২৪ অর্থনৈতিক Census counted অর্থনৈতিক units employing more than ৩০.৬ million people: ১১.৭ মিলিয়ন।"
-        },
-        {
-          "label": "Estimates put the share at around, but the Bangladesh Bureau of Statistics…",
-          "value": "২৫ %",
-          "original": "Estimates put শেয়ার , but বাংলাদেশ Bureau Statistics (BBS) produces: ২৫ %।"
-        },
-        {
-          "label": "World Bank data show that the share of firms exporting fell from…",
-          "value": "২৫ %",
-          "original": "বাংলাদেশের ২০২৪ অর্থনৈতিক Census counted অর্থনৈতিক units employing more than ৩০.৬ million people: ১১.৭ মিলিয়ন। Estimates put শেয়ার , but বাংলাদেশ Bureau Statistics (BBS) produces: ২৫ %।"
-        },
-        {
-          "label": "Even so, India can show that the number of exporting MSMEs increased…",
-          "value": "৫২,৮৪৯",
-          "original": "বাংলাদেশের ২০২৪ অর্থনৈতিক Census counted অর্থনৈতিক units employing more than ৩০.৬ million people: ১১.৭ মিলিয়ন। Estimates put শেয়ার , but বাংলাদেশ Bureau Statistics (BBS) produces: ২৫ %।"
-        }
-      ],
-      "what_happened": [
-        "বাংলাদেশের ২০২৪ অর্থনৈতিক Census counted অর্থনৈতিক units employing more than ৩০.৬ million people: ১১.৭ মিলিয়ন।",
-        "Estimates put শেয়ার , but বাংলাদেশ Bureau Statistics (BBS) produces: ২৫ %।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
-        },
-        {
-          "q": "Bangladesh's ২০২৪ Economic Census counted economic units employing more than ৩০.৬ million people কত?",
-          "a": "১১.৭ million"
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "বাংলাদেশের ______ অর্থনৈতিক Census counted অর্থনৈতিক units employing more than ৩০.৬ million people: ১১.৭ মিলিয়ন।",
-          "answer": "২০২৪"
-        },
-        {
-          "cloze": "Estimates put শেয়ার , but বাংলাদেশ Bureau Statistics (BBS) produces: ______ %।",
-          "answer": "২৫"
-        }
-      ],
-      "keywords": [
-        "bangladesh",
-        "millions",
-        "small",
-        "firms",
-        "become"
-      ],
-      "detail": "বাংলাদেশের ২০২৪ অর্থনৈতিক Census counted অর্থনৈতিক units employing more than ৩০.৬ million people: ১১.৭ মিলিয়ন। Estimates put শেয়ার , but বাংলাদেশ Bureau Statistics (BBS) produces: ২৫ %।"
-    },
-    "CA15": {
-      "headline": "The unsung heroes of ১৯৭১: Understanding the past, shaping the future",
-      "summary": "মতামত: মুক্তিযুদ্ধ, তার সমস্ত গৌরবসহ, বাংলাদেশের রাজনীতি ও সমাজে বর্তমানে বিরাজমান বিভাজন কাটিয়ে ওঠার জন্য প্রয়োজনীয় সাধারণ সেতু হিসেবে কাজ করতে পারে...",
-      "why_it_matters": "মতামত: The Liberation War, with all its glory, can serve as the common bridge needed to overcome the divisions that currently pervade Bangladesh’s politics and society ...",
-      "exam_facts": "The Liberation War, with all its glory, can serve as the common bridge needed to overcome the divisions that currently pervade Bangladesh’s politics and society ...",
-      "key_people": "",
-      "figures": "প্রকাশিত ১৫ নভেম্বর ২০২৬.",
-      "one_liner": "মুক্তিযুদ্ধ তার সব গৌরব নিয়ে বাংলাদেশের বিভাজন দূর করার সাধারণ সেতু হতে পারে।",
-      "key_facts": [
-        {
-          "label": "মতামত",
-          "value": "The Business Standard",
-          "original": "The Liberation War, with all its glory, can serve as the common bridge needed to overcome the divisions that currently pervade Bangladesh’s politics and society ..."
-        }
-      ],
-      "what_happened": [
-        "The Liberation War, with all its glory, can serve as the common bridge needed to overcome the divisions that currently pervade Bangladesh’s politics and society ..."
-      ],
-      "exam_qa": [
-        {
-          "q": "এই সম্পাদকীয়ের মূল বক্তব্য কী?",
-          "a": "The Liberation War, with all its glory, can serve as the common bridge needed to overcome the divisions that currently pervade Bangladesh’s politics and society ..."
-        },
-        {
-          "q": "কোন প্রকাশনা এই সম্পাদকীয়টি প্রকাশ করেছে?",
-          "a": "The Business Standard"
-        }
-      ],
-      "recall_cards": [],
-      "keywords": [
-        "unsung",
-        "heroes",
-        "১৯৭১",
-        "understanding",
-        "past"
-      ],
-      "detail": "The Liberation War, with all its glory, can serve as the common bridge needed to overcome the divisions that currently pervade Bangladesh’s politics and society ..."
+    {
+     "label": "গত বৃহস্পতিবার বাংলাদেশ ব্যাংক কত ডলার বিক্রি করেছিল?",
+     "value": "২০০ মিলিয়ন ডলার",
+     "original": "গত বৃহস্পতিবার (১২ নভেম্বর) নিলামের মাধ্যমে বাংলাদেশ ব্যাংক ২০০ মিলিয়ন ডলার বিক্রি করার পর ডলারের দর কিছুটা কমেছিল।"
     }
+   ],
+   "what_happened": [
+    "আজ (১৬ নভেম্বর) নিলামের মাধ্যমে বাংলাদেশ ব্যাংক ১২৪.৫০ টাকা দরে ১০০ মিলিয়ন ডলার বিক্রি করেছে।",
+    "গত বৃহস্পতিবার (১২ নভেম্বর) নিলামের মাধ্যমে বাংলাদেশ ব্যাংক ২০০ মিলিয়ন ডলার বিক্রি করার পর ডলারের দর কিছুটা কমেছিল।",
+    "সকালে রেমিট্যান্স হাউসগুলো বাণিজ্যিক ব্যাংকগুলোর কাছে ১২৪.৯০ টাকা দরে ডলার বিক্রি করেছিল।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+    },
+    {
+     "q": "বাংলাদেশ ব্যাংক আজ (১৬ নভেম্বর) নিলামের মাধ্যমে ১২৪.৫০ টাকা দরে রিজার্ভ থেকে ______ মিলিয়ন ডলার বিক্রি করেছে — শূন্যস্থানে কোন সংখ্যা বসবে?",
+     "a": "১০০ মিলিয়ন"
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "বাংলাদেশ ব্যাংক ১২৪.৫০ টাকা দরে ______ বিক্রি করেছে।",
+     "answer": "১০০ মিলিয়ন ডলার"
+    },
+    {
+     "cloze": "গত বৃহস্পতিবার (১২ নভেম্বর) বাংলাদেশ ব্যাংক ______ বিক্রি করেছিল।",
+     "answer": "২০০ মিলিয়ন ডলার"
+    }
+   ],
+   "keywords": [
+    "bangladesh",
+    "bank",
+    "sells",
+    "১০০m",
+    "reserves"
+   ],
+   "detail": "আজ (১৬ নভেম্বর) নিলামের মাধ্যমে বাংলাদেশ ব্যাংক ১২৪.৫০ টাকা দরে রিজার্ভ থেকে ১০০ মিলিয়ন ডলার বিক্রি করেছে। গত বৃহস্পতিবার (১২ নভেম্বর) নিলামের মাধ্যমে বাংলাদেশ ব্যাংক ২০০ মিলিয়ন ডলার বিক্রি করার পর ডলারের দর কিছুটা কমেছিল। সকালে রেমিট্যান্স হাউসগুলো বাণিজ্যিক ব্যাংকগুলোর কাছে ১২৪.৯০ টাকা দরে ডলার বিক্রি করেছিল।"
   },
-  "mcqs": {
-    "1": {
-      "question": "‘decision’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "পোশাক",
-        "B": "সিদ্ধান্ত",
-        "C": "মজুরি",
-        "D": "শ্রমিক"
-      },
-      "explanation": "‘decision’ মানে সিদ্ধান্ত।"
+  "CA02": {
+   "headline": "২০২৭ অর্থবছরে পাকিস্তানের মূল্যস্ফীতি ৫ থেকে ৭ শতাংশের লক্ষ্য সীমায় নামার পূর্বাভাস দিল কেন্দ্রীয় ব্যাংক",
+   "image_url": "",
+   "summary": "পাকিস্তানের ভোক্তা মূল্যস্ফীতি ২০২৭ অর্থবছরে ৫ থেকে ৭ শতাংশের মধ্যমেয়াদি লক্ষ্য সীমার দিকে ধীরে ধীরে নামবে বলে আশা করা হচ্ছে। ২০২৭ অর্থবছরে পাকিস্তানের মূল্যস্ফীতি ৫ থেকে ৭ শতাংশের লক্ষ্য সীমায় নামার পূর্বাভাস দিল কেন্দ্রীয় ব্যাংক।",
+   "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+   "exam_facts": "পাকিস্তানের ভোক্তা মূল্যস্ফীতি ২০২৭ অর্থবছরে ৫ থেকে ৭ শতাংশের মধ্যমেয়াদি লক্ষ্য সীমার দিকে ধীরে ধীরে নামবে বলে আশা করা হচ্ছে। ২০২৭ অর্থবছরে পাকিস্তানের মূল্যস্ফীতি ৫ থেকে ৭ শতাংশের লক্ষ্য সীমায় নামার পূর্বাভাস দিল কেন্দ্রীয় ব্যাংক।",
+   "key_people": "",
+   "figures": "৫%; ৫%; ৩.৫%; ৩.০",
+   "one_liner": "পাকিস্তানের ভোক্তা মূল্যস্ফীতি ২০২৭ অর্থবছরে ৫ থেকে ৭ শতাংশের মধ্যমেয়াদি লক্ষ্য সীমার দিকে ধীরে ধীরে নামবে বলে আশা করা হচ্ছে। ২০২৭ অর্থবছরে পাকিস্তানের মূল্যস্ফীতি ৫ থেকে ৭ শতাংশের লক্ষ্য সীমায় নামার পূর্বাভাস দিল কেন্দ্রীয় ব্যাংক।",
+   "key_facts": [
+    {
+     "label": "মধ্যমেয়াদি লক্ষ্য সীমার নিম্নসীমা কত?",
+     "value": "৫%",
+     "original": "পাকিস্তানের ভোক্তা মূল্যস্ফীতি ২০২৭ অর্থবছরে ৫ থেকে ৭ শতাংশের মধ্যমেয়াদি লক্ষ্য সীমার দিকে ধীরে ধীরে নামবে বলে আশা করা হচ্ছে।"
     },
-    "2": {
-      "question": "‘meeting’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "সভা",
-        "B": "বাজার",
-        "C": "কর্মসূচি",
-        "D": "পোশাক"
-      },
-      "explanation": "‘meeting’ মানে সভা।"
-    },
-    "3": {
-      "question": "‘garment’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "রাষ্ট্রপতি; সভাপতি",
-        "B": "তথ্য",
-        "C": "পোশাক",
-        "D": "বাড়ানো; বৃদ্ধি পাওয়া"
-      },
-      "explanation": "‘garment’ মানে পোশাক।"
-    },
-    "4": {
-      "question": "‘worker’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "পোশাক",
-        "B": "মজুরি",
-        "C": "শ্রমিক",
-        "D": "কর্মকর্তা"
-      },
-      "explanation": "‘worker’ মানে শ্রমিক।"
-    },
-    "5": {
-      "question": "‘debt’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "ঋণ",
-        "B": "পিছিয়ে দেওয়া",
-        "C": "মন্ত্রী",
-        "D": "খোঁজা; চাওয়া"
-      },
-      "explanation": "‘debt’ মানে ঋণ।"
-    },
-    "6": {
-      "question": "‘declare’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "পোশাক",
-        "B": "মজুরি",
-        "C": "ঘোষণা দেওয়া",
-        "D": "শ্রমিক"
-      },
-      "explanation": "‘declare’ মানে ঘোষণা দেওয়া।"
-    },
-    "7": {
-      "question": "‘wage’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "পোশাক",
-        "B": "সমর্থন করা",
-        "C": "দাবি করা",
-        "D": "মজুরি"
-      },
-      "explanation": "‘wage’ মানে মজুরি।"
-    },
-    "8": {
-      "question": "‘postpone’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "পিছিয়ে দেওয়া",
-        "B": "পোশাক",
-        "C": "মজুরি",
-        "D": "শ্রমিক"
-      },
-      "explanation": "‘postpone’ মানে পিছিয়ে দেওয়া।"
-    },
-    "9": {
-      "question": "‘state’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "পোশাক",
-        "B": "মজুরি",
-        "C": "শ্রমিক",
-        "D": "রাষ্ট্র"
-      },
-      "explanation": "‘state’ মানে রাষ্ট্র।"
-    },
-    "10": {
-      "question": "‘minister’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "পোশাক",
-        "B": "মজুরি",
-        "C": "শ্রমিক",
-        "D": "মন্ত্রী"
-      },
-      "explanation": "‘minister’ মানে মন্ত্রী।"
-    },
-    "11": {
-      "question": "‘prime minister’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "জলবায়ু পরিবর্তন",
-        "B": "কেন্দ্রীয় ব্যাংক",
-        "C": "নবায়নযোগ্য শক্তি",
-        "D": "প্রধানমন্ত্রী"
-      },
-      "explanation": "‘prime minister’ বলতে প্রধানমন্ত্রী বোঝায়।"
-    },
-    "12": {
-      "question": "‘renewable energy’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "নবায়নযোগ্য শক্তি",
-        "B": "জলবায়ু পরিবর্তন",
-        "C": "কেন্দ্রীয় ব্যাংক",
-        "D": "জলবায়ু অর্থায়ন"
-      },
-      "explanation": "‘renewable energy’ বলতে নবায়নযোগ্য শক্তি বোঝায়।"
-    },
-    "13": {
-      "question": "Bangladesh Bank sold from its foreign exchange reserves at টাকা১২৪.৫০ per dollar through an কত (১৬ নভেম্বর ২০২৬ অনুযায়ী)?",
-      "options": {
-        "A": "৯০ million",
-        "B": "১১০ million",
-        "C": "১০০ million",
-        "D": "১২০ million"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "14": {
-      "question": "Pakistan's consumer price inflation is expected to gradually ease towards medium-term target range of কত (১৬ নভেম্বর ২০২৬ অনুযায়ী)?",
-      "options": {
-        "A": "৬ %",
-        "B": "৭ %",
-        "C": "৫ %",
-        "D": "৪ %"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "15": {
-      "question": "According to a report released by the Implementation Monitoring and Evaluation Division (IMED) ( কত (১৫ নভেম্বর ২০২৬ অনুযায়ী)?",
-      "options": {
-        "A": "১৯,০০০ crore",
-        "B": "২১,০০০ crore",
-        "C": "২২,০০০ crore",
-        "D": "২০,১৬০ crore"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "16": {
-      "question": "Bangladesh's apparel shipments to the EU declined year-on-year to €১৩.৪৮ billion in জানুয়ারি-সেপ্টেম্বর ২০২৬ কত (১৬ নভেম্বর ২০২৬ অনুযায়ী)?",
-      "options": {
-        "A": "১০.৭২ %",
-        "B": "১৩.১০ %",
-        "C": "১১.৯১ %",
-        "D": "১৪.৮৯ %"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "17": {
-      "question": "India recorded the next-biggest fall, at, followed by Pakistan at ১০.২৯ percent কত (১৫ নভেম্বর ২০২৬ অনুযায়ী)?",
-      "options": {
-        "A": "৯.৬২ percent",
-        "B": "১০.৬৯ percent",
-        "C": "১১.৭৬ percent",
-        "D": "১৩.৩৬ percent"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "18": {
-      "question": "Bangladesh's trade deficit stood at in the fiscal ২০২৪-২৫, with the deficit with India কত (১৫ নভেম্বর ২০২৬ অনুযায়ী)?",
-      "options": {
-        "A": "২১.৭৫ billion",
-        "B": "২৬.৫৯ billion",
-        "C": "৩০.২১ billion",
-        "D": "২৪.১৭ billion"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "19": {
-      "question": "Bangladesh imports pharmaceutical products from countries, with India topping the list as the largest কত (১৫ নভেম্বর ২০২৬ অনুযায়ী)?",
-      "options": {
-        "A": "৬০",
-        "B": "৭২",
-        "C": "৮০",
-        "D": "৯০"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "20": {
-      "question": "Bangladesh exported fruits worth in the ২০২৫-২৬ fiscal year, Commerce Minister Khandaker Abdul Muktadir কত (১৫ নভেম্বর ২০২৬ অনুযায়ী)?",
-      "options": {
-        "A": "১১৩.৭২ million",
-        "B": "১২৬.৩৫ million",
-        "C": "১৩৮.৯৯ million",
-        "D": "১৫৭.৯৪ million"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "21": {
-      "question": "যে কারণে এআই থেকে পাওয়া ‘মাসআলা’ গ্রহণ করা যাবে না কত (১৬ নভেম্বর ২০২৬ অনুযায়ী)?",
-      "options": {
-        "A": "৬",
-        "B": "৭",
-        "C": "৪",
-        "D": "৫"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "22": {
-      "question": "Bangladesh’s Annual Development Programme (ADP) has recorded its slowest-ever start, with just of the কত (১৬ নভেম্বর ২০২৬ অনুযায়ী)?",
-      "options": {
-        "A": "৫.৮৮ percent",
-        "B": "৬.৫৩ percent",
-        "C": "৭.১৮ percent",
-        "D": "৮.১৬ percent"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "23": {
-      "question": "Bangladesh's ২০২৪ Economic Census counted economic units employing more than ৩০.৬ million people কত?",
-      "options": {
-        "A": "১০.৫ million",
-        "B": "১১.৭ million",
-        "C": "১২.৯ million",
-        "D": "১৪.৬ million"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "24": {
-      "question": "rate eased somewhat after Bangladesh Bank sold through an auction last Thursday ( ) কত (১২ নভেম্বর ২০২৬ অনুযায়ী)?",
-      "options": {
-        "A": "২০০ million",
-        "B": "১৯০ million",
-        "C": "২১০ million",
-        "D": "২২০ million"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "25": {
-      "question": "Real GDP growth will remain in the range of to ৪.৫%, the bank said কত (১৬ নভেম্বর ২০২৬ অনুযায়ী)?",
-      "options": {
-        "A": "৩.৫ %",
-        "B": "৩.১ %",
-        "C": "৩.৯ %",
-        "D": "৪.৪ %"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+    {
+     "label": "পাকিস্তানের মূল্যস্ফীতির লক্ষ্যের উচ্চসীমা কত?",
+     "value": "৭%",
+     "original": "২০২৭ অর্থবছরে পাকিস্তানের মূল্যস্ফীতি ৫ থেকে ৭ শতাংশের লক্ষ্য সীমায় নামার পূর্বাভাস দিল কেন্দ্রীয় ব্যাংক।"
     }
+   ],
+   "what_happened": [
+    "পাকিস্তানের ভোক্তা মূল্যস্ফীতি ২০২৭ অর্থবছরে ৫ থেকে ৭ শতাংশের মধ্যমেয়াদি লক্ষ্য সীমার দিকে ধীরে ধীরে নামবে বলে আশা করা হচ্ছে।",
+    "২০২৭ অর্থবছরে পাকিস্তানের মূল্যস্ফীতি ৫ থেকে ৭ শতাংশের লক্ষ্য সীমায় নামার পূর্বাভাস দিল কেন্দ্রীয় ব্যাংক।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+    },
+    {
+     "q": "Pakistan's consumer price inflation is expected to gradually ease towards medium-term target range of ______% to ৭% during financial year ২০২৭, the ⁠country's central bank said today (১৬ নভেম্বর). — Which number goes in the blank?",
+     "a": "৫ %"
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "পাকিস্তানের ভোক্তা মূল্যস্ফীতি ______ অর্থবছরে ৫ থেকে ৭ শতাংশের মধ্যমেয়াদি লক্ষ্য সীমার দিকে ধীরে ধীরে নামবে বলে আশা করা হচ্ছে।",
+     "answer": "২০২৭"
+    },
+    {
+     "cloze": "______ অর্থবছরে পাকিস্তানের মূল্যস্ফীতি ৫ থেকে ৭ শতাংশের লক্ষ্য সীমায় নামার পূর্বাভাস দিল কেন্দ্রীয় ব্যাংক।",
+     "answer": "২০২৭"
+    }
+   ],
+   "keywords": [
+    "pakistan",
+    "inflation",
+    "ease",
+    "target",
+    "range"
+   ],
+   "detail": "পাকিস্তানের ভোক্তা মূল্যস্ফীতি ২০২৭ অর্থবছরে ৫ থেকে ৭ শতাংশের মধ্যমেয়াদি লক্ষ্য সীমার দিকে ধীরে ধীরে নামবে বলে আশা করা হচ্ছে। ২০২৭ অর্থবছরে পাকিস্তানের মূল্যস্ফীতি ৫ থেকে ৭ শতাংশের লক্ষ্য সীমায় নামার পূর্বাভাস দিল কেন্দ্রীয় ব্যাংক।"
+  },
+  "CA03": {
+   "headline": "জুলাই-অক্টোবরে এডিপি বাস্তবায়ন রেকর্ড সর্বনিম্ন ৬.৫৩ শতাংশে নেমেছে",
+   "image_url": "",
+   "summary": "চলতি অর্থবছরের প্রথম চার মাসে এডিপি বাস্তবায়নের হার ৬.৫৩%-এ নেমেছে। আজ ব্যয় ২০,১৬০ কোটি টাকায় দাঁড়িয়েছে। ব্যয় ৬,৯২৪ কোটি টাকায় দাঁড়িয়েছে। বরাদ্দ ২৯,৮৪১.৩৭ কোটি টাকায় দাঁড়িয়েছে। ব্যয় ২৪.১৫% হয়েছে।",
+   "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+   "exam_facts": "চলতি অর্থবছরের প্রথম চার মাসে এডিপি বাস্তবায়নের হার ৬.৫৩%-এ নেমেছে। আজ ব্যয় ২০,১৬০ কোটি টাকায় দাঁড়িয়েছে। ব্যয় ৬,৯২৪ কোটি টাকায় দাঁড়িয়েছে। বরাদ্দ ২৯,৮৪১.৩৭ কোটি টাকায় দাঁড়িয়েছে। ব্যয় ২৪.১৫% হয়েছে।",
+   "key_people": "",
+   "figures": "৬.৫৩%; ২০,১৬০ কোটি টাকা; ৬,৯২৪ কোটি টাকা; ২৯,৮৪১.৩৭ কোটি টাকা; ২৪.১৫%",
+   "one_liner": "চলতি অর্থবছরের প্রথম চার মাসে এডিপি বাস্তবায়নের হার ৬.৫৩%-এ নেমেছে। আজ ব্যয় ২০,১৬০ কোটি টাকায় দাঁড়িয়েছে।",
+   "key_facts": [
+    {
+     "label": "এডিপি বাস্তবায়নের হার কত?",
+     "value": "৬.৫৩%",
+     "original": "চলতি অর্থবছরের প্রথম চার মাসে এডিপি বাস্তবায়নের হার ৬.৫৩%-এ নেমেছে।"
+    },
+    {
+     "label": "ব্যয় কত?",
+     "value": "২০,১৬০ কোটি টাকা",
+     "original": "আজ ব্যয় ২০,১৬০ কোটি টাকায় দাঁড়িয়েছে।"
+    },
+    {
+     "label": "বরাদ্দ কত?",
+     "value": "২৯,৮৪১.৩৭ কোটি টাকা",
+     "original": "বরাদ্দ ২৯,৮৪১.৩৭ কোটি টাকায় দাঁড়িয়েছে।"
+    }
+   ],
+   "what_happened": [
+    "চলতি অর্থবছরের প্রথম চার মাসে এডিপি বাস্তবায়নের হার ৬.৫৩%-এ নেমেছে।",
+    "আজ ব্যয় ২০,১৬০ কোটি টাকায় দাঁড়িয়েছে।",
+    "ব্যয় ৬,৯২৪ কোটি টাকায় দাঁড়িয়েছে।",
+    "বরাদ্দ ২৯,৮৪১.৩৭ কোটি টাকায় দাঁড়িয়েছে।",
+    "ব্যয় ২৪.১৫% হয়েছে।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+    },
+    {
+     "q": "According to a report released by the Implementation Monitoring and Evaluation Division (IMED) today (১৫ নভেম্বর), ministries and divisions spent টাকা______ crore between জুলাই and অক্টোবর against the annual development allocation. — Which number goes in the blank?",
+     "a": "২০,১৬০ crore"
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "চলতি অর্থবছরের প্রথম চার মাসে এডিপি বাস্তবায়নের হার ______-এ নেমেছে।",
+     "answer": "৬.৫৩%"
+    },
+    {
+     "cloze": "আজ ব্যয় ______য় দাঁড়িয়েছে।",
+     "answer": "২০,১৬০ কোটি টাকা"
+    }
+   ],
+   "keywords": [
+    "implementation",
+    "hits",
+    "record",
+    "জুলাই",
+    "অক্টোবর"
+   ],
+   "detail": "চলতি অর্থবছরের প্রথম চার মাসে এডিপি বাস্তবায়নের হার ৬.৫৩%-এ নেমেছে। আজ ব্যয় ২০,১৬০ কোটি টাকায় দাঁড়িয়েছে। ব্যয় ৬,৯২৪ কোটি টাকায় দাঁড়িয়েছে। বরাদ্দ ২৯,৮৪১.৩৭ কোটি টাকায় দাঁড়িয়েছে। ব্যয় ২৪.১৫% হয়েছে।"
+  },
+  "CA04": {
+   "headline": "জানুয়ারি-সেপ্টেম্বরে ইউরোপীয় ইউনিয়নে বাংলাদেশের পোশাক রপ্তানি ১২% কমেছে; চীন, ভিয়েতনামের অগ্রগতি",
+   "image_url": "",
+   "summary": "জানুয়ারি-সেপ্টেম্বরে ইউরোপীয় ইউনিয়নে পোশাক রপ্তানি ১২% কমেছে। জানুয়ারি-সেপ্টেম্বরে ইউরোপীয় ইউনিয়নে পোশাক চালান ১১.৯১% কমেছে। ভারত, পাকিস্তান, তুরস্ক, শ্রীলঙ্কা ও ইন্দোনেশিয়ার রপ্তানি কমেছে ৮.৮% থেকে ১০.৭%-এর মধ্যে। রপ্তানি মূল্যে ক্ষতি হয়েছে ১.৮২ বিলিয়ন ইউরো।",
+   "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+   "exam_facts": "জানুয়ারি-সেপ্টেম্বরে ইউরোপীয় ইউনিয়নে পোশাক রপ্তানি ১২% কমেছে। জানুয়ারি-সেপ্টেম্বরে ইউরোপীয় ইউনিয়নে পোশাক চালান ১১.৯১% কমেছে। ভারত, পাকিস্তান, তুরস্ক, শ্রীলঙ্কা ও ইন্দোনেশিয়ার রপ্তানি কমেছে ৮.৮% থেকে ১০.৭%-এর মধ্যে। রপ্তানি মূল্যে ক্ষতি হয়েছে ১.৮২ বিলিয়ন ইউরো।",
+   "key_people": "",
+   "figures": "১২%; ১১.৯১%; ৮.৮%; ১.৮২ বিলিয়ন ইউরো",
+   "one_liner": "জানুয়ারি-সেপ্টেম্বরে ইউরোপীয় ইউনিয়নে পোশাক রপ্তানি ১২% কমেছে। জানুয়ারি-সেপ্টেম্বরে ইউরোপীয় ইউনিয়নে পোশাক চালান ১১.৯১% কমেছে।",
+   "key_facts": [
+    {
+     "label": "ইউরোপীয় ইউনিয়নে পোশাক রপ্তানি কত কমেছে?",
+     "value": "১২%",
+     "original": "জানুয়ারি-সেপ্টেম্বরে ইউরোপীয় ইউনিয়নে পোশাক রপ্তানি ১২% কমেছে।"
+    },
+    {
+     "label": "ইউরোপীয় ইউনিয়নে পোশাক চালান কত কমেছে?",
+     "value": "১১.৯১%",
+     "original": "জানুয়ারি-সেপ্টেম্বরে ইউরোপীয় ইউনিয়নে পোশাক চালান ১১.৯১% কমেছে।"
+    },
+    {
+     "label": "রপ্তানি মূল্য কত?",
+     "value": "প্রায় ১.৮২ বিলিয়ন ইউরো",
+     "original": "রপ্তানি মূল্যে ক্ষতি হয়েছে ১.৮২ বিলিয়ন ইউরো।"
+    }
+   ],
+   "what_happened": [
+    "জানুয়ারি-সেপ্টেম্বরে ইউরোপীয় ইউনিয়নে পোশাক রপ্তানি ১২% কমেছে।",
+    "জানুয়ারি-সেপ্টেম্বরে ইউরোপীয় ইউনিয়নে পোশাক চালান ১১.৯১% কমেছে।",
+    "ভারত, পাকিস্তান, তুরস্ক, শ্রীলঙ্কা ও ইন্দোনেশিয়ার রপ্তানি কমেছে ৮.৮% থেকে ১০.৭%-এর মধ্যে।",
+    "রপ্তানি মূল্যে ক্ষতি হয়েছে ১.৮২ বিলিয়ন ইউরো।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+    },
+    {
+     "q": "Bangladesh's apparel exports to EU drop ______% in জানুয়ারি-সেপ্টেম্বর; China, Vietnam gain — Which number goes in the blank?",
+     "a": "১২ %"
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "জানুয়ারি-সেপ্টেম্বরে ইউরোপীয় ইউনিয়নে পোশাক রপ্তানি ______ কমেছে।",
+     "answer": "১২%"
+    },
+    {
+     "cloze": "জানুয়ারি-সেপ্টেম্বরে ইউরোপীয় ইউনিয়নে পোশাক চালান ______ কমেছে।",
+     "answer": "১১.৯১%"
+    }
+   ],
+   "keywords": [
+    "bangladesh's",
+    "apparel",
+    "exports",
+    "drop",
+    "china"
+   ],
+   "detail": "জানুয়ারি-সেপ্টেম্বরে ইউরোপীয় ইউনিয়নে পোশাক রপ্তানি ১২% কমেছে। জানুয়ারি-সেপ্টেম্বরে ইউরোপীয় ইউনিয়নে পোশাক চালান ১১.৯১% কমেছে। ভারত, পাকিস্তান, তুরস্ক, শ্রীলঙ্কা ও ইন্দোনেশিয়ার রপ্তানি কমেছে ৮.৮% থেকে ১০.৭%-এর মধ্যে। রপ্তানি মূল্যে ক্ষতি হয়েছে ১.৮২ বিলিয়ন ইউরো।"
+  },
+  "CA05": {
+   "headline": "ইউরোপীয় ইউনিয়নে বাংলাদেশের পোশাক রপ্তানি ১২% কমেছে",
+   "image_url": "",
+   "summary": "ইউরোপীয় ইউনিয়নে পোশাক রপ্তানি ১২ শতাংশ কমেছে। যুক্তরাষ্ট্রে রপ্তানি ৪.৫৭ শতাংশ কমেছে।",
+   "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+   "exam_facts": "ইউরোপীয় ইউনিয়নে পোশাক রপ্তানি ১২ শতাংশ কমেছে। যুক্তরাষ্ট্রে রপ্তানি ৪.৫৭ শতাংশ কমেছে।",
+   "key_people": "",
+   "figures": "১২ শতাংশ; ১০.৬৯ শতাংশ; ৪.৫৭ শতাংশ; ২৩.০৮ শতাংশ; ৩০ শতাংশ",
+   "one_liner": "ইউরোপীয় ইউনিয়নে পোশাক রপ্তানি ১২ শতাংশ কমেছে। যুক্তরাষ্ট্রে রপ্তানি ৪.৫৭ শতাংশ কমেছে।",
+   "key_facts": [
+    {
+     "label": "ইউরোপীয় ইউনিয়নে পোশাক রপ্তানি কত কমেছে?",
+     "value": "প্রায় ১২ শতাংশ",
+     "original": "ইউরোপীয় ইউনিয়নে পোশাক রপ্তানি ১২ শতাংশ কমেছে।"
+    },
+    {
+     "label": "যুক্তরাষ্ট্রে রপ্তানি কত কমেছে?",
+     "value": "৪.৫৭ শতাংশ",
+     "original": "যুক্তরাষ্ট্রে রপ্তানি ৪.৫৭ শতাংশ কমেছে।"
+    }
+   ],
+   "what_happened": [
+    "ইউরোপীয় ইউনিয়নে পোশাক রপ্তানি ১২ শতাংশ কমেছে।",
+    "যুক্তরাষ্ট্রে রপ্তানি ৪.৫৭ শতাংশ কমেছে।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+    },
+    {
+     "q": "Bangladesh’s garment exports to the European Union fell nearly ______ percent in the first nine months of ২০২৬, the steepest decline among suppliers, even as imports from China and Vietnam grew. — Which number goes in the blank?",
+     "a": "১২ percent"
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "ইউরোপীয় ইউনিয়নে পোশাক রপ্তানি ______ কমেছে।",
+     "answer": "১২ শতাংশ"
+    },
+    {
+     "cloze": "যুক্তরাষ্ট্রে রপ্তানি ______ কমেছে।",
+     "answer": "৪.৫৭ শতাংশ"
+    }
+   ],
+   "keywords": [
+    "bangladesh",
+    "garment",
+    "exports",
+    "plunge"
+   ],
+   "detail": "ইউরোপীয় ইউনিয়নে পোশাক রপ্তানি ১২ শতাংশ কমেছে। যুক্তরাষ্ট্রে রপ্তানি ৪.৫৭ শতাংশ কমেছে।"
+  },
+  "CA06": {
+   "headline": "২০২৪-২৫ অর্থবছরে বাণিজ্য ঘাটতি ২৪.১৭ বিলিয়ন ডলার: বাণিজ্যমন্ত্রী",
+   "image_url": "",
+   "summary": "আজ বাণিজ্য ঘাটতি ২৪.১৭ বিলিয়ন ডলারে দাঁড়িয়েছে। ২০২টি গন্তব্য রয়েছে। ভারতের সঙ্গে বাণিজ্য ঘাটতি ৯,২৪৬.৪১ মিলিয়ন ডলারে দাঁড়িয়েছে।",
+   "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+   "exam_facts": "আজ বাণিজ্য ঘাটতি ২৪.১৭ বিলিয়ন ডলারে দাঁড়িয়েছে। ২০২টি গন্তব্য রয়েছে। ভারতের সঙ্গে বাণিজ্য ঘাটতি ৯,২৪৬.৪১ মিলিয়ন ডলারে দাঁড়িয়েছে।",
+   "key_people": "",
+   "figures": "২৪.১৭ বিলিয়ন ডলার; ২৪.১৭ বিলিয়ন ডলার; ৭৯.৩৬ বিলিয়ন ডলার; ২০২; ৯,২৪৬.৪১ মিলিয়ন ডলার",
+   "one_liner": "আজ বাণিজ্য ঘাটতি ২৪.১৭ বিলিয়ন ডলারে দাঁড়িয়েছে। ২০২টি গন্তব্য রয়েছে।",
+   "key_facts": [
+    {
+     "label": "বাণিজ্য ঘাটতি কত?",
+     "value": "২৪.১৭ বিলিয়ন ডলার",
+     "original": "আজ বাণিজ্য ঘাটতি ২৪.১৭ বিলিয়ন ডলারে দাঁড়িয়েছে।"
+    },
+    {
+     "label": "কতটি গন্তব্য?",
+     "value": "২০২",
+     "original": "২০২টি গন্তব্য রয়েছে।"
+    },
+    {
+     "label": "ভারতের সঙ্গে বাণিজ্য ঘাটতি কত?",
+     "value": "৯,২৪৬.৪১ মিলিয়ন ডলার",
+     "original": "ভারতের সঙ্গে বাণিজ্য ঘাটতি ৯,২৪৬.৪১ মিলিয়ন ডলারে দাঁড়িয়েছে।"
+    }
+   ],
+   "what_happened": [
+    "আজ বাণিজ্য ঘাটতি ২৪.১৭ বিলিয়ন ডলারে দাঁড়িয়েছে।",
+    "২০২টি গন্তব্য রয়েছে।",
+    "ভারতের সঙ্গে বাণিজ্য ঘাটতি ৯,২৪৬.৪১ মিলিয়ন ডলারে দাঁড়িয়েছে।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+    },
+    {
+     "q": "Bangladesh's trade deficit stood at $______ billion in the fiscal ২০২৪-২৫, with the deficit with India alone amounting to $৭.৮৬ billion, Commerce Minister Khandaker Abdul Muktadir told parliament today (১৫ নভেম্বর). — Which number goes in the blank?",
+     "a": "২৪.১৭ billion"
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "আজ বাণিজ্য ঘাটতি ______ে দাঁড়িয়েছে।",
+     "answer": "২৪.১৭ বিলিয়ন ডলার"
+    },
+    {
+     "cloze": "______টি গন্তব্য রয়েছে।",
+     "answer": "২০২"
+    }
+   ],
+   "keywords": [
+    "trade",
+    "deficit",
+    "stands",
+    "fy২৫",
+    "commerce"
+   ],
+   "detail": "আজ বাণিজ্য ঘাটতি ২৪.১৭ বিলিয়ন ডলারে দাঁড়িয়েছে। ২০২টি গন্তব্য রয়েছে। ভারতের সঙ্গে বাণিজ্য ঘাটতি ৯,২৪৬.৪১ মিলিয়ন ডলারে দাঁড়িয়েছে।"
+  },
+  "CA07": {
+   "headline": "৭২ দেশ থেকে ওষুধ আমদানি করে বাংলাদেশ, শীর্ষে ভারত: বাণিজ্যমন্ত্রী",
+   "image_url": "",
+   "summary": "৭২টি দেশ রয়েছে। ভারত শীর্ষে রয়েছে, সেখান থেকে ১,২২৭.৪০ কোটি টাকার ওষুধ আমদানি করা হয়েছে।",
+   "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+   "exam_facts": "৭২টি দেশ রয়েছে। ২০টি দেশ রয়েছে। ভারত শীর্ষে রয়েছে, সেখান থেকে ১,২২৭.৪০ কোটি টাকার ওষুধ আমদানি করা হয়েছে।",
+   "key_people": "",
+   "figures": "৭২; ৭২; ২০; ৫৯০.৯১ কোটি টাকা",
+   "one_liner": "৭২টি দেশ রয়েছে। ভারত শীর্ষে রয়েছে, সেখান থেকে ১,২২৭.৪০ কোটি টাকার ওষুধ আমদানি করা হয়েছে।",
+   "key_facts": [
+    {
+     "label": "কতটি দেশ?",
+     "value": "৭২",
+     "original": "৭২টি দেশ রয়েছে।"
+    }
+   ],
+   "what_happened": [
+    "৭২টি দেশ রয়েছে।",
+    "২০টি দেশ রয়েছে।",
+    "ভারত শীর্ষে রয়েছে, সেখান থেকে ১,২২৭.৪০ কোটি টাকার ওষুধ আমদানি করা হয়েছে।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+    },
+    {
+     "q": "Bangladesh imports pharmaceutical products from ______ countries, with India topping the list as the largest source of imported medicines worth টাকা১,২২৭.৪০ crore in the fiscal year ২০২৫-২৬, Commerce Minister Khandakar Abdul Muktadir told Parliament today (১৫ নভেম্বর). — Which number goes in the blank?",
+     "a": "৭২"
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "______টি দেশ রয়েছে।",
+     "answer": "৭২"
+    },
+    {
+     "cloze": "______টি দেশ রয়েছে।",
+     "answer": "২০"
+    }
+   ],
+   "keywords": [
+    "bangladesh",
+    "imports",
+    "medicines",
+    "countries",
+    "india"
+   ],
+   "detail": "৭২টি দেশ রয়েছে। ২০টি দেশ রয়েছে। ভারত শীর্ষে রয়েছে, সেখান থেকে ১,২২৭.৪০ কোটি টাকার ওষুধ আমদানি করা হয়েছে।"
+  },
+  "CA08": {
+   "headline": "২০২৫-২৬ অর্থবছরে ১২৬.৩৫ মিলিয়ন ডলারের ফল রপ্তানি করেছে বাংলাদেশ: বাণিজ্যমন্ত্রী",
+   "image_url": "",
+   "summary": "২০২৫-২৬ অর্থবছরে ১২৬.৩৫ মিলিয়ন ডলারের ফল রপ্তানি করেছে বাংলাদেশ: বাণিজ্যমন্ত্রী।",
+   "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+   "exam_facts": "২০২৫-২৬ অর্থবছরে ১২৬.৩৫ মিলিয়ন ডলারের ফল রপ্তানি করেছে বাংলাদেশ: বাণিজ্যমন্ত্রী।",
+   "key_people": "",
+   "figures": "১২৬.৩৫ মিলিয়ন ডলার; ১২৬.৩৫ মিলিয়ন ডলার",
+   "one_liner": "২০২৫-২৬ অর্থবছরে ১২৬.৩৫ মিলিয়ন ডলারের ফল রপ্তানি করেছে বাংলাদেশ: বাণিজ্যমন্ত্রী।",
+   "key_facts": [
+    {
+     "label": "এটি কবে প্রকাশিত হয়েছে?",
+     "value": "১৫ নভেম্বর ২০২৬",
+     "original": "২০২৫-২৬ অর্থবছরে ১২৬.৩৫ মিলিয়ন ডলারের ফল রপ্তানি করেছে বাংলাদেশ: বাণিজ্যমন্ত্রী।"
+    }
+   ],
+   "what_happened": [
+    "২০২৫-২৬ অর্থবছরে ১২৬.৩৫ মিলিয়ন ডলারের ফল রপ্তানি করেছে বাংলাদেশ: বাণিজ্যমন্ত্রী।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+    },
+    {
+     "q": "Bangladesh exported fruits worth $______ million in the ২০২৫-২৬ fiscal year, Commerce Minister Khandaker Abdul Muktadir told parliament today (১৫ নভেম্বর). — Which number goes in the blank?",
+     "a": "১২৬.৩৫ million"
+    }
+   ],
+   "recall_cards": [],
+   "keywords": [
+    "bangladesh",
+    "exports",
+    "fruits",
+    "worth",
+    "million"
+   ],
+   "detail": "২০২৫-২৬ অর্থবছরে ১২৬.৩৫ মিলিয়ন ডলারের ফল রপ্তানি করেছে বাংলাদেশ: বাণিজ্যমন্ত্রী।"
+  },
+  "CA09": {
+   "headline": "যে ৫ কারণে এআই থেকে পাওয়া 'মাসআলা' গ্রহণ করা যাবে না",
+   "image_url": "",
+   "summary": "গবেষক ওমর আমের চ্যাটজিপিটি ও বার্ডের (জেমিনি) মতো কৃত্রিম বুদ্ধিমত্তা মডেলের সামনে ৩০টি ধর্মীয় প্রশ্ন রাখেন। এআই-এর ধর্মীয় বিধান গ্রহণযোগ্য না হওয়ার প্রধান ৫টি কারণ তুলে ধরা হয়েছে।",
+   "why_it_matters": "বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।",
+   "exam_facts": "গবেষক ওমর আমের চ্যাটজিপিটি ও বার্ডের (জেমিনি) মতো কৃত্রিম বুদ্ধিমত্তা মডেলের সামনে ৩০টি ধর্মীয় প্রশ্ন রাখেন। এআই-এর ধর্মীয় বিধান গ্রহণযোগ্য না হওয়ার প্রধান ৫টি কারণ তুলে ধরা হয়েছে।",
+   "key_people": "",
+   "figures": "৫; ৩০; ৩০; ৫; ৫",
+   "one_liner": "যে ৫ কারণে এআই থেকে পাওয়া 'মাসআলা' গ্রহণ করা যাবে না। গবেষক ওমর আমের চ্যাটজিপিটি ও বার্ডের (জেমিনি) মতো কৃত্রিম বুদ্ধিমত্তা মডেলের সামনে ৩০টি ধর্মীয় প্রশ্ন রাখেন।",
+   "key_facts": [
+    {
+     "label": "এটি কবে প্রকাশিত হয়েছে?",
+     "value": "১৬ নভেম্বর ২০২৬",
+     "original": "যে ৫ কারণে এআই থেকে পাওয়া 'মাসআলা' গ্রহণ করা যাবে না।"
+    }
+   ],
+   "what_happened": [
+    "গবেষক ওমর আমের চ্যাটজিপিটি ও বার্ডের (জেমিনি) মতো কৃত্রিম বুদ্ধিমত্তা মডেলের সামনে ৩০টি ধর্মীয় প্রশ্ন রাখেন।",
+    "এআই-এর ধর্মীয় বিধান গ্রহণযোগ্য না হওয়ার প্রধান ৫টি কারণ দেওয়া হলো।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।"
+    },
+    {
+     "q": "যে ______ কারণে এআই থেকে পাওয়া ‘মাসআলা’ গ্রহণ করা যাবে না— শূন্যস্থানে কোন সংখ্যাটি বসবে?",
+     "a": "৫"
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "গবেষক ওমর আমের চ্যাটজিপিটি ও বার্ডের (জেমিনি) মতো কৃত্রিম বুদ্ধিমত্তা মডেলের সামনে ______টি ধর্মীয় প্রশ্ন রাখেন।",
+     "answer": "৫"
+    },
+    {
+     "cloze": "এআই-এর ধর্মীয় বিধান গ্রহণযোগ্য না হওয়ার প্রধান ______টি কারণ দেওয়া হলো।",
+     "answer": "৩০"
+    }
+   ],
+   "keywords": [
+    "কারণে",
+    "থেকে",
+    "পাওয়া",
+    "মাসআলা",
+    "গ্রহণ"
+   ],
+   "detail": "গবেষক ওমর আমের চ্যাটজিপিটি ও বার্ডের (জেমিনি) মতো কৃত্রিম বুদ্ধিমত্তা মডেলের সামনে ৩০টি ধর্মীয় প্রশ্ন রাখেন। এআই-এর ধর্মীয় বিধান গ্রহণযোগ্য না হওয়ার প্রধান ৫টি কারণ তুলে ধরা হয়েছে।"
+  },
+  "CA10": {
+   "headline": "প্রথম চার মাসে এডিপি ব্যয় রেকর্ড সর্বনিম্ন ৬.৫৩ শতাংশ",
+   "image_url": "",
+   "summary": "প্রথম চার মাসে বাজেটের মাত্র ৬.৫৩ শতাংশ ব্যয় হয়েছে। স্থানীয় সরকার বিভাগের বাস্তবায়নের হার ২০.৭৪ শতাংশ হয়েছে। বৈদেশিক মন্ত্রণালয় ১.৮৫ বিলিয়ন টাকায় দাঁড়িয়েছে। জুলাই-অক্টোবরে বাজেটের ৬.৫৩% ব্যয় হয়েছে। অক্টোবরে ব্যয় ৮১.৪২ বিলিয়ন টাকায় দাঁড়িয়েছে।",
+   "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+   "exam_facts": "প্রথম চার মাসে বাজেটের মাত্র ৬.৫৩ শতাংশ ব্যয় হয়েছে। স্থানীয় সরকার বিভাগের বাস্তবায়নের হার ২০.৭৪ শতাংশ হয়েছে। বৈদেশিক মন্ত্রণালয় ১.৮৫ বিলিয়ন টাকায় দাঁড়িয়েছে। জুলাই-অক্টোবরে বাজেটের ৬.৫৩% ব্যয় হয়েছে। অক্টোবরে ব্যয় ৮১.৪২ বিলিয়ন টাকায় দাঁড়িয়েছে।",
+   "key_people": "",
+   "figures": "৬.৫৩ শতাংশ; ২০.৭৪ শতাংশ; ১.৮৫ বিলিয়ন টাকা; ৬.৫৩%; ৮১.৪২ বিলিয়ন টাকা",
+   "one_liner": "প্রথম চার মাসে বাজেটের মাত্র ৬.৫৩ শতাংশ ব্যয় হয়েছে। স্থানীয় সরকার বিভাগের বাস্তবায়নের হার ২০.৭৪ শতাংশ হয়েছে।",
+   "key_facts": [
+    {
+     "label": "বাজেট কত?",
+     "value": "৬.৫৩ শতাংশ",
+     "original": "প্রথম চার মাসে বাজেটের মাত্র ৬.৫৩ শতাংশ ব্যয় হয়েছে।"
+    },
+    {
+     "label": "স্থানীয় সরকার বিভাগের বাস্তবায়নের হার কত?",
+     "value": "২০.৭৪ শতাংশ",
+     "original": "স্থানীয় সরকার বিভাগের বাস্তবায়নের হার ২০.৭৪ শতাংশ হয়েছে।"
+    },
+    {
+     "label": "বৈদেশিক মন্ত্রণালয়ের পাঁচ প্রকল্পের জন্য কত ছিল?",
+     "value": "১.৮৫ বিলিয়ন টাকা",
+     "original": "বৈদেশিক মন্ত্রণালয় ১.৮৫ বিলিয়ন টাকায় দাঁড়িয়েছে।"
+    },
+    {
+     "label": "জুলাই-অক্টোবরে বাজেটের কত ব্যয় হয়েছে?",
+     "value": "৬.৫৩%",
+     "original": "জুলাই-অক্টোবরে বাজেটের ৬.৫৩% ব্যয় হয়েছে।"
+    }
+   ],
+   "what_happened": [
+    "প্রথম চার মাসে বাজেটের মাত্র ৬.৫৩ শতাংশ ব্যয় হয়েছে।",
+    "স্থানীয় সরকার বিভাগের বাস্তবায়নের হার ২০.৭৪ শতাংশ হয়েছে।",
+    "বৈদেশিক মন্ত্রণালয় ১.৮৫ বিলিয়ন টাকায় দাঁড়িয়েছে।",
+    "জুলাই-অক্টোবরে বাজেটের ৬.৫৩% ব্যয় হয়েছে।",
+    "অক্টোবরে ব্যয় ৮১.৪২ বিলিয়ন টাকায় দাঁড়িয়েছে।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+    },
+    {
+     "q": "Bangladesh’s Annual Development Programme (ADP) has recorded its slowest-ever start, with just ______ percent of the budget spent in the first four months of the ২০২৬-২৭ fiscal year. — Which number goes in the blank?",
+     "a": "৬.৫৩ percent"
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "প্রথম চার মাসে বাজেটের মাত্র ______ ব্যয় হয়েছে।",
+     "answer": "৬.৫৩ শতাংশ"
+    },
+    {
+     "cloze": "স্থানীয় সরকার বিভাগের বাস্তবায়নের হার ______ হয়েছে।",
+     "answer": "২০.৭৪ শতাংশ"
+    }
+   ],
+   "keywords": [
+    "spending",
+    "hits",
+    "historic",
+    "four",
+    "months"
+   ],
+   "detail": "প্রথম চার মাসে বাজেটের মাত্র ৬.৫৩ শতাংশ ব্যয় হয়েছে। স্থানীয় সরকার বিভাগের বাস্তবায়নের হার ২০.৭৪ শতাংশ হয়েছে। বৈদেশিক মন্ত্রণালয় ১.৮৫ বিলিয়ন টাকায় দাঁড়িয়েছে। জুলাই-অক্টোবরে বাজেটের ৬.৫৩% ব্যয় হয়েছে। অক্টোবরে ব্যয় ৮১.৪২ বিলিয়ন টাকায় দাঁড়িয়েছে।"
+  },
+  "CA11": {
+   "headline": "যুদ্ধের মেঘে ঢাকা পড়েছে সৌদি আরবের তেল-পরবর্তী ভবিষ্যৎ",
+   "image_url": "",
+   "summary": "যুদ্ধের মেঘে ঢাকা পড়েছে সৌদি আরবের তেল-পরবর্তী ভবিষ্যৎ।",
+   "why_it_matters": "প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।",
+   "exam_facts": "যুদ্ধের মেঘে ঢাকা পড়েছে সৌদি আরবের তেল-পরবর্তী ভবিষ্যৎ।",
+   "key_people": "",
+   "figures": "প্রকাশিত ১৭ নভেম্বর ২০২৬.",
+   "one_liner": "যুদ্ধের মেঘে ঢাকা পড়েছে সৌদি আরবের তেল-পরবর্তী ভবিষ্যৎ।",
+   "key_facts": [
+    {
+     "label": "এটি কবে প্রকাশিত হয়েছে?",
+     "value": "১৭ নভেম্বর ২০২৬",
+     "original": "যুদ্ধের মেঘে ঢাকা পড়েছে সৌদি আরবের তেল-পরবর্তী ভবিষ্যৎ।"
+    }
+   ],
+   "what_happened": [
+    "যুদ্ধের মেঘে ঢাকা পড়েছে সৌদি আরবের তেল-পরবর্তী ভবিষ্যৎ।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।"
+    },
+    {
+     "q": "Bangladesh–Malaysia labour migration: Can the new initiative break the cycle of exploitation কী (১৭ নভেম্বর ২০২৬ অনুযায়ী)?",
+     "a": "Bangladesh–Malaysia labour migration: Can the new initiative break the cycle of exploitation?"
+    }
+   ],
+   "recall_cards": [],
+   "keywords": [
+    "clouds",
+    "saudi",
+    "arabia",
+    "post",
+    "future"
+   ],
+   "detail": "যুদ্ধের মেঘে ঢাকা পড়েছে সৌদি আরবের তেল-পরবর্তী ভবিষ্যৎ।"
+  },
+  "CA12": {
+   "headline": "সিওপি৩১ খসড়া চুক্তিতে জীবাশ্ম জ্বালানি থেকে দ্রুত সরে আসার আহ্বান জানানো হয়েছে।",
+   "image_url": "",
+   "summary": "সিওপি৩১ খসড়া চুক্তিতে জীবাশ্ম জ্বালানি থেকে দ্রুত সরে আসার আহ্বান জানানো হয়েছে।",
+   "why_it_matters": "আন্তর্জাতিক সংস্থার সিদ্ধান্ত বাংলাদেশের অর্থনীতি ও কূটনীতির সঙ্গে যুক্ত বলে পরীক্ষায় আসে।",
+   "exam_facts": "সিওপি৩১ খসড়া চুক্তিতে জীবাশ্ম জ্বালানি থেকে দ্রুত সরে আসার আহ্বান জানানো হয়েছে।",
+   "key_people": "",
+   "figures": "৩১",
+   "one_liner": "সিওপি৩১ খসড়া চুক্তিতে জীবাশ্ম জ্বালানি থেকে দ্রুত সরে আসার আহ্বান জানানো হয়েছে।",
+   "key_facts": [
+    {
+     "label": "এটি কবে প্রকাশিত হয়েছে?",
+     "value": "১৭ নভেম্বর ২০২৬",
+     "original": "সিওপি৩১ খসড়া চুক্তিতে জীবাশ্ম জ্বালানি থেকে দ্রুত সরে আসার আহ্বান জানানো হয়েছে।"
+    }
+   ],
+   "what_happened": [
+    "সিওপি৩১ খসড়া চুক্তিতে জীবাশ্ম জ্বালানি থেকে দ্রুত সরে আসার আহ্বান জানানো হয়েছে।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] আন্তর্জাতিক সংস্থার সিদ্ধান্ত বাংলাদেশের অর্থনীতি ও কূটনীতির সঙ্গে যুক্ত বলে পরীক্ষায় আসে।"
+    },
+    {
+     "q": "COP৩১ SUMMIT: Draft deal calls for faster ‘action’ to exit fossil fuels কী (১৭ নভেম্বর ২০২৬ অনুযায়ী)?",
+     "a": "COP৩১ SUMMIT: Draft deal calls for faster ‘action’ to exit fossil fuels"
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "সিওপি______ খসড়া চুক্তিতে জীবাশ্ম জ্বালানি থেকে দ্রুত সরে আসার আহ্বান জানানো হয়েছে।",
+     "answer": "৩১"
+    }
+   ],
+   "keywords": [
+    "cop৩১",
+    "summit",
+    "draft",
+    "deal",
+    "calls"
+   ],
+   "detail": "সিওপি৩১ খসড়া চুক্তিতে জীবাশ্ম জ্বালানি থেকে দ্রুত সরে আসার আহ্বান জানানো হয়েছে।"
+  },
+  "CA13": {
+   "headline": "রপ্তানি বাণিজ্যে সাইবার জালিয়াতির ঝুঁকি, সতর্ক থাকতে যেসব পরামর্শ দিল বাংলাদেশ ব্যাংক",
+   "image_url": "",
+   "summary": "রপ্তানি বাণিজ্যে সাইবার জালিয়াতি থেকে সতর্ক থাকার পরামর্শ দিয়েছে বাংলাদেশ ব্যাংক। বাংলাদেশ ব্যাংক বলছে, ই-মেইল ও অন্যান্য ডিজিটাল মাধ্যমে ক্রেতা-বিক্রেতার মধ্যে তথ্য ও নথি আদান-প্রদানের সুযোগ নিয়ে রপ্তানি নথি পরিবর্তন এবং অর্থ পরিশোধের নির্দেশনায় জালিয়াতির ঝুঁকি তৈরি হচ্ছে। আজ সোমবার বাংলাদেশ ব্যাংকের বৈদেশিক মুদ্রানীতি বিভাগ এ বিষয়ে একটি প্রজ্ঞাপন জারি করেছে।",
+   "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+   "exam_facts": "রপ্তানি বাণিজ্যে সাইবার জালিয়াতি থেকে সতর্ক থাকার পরামর্শ দিয়েছে বাংলাদেশ ব্যাংক। বাংলাদেশ ব্যাংক বলছে, ই-মেইল ও অন্যান্য ডিজিটাল মাধ্যমে ক্রেতা-বিক্রেতার মধ্যে তথ্য ও নথি আদান-প্রদানের সুযোগ নিয়ে রপ্তানি নথি পরিবর্তন এবং অর্থ পরিশোধের নির্দেশনায় জালিয়াতির ঝুঁকি তৈরি হচ্ছে। আজ সোমবার বাংলাদেশ ব্যাংকের বৈদেশিক মুদ্রানীতি বিভাগ এ বিষয়ে একটি প্রজ্ঞাপন জারি করেছে।",
+   "key_people": "",
+   "figures": "প্রকাশিত ১৬ নভেম্বর ২০২৬.",
+   "one_liner": "রপ্তানি বাণিজ্যে সাইবার জালিয়াতি থেকে সতর্ক থাকার পরামর্শ দিয়েছে বাংলাদেশ ব্যাংক। বাংলাদেশ ব্যাংক বলছে, ই-মেইল ও অন্যান্য ডিজিটাল মাধ্যমে ক্রেতা-বিক্রেতার মধ্যে তথ্য ও নথি আদান-প্রদানের সুযোগ নিয়ে রপ্তানি নথি পরিবর্তন এবং অর্থ পরিশোধের নির্দেশনায় জালিয়াতির ঝুঁকি তৈরি হচ্ছে।",
+   "key_facts": [
+    {
+     "label": "এটি কবে প্রকাশিত হয়েছে?",
+     "value": "১৬ নভেম্বর ২০২৬",
+     "original": "রপ্তানি বাণিজ্যে সাইবার জালিয়াতি থেকে সতর্ক থাকার পরামর্শ দিয়েছে বাংলাদেশ ব্যাংক। বাংলাদেশ ব্যাংক বলছে, ই-মেইল ও অন্যান্য ডিজিটাল মাধ্যমে ক্রেতা-বিক্রেতার মধ্যে তথ্য ও নথি আদান-প্রদানের সুযোগ নিয়ে রপ্তানি নথি পরিবর্তন এবং অর্থ পরিশোধের নির্দেশনায় জালিয়াতির ঝুঁকি তৈরি হচ্ছে।"
+    }
+   ],
+   "what_happened": [
+    "রপ্তানি বাণিজ্যে সাইবার জালিয়াতি থেকে সতর্ক থাকার পরামর্শ দিয়েছে বাংলাদেশ ব্যাংক।",
+    "বাংলাদেশ ব্যাংক বলছে, ই-মেইল ও অন্যান্য ডিজিটাল মাধ্যমে ক্রেতা-বিক্রেতার মধ্যে তথ্য ও নথি আদান-প্রদানের সুযোগ নিয়ে রপ্তানি নথি পরিবর্তন এবং অর্থ পরিশোধের নির্দেশনায় জালিয়াতির ঝুঁকি তৈরি হচ্ছে।",
+    "আজ সোমবার বাংলাদেশ ব্যাংকের বৈদেশিক মুদ্রানীতি বিভাগ এ বিষয়ে একটি প্রজ্ঞাপন জারি করেছে।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+    },
+    {
+     "q": "রপ্তানি বাণিজ্যে সাইবার জালিয়াতির ঝুঁকি, সতর্ক থাকতে যেসব পরামর্শ দিল বাংলাদেশ ব্যাংক কী (১৬ নভেম্বর ২০২৬ অনুযায়ী)?",
+     "a": "রপ্তানি বাণিজ্যে সাইবার জালিয়াতির ঝুঁকি, সতর্ক থাকতে যেসব পরামর্শ দিল বাংলাদেশ ব্যাংক"
+    }
+   ],
+   "recall_cards": [],
+   "keywords": [
+    "রপ্তানি",
+    "বাণিজ্যে",
+    "সাইবার",
+    "জালিয়াতির",
+    "ঝুঁকি"
+   ],
+   "detail": "রপ্তানি বাণিজ্যে সাইবার জালিয়াতি থেকে সতর্ক থাকার পরামর্শ দিয়েছে বাংলাদেশ ব্যাংক। বাংলাদেশ ব্যাংক বলছে, ই-মেইল ও অন্যান্য ডিজিটাল মাধ্যমে ক্রেতা-বিক্রেতার মধ্যে তথ্য ও নথি আদান-প্রদানের সুযোগ নিয়ে রপ্তানি নথি পরিবর্তন এবং অর্থ পরিশোধের নির্দেশনায় জালিয়াতির ঝুঁকি তৈরি হচ্ছে। আজ সোমবার বাংলাদেশ ব্যাংকের বৈদেশিক মুদ্রানীতি বিভাগ এ বিষয়ে একটি প্রজ্ঞাপন জারি করেছে।"
+  },
+  "CA14": {
+   "headline": "বাংলাদেশে লাখ লাখ ক্ষুদ্র প্রতিষ্ঠান, তবু রপ্তানিকারক এত কম কেন?",
+   "image_url": "",
+   "summary": "২০২৪ সালের অর্থনৈতিক আদমশুমারিতে ১১.৭ মিলিয়ন অর্থনৈতিক ইউনিট গণনা করা হয়েছে। রপ্তানিকারক প্রতিষ্ঠানের শেয়ার প্রায় ২৫% বলে অনুমান করা হয়েছে। বিশ্বব্যাংকের তথ্য অনুযায়ী, রপ্তানিকারক প্রতিষ্ঠানের শেয়ার প্রায় এক দশকে ২৫% থেকে ১৩%-এ নেমেছে। রপ্তানিকারক এমএসএমই বেড়ে ৫২,৮৪৯ হয়েছে। গড় হার ২৮% হয়েছে।",
+   "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+   "exam_facts": "২০২৪ সালের অর্থনৈতিক আদমশুমারিতে ১১.৭ মিলিয়ন অর্থনৈতিক ইউনিট গণনা করা হয়েছে। রপ্তানিকারক প্রতিষ্ঠানের শেয়ার প্রায় ২৫% বলে অনুমান করা হয়েছে। বিশ্বব্যাংকের তথ্য অনুযায়ী, রপ্তানিকারক প্রতিষ্ঠানের শেয়ার প্রায় এক দশকে ২৫% থেকে ১৩%-এ নেমেছে। রপ্তানিকারক এমএসএমই বেড়ে ৫২,৮৪৯ হয়েছে। গড় হার ২৮% হয়েছে।",
+   "key_people": "",
+   "figures": "১১.৭ মিলিয়ন; ২৫%; ২৫%; ৫২,৮৪৯; ২৮%",
+   "one_liner": "বাংলাদেশে লাখ লাখ ক্ষুদ্র প্রতিষ্ঠান, তবু রপ্তানিকারক এত কম কেন? ২০২৪ সালের অর্থনৈতিক আদমশুমারিতে ১১.৭ মিলিয়ন অর্থনৈতিক ইউনিট গণনা করা হয়েছে।",
+   "key_facts": [
+    {
+     "label": "অর্থনৈতিক আদমশুমারি কতটি?",
+     "value": "১১.৭ মিলিয়ন",
+     "original": "২০২৪ সালের অর্থনৈতিক আদমশুমারিতে ১১.৭ মিলিয়ন অর্থনৈতিক ইউনিট গণনা করা হয়েছে।"
+    },
+    {
+     "label": "অনুমান শেয়ার কত?",
+     "value": "প্রায় ২৫%",
+     "original": "রপ্তানিকারক প্রতিষ্ঠানের শেয়ার প্রায় ২৫% বলে অনুমান করা হয়েছে।"
+    },
+    {
+     "label": "রপ্তানিকারক প্রতিষ্ঠানের শেয়ার কত থেকে কমেছে?",
+     "value": "২৫%",
+     "original": "বিশ্বব্যাংকের তথ্য অনুযায়ী, রপ্তানিকারক প্রতিষ্ঠানের শেয়ার প্রায় এক দশকে ২৫% থেকে ১৩%-এ নেমেছে।"
+    },
+    {
+     "label": "গড় হার কত?",
+     "value": "২৮%",
+     "original": "গড় হার ২৮% হয়েছে।"
+    }
+   ],
+   "what_happened": [
+    "২০২৪ সালের অর্থনৈতিক আদমশুমারিতে ১১.৭ মিলিয়ন অর্থনৈতিক ইউনিট গণনা করা হয়েছে।",
+    "রপ্তানিকারক প্রতিষ্ঠানের শেয়ার প্রায় ২৫% বলে অনুমান করা হয়েছে।",
+    "বিশ্বব্যাংকের তথ্য অনুযায়ী, রপ্তানিকারক প্রতিষ্ঠানের শেয়ার প্রায় এক দশকে ২৫% থেকে ১৩%-এ নেমেছে।",
+    "রপ্তানিকারক এমএসএমই বেড়ে ৫২,৮৪৯ হয়েছে।",
+    "গড় হার ২৮% হয়েছে।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+    },
+    {
+     "q": "Bangladesh's ২০২৪ Economic Census counted ______ million economic units employing more than ৩০.৬ million people. — Which number goes in the blank?",
+     "a": "১১.৭ million"
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "২০২৪ সালের অর্থনৈতিক আদমশুমারিতে ______ অর্থনৈতিক ইউনিট গণনা করা হয়েছে।",
+     "answer": "১১.৭ মিলিয়ন"
+    },
+    {
+     "cloze": "রপ্তানিকারক প্রতিষ্ঠানের শেয়ার প্রায় ______ বলে অনুমান করা হয়েছে।",
+     "answer": "২৫%"
+    }
+   ],
+   "keywords": [
+    "bangladesh",
+    "millions",
+    "small",
+    "firms",
+    "become"
+   ],
+   "detail": "২০২৪ সালের অর্থনৈতিক আদমশুমারিতে ১১.৭ মিলিয়ন অর্থনৈতিক ইউনিট গণনা করা হয়েছে। রপ্তানিকারক প্রতিষ্ঠানের শেয়ার প্রায় ২৫% বলে অনুমান করা হয়েছে। বিশ্বব্যাংকের তথ্য অনুযায়ী, রপ্তানিকারক প্রতিষ্ঠানের শেয়ার প্রায় এক দশকে ২৫% থেকে ১৩%-এ নেমেছে। রপ্তানিকারক এমএসএমই বেড়ে ৫২,৮৪৯ হয়েছে। গড় হার ২৮% হয়েছে।"
+  },
+  "CA15": {
+   "headline": "১৯৭১-এর অখ্যাত নায়কেরা: অতীতকে বোঝা, ভবিষ্যৎ গড়া",
+   "image_url": "",
+   "summary": "মুক্তিযুদ্ধ, তার সমস্ত গৌরব নিয়ে, বাংলাদেশের রাজনীতি ও সমাজের বর্তমান বিভাজন দূর করার সাধারণ সেতু হিসেবে দাঁড়িয়েছে।",
+   "why_it_matters": "মতামত: মুক্তিযুদ্ধ, তার সমস্ত গৌরব নিয়ে, বাংলাদেশের রাজনীতি ও সমাজের বর্তমান বিভাজন দূর করার সাধারণ সেতু হিসেবে দাঁড়িয়েছে।",
+   "exam_facts": "মুক্তিযুদ্ধ, তার সমস্ত গৌরব নিয়ে, বাংলাদেশের রাজনীতি ও সমাজের বর্তমান বিভাজন দূর করার সাধারণ সেতু হিসেবে দাঁড়িয়েছে।",
+   "key_people": "",
+   "figures": "প্রকাশিত ১৫ নভেম্বর ২০২৬.",
+   "one_liner": "মুক্তিযুদ্ধ, তার সমস্ত গৌরব নিয়ে, বাংলাদেশের রাজনীতি ও সমাজের বর্তমান বিভাজন দূর করার সাধারণ সেতু হিসেবে দাঁড়িয়েছে।",
+   "key_facts": [
+    {
+     "label": "মতামতটি কোথায় প্রকাশিত হয়েছে?",
+     "value": "দ্য বিজনেস স্ট্যান্ডার্ড",
+     "original": "মুক্তিযুদ্ধ, তার সমস্ত গৌরব নিয়ে, বাংলাদেশের রাজনীতি ও সমাজের বর্তমান বিভাজন দূর করার সাধারণ সেতু হিসেবে দাঁড়িয়েছে।"
+    }
+   ],
+   "what_happened": [
+    "মুক্তিযুদ্ধ, তার সমস্ত গৌরব নিয়ে, বাংলাদেশের রাজনীতি ও সমাজের বর্তমান বিভাজন দূর করার সাধারণ সেতু হিসেবে দাঁড়িয়েছে।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই সম্পাদকীয়টি কোন বিষয়ে?",
+     "a": "১৯৭১-এর অখ্যাত নায়কেরা"
+    },
+    {
+     "q": "কোন প্রকাশনা এই সম্পাদকীয়টি প্রকাশ করেছে?",
+     "a": "The Business Standard"
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "এই সম্পাদকীয়ের মূল বক্তব্য ______।",
+     "answer": "The Liberation War, with all its glory, can serve as the common bridge needed to overcome the divisions that currently pervade Bangladesh’s politics and society."
+    },
+    {
+     "cloze": "এই সম্পাদকীয়টি প্রকাশ করেছে ______।",
+     "answer": "The Business Standard"
+    }
+   ],
+   "keywords": [
+    "unsung",
+    "heroes",
+    "১৯৭১",
+    "understanding",
+    "past"
+   ],
+   "detail": "মুক্তিযুদ্ধ, তার সমস্ত গৌরব নিয়ে, বাংলাদেশের রাজনীতি ও সমাজের বর্তমান বিভাজন দূর করার সাধারণ সেতু হিসেবে দাঁড়িয়েছে।"
   }
+ },
+ "mcqs": {
+  "1": {
+   "question": "‘decision’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "পোশাক",
+    "B": "সিদ্ধান্ত",
+    "C": "মজুরি",
+    "D": "শ্রমিক"
+   },
+   "explanation": "‘decision’ মানে সিদ্ধান্ত।"
+  },
+  "2": {
+   "question": "‘meeting’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "সভা",
+    "B": "বাজার",
+    "C": "কর্মসূচি",
+    "D": "পোশাক"
+   },
+   "explanation": "‘meeting’ মানে সভা।"
+  },
+  "3": {
+   "question": "‘garment’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "রাষ্ট্রপতি; সভাপতি",
+    "B": "তথ্য",
+    "C": "পোশাক",
+    "D": "বাড়ানো; বৃদ্ধি পাওয়া"
+   },
+   "explanation": "‘garment’ মানে পোশাক।"
+  },
+  "4": {
+   "question": "‘worker’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "পোশাক",
+    "B": "মজুরি",
+    "C": "শ্রমিক",
+    "D": "কর্মকর্তা"
+   },
+   "explanation": "‘worker’ মানে শ্রমিক।"
+  },
+  "5": {
+   "question": "‘debt’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "ঋণ",
+    "B": "পিছিয়ে দেওয়া",
+    "C": "মন্ত্রী",
+    "D": "খোঁজা; চাওয়া"
+   },
+   "explanation": "‘debt’ মানে ঋণ।"
+  },
+  "6": {
+   "question": "‘declare’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "পোশাক",
+    "B": "মজুরি",
+    "C": "ঘোষণা দেওয়া",
+    "D": "শ্রমিক"
+   },
+   "explanation": "‘declare’ মানে ঘোষণা দেওয়া।"
+  },
+  "7": {
+   "question": "‘wage’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "পোশাক",
+    "B": "সমর্থন করা",
+    "C": "দাবি করা",
+    "D": "মজুরি"
+   },
+   "explanation": "‘wage’ মানে মজুরি।"
+  },
+  "8": {
+   "question": "‘postpone’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "পিছিয়ে দেওয়া",
+    "B": "পোশাক",
+    "C": "মজুরি",
+    "D": "শ্রমিক"
+   },
+   "explanation": "‘postpone’ মানে পিছিয়ে দেওয়া।"
+  },
+  "9": {
+   "question": "‘state’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "পোশাক",
+    "B": "মজুরি",
+    "C": "শ্রমিক",
+    "D": "রাষ্ট্র"
+   },
+   "explanation": "‘state’ মানে রাষ্ট্র।"
+  },
+  "10": {
+   "question": "‘minister’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "পোশাক",
+    "B": "মজুরি",
+    "C": "শ্রমিক",
+    "D": "মন্ত্রী"
+   },
+   "explanation": "‘minister’ মানে মন্ত্রী।"
+  },
+  "11": {
+   "question": "‘prime minister’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "জলবায়ু পরিবর্তন",
+    "B": "কেন্দ্রীয় ব্যাংক",
+    "C": "নবায়নযোগ্য শক্তি",
+    "D": "প্রধানমন্ত্রী"
+   },
+   "explanation": "‘prime minister’ বলতে প্রধানমন্ত্রী বোঝায়।"
+  },
+  "12": {
+   "question": "‘renewable energy’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "নবায়নযোগ্য শক্তি",
+    "B": "জলবায়ু পরিবর্তন",
+    "C": "কেন্দ্রীয় ব্যাংক",
+    "D": "জলবায়ু অর্থায়ন"
+   },
+   "explanation": "‘renewable energy’ বলতে নবায়নযোগ্য শক্তি বোঝায়।"
+  },
+  "13": {
+   "question": "Bangladesh Bank sold $______ million from its foreign exchange reserves at টাকা১২৪.৫০ per dollar through an auction today (১৬ নভেম্বর), putting some downward pressure on the exchange rate. — Which number goes in the blank?",
+   "options": {
+    "A": "৯০ million",
+    "B": "১১০ million",
+    "C": "১০০ million",
+    "D": "১২০ million"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "14": {
+   "question": "Pakistan's consumer price inflation is expected to gradually ease towards medium-term target range of ______% to ৭% during financial year ২০২৭, the ⁠country's central bank said today (১৬ নভেম্বর). — Which number goes in the blank?",
+   "options": {
+    "A": "৬ %",
+    "B": "৭ %",
+    "C": "৫ %",
+    "D": "৪ %"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "15": {
+   "question": "According to a report released by the Implementation Monitoring and Evaluation Division (IMED) today (১৫ নভেম্বর), ministries and divisions spent টাকা______ crore between জুলাই and অক্টোবর against the annual development allocation. — Which number goes in the blank?",
+   "options": {
+    "A": "১৯,০০০ crore",
+    "B": "২১,০০০ crore",
+    "C": "২২,০০০ crore",
+    "D": "২০,১৬০ crore"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "16": {
+   "question": "Bangladesh's apparel shipments to the EU declined ______% year-on-year to €১৩.৪৮ billion in জানুয়ারি-সেপ্টেম্বর ২০২৬, compared with a ২.৪৬% fall in total EU apparel imports to €৭০.৭২ billion, according to Eurostat data compiled by Bangladesh Apparel Voice (BAV). — Which number goes in the blank?",
+   "options": {
+    "A": "১০.৭২ %",
+    "B": "১৩.১০ %",
+    "C": "১১.৯১ %",
+    "D": "১৪.৮৯ %"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "17": {
+   "question": "India recorded the next-biggest fall, at ______ percent, followed by Pakistan at ১০.২৯ percent. — Which number goes in the blank?",
+   "options": {
+    "A": "৯.৬২ percent",
+    "B": "১০.৬৯ percent",
+    "C": "১১.৭৬ percent",
+    "D": "১৩.৩৬ percent"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "18": {
+   "question": "Bangladesh's trade deficit stood at $______ billion in the fiscal ২০২৪-২৫, with the deficit with India alone amounting to $৭.৮৬ billion, Commerce Minister Khandaker Abdul Muktadir told parliament today (১৫ নভেম্বর). — Which number goes in the blank?",
+   "options": {
+    "A": "২১.৭৫ billion",
+    "B": "২৬.৫৯ billion",
+    "C": "৩০.২১ billion",
+    "D": "২৪.১৭ billion"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "19": {
+   "question": "Bangladesh imports pharmaceutical products from ______ countries, with India topping the list as the largest source of imported medicines worth টাকা১,২২৭.৪০ crore in the fiscal year ২০২৫-২৬, Commerce Minister Khandakar Abdul Muktadir told Parliament today (১৫ নভেম্বর). — Which number goes in the blank?",
+   "options": {
+    "A": "৬০",
+    "B": "৭২",
+    "C": "৮০",
+    "D": "৯০"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "20": {
+   "question": "Bangladesh exported fruits worth $______ million in the ২০২৫-২৬ fiscal year, Commerce Minister Khandaker Abdul Muktadir told parliament today (১৫ নভেম্বর). — Which number goes in the blank?",
+   "options": {
+    "A": "১১৩.৭২ million",
+    "B": "১২৬.৩৫ million",
+    "C": "১৩৮.৯৯ million",
+    "D": "১৫৭.৯৪ million"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "21": {
+   "question": "যে ______ কারণে এআই থেকে পাওয়া ‘মাসআলা’ গ্রহণ করা যাবে না— শূন্যস্থানে কোন সংখ্যাটি বসবে?",
+   "options": {
+    "A": "৬",
+    "B": "৭",
+    "C": "৪",
+    "D": "৫"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "22": {
+   "question": "Bangladesh’s Annual Development Programme (ADP) has recorded its slowest-ever start, with just ______ percent of the budget spent in the first four months of the ২০২৬-২৭ fiscal year. — Which number goes in the blank?",
+   "options": {
+    "A": "৫.৮৮ percent",
+    "B": "৬.৫৩ percent",
+    "C": "৭.১৮ percent",
+    "D": "৮.১৬ percent"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "23": {
+   "question": "Bangladesh's ২০২৪ Economic Census counted ______ million economic units employing more than ৩০.৬ million people. — Which number goes in the blank?",
+   "options": {
+    "A": "১০.৫ million",
+    "B": "১১.৭ million",
+    "C": "১২.৯ million",
+    "D": "১৪.৬ million"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "24": {
+   "question": "The rate eased somewhat after Bangladesh Bank sold $______ million through an auction last Thursday (১২ নভেম্বর). — Which number goes in the blank?",
+   "options": {
+    "A": "২০০ million",
+    "B": "১৯০ million",
+    "C": "২১০ million",
+    "D": "২২০ million"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "25": {
+   "question": "The implementation rate of the government's Annual Development Programme (ADP) fell to a record low of ______% in the first four months of the current fiscal year, as a cash crunch and a review of previously approved projects slowed development spending. — Which number goes in the blank?",
+   "options": {
+    "A": "৬.৫৩ %",
+    "B": "৫.৮৮ %",
+    "C": "৭.১৮ %",
+    "D": "৮.১৬ %"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  }
+ }
 }

@@ -1,4 +1,5 @@
 {
+  "contract_version": 1,
   "edition_date": "2026-11-27",
   "edition_day": "Friday",
   "coverage": "26 Nov 2026, 7:47 AM to 2026-11-27, 7:47 AM (Asia/Dhaka)",
@@ -12,391 +13,362 @@
   },
   "stories": [
     {
-      "article_date": "2026-11-27",
-      "category": "Editorial & Opinion",
-      "event_date": "2026-11-27",
-      "exam_facts": "The columnist notes that Bangladesh is among the world's most climate-vulnerable nations, with coastal communities threatened by saltwater intrusion, cyclones and storm surges, flash floods in haor regions and riverbank erosion in riverine areas. He says major cities such as Dhaka and Chattogram face uncontrolled urban growth, wetland encroachment, shrinking green spaces, traffic congestion, air pollution and rising urban temperatures. He says COP31 brought together global leaders, policymakers, scientists, development partners, business representatives and civil society organisations under the United Nations Framework Convention on Climate Change (UNFCCC), to strengthen collaboration and turn climate commitments into tangible action. The column begins its account of traditional adaptation with courtyard homes, porches, shaded transition areas, nearby materials and climate-conscious building orientations, and illustrates climate-resilient housing with a BRAC-built house for poor people in coastal areas. Note: the collected body text was truncated at 4,000 characters, so the column's later sections were not available to this writer.",
-      "exam_relevance": "Climate change, COP31, UNFCCC, climate-resilient architecture, urbanisation and disaster vulnerability in Bangladesh — core BCS/Bank topics on environment and Bangladesh affairs.",
-      "figures": "COP31 held 9–20 November 2026 in Antalya, Türkiye, under the UNFCCC",
-      "headline": "Building a climate-resilient Bangladesh: The role of architecture beyond COP31",
       "id": "CA01",
-      "key_people": "Dr Sajal Chowdhury, columnist; no other individuals are named in the collected text",
+      "headline": "Building a climate-resilient Bangladesh: The role of architecture beyond COP31",
+      "category": "Editorial & Opinion",
+      "image_url": "",
+      "event_date": "2026-11-26",
+      "article_date": "2026-11-26",
+      "summary": "In this context, the 2026 United Nations Climate Change Conference, known as COP31, is significant not only for Bangladesh's environmental and economic future, but also for its architectural movement, professional community and construction industry. At the same time, major cities such as Dhaka and Chattogram are grappling with the consequences of uncontrolled urban growth, wetland encroachment, shrinking green spaces, traffic congestion, air pollution and rising urban temperatures.",
+      "why_it_matters": "Key fact to remember: Building a climate-resilient Bangladesh: The role of architecture beyond COP31. This is the one to carry into BCS/Bank questions on current affairs.",
+      "exam_facts": "Held from 9 to 20 November 2026 in Antalya, Türkiye, COP31 brought together global leaders, policymakers, scientists, development partners, business representatives and civil society organisations under the United Nations Framework Convention on Climate Change (UNFCCC).",
+      "exam_relevance": "Editorial and opinion -- Focus Writing and BCS/Bank analysis material.",
+      "key_people": "",
+      "figures": "2026",
       "sources": [
         {
-          "date": "2026-11-27",
-          "headline": "Building a climate-resilient Bangladesh: The role of architecture beyond COP31",
           "publication": "The Business Standard",
+          "headline": "Building a climate-resilient Bangladesh: The role of architecture beyond COP31",
+          "date": "2026-11-26",
           "url": "https://www.tbsnews.net/thoughts/building-climate-resilient-bangladesh-role-architecture-beyond-cop31-1615416"
         }
       ],
-      "summary": "Columnist Dr Sajal Chowdhury argues COP31 gives Bangladesh a chance to put climate-responsive design at the heart of its cities. COP31 was held 9–20 November 2026 in Antalya, Türkiye. He says climate change is now a serious threat to the economy, public health, urbanisation and infrastructure, with rising seas, cyclones, floods, erosion, saltwater intrusion, droughts and heatwaves reshaping how people live — a climate-architecture hook for BCS/Bank.",
-      "why_it_matters": "The COP31 dates of 9–20 November 2026 in Antalya under the UNFCCC, and Bangladesh's standing as one of the world's most climate-vulnerable nations, are the exact facts for BCS/Bank questions on climate summits, and the column's architecture angle is the background for every follow-up story on climate-resilient housing and cities.",
-      "one_liner": "Columnist Dr Sajal Chowdhury argues COP31 gives Bangladesh a chance to put climate-responsive design at the heart of its cities.",
+      "one_liner": "Building a climate-resilient Bangladesh: The role of architecture beyond COP31.",
       "key_facts": [
         {
-          "label": "COP held 9–20 November 2026 in…",
-          "value": "31",
-          "original": "COP31 held 9–20 November 2026 in Antalya, Türkiye, under the UNFCCC"
-        },
-        {
-          "label": "The columnist notes that Bangladesh is…",
-          "value": "31",
-          "original": "The columnist notes that Bangladesh is among the world's most climate-vulnerable nations, with coastal communities threatened by saltwater intrusion, cyclones and storm surges, flash floods in haor regions and riverbank erosion in riverine areas. He says major cities such as Dhaka and Chattogram face uncontrolled urban growth, wetland encroachment, shrinking green spaces, traffic congestion, air pollution and rising urban temperatures. He says COP31 brought together global leaders, policymakers, scientists, development partners, business representatives and civil society organisations under the United Nations Framework Convention on Climate Change (UNFCCC), to strengthen collaboration and turn climate commitments into tangible action. The column begins its account of traditional adaptation with courtyard homes, porches, shaded transition areas, nearby materials and climate-conscious building orientations, and illustrates climate-resilient housing with a BRAC-built house for poor people in coastal areas. Note: the collected body text was truncated at 4,000 characters, so the column's later sections were not available to this writer"
+          "label": "When was this published?",
+          "value": "26 November 2026",
+          "original": "Published on 26 November 2026."
         }
       ],
       "what_happened": [
-        "COP31 was held 9–20 November 2026 in Antalya, Türkiye.",
-        "He says climate change is now a serious threat to the economy, public health, urbanisation and infrastructure,",
-        "with rising seas, cyclones, floods, erosion, saltwater intrusion, droughts and heatwaves reshaping how people live — a climate-architecture hook for BCS/Bank."
+        "Held from 9 to 20 November 2026 in Antalya, Türkiye, COP31 brought together global leaders, policymakers, scientists, development partners, business representatives and civil society organisations under the United Nations Framework Convention on Climate Change (UNFCCC).",
+        "In this context, the 2026 United Nations Climate Change Conference, known as COP31, is significant not only for Bangladesh's environmental and economic future, but also for its architectural movement, professional community and construction industry.",
+        "At the same time, major cities such as Dhaka and Chattogram are grappling with the consequences of uncontrolled urban growth, wetland encroachment, shrinking green spaces, traffic congestion, air pollution and rising urban temperatures."
       ],
       "exam_qa": [
         {
-          "q": "When and where was COP31 held?",
-          "a": "9-20 November 2026 in Antalya, Turkiye"
+          "q": "In this context, the 2026 United Nations Climate Change Conference, known as COP31, is কী?",
+          "a": "In this context, the 2026 United Nations Climate Change Conference, known as COP31, is significant not only for Bangladesh's environmental and economic future, but also for its architectural movement, professional community and construction industry."
         },
         {
-          "q": "Under which convention was COP31 held?",
-          "a": "The UNFCCC"
+          "q": "At the same time, major cities such as Dhaka and Chattogram are grappling with কী?",
+          "a": "At the same time, major cities such as Dhaka and Chattogram are grappling with the consequences of uncontrolled urban growth, wetland encroachment, shrinking green spaces, traffic congestion, air pollution and rising urban temperatures."
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Columnist Dr Sajal Chowdhury argues COP______ gives Bangladesh a chance to put climate-responsive design at the heart of its cities.",
-          "answer": "31"
+          "cloze": "Held from ______ to 20 November 2026 in Antalya, Türkiye, COP31 brought together global leaders, policymakers, scientists, development partners, business representatives and civil society organisations under the United Nations Framework Convention on Climate Change (UNFCCC).",
+          "answer": "9"
         },
         {
-          "cloze": "COP31 was held 9–______ in Antalya, Türkiye.",
-          "answer": "20 November 2026"
+          "cloze": "In this context, the ______ United Nations Climate Change Conference, known as COP31, is significant not only for Bangladesh's environmental and economic future, but also for its architectural movement, professional community and construction industry.",
+          "answer": "2026"
         }
       ],
       "keywords": [
-        "editorial & opinion",
         "building",
         "climate",
         "resilient",
         "bangladesh",
-        "role",
-        "architecture",
-        "beyond"
+        "role"
       ],
-      "detail": "Columnist Dr Sajal Chowdhury argues COP31 gives Bangladesh a chance to put climate-responsive design at the heart of its cities. COP31 was held 9–20 November 2026 in Antalya, Türkiye. He says climate change is now a serious threat to the economy, public health, urbanisation and infrastructure, with rising seas, cyclones, floods, erosion, saltwater intrusion, droughts and heatwaves reshaping how people live — a climate-architecture hook for BCS/Bank."
+      "detail": "Held from 9 to 20 November 2026 in Antalya, Türkiye, COP31 brought together global leaders, policymakers, scientists, development partners, business representatives and civil society organisations under the United Nations Framework Convention on Climate Change (UNFCCC). In this context, the 2026 United Nations Climate Change Conference, known as COP31, is significant not only for Bangladesh's environmental and economic future, but also for its architectural movement, professional community and construction industry. At the same time, major cities such as Dhaka and Chattogram are grappling with the consequences of uncontrolled urban growth, wetland encroachment, shrinking green spaces, traffic congestion, air pollution and rising urban temperatures."
     },
     {
-      "article_date": "2026-11-27",
-      "category": "Editorial & Opinion",
-      "event_date": "2026-11-27",
-      "exam_facts": "The editorial says Unilever Bangladesh removed more than 33,000 tonnes of plastic waste from the urban waste stream between June 2022 and April 2026, supplying recovered plastic to around 180 recycling centres. It says PRAN-RFL Group directly employs around 1,200 people in recycling and indirectly supports another 10,000 livelihoods. It says the FMCG sector can create jobs in plastic collection, recycling, innovative packaging, logistics, waste management and green manufacturing, including for small entrepreneurs, women and informal waste collectors. It says European and other international buyers increasingly prioritise recyclable packaging, responsible sourcing and environmentally sound manufacturing, and that Bangladesh could export jute-based packaging, recycled plastic products and eco-friendly household goods. It names the obstacles as high investment costs, inadequate recycling infrastructure, limited access to green financing and low consumer awareness, and says the government should introduce incentives for sustainable packaging, strengthen recycling facilities and encourage partnerships among FMCG companies, NGOs and local entrepreneurs.",
-      "exam_relevance": "FMCG industry, plastic recycling, green business, circular economy, export diversification and employment — BCS/Bank topics on Bangladesh's industry, environment and economy.",
-      "figures": "PRAN-RFL recycles approximately 69,000 tonnes of plastic a year; recycling saves more than Tk 40 billion a year; Unilever removed more than 33,000 tonnes of plastic waste, June 2022–April 2026, to around 180 recycling centres; PRAN-RFL employs around 1,200 directly and supports another 10,000 livelihoods indirectly",
-      "headline": "Sustainability of FMCG sector",
       "id": "CA02",
-      "key_people": "Wasim Akram, student, North South University (named as the article's author in the collected text)",
+      "headline": "Sustainability of FMCG sector",
+      "category": "Editorial & Opinion",
+      "image_url": "",
+      "event_date": "2026-11-26",
+      "article_date": "2026-11-26",
+      "summary": "The company estimates that its recycling operations save more than Tk 40 billion annually by reducing the need to import plastic's raw materials. As global markets increasingly shift towards sustainable production, adoption of green business practices is becoming not only an environmental responsibility but also an economic opportunity for Bangladesh.",
+      "why_it_matters": "Key fact to remember: Unilever Bangladesh reported that it removed more than 33,000 tonnes of plastic waste from the urban waste stream between June 2022 and April 2026, supplying recovered plastic to around 180 recycling centres. This is the one to carry into BCS/Bank questions on current affairs.",
+      "exam_facts": "Unilever Bangladesh reported that it removed more than 33,000 tonnes of plastic waste from the urban waste stream between June 2022 and April 2026, supplying recovered plastic to around 180 recycling centres. Sustainability of FMCG sector November 27, 2026 00:00:00 --> --> --> Bangladesh's fast-moving consumer goods (FMCG) industry plays a vital role in meeting consumers' everyday needs. Similarly, PRAN-RFL Group recycles approximately 69,000 tonnes of plastic annually, directly employing around 1,200 people and indirectly supporting another 10,000 livelihoods.",
+      "exam_relevance": "Editorial and opinion -- Focus Writing and BCS/Bank analysis material.",
+      "key_people": "",
+      "figures": "33,000 tonnes; 69,000 tonnes; Tk 40 billion",
       "sources": [
         {
-          "date": "2026-11-27",
-          "headline": "Sustainability of FMCG sector",
           "publication": "The Financial Express",
+          "headline": "Sustainability of FMCG sector",
+          "date": "2026-11-26",
           "url": "https://today.thefinancialexpress.com.bd/editorial/sustainability-of-fmcg-sector-1795704205"
         }
       ],
-      "summary": "The editorial argues sustainability is a competitive strategy, not an added cost, for Bangladesh's FMCG industry. PRAN-RFL recycles about 69,000 tonnes of plastic a year, which it says saves over Tk 40 billion annually by cutting raw-material imports. Plastic packaging and rising waste have created major environmental challenges, while green practices can cut costs, create jobs, save foreign currency and open export markets — an industry-and-environment hook for BCS/Bank.",
-      "why_it_matters": "The 69,000-tonne recycling figure, the Tk 40 billion saving and the 33,000 tonnes Unilever removed are the exact numbers for BCS/Bank questions on plastic waste and green industry, and the editorial's export case for jute-based and recycled packaging is the background for every follow-up story on diversifying beyond garments.",
-      "one_liner": "The editorial argues sustainability is a competitive strategy, not an added cost, for Bangladesh's FMCG industry.",
+      "one_liner": "Unilever Bangladesh reported that it removed more than 33,000 tonnes of plastic waste from the urban waste stream between June 2022 and April 2026, supplying recovered plastic to around 180 recycling centres.",
       "key_facts": [
         {
-          "label": "PRAN-RFL recycles approximately tonnes of plastic…",
-          "value": "69,000",
-          "original": "PRAN-RFL recycles approximately 69,000 tonnes of plastic a year"
+          "label": "How much does PRAN-RFL Group recycles approximately get?",
+          "value": "Around 69,000 tonnes",
+          "original": "Similarly, PRAN-RFL Group recycles approximately 69,000 tonnes of plastic annually, directly employing around 1,200 people and indirectly supporting another 10,000 livelihoods."
         },
         {
-          "label": "recycling saves more than a year",
+          "label": "What is the estimates that its recycling operations save?",
           "value": "Tk 40 billion",
-          "original": "recycling saves more than Tk 40 billion a year"
-        },
-        {
-          "label": "Unilever removed more than tonnes of…",
-          "value": "33,000",
-          "original": "Unilever removed more than 33,000 tonnes of plastic waste, June 2022–April 2026, to around 180 recycling centres"
-        },
-        {
-          "label": "PRAN-RFL employs around directly and supports…",
-          "value": "1,200",
-          "original": "PRAN-RFL employs around 1,200 directly and supports another 10,000 livelihoods indirectly"
+          "original": "The company estimates that its recycling operations save more than Tk 40 billion annually by reducing the need to import plastic's raw materials."
         }
       ],
       "what_happened": [
-        "PRAN-RFL recycles about 69,000 tonnes of plastic a year, which it says saves over Tk 40 billion annually by cutting raw-material imports.",
-        "Plastic packaging and rising waste have created major environmental challenges, while green practices can cut costs,",
-        "create jobs, save foreign currency and open export markets — an industry-and-environment hook for BCS/Bank."
+        "Unilever Bangladesh reported that it removed more than 33,000 tonnes of plastic waste from the urban waste stream between June 2022 and April 2026, supplying recovered plastic to around 180 recycling centres.",
+        "Sustainability of FMCG sector November 27, 2026 00:00:00 --> --> --> Bangladesh's fast-moving consumer goods (FMCG) industry plays a vital role in meeting consumers' everyday needs.",
+        "Similarly, PRAN-RFL Group recycles approximately 69,000 tonnes of plastic annually, directly employing around 1,200 people and indirectly supporting another 10,000 livelihoods.",
+        "The company estimates that its recycling operations save more than Tk 40 billion annually by reducing the need to import plastic's raw materials.",
+        "As global markets increasingly shift towards sustainable production, adoption of green business practices is becoming not only an environmental responsibility but also an economic opportunity for Bangladesh."
       ],
       "exam_qa": [
         {
-          "q": "How much plastic does PRAN-RFL recycle a year?",
-          "a": "About 69,000 tonnes"
+          "q": "Unilever Bangladesh reported that it removed more than ______ tonnes of plastic waste from the urban waste stream between June 2022 and April 2026, supplying recovered plastic to around 180 recycling centres. — Which number goes in the blank?",
+          "a": "33,000 tonnes"
         },
         {
-          "q": "How much plastic waste did Unilever remove between June 2022 and April 2026?",
-          "a": "More than 33,000 tonnes"
+          "q": "Similarly, PRAN-RFL Group recycles approximately ______ tonnes of plastic annually, directly employing around 1,200 people and indirectly supporting another 10,000 livelihoods. — Which number goes in the blank?",
+          "a": "69,000 tonnes"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "PRAN-RFL recycles about ______ tonnes of plastic a year, which it says saves over Tk 40 billion annually by cutting raw-material imports.",
-          "answer": "69,000"
+          "cloze": "Unilever Bangladesh reported that it removed more than ______ of plastic waste from the urban waste stream between June 2022 and April 2026, supplying recovered plastic to around 180 recycling centres.",
+          "answer": "33,000 tonnes"
+        },
+        {
+          "cloze": "Sustainability of FMCG sector November ______ 2026 00:00:00 --> --> --> Bangladesh's fast-moving consumer goods (FMCG) industry plays a vital role in meeting consumers' everyday needs.",
+          "answer": "27,"
         }
       ],
       "keywords": [
-        "editorial & opinion",
         "sustainability",
         "fmcg",
         "sector"
       ],
-      "detail": "The editorial argues sustainability is a competitive strategy, not an added cost, for Bangladesh's FMCG industry. PRAN-RFL recycles about 69,000 tonnes of plastic a year, which it says saves over Tk 40 billion annually by cutting raw-material imports. Plastic packaging and rising waste have created major environmental challenges, while green practices can cut costs, create jobs, save foreign currency and open export markets — an industry-and-environment hook for BCS/Bank."
+      "detail": "Unilever Bangladesh reported that it removed more than 33,000 tonnes of plastic waste from the urban waste stream between June 2022 and April 2026, supplying recovered plastic to around 180 recycling centres. Sustainability of FMCG sector November 27, 2026 00:00:00 --> --> --> Bangladesh's fast-moving consumer goods (FMCG) industry plays a vital role in meeting consumers' everyday needs. Similarly, PRAN-RFL Group recycles approximately 69,000 tonnes of plastic annually, directly employing around 1,200 people and indirectly supporting another 10,000 livelihoods. The company estimates that its recycling operations save more than Tk 40 billion annually by reducing the need to import plastic's raw materials. As global markets increasingly shift towards sustainable production, adoption of green business practices is becoming not only an environmental responsibility but also an economic opportunity for Bangladesh."
     },
     {
-      "article_date": "2026-11-26",
-      "category": "Bangladesh",
-      "event_date": "2026-11-26",
-      "exam_facts": "The agreement was signed by Gitanjali Singh, Representative of UN Women, and Ivo Freijsen, Representative of UNHCR, and establishes a framework for cooperation through 2028. The collaboration will focus on further integrating gender equality and protection into humanitarian planning and services; increasing women's representation and participation in camp governance and decision-making; enhancing support for Rohingya women-led groups; and expanding opportunities for education, skills development, livelihoods and leadership. UNHCR and UN Women will work with humanitarian actors, government counterparts, refugee volunteers and community leaders to strengthen capacities on refugee protection and gender equality, challenge harmful gender norms and promote positive masculinities, and jointly advocate for policies and programmes responding to the needs of women, girls, men and boys. The signing comes during the 16 Days of Activism against Gender-Based Violence, and follows the recent International Court of Justice ruling on The Gambia vs Myanmar, after which the agencies echoed the UN Secretary-General's statement. The MoU builds on the two agencies' long-standing partnership and supports the Global Compact on Refugees and the Inter-Agency Standing Committee's Gender Equality and Women's Empowerment Agenda.",
-      "exam_relevance": "Rohingya refugees, UN Women, UNHCR, gender-responsive humanitarian response, Global Compact on Refugees — core BCS/Bank topics on refugees, international organisations and Bangladesh affairs.",
-      "figures": "1.2 million Rohingya refugees in Bangladesh, more than half women and girls; MoU framework for cooperation through 2028; signed 26 November 2026, during the 16 Days of Activism against Gender-Based Violence",
-      "headline": "UN Women and UNHCR deepen collaboration for a more inclusive Rohingya refugee response",
       "id": "CA03",
-      "key_people": "Gitanjali Singh, Representative of UN Women; Ivo Freijsen, Representative of UNHCR",
+      "headline": "UN Women and UNHCR deepen collaboration for a more inclusive Rohingya refugee response",
+      "category": "Bangladesh",
+      "image_url": "",
+      "event_date": "2026-11-26",
+      "article_date": "2026-11-26",
+      "summary": "We must match our commitments with concrete action and sustained investment to make this a reality for every Rohingya woman and girl.” “Among the 1.2 million Rohingya refugees living in Bangladesh, more than half are women and girls, and thousands of women already play a vital role in supporting their families and communities,” said Ivo Freijsen. Yet they continue to face significant barriers to participation, leadership and opportunities,” said Gitanjali Singh. It also reflects the United Nations' continued commitment to the rights and protection of Rohingya communities.",
+      "why_it_matters": "Key fact to remember: The signing comes during the 16 Days of Activism against Gender-Based Violence, a global call for collective action to prevent and respond to violence against women and girls. This is the one to carry into BCS/Bank questions on Bangladesh affairs.",
+      "exam_facts": "The signing comes during the 16 Days of Activism against Gender-Based Violence, a global call for collective action to prevent and respond to violence against women and girls. Signed by Gitanjali Singh, Representative of UN Women, and Ivo Freijsen, Representative of UNHCR, the agreement establishes a framework for cooperation through 2028.",
+      "exam_relevance": "Bangladesh affairs -- core BCS/Bank topic.",
+      "key_people": "",
+      "figures": "16; 2028; 1.2 million",
       "sources": [
         {
-          "date": "2026-11-26",
-          "headline": "UN Women and UNHCR deepen collaboration for a more inclusive Rohingya refugee response",
           "publication": "Prothom Alo English",
+          "headline": "UN Women and UNHCR deepen collaboration for a more inclusive Rohingya refugee response",
+          "date": "2026-11-26",
           "url": "https://en.prothomalo.com/bangladesh/owi3fv3vuf"
         }
       ],
-      "summary": "UN Women and UNHCR signed a Memorandum of Understanding on Thursday 26 November to make the Rohingya response more inclusive. The deal makes the refugee response in Bangladesh more gender-responsive, with cooperation running through 2028. Among the 1.2 million Rohingya refugees here, more than half are women and girls, who still face barriers to participation, leadership and opportunity; the deal aims to advance their rights, protection and leadership in camp governance — a refugee-and-UN hook for BCS/Bank.",
-      "why_it_matters": "The 1.2 million refugee figure, the through-2028 MoU and the more-than-half women and girls share are the exact facts for BCS/Bank questions on the Rohingya response, and the UN Women–UNHCR partnership is the background for every follow-up story on gender, protection and camp governance.",
-      "one_liner": "UN Women and UNHCR signed a Memorandum of Understanding on Thursday 26 November to make the Rohingya response more inclusive.",
+      "one_liner": "The signing comes during the 16 Days of Activism against Gender-Based Violence, a global call for collective action to prevent and respond to violence against women and girls.",
       "key_facts": [
         {
-          "label": "Rohingya refugees in Bangladesh, more than…",
+          "label": "How many rohingya refugees?",
           "value": "1.2 million",
-          "original": "1.2 million Rohingya refugees in Bangladesh, more than half women and girls"
-        },
-        {
-          "label": "",
-          "value": "MoU framework for cooperation through 2028",
-          "original": "MoU framework for cooperation through 2028"
-        },
-        {
-          "label": "signed 26 November 2026, during the…",
-          "value": "16",
-          "original": "signed 26 November 2026, during the 16 Days of Activism against Gender-Based Violence"
-        },
-        {
-          "label": "The agreement was signed by Gitanjali…",
-          "value": "2028",
-          "original": "The agreement was signed by Gitanjali Singh, Representative of UN Women, and Ivo Freijsen, Representative of UNHCR, and establishes a framework for cooperation through 2028. The collaboration will focus on further integrating gender equality and protection into humanitarian planning and services"
+          "original": "We must match our commitments with concrete action and sustained investment to make this a reality for every Rohingya woman and girl.” “Among the 1.2 million Rohingya refugees living in Bangladesh, more than half are women and girls, and thousands of women already play a vital role in supporting their families and communities,” said Ivo Freijsen."
         }
       ],
       "what_happened": [
-        "The deal makes the refugee response in Bangladesh more gender-responsive, with cooperation running through 2028.",
-        "Among the 1.2 million Rohingya refugees here, more than half are women and girls, who still face barriers to participation,",
-        "leadership and opportunity; the deal aims to advance their rights, protection and leadership in camp governance — a refugee-and-UN hook for BCS/Bank."
+        "The signing comes during the 16 Days of Activism against Gender-Based Violence, a global call for collective action to prevent and respond to violence against women and girls.",
+        "Signed by Gitanjali Singh, Representative of UN Women, and Ivo Freijsen, Representative of UNHCR, the agreement establishes a framework for cooperation through 2028.",
+        "We must match our commitments with concrete action and sustained investment to make this a reality for every Rohingya woman and girl.” “Among the 1.2 million Rohingya refugees living in Bangladesh, more than half are women and girls, and thousands of women already play a vital role in supporting their families and communities,” said Ivo Freijsen.",
+        "Yet they continue to face significant barriers to participation, leadership and opportunities,” said Gitanjali Singh.",
+        "It also reflects the United Nations' continued commitment to the rights and protection of Rohingya communities."
       ],
       "exam_qa": [
         {
-          "q": "How many Rohingya refugees are in Bangladesh, and what share are women and girls?",
-          "a": "1.2 million; more than half are women and girls"
+          "q": "The signing comes during the ______ Days of Activism against Gender-Based Violence, a global call for collective action to prevent and respond to violence against women and girls. — Which number goes in the blank?",
+          "a": "16"
         },
         {
-          "q": "Through which year does the MoU framework for cooperation run?",
-          "a": "2028"
+          "q": "Signed by Gitanjali Singh, Representative of UN Women, and Ivo Freijsen, Representative of UNHCR কী?",
+          "a": "Signed by Gitanjali Singh, Representative of UN Women, and Ivo Freijsen, Representative of UNHCR, the agreement establishes a framework for cooperation through 2028."
         }
       ],
       "recall_cards": [
         {
-          "cloze": "UN Women and UNHCR signed a Memorandum of Understanding on Thursday ______ to make the Rohingya response more inclusive.",
-          "answer": "26 November"
+          "cloze": "The signing comes during the ______ Days of Activism against Gender-Based Violence, a global call for collective action to prevent and respond to violence against women and girls.",
+          "answer": "16"
         },
         {
-          "cloze": "The deal makes the refugee response in Bangladesh more gender-responsive, with cooperation running through ______.",
+          "cloze": "Signed by Gitanjali Singh, Representative of UN Women, and Ivo Freijsen, Representative of UNHCR, the agreement establishes a framework for cooperation through ______.",
           "answer": "2028"
         }
       ],
       "keywords": [
-        "bangladesh",
         "women",
         "unhcr",
         "deepen",
         "collaboration",
-        "inclusive",
-        "rohingya",
-        "refugee",
-        "response"
+        "inclusive"
       ],
-      "detail": "UN Women and UNHCR signed a Memorandum of Understanding on Thursday 26 November to make the Rohingya response more inclusive. The deal makes the refugee response in Bangladesh more gender-responsive, with cooperation running through 2028. Among the 1.2 million Rohingya refugees here, more than half are women and girls, who still face barriers to participation, leadership and opportunity; the deal aims to advance their rights, protection and leadership in camp governance — a refugee-and-UN hook for BCS/Bank."
+      "detail": "The signing comes during the 16 Days of Activism against Gender-Based Violence, a global call for collective action to prevent and respond to violence against women and girls. Signed by Gitanjali Singh, Representative of UN Women, and Ivo Freijsen, Representative of UNHCR, the agreement establishes a framework for cooperation through 2028. We must match our commitments with concrete action and sustained investment to make this a reality for every Rohingya woman and girl.” “Among the 1.2 million Rohingya refugees living in Bangladesh, more than half are women and girls, and thousands of women already play a vital role in supporting their families and communities,” said Ivo Freijsen. Yet they continue to face significant barriers to participation, leadership and opportunities,” said Gitanjali Singh. It also reflects the United Nations' continued commitment to the rights and protection of Rohingya communities."
     },
     {
-      "article_date": "2026-11-27",
-      "category": "Editorial & Opinion",
-      "event_date": "2026-11-27",
-      "exam_facts": "The author says computers, electronics and components alone earned Vietnam $107.75 billion last year, nearly a quarter of its exports, with Samsung generating roughly one in every eight export dollars. He says readymade garments still make up over 80% of Bangladesh's merchandise exports, and that Vietnam invested in skills, technical wear, footwear and electronics, whereas Bangladesh squeezed wages. He says Bangladesh has no major free trade agreement in operation, and that its first real bilateral deal, the Economic Partnership Agreement with Japan, was signed only this February. He writes from over three decades in banking and advisory across ANZ Grindlays, Standard Chartered, Citibank and PwC, and says Vietnam was scarred by war, poorer than Bangladesh in 1990 and lacking a large domestic market. Note: the collected body text was truncated, so the analysis's later sections were not available to this writer.",
-      "exam_relevance": "Export diversification, free trade agreements, LDC graduation, GSP Plus, Vietnam–Bangladesh comparison, RMG dependence — core BCS/Bank topics on trade, economy and foreign policy.",
-      "figures": "Vietnam exports $475 billion in 2025, up 17%; Bangladesh exports $48 billion in the fiscal year ended June 2026, slightly below the previous year; Vietnam computers, electronics and components $107.75 billion; 17 free trade agreements covering over 60 economies; EU–Vietnam tariff cuts reached 99% duty-free access in August 2026; LDC graduation deferred to November 2029, EU duty-free access extended until late 2032; without GSP Plus or a trade pact, garments would face roughly 12% tariffs",
-      "headline": "What Vietnam got right, and Bangladesh missed",
       "id": "CA04",
-      "key_people": "Mamun Rashid, banker and analyst (author of the analysis)",
+      "headline": "What Vietnam got right, and Bangladesh missed",
+      "category": "Editorial & Opinion",
+      "image_url": "",
+      "event_date": "2026-11-26",
+      "article_date": "2026-11-26",
+      "summary": "Computers, electronics, and components alone earned $107.75 billion last year, nearly a quarter of its exports, with Samsung generating roughly one in every eight export dollars. Bangladesh, in the fiscal year ended June 2026, exported $48 billion, slightly below the previous year. Without GSP Plus or a trade pact by then, our garments will face roughly 12% tariffs while Vietnam pays nothing. In August 2026, tariff cuts under the EU and Vietnam pact reached 99% duty free access.",
+      "why_it_matters": "Key fact to remember: What Vietnam got right, and Bangladesh missed. This is the one to carry into BCS/Bank questions on current affairs.",
+      "exam_facts": "In 2025, Vietnam exported $475 billion worth of goods, up 17%. How did Vietnam, a country scarred by war, poorer than us in 1990, and lacking a large domestic market, become a global manufacturing hub while we remain stuck with one product and one market? It has 17 free trade agreements in force covering over 60 economies.",
+      "exam_relevance": "Editorial and opinion -- Focus Writing and BCS/Bank analysis material.",
+      "key_people": "",
+      "figures": "$475 billion; 1990; $107.75 billion; $48 billion; 12%",
       "sources": [
         {
-          "date": "2026-11-27",
-          "headline": "What Vietnam got right, and Bangladesh missed",
           "publication": "The Business Standard",
+          "headline": "What Vietnam got right, and Bangladesh missed",
+          "date": "2026-11-26",
           "url": "https://www.tbsnews.net/analysis/what-vietnam-got-right-and-bangladesh-missed-1615411"
         }
       ],
-      "summary": "Analyst Mamun Rashid argues predictability, not ideology, explains the gap: Vietnam exported $475 billion in 2025, up 17%, while Bangladesh exported $48 billion in the year ended June 2026, slightly below the previous year. Vietnam diversified through 17 free trade agreements, while Bangladesh has none in operation — and without GSP Plus or a pact by late 2032 its garments would face about 12% tariffs while Vietnam pays nothing, a trade-policy hook for BCS/Bank.",
-      "why_it_matters": "The $475 billion versus $48 billion export gap, the 17 free trade agreements and the roughly 12% tariff facing garments after late 2032 are the exact figures for BCS/Bank questions on export diversification and LDC graduation, and the November 2029 graduation deferral is the background for every follow-up story on Bangladesh's trade deals.",
-      "one_liner": "Analyst Mamun Rashid argues predictability, not ideology, explains the gap: Vietnam exported $475 billion in 2025.",
+      "one_liner": "What Vietnam got right, and Bangladesh missed.",
       "key_facts": [
         {
-          "label": "Vietnam exports in 2025, up 17%",
-          "value": "$475 billion",
-          "original": "Vietnam exports $475 billion in 2025, up 17%"
+          "label": "What are garments?",
+          "value": "12%",
+          "original": "Without GSP Plus or a trade pact by then, our garments will face roughly 12% tariffs while Vietnam pays nothing."
         },
         {
-          "label": "Bangladesh exports in the fiscal year…",
-          "value": "$48 billion",
-          "original": "Bangladesh exports $48 billion in the fiscal year ended June 2026, slightly below the previous year"
-        },
-        {
-          "label": "Vietnam computers, electronics and components",
-          "value": "$107.75 billion",
-          "original": "Vietnam computers, electronics and components $107.75 billion"
-        },
-        {
-          "label": "free trade agreements covering over 60…",
-          "value": "17",
-          "original": "17 free trade agreements covering over 60 economies"
+          "label": "What is Vietnam pact?",
+          "value": "99%",
+          "original": "In August 2026, tariff cuts under the EU and Vietnam pact reached 99% duty free access."
         }
       ],
       "what_happened": [
-        "Vietnam diversified through 17 free trade agreements, while Bangladesh has none in operation — and without GSP Plus or a pact by late 2032 its garments would face about 12% tariffs while Vietnam pays nothing,",
-        "a trade-policy hook for BCS/Bank."
+        "In 2025, Vietnam exported $475 billion worth of goods, up 17%.",
+        "How did Vietnam, a country scarred by war, poorer than us in 1990, and lacking a large domestic market, become a global manufacturing hub while we remain stuck with one product and one market?",
+        "Computers, electronics, and components alone earned $107.75 billion last year, nearly a quarter of its exports, with Samsung generating roughly one in every eight export dollars.",
+        "Bangladesh, in the fiscal year ended June 2026, exported $48 billion, slightly below the previous year.",
+        "Without GSP Plus or a trade pact by then, our garments will face roughly 12% tariffs while Vietnam pays nothing.",
+        "It has 17 free trade agreements in force covering over 60 economies.",
+        "In August 2026, tariff cuts under the EU and Vietnam pact reached 99% duty free access."
       ],
       "exam_qa": [
         {
-          "q": "How much did Vietnam export in 2025, and by how much did it rise?",
-          "a": "$475 billion, up 17%"
+          "q": "How did Vietnam, a country scarred by war, poorer than us in 1990, and কী?",
+          "a": "How did Vietnam, a country scarred by war, poorer than us in 1990, and lacking a large domestic market, become a global manufacturing hub while we remain stuck with one product and one market?"
         },
         {
-          "q": "How much did Bangladesh export in the year ended June 2026?",
-          "a": "$48 billion"
+          "q": "In 2025, Vietnam exported $______ billion worth of goods, up 17%. — Which number goes in the blank?",
+          "a": "475 billion"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Analyst Mamun Rashid argues predictability, not ideology, explains the gap: Vietnam exported $475 billion in 2025, up 17%, while Bangladesh exported $48 billion in the year ended ______26, slightly below the previous year.",
-          "answer": "June 20"
+          "cloze": "In 2025, Vietnam exported ______ worth of goods, up 17%.",
+          "answer": "$475 billion"
         },
         {
-          "cloze": "Vietnam diversified through ______ free trade agreements, while Bangladesh has none in operation — and without GSP Plus or a pact by late 2032 its garments would face about 12% tariffs while Vietnam pays nothing, a trade-policy hook for BCS/Bank.",
-          "answer": "17"
+          "cloze": "How did Vietnam, a country scarred by war, poorer than us in ______ and lacking a large domestic market, become a global manufacturing hub while we remain stuck with one product and one market?",
+          "answer": "1990,"
         }
       ],
       "keywords": [
-        "editorial & opinion",
-        "what",
         "vietnam",
         "right",
         "bangladesh",
         "missed"
       ],
-      "detail": "Analyst Mamun Rashid argues predictability, not ideology, explains the gap: Vietnam exported $475 billion in 2025, up 17%, while Bangladesh exported $48 billion in the year ended June 2026, slightly below the previous year. Vietnam diversified through 17 free trade agreements, while Bangladesh has none in operation — and without GSP Plus or a pact by late 2032 its garments would face about 12% tariffs while Vietnam pays nothing, a trade-policy hook for BCS/Bank."
+      "detail": "In 2025, Vietnam exported $475 billion worth of goods, up 17%. How did Vietnam, a country scarred by war, poorer than us in 1990, and lacking a large domestic market, become a global manufacturing hub while we remain stuck with one product and one market? Computers, electronics, and components alone earned $107.75 billion last year, nearly a quarter of its exports, with Samsung generating roughly one in every eight export dollars. Bangladesh, in the fiscal year ended June 2026, exported $48 billion, slightly below the previous year. Without GSP Plus or a trade pact by then, our garments will face roughly 12% tariffs while Vietnam pays nothing. It has 17 free trade agreements in force covering over 60 economies. In August 2026, tariff cuts under the EU and Vietnam pact reached 99% duty free access."
     },
     {
-      "article_date": "2026-11-26",
-      "category": "Economy & Banking",
-      "event_date": "2026-11-26",
-      "exam_facts": "Central bank data show Bangladesh's import expenditure from the US rose by over 32% in FY26, even as overall imports grew by just 0.50%. In the last fiscal year Bangladesh imported $3.31 billion worth of yarn and $3 billion worth of cotton, alongside substantial volumes of fabric and fibre, much of it sourced from China, which Washington classifies as a 'non-market economy'. US Energy Information Administration figures show Bangladesh's liquefied natural gas (LNG) imports from the US rose 61% year-on-year in the first half of 2026, reaching 50.23 billion cubic feet (bcf) against 31.27 bcf in the same period last year. Under the bilateral framework, Dhaka is expected to import nearly $15 billion worth of US LNG over 15 years, alongside commitments to buy 700,000 tonnes of wheat and 2.6 million tonnes of soybeans and soybean products. Note: the collected body text was truncated at '$3.5' in the commitments list, so the remaining commitment figure was not available to this writer.",
-      "exam_relevance": "US tariffs, reciprocal tariff deal, Bangladesh–US trade, LNG and cotton imports, RMG exports — core BCS/Bank topics on trade policy and Bangladesh's export economy.",
-      "figures": "US imports jumped 113.11% in a quarter, $605.6 million in January–March to $1.29 billion in April–June; fuel and oil about 93% of that surge; imports from the US $3.6 billion in FY26, up from $2.72 billion; additional proposed tariff 18%; LNG imports 50.23 bcf vs 31.27 bcf, up 61% in H1 2026; nearly $15 billion of US LNG over 15 years",
-      "headline": "Boeings, more cotton imports, nothing could stop US tariff",
       "id": "CA05",
-      "key_people": "Abul Kashem and Reyad Hossain, reporters; Donald Trump, President of the United States (Trump administration)",
+      "headline": "Boeings, more cotton imports, nothing could stop US tariff",
+      "category": "Economy & Banking",
+      "image_url": "",
+      "event_date": "2026-11-26",
+      "article_date": "2026-11-26",
+      "summary": "In the last fiscal year, Bangladesh imported $3.31 billion worth of yarn and $3 billion worth of cotton, alongside substantial volumes of fabric and fibre, much of it sourced from China, which Washington classifies as a \"non-market economy\". The natural gas imports from the US rose by 61%. The import expenditure from the US rose by 32%. The imports from the US rose to $3.6 billion.",
+      "why_it_matters": "Key fact to remember: Boeings, more cotton imports, nothing could stop US tariff. This is the one to carry into BCS/Bank questions on the economy and banking.",
+      "exam_facts": "Under the bilateral framework, Dhaka is expected to import nearly $15 billion worth of US LNG over 15 years, alongside commitments to buy 700,000 tonnes of wheat, 2.6 million tonnes of soybeans and soybean products, and $3.5. Following the reciprocal tariff deal signed on 9 February, quarterly US imports jumped 113.11% from $605.6 million in January-March to $1.29 billion in April-June. Fuel and oil accounted for roughly 93% of that surge.",
+      "exam_relevance": "Economy and banking -- core BCS/Bank economy topic.",
+      "key_people": "",
+      "figures": "$3.31 billion; 61%; $15 billion; 32%",
       "sources": [
         {
-          "date": "2026-11-26",
-          "headline": "Boeings, more cotton imports, nothing could stop US tariff",
           "publication": "The Business Standard",
+          "headline": "Boeings, more cotton imports, nothing could stop US tariff",
+          "date": "2026-11-26",
           "url": "https://www.tbsnews.net/economy/boeings-more-cotton-imports-nothing-could-stop-us-tariff-1615351"
         }
       ],
-      "summary": "Bangladesh's imports from the US jumped 113.11% after the reciprocal tariff deal of 9 February — from $605.6 million in January–March to $1.29 billion in April–June — yet Washington has not delivered promised duty-free access for garments made from US cotton and now proposes an additional 18% tariff. It has also pressed Dhaka to curb yarn imports from China and buy more US yarn, which industry leaders warn would raise costs and push the struggling textile sector to the brink — a tariff-and-trade hook for BCS/Bank.",
-      "why_it_matters": "The 113.11% quarterly import jump, the $3.6 billion FY26 US import bill and the proposed additional 18% tariff are the exact figures for BCS/Bank questions on Bangladesh–US trade, and the promised-but-undelivered duty-free access for US-cotton garments is the background for every follow-up story on the tariff deal.",
-      "one_liner": "Bangladesh's imports from the US jumped 113.11% after the reciprocal tariff deal of 9 February.",
+      "one_liner": "Boeings, more cotton imports, nothing could stop US tariff.",
       "key_facts": [
         {
-          "label": "US imports jumped % in a…",
-          "value": "113.11",
-          "original": "US imports jumped 113.11% in a quarter, $605.6 million in January–March to $1.29 billion in April–June"
+          "label": "By how much did natural gas imports from the US rise?",
+          "value": "61%",
+          "original": "US Energy Information Administration (EIA) figures show Bangladesh's liquefied natural gas (LNG) imports from the US rose 61% year-on-year in the first half of 2026, reaching 50.23 billion cubic feet (bcf) compared with 31.27 bcf in the same period last year."
         },
         {
-          "label": "fuel and oil about % of…",
-          "value": "93",
-          "original": "fuel and oil about 93% of that surge"
+          "label": "What is the expected to import?",
+          "value": "Nearly $15 billion",
+          "original": "Under the bilateral framework, Dhaka is expected to import nearly $15 billion worth of US LNG over 15 years, alongside commitments to buy 700,000 tonnes of wheat, 2.6 million tonnes of soybeans and soybean products, and $3.5."
         },
         {
-          "label": "imports from the US in FY26,…",
-          "value": "$3.6 billion",
-          "original": "imports from the US $3.6 billion in FY26, up from $2.72 billion"
-        },
-        {
-          "label": "additional proposed tariff %",
-          "value": "18",
-          "original": "additional proposed tariff 18%"
+          "label": "By how much did import expenditure from the US rise?",
+          "value": "Over 32%",
+          "original": "Central bank data show Bangladesh's import expenditure from the US rose by over 32% in FY26, even as overall imports grew by just 0.50%."
         }
       ],
       "what_happened": [
-        "It has also pressed Dhaka to curb yarn imports from China and buy more US yarn,",
-        "which industry leaders warn would raise costs and push the struggling textile sector to the brink — a tariff-and-trade hook for BCS/Bank."
+        "In the last fiscal year, Bangladesh imported $3.31 billion worth of yarn and $3 billion worth of cotton, alongside substantial volumes of fabric and fibre, much of it sourced from China, which Washington classifies as a \"non-market economy\".",
+        "The natural gas imports from the US rose by 61%.",
+        "Under the bilateral framework, Dhaka is expected to import nearly $15 billion worth of US LNG over 15 years, alongside commitments to buy 700,000 tonnes of wheat, 2.6 million tonnes of soybeans and soybean products, and $3.5.",
+        "The import expenditure from the US rose by 32%.",
+        "Following the reciprocal tariff deal signed on 9 February, quarterly US imports jumped 113.11% from $605.6 million in January-March to $1.29 billion in April-June.",
+        "The imports from the US rose to $3.6 billion.",
+        "Fuel and oil accounted for roughly 93% of that surge."
       ],
       "exam_qa": [
         {
-          "q": "By how much did US imports jump after the 9 February tariff deal?",
-          "a": "113.11% in a quarter ($605.6 million to $1.29 billion)"
+          "q": "In the last fiscal year, Bangladesh imported $______ billion worth of yarn and $3 billion worth of cotton, alongside substantial volumes of fabric and fibre, much of it sourced from China, which Washington classifies as a \"non-market economy\". — Which number goes in the blank?",
+          "a": "3.31 billion"
         },
         {
-          "q": "What additional tariff is Washington proposing?",
-          "a": "18%"
+          "q": "US Energy Information Administration (EIA) figures show Bangladesh's liquefied natural gas (LNG) imports from the US rose ______% year-on-year in the first half of 2026, reaching 50.23 billion cubic feet (bcf) compared with 31.27 bcf in the same period last year. — Which number goes in the blank?",
+          "a": "61 %"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Bangladesh's imports from the US jumped 113.11% after the reciprocal tariff deal of ______ — from $605.6 million in January–March to $1.29 billion in April–June — yet Washington has not delivered promised duty-free access for garments made from US cotton and now proposes an additional 18% tariff.",
-          "answer": "9 February"
+          "cloze": "In the last fiscal year, Bangladesh imported ______ worth of yarn and $3 billion worth of cotton, alongside substantial volumes of fabric and fibre, much of it sourced from China, which Washington classifies as a \"non-market economy\".",
+          "answer": "$3.31 billion"
+        },
+        {
+          "cloze": "The natural gas imports from the US rose by ______.",
+          "answer": "61%"
         }
       ],
       "keywords": [
-        "economy & banking",
         "boeings",
         "cotton",
         "imports",
         "nothing",
-        "stop",
-        "tariff"
+        "stop"
       ],
-      "detail": "Bangladesh's imports from the US jumped 113.11% after the reciprocal tariff deal of 9 February — from $605.6 million in January–March to $1.29 billion in April–June — yet Washington has not delivered promised duty-free access for garments made from US cotton and now proposes an additional 18% tariff. It has also pressed Dhaka to curb yarn imports from China and buy more US yarn, which industry leaders warn would raise costs and push the struggling textile sector to the brink — a tariff-and-trade hook for BCS/Bank."
+      "detail": "In the last fiscal year, Bangladesh imported $3.31 billion worth of yarn and $3 billion worth of cotton, alongside substantial volumes of fabric and fibre, much of it sourced from China, which Washington classifies as a \"non-market economy\". The natural gas imports from the US rose by 61%. Under the bilateral framework, Dhaka is expected to import nearly $15 billion worth of US LNG over 15 years, alongside commitments to buy 700,000 tonnes of wheat, 2.6 million tonnes of soybeans and soybean products, and $3.5. The import expenditure from the US rose by 32%. Following the reciprocal tariff deal signed on 9 February, quarterly US imports jumped 113.11% from $605.6 million in January-March to $1.29 billion in April-June. The imports from the US rose to $3.6 billion. Fuel and oil accounted for roughly 93% of that surge."
     },
     {
       "id": "CA06",
       "headline": "PM seeks to make Bangladesh a trusted brand in global livestock market",
       "category": "Economy & Banking",
+      "image_url": "",
       "event_date": "2026-11-26",
       "article_date": "2026-11-26",
-      "summary": "Prime Minister Tarique Rahman said Bangladesh should become a trusted brand in the global livestock market. Inaugurating National Livestock Week 2026 in Dhaka on 26 November, he listed halal meat, dairy, poultry and leather goods as exports. Milk, meat and eggs supply 56% of the country's animal protein, and about 15 lakh marginal farmers depend on livestock. The government is building modern processing centres and disease-free zones and enforcing international quarantine standards to make the sector a major foreign-currency earner, a livestock-export hook for BCS/Bank.",
-      "exam_facts": "Research institutions have developed vaccines for 17 animal diseases, and the government has taken an initiative to establish a modern vaccine production plant. The prime minister stressed raising productivity through modern technology, improved breeds, artificial insemination, vaccination, quality feed and better farm management, and better veterinary treatment and disease prevention services. He also distributed the National Livestock Awards 2026 at the inauguration, held at the old Trade Fair Ground in Dhaka.",
-      "figures": "Milk, meat and eggs account for 56% of the country's animal protein intake; around 15 lakh marginal farmers depend on livestock rearing; vaccines developed for 17 animal diseases",
-      "key_people": "Prime Minister Tarique Rahman",
-      "why_it_matters": "Livestock's 56% share of animal protein and the 15-lakh farmer base are the exact figures BCS/Bank questions ask when they test the sector's export push, and the quarantine-standard and disease-free-zone conditions explain why halal meat exports have not taken off before.",
-      "exam_relevance": "Livestock sector, halal meat and dairy exports, food and nutrition security, rural employment and poverty reduction — core BCS/Bank topics on Bangladesh's agriculture and export diversification.",
+      "summary": "Eggs account for 56%. Around 15 lakh marginal farmers also depend on livestock rearing for their livelihoods.",
+      "why_it_matters": "Key fact to remember: PM seeks to make Bangladesh a trusted brand in global livestock market. This is the one to carry into BCS/Bank questions on the economy and banking.",
+      "exam_facts": "The prime minister also distributed the National Livestock Awards 2026 amo. Tarique said research institutions had developed vaccines for 17 animal diseases, but more were needed.",
+      "exam_relevance": "Economy and banking -- core BCS/Bank economy topic.",
+      "key_people": "",
+      "figures": "2026; 56%; 15 lakh; 17",
       "sources": [
         {
           "publication": "The Business Standard",
@@ -405,79 +377,62 @@
           "url": "https://www.tbsnews.net/bangladesh/pm-seeks-make-bangladesh-trusted-brand-global-livestock-market-1615346"
         }
       ],
-      "one_liner": "Prime Minister Tarique Rahman said Bangladesh should become a trusted brand in the global livestock market.",
+      "one_liner": "PM seeks to make Bangladesh a trusted brand in global livestock market.",
       "key_facts": [
         {
-          "label": "Milk, meat and eggs account for…",
-          "value": "56",
-          "original": "Milk, meat and eggs account for 56% of the country's animal protein intake"
-        },
-        {
-          "label": "around lakh marginal farmers depend on…",
-          "value": "15",
-          "original": "around 15 lakh marginal farmers depend on livestock rearing"
-        },
-        {
-          "label": "vaccines developed for animal diseases",
-          "value": "17",
-          "original": "vaccines developed for 17 animal diseases"
-        },
-        {
-          "label": "Research institutions have developed vaccines for…",
-          "value": "17",
-          "original": "Research institutions have developed vaccines for 17 animal diseases, and the government has taken an initiative to establish a modern vaccine production plant. The prime minister stressed raising productivity through modern technology, improved breeds, artificial insemination, vaccination, quality feed and better farm management, and better veterinary treatment and disease prevention services. He also distributed the National Livestock Awards 2026 at the inauguration, held at the old Trade Fair Ground in Dhaka"
+          "label": "How many marginal farmers?",
+          "value": "Around 15 lakh",
+          "original": "Around 15 lakh marginal farmers also depend on livestock rearing for their livelihoods."
         }
       ],
       "what_happened": [
-        "Inaugurating National Livestock Week 2026 in Dhaka on 26 November, he listed halal meat, dairy, poultry and leather goods as exports.",
-        "Milk, meat and eggs supply 56% of the country's animal protein, and about 15 lakh marginal farmers depend on livestock.",
-        "The government is building modern processing centres and disease-free zones and enforcing international quarantine standards to make the sector a major foreign-currency earner, a livestock-export hook for BCS/Bank."
+        "The prime minister also distributed the National Livestock Awards 2026 amo.",
+        "Eggs account for 56%.",
+        "Around 15 lakh marginal farmers also depend on livestock rearing for their livelihoods.",
+        "Tarique said research institutions had developed vaccines for 17 animal diseases, but more were needed."
       ],
       "exam_qa": [
         {
-          "q": "What share of the country's animal protein comes from milk, meat and eggs?",
-          "a": "56%"
+          "q": "prime minister also distributed the National Livestock Awards 2026 amo কী?",
+          "a": "The prime minister also distributed the National Livestock Awards 2026 amo"
         },
         {
-          "q": "For how many animal diseases have vaccines been developed?",
-          "a": "17"
+          "q": "\"By utilising the skills and hard work of our talented farmers, entrepreneurs and livestock researchers, I believe Bangladesh will soon emerge as a reliable brand in the global livestock market,\" he said today (______ November) while inaugurating National Livestock Week 2026 at the old Trade Fair Ground in Dhaka. — Which number goes in the blank?",
+          "a": "26"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Inaugurating National Livestock Week 2026 in Dhaka on ______, he listed halal meat, dairy, poultry and leather goods as exports.",
-          "answer": "26 November"
+          "cloze": "The prime minister also distributed the National Livestock Awards ______ amo.",
+          "answer": "2026"
         },
         {
-          "cloze": "Milk, meat and eggs supply ______% of the country's animal protein, and about 15 lakh marginal farmers depend on livestock.",
-          "answer": "56"
+          "cloze": "Eggs account for ______.",
+          "answer": "56%"
         }
       ],
       "keywords": [
-        "economy & banking",
         "seeks",
         "make",
         "bangladesh",
         "trusted",
-        "brand",
-        "global",
-        "livestock",
-        "market"
+        "brand"
       ],
-      "detail": "Prime Minister Tarique Rahman said Bangladesh should become a trusted brand in the global livestock market. Inaugurating National Livestock Week 2026 in Dhaka on 26 November, he listed halal meat, dairy, poultry and leather goods as exports. Milk, meat and eggs supply 56% of the country's animal protein, and about 15 lakh marginal farmers depend on livestock. The government is building modern processing centres and disease-free zones and enforcing international quarantine standards to make the sector a major foreign-currency earner, a livestock-export hook for BCS/Bank."
+      "detail": "The prime minister also distributed the National Livestock Awards 2026 amo. Eggs account for 56%. Around 15 lakh marginal farmers also depend on livestock rearing for their livelihoods. Tarique said research institutions had developed vaccines for 17 animal diseases, but more were needed."
     },
     {
       "id": "CA07",
       "headline": "Deputy Speaker calls for amending Article 70, independent Parliament Secretariat",
       "category": "Bangladesh",
+      "image_url": "",
       "event_date": "2026-11-26",
       "article_date": "2026-11-26",
-      "summary": "Deputy Speaker Kayesar Kamal on 26 November called for amending Article 70 so MPs can vote independently. He wants safeguards on matters of national interest, and an independent Parliament Secretariat under Article 79. He also urged a law under Article 76(3) to make standing committees effective scrutineers of the executive. The call came at a Dhaka seminar on making the Jatiya Sangsad efficient, after parliaments that became rubber stamps for the executive, a constitutional-reform hook for BCS/Bank.",
-      "exam_facts": "Kamal named Articles 70, 76, 77 and 79 of the Constitution as requiring attention. Political scientist Professor Rounaq Jahan said many of the reforms being discussed had already been recommended in a 2012 study on Parliament but few had been implemented, and she urged a parliamentary code of conduct, annual disclosure of MPs' financial assets and declarations of conflicts of interest. Saiful Alam Milan, a Jamaat-e-Islami leader and MP from Dhaka-12, said 94 bills were passed in 25 working days during the first session, two civil service bills in eight minutes without discussion, and the Invest Bangladesh Bill on the same day it was approved by the Cabinet, without scrutiny by a parliamentary committee. The seminar, 'How Can the Jatiya Sangsad Be Made More Efficient and Effective', was organised by Dhaka Tribune with the support of the Royal Norwegian Embassy.",
-      "figures": "94 bills passed in 25 working days in the first session; two civil service bills passed in eight minutes; Articles 70, 76, 77 and 79 named for reform",
-      "key_people": "Kayesar Kamal, Deputy Speaker of Parliament; Professor Rounaq Jahan, political scientist; Saiful Alam Milan, Bangladesh Jamaat-e-Islami central executive committee member and MP from Dhaka-12",
-      "why_it_matters": "Article 70's floor-crossing bar is the single most-asked constitutional provision on Parliament in BCS/Bank papers, and the 94-bills-in-25-days example gives candidates the concrete case for why reformers want MPs freed to vote independently.",
-      "exam_relevance": "Article 70, parliamentary sovereignty, standing committees, separation of powers and constitutional reform — core BCS/Bank topics on Bangladesh's Constitution and Parliament.",
+      "summary": "He called for revising Article 70 to ensure that MPs can exercise greater independence while retaining safeguards on matters of national interest.",
+      "why_it_matters": "Key fact to remember: Deputy Speaker calls for amending Article 70, independent Parliament Secretariat. This is the one to carry into BCS/Bank questions on Bangladesh affairs.",
+      "exam_facts": "Kamal identified Articles 70, 76, 77 and 79 of the Constitution as requiring attention. He also stressed the need to enact a law under Article 76(3) to make parliamentary standing committees more independent and effective in scrutinising the executive. On Article 79, the Deputy Speaker called for an independent parliamentary secretariat staffed by its own officials, rather than relying on civil servants deputed from other government offices. Political scientist Professor Rounaq Jahan said many of the reforms being discussed had already been recommended in a 2012 study on Parliament, but few had been implemented. Parliament approved 94 for the bills.",
+      "exam_relevance": "Bangladesh affairs -- core BCS/Bank topic.",
+      "key_people": "",
+      "figures": "70; 76; 79; 2012",
       "sources": [
         {
           "publication": "Prothom Alo English",
@@ -486,79 +441,64 @@
           "url": "https://en.prothomalo.com/bangladesh/7yvg38mm9i"
         }
       ],
-      "one_liner": "Deputy Speaker Kayesar Kamal on 26 November called for amending Article 70 so MPs can vote independently.",
+      "one_liner": "Deputy Speaker calls for amending Article 70, independent Parliament Secretariat.",
       "key_facts": [
         {
-          "label": "bills passed in 25 working days…",
-          "value": "94",
-          "original": "94 bills passed in 25 working days in the first session"
-        },
-        {
-          "label": "",
-          "value": "two civil service bills passed in eight minutes",
-          "original": "two civil service bills passed in eight minutes"
-        },
-        {
-          "label": "Articles 76, 77 and 79 named…",
-          "value": "70,",
-          "original": "Articles 70, 76, 77 and 79 named for reform"
-        },
-        {
-          "label": "Kamal named Articles 76, 77 and…",
-          "value": "70,",
-          "original": "Kamal named Articles 70, 76, 77 and 79 of the Constitution as requiring attention. Political scientist Professor Rounaq Jahan said many of the reforms being discussed had already been recommended in a 2012 study on Parliament but few had been implemented, and she urged a parliamentary code of conduct, annual disclosure of MPs' financial assets and declarations of conflicts of interest. Saiful Alam Milan, a Jamaat-e-Islami leader and MP from Dhaka-12, said 94 bills were passed in 25 working days during the first session, two civil service bills in eight minutes without discussion, and the Invest Bangladesh Bill on the same day it was approved by the Cabinet, without scrutiny by a parliamentary committee. The seminar, 'How Can the Jatiya Sangsad Be Made More Efficient and Effective', was organised by Dhaka Tribune with the support of the Royal Norwegian Embassy"
+          "label": "When was this published?",
+          "value": "26 November 2026",
+          "original": "Published on 26 November 2026."
         }
       ],
       "what_happened": [
-        "He wants safeguards on matters of national interest, and an independent Parliament Secretariat under Article 79.",
-        "He also urged a law under Article 76(3) to make standing committees effective scrutineers of the executive.",
-        "The call came at a Dhaka seminar on making the Jatiya Sangsad efficient, after parliaments that became rubber stamps for the executive, a constitutional-reform hook for BCS/Bank."
+        "Kamal identified Articles 70, 76, 77 and 79 of the Constitution as requiring attention.",
+        "He called for revising Article 70 to ensure that MPs can exercise greater independence while retaining safeguards on matters of national interest.",
+        "He also stressed the need to enact a law under Article 76(3) to make parliamentary standing committees more independent and effective in scrutinising the executive.",
+        "On Article 79, the Deputy Speaker called for an independent parliamentary secretariat staffed by its own officials, rather than relying on civil servants deputed from other government offices.",
+        "Political scientist Professor Rounaq Jahan said many of the reforms being discussed had already been recommended in a 2012 study on Parliament, but few had been implemented.",
+        "Parliament approved 94 for the bills."
       ],
       "exam_qa": [
         {
-          "q": "How many bills were passed in 25 working days in the first session?",
-          "a": "94"
+          "q": "Kamal identified Articles ______ 76, 77 and 79 of the Constitution as requiring attention. — Which number goes in the blank?",
+          "a": "70"
         },
         {
-          "q": "Which constitutional articles did Kamal name for reform?",
-          "a": "Articles 70, 76, 77 and 79"
+          "q": "He called for revising Article 70 to ensure that MPs can exercise greater independence কী?",
+          "a": "He called for revising Article 70 to ensure that MPs can exercise greater independence while retaining safeguards on matters of national interest."
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Deputy Speaker Kayesar Kamal on ______ called for amending Article 70 so MPs can vote independently.",
-          "answer": "26 November"
+          "cloze": "Kamal identified Articles ______, 76, 77 and 79 of the Constitution as requiring attention.",
+          "answer": "70"
         },
         {
-          "cloze": "He wants safeguards on matters of national interest, and an independent Parliament Secretariat under Article ______.",
-          "answer": "79"
+          "cloze": "He called for revising Article ______ to ensure that MPs can exercise greater independence while retaining safeguards on matters of national interest.",
+          "answer": "70"
         }
       ],
       "keywords": [
-        "bangladesh",
         "deputy",
         "speaker",
         "calls",
         "amending",
-        "article",
-        "independent",
-        "parliament",
-        "secretariat"
+        "article"
       ],
-      "detail": "Deputy Speaker Kayesar Kamal on 26 November called for amending Article 70 so MPs can vote independently. He wants safeguards on matters of national interest, and an independent Parliament Secretariat under Article 79. He also urged a law under Article 76(3) to make standing committees effective scrutineers of the executive. The call came at a Dhaka seminar on making the Jatiya Sangsad efficient, after parliaments that became rubber stamps for the executive, a constitutional-reform hook for BCS/Bank."
+      "detail": "Kamal identified Articles 70, 76, 77 and 79 of the Constitution as requiring attention. He called for revising Article 70 to ensure that MPs can exercise greater independence while retaining safeguards on matters of national interest. He also stressed the need to enact a law under Article 76(3) to make parliamentary standing committees more independent and effective in scrutinising the executive. On Article 79, the Deputy Speaker called for an independent parliamentary secretariat staffed by its own officials, rather than relying on civil servants deputed from other government offices. Political scientist Professor Rounaq Jahan said many of the reforms being discussed had already been recommended in a 2012 study on Parliament, but few had been implemented. Parliament approved 94 for the bills."
     },
     {
       "id": "CA09",
       "headline": "Bangladesh needs to rethink how power lines cross its major rivers",
       "category": "Editorial & Opinion",
+      "image_url": "",
       "event_date": "2026-11-26",
       "article_date": "2026-11-26",
-      "summary": "Columnist Md Azizur Rahman argues Bangladesh must rethink how power lines cross its major rivers. He proposes shared transmission corridors where several lines cross the same river. Power Grid Bangladesh PLC, the sole national transmission utility, runs the high-voltage network at 132 kV, 230 kV and 400 kV, and each river crossing without a corridor becomes a huge maritime construction job of crane barges, tugboats and dredging. He points to the 230 kV line using the Jamuna bridge corridor since 1998 as the model, an infrastructure-planning hook for BCS/Bank.",
-      "exam_facts": "The columnist lists recent investments: the Barapukuria-Bogura-Kaliakoir transmission project, the Rooppur power evacuation project, and a scheme building 400 kV and 230 kV crossings over the Jamuna and Padma. At the Padma, he notes, the Bangladesh Bridge Authority provided tower platforms near the bridge while Power Grid erected the towers and strung the conductors. He argues shared tower corridors could reduce infrastructure duplication and land requirements, and says his argument follows a firsthand visit to transmission tower construction sites across the Jamuna River.",
-      "figures": "High-voltage network principally at 132 kV, 230 kV and 400 kV; 230 kV line using the Jamuna Multipurpose Bridge corridor since 1998",
-      "key_people": "Md Azizur Rahman (columnist); Power Grid Bangladesh PLC, the country's single national electricity transmission utility",
-      "why_it_matters": "The 132/230/400 kV voltage ladder and the Jamuna-bridge-corridor precedent are the concrete facts BCS/Bank questions use on power transmission, and the shared-corridor argument explains the cost and land logic behind every future river-crossing project.",
-      "exam_relevance": "Power transmission, river-crossing infrastructure, Rooppur power evacuation, public-private infrastructure planning — core BCS/Bank topics on Bangladesh's energy and infrastructure.",
+      "summary": "Recent investments include the Barapukuria–Bogura–Kaliakoir transmission constructed 400 kV. Since 1998, a 230 kV transmission line has used the Jamuna Multipurpose Bridge corridor. Power Grid Bangladesh PLC, formerly Power Grid Company of Bangladesh Limited, is the country's single national electricity transmission utility. At the Padma, the Bangladesh Bridge Authority provided tower platforms near the bridge, while Power Grid erected the towers and strung the conductors. Where no such corridor exists, every river crossing effectively becomes a massive maritime construction operation. There are 132 kV.",
+      "why_it_matters": "Key fact to remember: Bangladesh needs to rethink how power lines cross its major rivers. This is the one to carry into BCS/Bank questions on current affairs.",
+      "exam_facts": "Recent investments include the Barapukuria–Bogura–Kaliakoir transmission constructed 400 kV. Since 1998, a 230 kV transmission line has used the Jamuna Multipurpose Bridge corridor. Power Grid Bangladesh PLC, formerly Power Grid Company of Bangladesh Limited, is the country's single national electricity transmission utility. At the Padma, the Bangladesh Bridge Authority provided tower platforms near the bridge, while Power Grid erected the towers and strung the conductors. Where no such corridor exists, every river crossing effectively becomes a massive maritime construction operation. There are 132 kV.",
+      "exam_relevance": "Editorial and opinion -- Focus Writing and BCS/Bank analysis material.",
+      "key_people": "",
+      "figures": "400; 230",
       "sources": [
         {
           "publication": "The Business Standard",
@@ -567,74 +507,69 @@
           "url": "https://www.tbsnews.net/thoughts/bangladesh-needs-rethink-how-power-lines-cross-its-major-rivers-1614566"
         }
       ],
-      "one_liner": "Columnist Md Azizur Rahman argues Bangladesh must rethink how power lines cross its major rivers.",
+      "one_liner": "Bangladesh needs to rethink how power lines cross its major rivers.",
       "key_facts": [
         {
-          "label": "High-voltage network principally at kV, 230…",
-          "value": "132",
-          "original": "High-voltage network principally at 132 kV, 230 kV and 400 kV"
+          "label": "How many kVs?",
+          "value": "400",
+          "original": "Recent investments include the Barapukuria–Bogura–Kaliakoir transmission project, the Rooppur power evacuation project, and a separate Scheme constructing 400 kV and 230 kV crossings over the Jamuna and Padma."
         },
         {
-          "label": "kV line using the Jamuna Multipurpose…",
+          "label": "How many kV transmission lines?",
           "value": "230",
-          "original": "230 kV line using the Jamuna Multipurpose Bridge corridor since 1998"
-        },
-        {
-          "label": "The columnist lists recent investments",
-          "value": "the Barapukuria-Bogura-Kaliakoir transmission project, the Rooppur power evacuation project, and a scheme building 400 kV and 230 kV crossings over the Jamuna and Padma. At the Padma, he notes, the Bangladesh Bridge Authority provided tower platforms near the bridge while Power Grid erected the towers and strung the conductors. He argues shared tower corridors could reduce infrastructure duplication and land requirements, and says his argument follows a firsthand visit to transmission tower construction sites across the Jamuna River",
-          "original": "The columnist lists recent investments: the Barapukuria-Bogura-Kaliakoir transmission project, the Rooppur power evacuation project, and a scheme building 400 kV and 230 kV crossings over the Jamuna and Padma. At the Padma, he notes, the Bangladesh Bridge Authority provided tower platforms near the bridge while Power Grid erected the towers and strung the conductors. He argues shared tower corridors could reduce infrastructure duplication and land requirements, and says his argument follows a firsthand visit to transmission tower construction sites across the Jamuna River"
+          "original": "Since 1998, a 230 kV transmission line has used the Jamuna Multipurpose Bridge corridor."
         }
       ],
       "what_happened": [
-        "He proposes shared transmission corridors where several lines cross the same river.",
-        "Power Grid Bangladesh PLC, the sole national transmission utility, runs the high-voltage network at 132 kV,",
-        "230 kV and 400 kV, and each river crossing without a corridor becomes a huge maritime construction job of crane barges, tugboats and dredging."
+        "Recent investments include the Barapukuria–Bogura–Kaliakoir transmission constructed 400 kV.",
+        "Since 1998, a 230 kV transmission line has used the Jamuna Multipurpose Bridge corridor.",
+        "Power Grid Bangladesh PLC, formerly Power Grid Company of Bangladesh Limited, is the country's single national electricity transmission utility.",
+        "At the Padma, the Bangladesh Bridge Authority provided tower platforms near the bridge, while Power Grid erected the towers and strung the conductors.",
+        "Where no such corridor exists, every river crossing effectively becomes a massive maritime construction operation.",
+        "There are 132 kV."
       ],
       "exam_qa": [
         {
-          "q": "At which voltages is the high-voltage network principally built?",
-          "a": "132 kV, 230 kV and 400 kV"
+          "q": "Recent investments include the Barapukuria–Bogura–Kaliakoir transmission project, the Rooppur power evacuation project, and a separate Scheme constructing ______ kV and 230 kV crossings over the Jamuna and Padma. — Which number goes in the blank?",
+          "a": "400"
         },
         {
-          "q": "Since when has the 230 kV line used the Jamuna Multipurpose Bridge corridor?",
-          "a": "1998"
+          "q": "Since 1998, a ______ kV transmission line has used the Jamuna Multipurpose Bridge corridor. — Which number goes in the blank?",
+          "a": "230"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Power Grid Bangladesh PLC, the sole national transmission utility, runs the high-voltage network at ______ kV, 230 kV and 400 kV, and each river crossing without a corridor becomes a huge maritime construction job of crane barges, tugboats and dredging.",
-          "answer": "132"
+          "cloze": "Recent investments include the Barapukuria–Bogura–Kaliakoir transmission constructed ______ kV.",
+          "answer": "400"
         },
         {
-          "cloze": "He points to the ______ kV line using the Jamuna bridge corridor since 1998 as the model, an infrastructure-planning hook for BCS/Bank.",
+          "cloze": "Since 1998, a ______ kV transmission line has used the Jamuna Multipurpose Bridge corridor.",
           "answer": "230"
         }
       ],
       "keywords": [
-        "editorial & opinion",
         "bangladesh",
         "needs",
         "rethink",
         "power",
-        "lines",
-        "cross",
-        "major",
-        "rivers"
+        "lines"
       ],
-      "detail": "Columnist Md Azizur Rahman argues Bangladesh must rethink how power lines cross its major rivers. He proposes shared transmission corridors where several lines cross the same river. Power Grid Bangladesh PLC, the sole national transmission utility, runs the high-voltage network at 132 kV, 230 kV and 400 kV, and each river crossing without a corridor becomes a huge maritime construction job of crane barges, tugboats and dredging. He points to the 230 kV line using the Jamuna bridge corridor since 1998 as the model, an infrastructure-planning hook for BCS/Bank."
+      "detail": "Recent investments include the Barapukuria–Bogura–Kaliakoir transmission constructed 400 kV. Since 1998, a 230 kV transmission line has used the Jamuna Multipurpose Bridge corridor. Power Grid Bangladesh PLC, formerly Power Grid Company of Bangladesh Limited, is the country's single national electricity transmission utility. At the Padma, the Bangladesh Bridge Authority provided tower platforms near the bridge, while Power Grid erected the towers and strung the conductors. Where no such corridor exists, every river crossing effectively becomes a massive maritime construction operation. There are 132 kV."
     },
     {
       "id": "CA10",
       "headline": "Dhaka Elevated Expressway: 81pc completed, Panthakunja ramp likely to open soon, Kamalapur section by June",
       "category": "Bangladesh",
+      "image_url": "",
       "event_date": "2026-11-26",
       "article_date": "2026-11-26",
-      "summary": "Eighty-one per cent of the Dhaka Elevated Expressway is complete, the Bangladesh Bridge Authority says, with the Panthakunja ramp targeted to open next January and the Kamalapur section by June next year. The 47 km expressway, 20 km of main road plus 27 km of ramps with 31 ramps in all, runs from Kawla near the airport to Kutubkhali in Jatrabari. The Tk 89.4 billion PPP project, with Tk 24.13 billion of viability gap funding, aims to open fully by December 2028, a flagship-project hook for BCS/Bank.",
-      "exam_facts": "The Kawla-Farmgate section opened to traffic on 3 September 2023, and the down ramp beside the FDC rail gate opened on 20 March 2024. The Panthakunja ramp will allow vehicles to enter the expressway but not to exit through it. The government has paid over Tk 10.68 billion to the investor in the first and second instalments, and the construction company will collect tolls for 25 years, with the government receiving a share of toll revenue. It is the country's first elevated expressway, implemented by the Bangladesh Bridge Authority, and the First Dhaka Elevated Expressway (FDEE) Company Limited was formed to construct and operate it.",
-      "figures": "81% complete; about 47 km total (20 km main elevated road, 27 km ramps, 31 ramps); project cost Tk 89.4 billion; viability gap funding Tk 24.13 billion (27% of cost); over Tk 10.68 billion paid so far; 25-year toll period",
-      "key_people": "Mohammad Abdur Rouf, Bridge Division Secretary; Bangladesh Bridge Authority",
-      "why_it_matters": "The 81% figure, the Tk 89.4 billion cost and the 27% viability gap funding are the exact project numbers BCS/Bank questions ask on the country's first elevated expressway, and the June 2027 Kamalapur and December 2028 full-opening dates anchor every follow-up.",
-      "exam_relevance": "Mega infrastructure projects, public-private partnership, viability gap funding, Dhaka transport — core BCS/Bank topics on Bangladesh's infrastructure and economy.",
+      "summary": "The government will provide Tk 24.13 billion.",
+      "why_it_matters": "Key fact to remember: Dhaka Elevated Expressway: 81pc completed, Panthakunja ramp likely to open soon, Kamalapur section by June. This is the one to carry into BCS/Bank questions on Bangladesh affairs.",
+      "exam_facts": "The section from Kawla to Farmgate was opened to traffic on 3 September 2023, while the down ramp adjacent to the FDC rail gate was opened on 20 March 2024. On 10 November, Bridge Division Secretary Mohammad Abdur Rouf told Prothom Alo that the contractor had been instructed to complete construction up to Kamalapur by June next year. Including the ramps, the expressway is approximately 47 kilometres long. Of this, around 20 kilometres comprise the main elevated road, while the remaining 27 kilometres consist of ramps. There are 31 ramps in total.",
+      "exam_relevance": "Bangladesh affairs -- core BCS/Bank topic.",
+      "key_people": "",
+      "figures": "Tk 89.4 billion; 47 kilometres; 27 kilometres",
       "sources": [
         {
           "publication": "Prothom Alo English",
@@ -643,83 +578,64 @@
           "url": "https://en.prothomalo.com/bangladesh/city/863vm5ce3k"
         }
       ],
-      "one_liner": "Eighty-one per cent of the Dhaka Elevated Expressway is complete, the Bangladesh Bridge Authority says.",
+      "one_liner": "Dhaka Elevated Expressway: 81pc completed, Panthakunja ramp likely to open soon, Kamalapur section by June.",
       "key_facts": [
         {
-          "label": "% complete",
-          "value": "81",
-          "original": "81% complete"
-        },
-        {
-          "label": "20 km main elevated road, 27 km ramps, 31 ramps",
-          "value": "about 47 km total",
-          "original": "about 47 km total (20 km main elevated road, 27 km ramps, 31 ramps)"
-        },
-        {
-          "label": "project cost",
-          "value": "Tk 89.4 billion",
-          "original": "project cost Tk 89.4 billion"
-        },
-        {
-          "label": "27% of cost",
-          "value": "viability gap funding Tk 24.13 billion",
-          "original": "viability gap funding Tk 24.13 billion (27% of cost)"
+          "label": "What is the investor?",
+          "value": "Tk 24.13 billion",
+          "original": "Under the agreement, the government will provide the investor with Tk 24.13 billion as viability gap funding (VGF), equivalent to 27 per cent of the estimated project cost."
         }
       ],
       "what_happened": [
-        "The 47 km expressway, 20 km of main road plus 27 km of ramps with 31 ramps in all,",
-        "runs from Kawla near the airport to Kutubkhali in Jatrabari.",
-        "The Tk 89.4 billion PPP project, with Tk 24.13 billion of viability gap funding, aims to open fully by December 2028, a flagship-project hook for BCS/Bank."
+        "The section from Kawla to Farmgate was opened to traffic on 3 September 2023, while the down ramp adjacent to the FDC rail gate was opened on 20 March 2024.",
+        "On 10 November, Bridge Division Secretary Mohammad Abdur Rouf told Prothom Alo that the contractor had been instructed to complete construction up to Kamalapur by June next year.",
+        "Including the ramps, the expressway is approximately 47 kilometres long.",
+        "Of this, around 20 kilometres comprise the main elevated road, while the remaining 27 kilometres consist of ramps.",
+        "There are 31 ramps in total.",
+        "The government will provide Tk 24.13 billion."
       ],
       "exam_qa": [
         {
-          "q": "How much of the Dhaka Elevated Expressway is complete?",
-          "a": "81%"
+          "q": "The section from Kawla to Farmgate was opened to traffic on 3 September 2023, while the down ramp adjacent to the FDC rail gate was opened on ______ March 2024. — Which number goes in the blank?",
+          "a": "20"
         },
         {
-          "q": "What is the project cost, and how much is viability gap funding?",
-          "a": "Tk 89.4 billion; Tk 24.13 billion (27%)"
+          "q": "On ______ November, Bridge Division Secretary Mohammad Abdur Rouf told Prothom Alo that the contractor had been instructed to complete construction up to Kamalapur by June next year. — Which number goes in the blank?",
+          "a": "10"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "The ______ km expressway, 20 km of main road plus 27 km of ramps with 31 ramps in all, runs from Kawla near the airport to Kutubkhali in Jatrabari.",
-          "answer": "47"
+          "cloze": "The section from Kawla to Farmgate was opened to traffic on 3 September ______23, while the down ramp adjacent to the FDC rail gate was opened on 20 March 2024.",
+          "answer": "20"
         },
         {
-          "cloze": "The Tk 89.4 billion PPP project, with Tk 24.13 billion of viability gap funding, aims to open fully by ______28, a flagship-project hook for BCS/Bank.",
-          "answer": "December 20"
+          "cloze": "On ______ November, Bridge Division Secretary Mohammad Abdur Rouf told Prothom Alo that the contractor had been instructed to complete construction up to Kamalapur by June next year.",
+          "answer": "10"
         }
       ],
       "keywords": [
-        "bangladesh",
         "dhaka",
         "elevated",
         "expressway",
-        "completed",
-        "panthakunja",
-        "ramp",
-        "likely",
-        "open",
-        "soon",
-        "kamalapur",
-        "section",
-        "june"
+        "81pc",
+        "completed"
       ],
-      "detail": "Eighty-one per cent of the Dhaka Elevated Expressway is complete, the Bangladesh Bridge Authority says, with the Panthakunja ramp targeted to open next January and the Kamalapur section by June next year. The 47 km expressway, 20 km of main road plus 27 km of ramps with 31 ramps in all, runs from Kawla near the airport to Kutubkhali in Jatrabari. The Tk 89.4 billion PPP project, with Tk 24.13 billion of viability gap funding, aims to open fully by December 2028, a flagship-project hook for BCS/Bank."
+      "detail": "The section from Kawla to Farmgate was opened to traffic on 3 September 2023, while the down ramp adjacent to the FDC rail gate was opened on 20 March 2024. On 10 November, Bridge Division Secretary Mohammad Abdur Rouf told Prothom Alo that the contractor had been instructed to complete construction up to Kamalapur by June next year. Including the ramps, the expressway is approximately 47 kilometres long. Of this, around 20 kilometres comprise the main elevated road, while the remaining 27 kilometres consist of ramps. There are 31 ramps in total. The government will provide Tk 24.13 billion."
     },
     {
       "id": "CA11",
       "headline": "Hasina is a thorn in Bangladesh-India relations, India is also realising this: Humaiun Kobir",
       "category": "Bangladesh",
+      "image_url": "",
       "event_date": "2026-11-26",
       "article_date": "2026-11-26",
-      "summary": "State Minister Humaiun Kobir said on 26 November that India is realising Sheikh Hasina is a thorn in Bangladesh-India relations. The Foreign Affairs state minister said extradition under the treaty is the only way she returns, on a plane in handcuffs or under strict surveillance. He was replying to Indian spokesperson Randhir Jaiswal's remark that her voluntary return and Dhaka's extradition request are separate matters. Hasina fled to India on 5 August 2024 and was sentenced to death on 17 November 2025, an extradition-treaty hook for BCS/Bank.",
-      "exam_facts": "Kobir said Bangladesh has made the formal extradition request and is now waiting for India's response, and that Hasina will not return in December. He argued the extradition treaty applies to criminals, while the movement of ordinary passengers or civilians is a separate matter, and said there was no place in Bangladesh for Hasina's family, her party or terrorists. Jaiswal had said the remarks about bringing Hasina back on a state-owned aircraft and in handcuffs were Bangladesh's internal matters. The Awami League's activities are currently banned in Bangladesh.",
-      "figures": "Hasina fled to India on 5 August 2024; sentenced to death on 17 November 2025 by International Crimes Tribunal-1 for crimes against humanity during the July mass uprising",
-      "key_people": "Humaiun Kobir, Foreign Affairs State Minister; Randhir Jaiswal, Indian Ministry of External Affairs spokesperson; Sheikh Hasina, ousted prime minister and Awami League president",
-      "why_it_matters": "The 5 August 2024 flight, the 17 November 2025 death sentence and the extradition-treaty route are the three dates-and-mechanism facts BCS/Bank questions test on Bangladesh-India relations, and the voluntary-return-versus-extradition distinction is the legal point examiners probe.",
-      "exam_relevance": "Bangladesh-India relations, extradition treaty, International Crimes Tribunal, July uprising — core BCS/Bank topics on foreign affairs and recent political history.",
+      "summary": "On 17 November 2025, International Crimes Tribunal-1 sentenced her to death in a case involving crimes against humanity committed during the July mass uprising. India is also realising that Sheikh Hasina is a thorn in relations between Bangladesh and India, claimed Foreign Affairs State Minister Humaiun Kobir. He said India was also beginning to understand Hasina's \"madness\" and was finding itself in an uncomfortable situation because of her.",
+      "why_it_matters": "Key fact to remember: Hasina is a thorn in Bangladesh-India relations, India is also realising this: Humaiun Kobir. This is the one to carry into BCS/Bank questions on Bangladesh affairs.",
+      "exam_facts": "Sheikh Hasina fled to India as she was ousted from power on 5 August 2024 amid the mass uprising. Hasina is a thorn in Bangladesh-India relations, India is also realising this: Humaiun Kobir Diplomatic Correspondent Dhaka Published: 26 Nov 2026, 15: 57 Foreign Affairs State Minister Humaiun Kobir briefs journalists at the Ministry of Foreign Affairs on 26 November 2026.",
+      "exam_relevance": "Bangladesh affairs -- core BCS/Bank topic.",
+      "key_people": "",
+      "figures": "Published 26 November 2026.",
       "sources": [
         {
           "publication": "Prothom Alo English",
@@ -728,128 +644,128 @@
           "url": "https://en.prothomalo.com/bangladesh/government/np75tz6yqr"
         }
       ],
-      "one_liner": "State Minister Humaiun Kobir said on 26 November that India is realising Sheikh Hasina is a thorn in Bangladesh-India relations.",
+      "one_liner": "Hasina is a thorn in Bangladesh-India relations, India is also realising this: Humaiun Kobir.",
       "key_facts": [
         {
-          "label": "sentenced to death on 17 November…",
-          "value": "1",
-          "original": "sentenced to death on 17 November 2025 by International Crimes Tribunal-1 for crimes against humanity during the July mass uprising"
+          "label": "When was this published?",
+          "value": "26 November 2026",
+          "original": "Published on 26 November 2026."
         }
       ],
       "what_happened": [
-        "The Foreign Affairs state minister said extradition under the treaty is the only way she returns, on a plane in handcuffs or under strict surveillance.",
-        "He was replying to Indian spokesperson Randhir Jaiswal's remark that her voluntary return and Dhaka's extradition request are separate matters.",
-        "Hasina fled to India on 5 August 2024 and was sentenced to death on 17 November 2025, an extradition-treaty hook for BCS/Bank."
+        "On 17 November 2025, International Crimes Tribunal-1 sentenced her to death in a case involving crimes against humanity committed during the July mass uprising.",
+        "Sheikh Hasina fled to India as she was ousted from power on 5 August 2024 amid the mass uprising.",
+        "Hasina is a thorn in Bangladesh-India relations, India is also realising this: Humaiun Kobir Diplomatic Correspondent Dhaka Published: 26 Nov 2026, 15: 57 Foreign Affairs State Minister Humaiun Kobir briefs journalists at the Ministry of Foreign Affairs on 26 November 2026.",
+        "India is also realising that Sheikh Hasina is a thorn in relations between Bangladesh and India, claimed Foreign Affairs State Minister Humaiun Kobir.",
+        "He said India was also beginning to understand Hasina's \"madness\" and was finding itself in an uncomfortable situation because of her."
       ],
       "exam_qa": [
         {
-          "q": "When did Hasina flee to India?",
-          "a": "5 August 2024"
+          "q": "On, International Crimes Tribunal-1 sentenced her to death in a case involving crimes against কী (2025-11-17 অনুযায়ী)?",
+          "a": "On 17 November 2025, International Crimes Tribunal-1 sentenced her to death in a case involving crimes against humanity committed during the July mass uprising."
         },
         {
-          "q": "When was she sentenced to death, and by which tribunal?",
-          "a": "17 November 2025, International Crimes Tribunal-1"
+          "q": "Sheikh Hasina fled to India as she was ousted from power on amid the কী (2024-08-05 অনুযায়ী)?",
+          "a": "Sheikh Hasina fled to India as she was ousted from power on 5 August 2024 amid the mass uprising."
         }
       ],
       "recall_cards": [
         {
-          "cloze": "State Minister Humaiun Kobir said on ______ that India is realising Sheikh Hasina is a thorn in Bangladesh-India relations.",
-          "answer": "26 November"
+          "cloze": "On ______ November 2025, International Crimes Tribunal-1 sentenced her to death in a case involving crimes against humanity committed during the July mass uprising.",
+          "answer": "17"
         },
         {
-          "cloze": "Hasina fled to India on ______ and was sentenced to death on 17 November 2025, an extradition-treaty hook for BCS/Bank.",
-          "answer": "5 August 2024"
+          "cloze": "Sheikh Hasina fled to India as she was ousted from power on ______ August 2024 amid the mass uprising.",
+          "answer": "5"
         }
       ],
       "keywords": [
-        "bangladesh",
         "hasina",
         "thorn",
+        "bangladesh",
         "india",
-        "relations",
-        "realising",
-        "humaiun",
-        "kobir"
+        "relations"
       ],
-      "detail": "State Minister Humaiun Kobir said on 26 November that India is realising Sheikh Hasina is a thorn in Bangladesh-India relations. The Foreign Affairs state minister said extradition under the treaty is the only way she returns, on a plane in handcuffs or under strict surveillance. He was replying to Indian spokesperson Randhir Jaiswal's remark that her voluntary return and Dhaka's extradition request are separate matters. Hasina fled to India on 5 August 2024 and was sentenced to death on 17 November 2025, an extradition-treaty hook for BCS/Bank."
+      "detail": "On 17 November 2025, International Crimes Tribunal-1 sentenced her to death in a case involving crimes against humanity committed during the July mass uprising. Sheikh Hasina fled to India as she was ousted from power on 5 August 2024 amid the mass uprising. Hasina is a thorn in Bangladesh-India relations, India is also realising this: Humaiun Kobir Diplomatic Correspondent Dhaka Published: 26 Nov 2026, 15: 57 Foreign Affairs State Minister Humaiun Kobir briefs journalists at the Ministry of Foreign Affairs on 26 November 2026. India is also realising that Sheikh Hasina is a thorn in relations between Bangladesh and India, claimed Foreign Affairs State Minister Humaiun Kobir. He said India was also beginning to understand Hasina's \"madness\" and was finding itself in an uncomfortable situation because of her."
     },
     {
       "id": "CA12",
       "headline": "India, UAE agree to speed up joint development of defence equipment",
       "category": "World",
+      "image_url": "",
       "event_date": "2026-11-26",
-      "article_date": "2026-11-27",
-      "summary": "India and the UAE agreed on 26 November to speed up joint development and production of next-generation defence equipment. The agreement came at the 14th India-UAE Joint Defence Cooperation Committee meeting in Abu Dhabi. The two sides will expand cooperation in defence industry, innovation and advanced technology, artificial intelligence, cyber security, military training and maritime safety, under the Strategic Defence Partnership Framework signed in May 2026 during Prime Minister Narendra Modi's UAE visit, a defence-diplomacy hook for BCS/Bank.",
-      "exam_facts": "An Indian defence industry delegation accompanied the Joint Defence Cooperation Committee delegation, and a business-to-business interaction between the defence industries of the two countries was held on the sidelines of the meeting. The Indian delegation visited Tawazun Industrial Park and met the Tawazun Economic Council in the UAE to explore areas of mutual cooperation. The Indian delegation, led by the Defence Secretary, also called on UAE Minister of State for Defence Affairs Mohamed bin Mubarak Fadhel Al Mazrouei. The two sides agreed to review progress in defence cooperation at regular intervals before the next committee meeting.",
-      "figures": "14th meeting of the India-UAE Joint Defence Cooperation Committee; Strategic Defence Partnership Framework signed in May 2026",
-      "key_people": "Narendra Modi, Indian Prime Minister; Mohamed bin Mubarak Fadhel Al Mazrouei, UAE Minister of State for Defence Affairs; Indian Defence Secretary (led the delegation)",
-      "why_it_matters": "The 14th Joint Defence Cooperation Committee and the May 2026 Strategic Defence Partnership Framework give BCS/Bank candidates the institutional anchor for India-UAE defence ties, and the AI and cyber-security cooperation shows how the partnership has moved beyond arms purchases.",
-      "exam_relevance": "India-UAE relations, defence cooperation, artificial intelligence and cyber security in defence, West Asia diplomacy — core BCS/Bank topics on international affairs.",
+      "article_date": "2026-11-26",
+      "summary": "The agreement was reached at the 14th meeting of the India-UAE Joint Defence Cooperation Committee (JDCC) in Abu Dhabi yesterday. The meeting was co-chaired by Indian Defence Secretary Rajesh Kumar Singh and UAE Under Secretary of Defence Lieutenant General Ibrahim Nasser M Al Alawi. The Indian delegation, led by the Defence Secretary, also called on UAE Minister of State for Defence Affairs Mohamed bin Mubarak Fadhel Al Mazrouei.",
+      "why_it_matters": "Key fact to remember: India, UAE agree to speed up joint development of defence equipment. This is the one to carry into BCS/Bank questions on international relations.",
+      "exam_facts": "The meeting provided strategic direction to initiatives outlined in the India-UAE Strategic Defence Partnership Framework, signed in May this year during Indian Prime Minister Narendra Modi's visit to the UAE. To facilitate business-to-business (B2B) partnerships, a delegation from the Indian defence industry accompanied the JDCC delegation.",
+      "exam_relevance": "International relations -- core BCS/Bank international-affairs topic.",
+      "key_people": "",
+      "figures": "14; 2",
       "sources": [
         {
           "publication": "The Business Standard",
           "headline": "India, UAE agree to speed up joint development of defence equipment",
-          "date": "2026-11-27",
+          "date": "2026-11-26",
           "url": "https://www.tbsnews.net/worldbiz/asia/india-uae-agree-speed-joint-development-defence-equipment-1615386"
         }
       ],
-      "one_liner": "India and the UAE agreed on 26 November to speed up joint development and production of next-generation defence equipment.",
+      "one_liner": "India, UAE agree to speed up joint development of defence equipment.",
       "key_facts": [
         {
-          "label": "th meeting of the India-UAE Joint…",
-          "value": "14",
-          "original": "14th meeting of the India-UAE Joint Defence Cooperation Committee"
+          "label": "When was this published?",
+          "value": "26 November 2026",
+          "original": "Published on 26 November 2026."
         }
       ],
       "what_happened": [
-        "The agreement came at the 14th India-UAE Joint Defence Cooperation Committee meeting in Abu Dhabi.",
-        "The two sides will expand cooperation in defence industry, innovation and advanced technology, artificial intelligence, cyber security,",
-        "military training and maritime safety, under the Strategic Defence Partnership Framework signed in May 2026 during Prime Minister Narendra Modi's UAE visit, a defence-diplomacy hook for BCS/Bank."
+        "The agreement was reached at the 14th meeting of the India-UAE Joint Defence Cooperation Committee (JDCC) in Abu Dhabi yesterday.",
+        "The meeting was co-chaired by Indian Defence Secretary Rajesh Kumar Singh and UAE Under Secretary of Defence Lieutenant General Ibrahim Nasser M Al Alawi.",
+        "The Indian delegation, led by the Defence Secretary, also called on UAE Minister of State for Defence Affairs Mohamed bin Mubarak Fadhel Al Mazrouei.",
+        "The meeting provided strategic direction to initiatives outlined in the India-UAE Strategic Defence Partnership Framework, signed in May this year during Indian Prime Minister Narendra Modi's visit to the UAE.",
+        "To facilitate business-to-business (B2B) partnerships, a delegation from the Indian defence industry accompanied the JDCC delegation."
       ],
       "exam_qa": [
         {
-          "q": "Which meeting of the India-UAE Joint Defence Cooperation Committee was this?",
-          "a": "The 14th"
+          "q": "agreement was reached at the 14th meeting of the India-UAE Joint Defence Cooperation Committee কী?",
+          "a": "The agreement was reached at the 14th meeting of the India-UAE Joint Defence Cooperation Committee (JDCC) in Abu Dhabi yesterday."
         },
         {
-          "q": "When was the Strategic Defence Partnership Framework signed?",
-          "a": "May 2026"
+          "q": "meeting was co-chaired by Indian Defence Secretary Rajesh Kumar Singh and UAE Under Secretary কী?",
+          "a": "The meeting was co-chaired by Indian Defence Secretary Rajesh Kumar Singh and UAE Under Secretary of Defence Lieutenant General Ibrahim Nasser M Al Alawi."
         }
       ],
       "recall_cards": [
         {
-          "cloze": "India and the UAE agreed on ______ to speed up joint development and production of next-generation defence equipment.",
-          "answer": "26 November"
+          "cloze": "The agreement was reached at the ______th meeting of the India-UAE Joint Defence Cooperation Committee (JDCC) in Abu Dhabi yesterday.",
+          "answer": "14"
         },
         {
-          "cloze": "The agreement came at the ______th India-UAE Joint Defence Cooperation Committee meeting in Abu Dhabi.",
-          "answer": "14"
+          "cloze": "To facilitate business-to-business (B______B) partnerships, a delegation from the Indian defence industry accompanied the JDCC delegation.",
+          "answer": "2"
         }
       ],
       "keywords": [
-        "world",
         "india",
         "agree",
         "speed",
         "joint",
-        "development",
-        "defence",
-        "equipment"
+        "development"
       ],
-      "detail": "India and the UAE agreed on 26 November to speed up joint development and production of next-generation defence equipment. The agreement came at the 14th India-UAE Joint Defence Cooperation Committee meeting in Abu Dhabi. The two sides will expand cooperation in defence industry, innovation and advanced technology, artificial intelligence, cyber security, military training and maritime safety, under the Strategic Defence Partnership Framework signed in May 2026 during Prime Minister Narendra Modi's UAE visit, a defence-diplomacy hook for BCS/Bank."
+      "detail": "The agreement was reached at the 14th meeting of the India-UAE Joint Defence Cooperation Committee (JDCC) in Abu Dhabi yesterday. The meeting was co-chaired by Indian Defence Secretary Rajesh Kumar Singh and UAE Under Secretary of Defence Lieutenant General Ibrahim Nasser M Al Alawi. The Indian delegation, led by the Defence Secretary, also called on UAE Minister of State for Defence Affairs Mohamed bin Mubarak Fadhel Al Mazrouei. The meeting provided strategic direction to initiatives outlined in the India-UAE Strategic Defence Partnership Framework, signed in May this year during Indian Prime Minister Narendra Modi's visit to the UAE. To facilitate business-to-business (B2B) partnerships, a delegation from the Indian defence industry accompanied the JDCC delegation."
     },
     {
       "id": "CA13",
       "headline": "It's not possible to shut down all brick kilns, but the most harmful ones must be closed first: Martin Mattsson",
       "category": "Editorial & Opinion",
+      "image_url": "",
       "event_date": "2026-11-26",
       "article_date": "2026-11-26",
-      "summary": "Martin Mattsson says it is not possible to shut down all brick kilns, but the most harmful ones must be closed first, and his Brick Kiln Tracker ranks them by health harm. He estimates Bangladesh loses 5.5 years of life expectancy to air pollution — the world’s worst (Air Quality Life Index 2025), with kilns’ share of Dhaka’s fine-particle pollution at about a tenth to over half. He argues hollow concrete blocks, which need no firing, could replace most bricks within a few years, an environment-and-health hook for BCS/Bank.",
-      "exam_facts": "The Brick Kiln Tracker was built from satellite data, machine learning and air-quality modelling: a neural network scans high-resolution satellite images, a person checks every kiln and records its technology (zigzag or fixed-chimney) and whether it operated that season, and a second machine-learning model tracks active kilns from lower-resolution imagery updated more frequently. The current tracker is based on kilns active in the 2025/26 brick kiln season. Mattsson stresses the health estimates are modelled, not measured, and the total number of deaths caused by kilns is therefore uncertain, though the ranking of kilns is more reliable because the same assumptions apply to every kiln. Mattsson is Assistant Professor in the Department of Economics at the National University of Singapore, interviewed by Partha Shankar Saha.",
-      "figures": "5.5 years of life expectancy lost to air pollution (Air Quality Life Index 2025); kilns' share of Dhaka's fine-particle pollution estimated at about 10% to over 50%; tracker based on the 2025/26 brick kiln season",
-      "key_people": "Martin Mattsson, Assistant Professor of Economics, National University of Singapore; Partha Shankar Saha (interviewer)",
-      "why_it_matters": "The 5.5-year life-expectancy loss and the one-tenth-to-over-half range for kilns' share of Dhaka's fine-particle pollution are the exact figures BCS/Bank questions ask on air pollution, and the modelled-not-measured caveat is the caution examiners expect candidates to state.",
-      "exam_relevance": "Air pollution, brick kilns, public health, satellite and machine-learning monitoring, climate and environment policy — core BCS/Bank topics on Bangladesh's environment and health.",
+      "summary": "The research was led by Martin Mattsson , Assistant Professor in the Department of Economics at the National University of Singapore. Prothom Alo : The Tracker uses satellite imagery, machine learning and air-quality modelling. Kiln pollution also deserves attention because it is avoidable: Bangladesh does not need as many fired bricks as it is currently using.",
+      "why_it_matters": "Key fact to remember: It's not possible to shut down all brick kilns, but the most harmful ones must be closed first: Martin Mattsson. This is the one to carry into BCS/Bank questions on current affairs.",
+      "exam_facts": "The research was led by Martin Mattsson , Assistant Professor in the Department of Economics at the National University of Singapore. Prothom Alo : The Tracker uses satellite imagery, machine learning and air-quality modelling. Kiln pollution also deserves attention because it is avoidable: Bangladesh does not need as many fired bricks as it is currently using.",
+      "exam_relevance": "Editorial and opinion -- Focus Writing and BCS/Bank analysis material.",
+      "key_people": "",
+      "figures": "5.5",
       "sources": [
         {
           "publication": "Prothom Alo English",
@@ -858,79 +774,52 @@
           "url": "https://en.prothomalo.com/opinion/interview/qayd8nb2ex"
         }
       ],
-      "one_liner": "Martin Mattsson says it is not possible to shut down all brick kilns.",
+      "one_liner": "It's not possible to shut down all brick kilns, but the most harmful ones must be closed first: Martin Mattsson.",
       "key_facts": [
         {
-          "label": "Air Quality Life Index 2025",
-          "value": "5.5 years of life expectancy lost to air pollution",
-          "original": "5.5 years of life expectancy lost to air pollution (Air Quality Life Index 2025)"
-        },
-        {
-          "label": "kilns' share of Dhaka's fine-particle pollution…",
-          "value": "10",
-          "original": "kilns' share of Dhaka's fine-particle pollution estimated at about 10% to over 50%"
-        },
-        {
-          "label": "tracker based on the /26 brick…",
-          "value": "2025",
-          "original": "tracker based on the 2025/26 brick kiln season"
-        },
-        {
-          "label": "The Brick Kiln Tracker was built…",
-          "value": "2025",
-          "original": "The Brick Kiln Tracker was built from satellite data, machine learning and air-quality modelling: a neural network scans high-resolution satellite images, a person checks every kiln and records its technology (zigzag or fixed-chimney) and whether it operated that season, and a second machine-learning model tracks active kilns from lower-resolution imagery updated more frequently. The current tracker is based on kilns active in the 2025/26 brick kiln season. Mattsson stresses the health estimates are modelled, not measured, and the total number of deaths caused by kilns is therefore uncertain, though the ranking of kilns is more reliable because the same assumptions apply to every kiln. Mattsson is Assistant Professor in the Department of Economics at the National University of Singapore, interviewed by Partha Shankar Saha"
+          "label": "When was this published?",
+          "value": "26 November 2026",
+          "original": "Published on 26 November 2026."
         }
       ],
       "what_happened": [
-        "He estimates Bangladesh loses 5.5 years of life expectancy to air pollution — the world’s worst (Air Quality Life Index 2025),",
-        "with kilns’ share of Dhaka’s fine-particle pollution at about a tenth to over half.",
-        "He argues hollow concrete blocks, which need no firing, could replace most bricks within a few years, an environment-and-health hook for BCS/Bank."
+        "The research was led by Martin Mattsson , Assistant Professor in the Department of Economics at the National University of Singapore.",
+        "Prothom Alo : The Tracker uses satellite imagery, machine learning and air-quality modelling.",
+        "Kiln pollution also deserves attention because it is avoidable: Bangladesh does not need as many fired bricks as it is currently using."
       ],
       "exam_qa": [
         {
-          "q": "How many years of life expectancy does Bangladesh lose to air pollution?",
-          "a": "5.5 years (Air Quality Life Index 2025)"
+          "q": "Martin Mattsson : Bangladesh loses more life expectancy to air pollution than any other country: ______ years for the average person (Air Quality Life Index, 2025). — Which number goes in the blank?",
+          "a": "5.5"
         },
         {
-          "q": "What share of Dhaka's fine-particle pollution comes from kilns?",
-          "a": "About 10% to over 50%"
+          "q": "research was led by Martin Mattsson, Assistant Professor in the Department of Economics at কী?",
+          "a": "The research was led by Martin Mattsson , Assistant Professor in the Department of Economics at the National University of Singapore."
         }
       ],
-      "recall_cards": [
-        {
-          "cloze": "He estimates Bangladesh loses ______ years of life expectancy to air pollution — the world’s worst (Air Quality Life Index 2025), with kilns’ share of Dhaka’s fine-particle pollution at about a tenth to over half.",
-          "answer": "5.5"
-        }
-      ],
+      "recall_cards": [],
       "keywords": [
-        "editorial & opinion",
+        "it's",
         "possible",
         "shut",
         "down",
-        "brick",
-        "kilns",
-        "most",
-        "harmful",
-        "ones",
-        "must",
-        "closed",
-        "martin",
-        "mattsson"
+        "brick"
       ],
-      "detail": "Martin Mattsson says it is not possible to shut down all brick kilns, but the most harmful ones must be closed first, and his Brick Kiln Tracker ranks them by health harm. He estimates Bangladesh loses 5.5 years of life expectancy to air pollution — the world’s worst (Air Quality Life Index 2025), with kilns’ share of Dhaka’s fine-particle pollution at about a tenth to over half. He argues hollow concrete blocks, which need no firing, could replace most bricks within a few years, an environment-and-health hook for BCS/Bank."
+      "detail": "The research was led by Martin Mattsson , Assistant Professor in the Department of Economics at the National University of Singapore. Prothom Alo : The Tracker uses satellite imagery, machine learning and air-quality modelling. Kiln pollution also deserves attention because it is avoidable: Bangladesh does not need as many fired bricks as it is currently using."
     },
     {
       "id": "CA14",
       "headline": "Why climate advocacy must move from protest to practical action",
       "category": "Editorial & Opinion",
+      "image_url": "",
       "event_date": "2026-11-26",
       "article_date": "2026-11-26",
-      "summary": "Columnist Bidhan Chandra Pal argues climate advocacy must move from protest to practical action. He says success is measured not by how loudly demands are expressed but by how effectively they become lasting change. Writing on 26 November, he notes a persistent gap between international climate commitments and implementation, citing the UN Environment Programme's Emissions Gap Report, which shows current policies remain insufficient to meet the Paris Agreement's 1.5°C temperature goal, a climate-policy hook for BCS/Bank.",
-      "exam_facts": "Pal lists the core negotiation issues as historical responsibility, emissions reduction, climate finance, adaptation, loss and damage, technology transfer and the protection of vulnerable populations. He says peaceful protest remains a legitimate and necessary form of civic participation, and his objective is to complement traditional advocacy with practical solutions, meaningful partnerships and stronger engagement in implementation, not to abandon protest or weaken accountability. He argues stronger partnerships can turn local solutions into wider climate initiatives.",
-      "figures": "1.5°C — the Paris Agreement temperature target debated at COP31 (Antalya, November 2026); the column cites the UN Environment Programme's Emissions Gap Report on the gap between current policies and the Paris Agreement's temperature goals.",
-      "key_people": "Bidhan Chandra Pal (columnist)",
-      "why_it_matters": "The Emissions Gap Report's finding that current policies fall short of the Paris goals is the implementation-gap fact BCS/Bank questions test on climate negotiations, and the protest-to-practical-action framing gives candidates the vocabulary for follow-up questions on climate finance and loss and damage.",
-      "exam_relevance": "Climate advocacy, Paris Agreement, Emissions Gap Report, climate finance, loss and damage — core BCS/Bank topics on climate policy and international negotiations.",
+      "summary": "The United Nations Environment Programme's Emissions Gap Report highlights the continuing gap between current climate policies and the Paris Agreement's temperature goals.",
+      "why_it_matters": "Key fact to remember: The United Nations Environment Programme's Emissions Gap Report highlights the continuing gap between current climate policies and the Paris Agreement's temperature goals. This is the one to carry into BCS/Bank questions on current affairs.",
+      "exam_facts": "The United Nations Environment Programme's Emissions Gap Report highlights the continuing gap between current climate policies and the Paris Agreement's temperature goals.",
+      "exam_relevance": "Editorial and opinion -- Focus Writing and BCS/Bank analysis material.",
+      "key_people": "",
+      "figures": "Published 26 November 2026.",
       "sources": [
         {
           "publication": "The Business Standard",
@@ -939,59 +828,50 @@
           "url": "https://www.tbsnews.net/thoughts/why-climate-advocacy-must-move-protest-practical-action-1614576"
         }
       ],
-      "one_liner": "Columnist Bidhan Chandra Pal argues climate advocacy must move from protest to practical action.",
+      "one_liner": "The United Nations Environment Programme's Emissions Gap Report highlights the continuing gap between current climate policies and the Paris Agreement's temperature goals.",
       "key_facts": [
         {
-          "label": "Antalya, November 2026",
-          "value": "1.5°C — the Paris Agreement temperature target debated at COP31",
-          "original": "1.5°C — the Paris Agreement temperature target debated at COP31 (Antalya, November 2026)"
+          "label": "When was this published?",
+          "value": "26 November 2026",
+          "original": "Published on 26 November 2026."
         }
       ],
       "what_happened": [
-        "He says success is measured not by how loudly demands are expressed but by how effectively they become lasting change.",
-        "Writing on 26 November, he notes a persistent gap between international climate commitments and implementation, citing the UN Environment Programme's Emissions Gap Report,",
-        "which shows current policies remain insufficient to meet the Paris Agreement's 1.5°C temperature goal, a climate-policy hook for BCS/Bank."
+        "The United Nations Environment Programme's Emissions Gap Report highlights the continuing gap between current climate policies and the Paris Agreement's temperature goals."
       ],
       "exam_qa": [
         {
-          "q": "What temperature target was debated at COP31?",
-          "a": "1.5°C"
+          "q": "When raising our voices is not enough International climate negotiations address historical responsibility, emissions কী?",
+          "a": "When raising our voices is not enough International climate negotiations address historical responsibility, emissions reduction, climate finance, adaptation, loss and damage, technology transfer and the protection of vulnerable populations."
         },
         {
-          "q": "Where and when was COP31 held?",
-          "a": "Antalya, Turkiye, in November 2026"
+          "q": "United Nations Environment Programme's Emissions Gap Report highlights the continuing gap between current climate কী?",
+          "a": "The United Nations Environment Programme's Emissions Gap Report highlights the continuing gap between current climate policies and the Paris Agreement's temperature goals."
         }
       ],
-      "recall_cards": [
-        {
-          "cloze": "Writing on ______, he notes a persistent gap between international climate commitments and implementation, citing the UN Environment Programme's Emissions Gap Report, which shows current policies remain insufficient to meet the Paris Agreement's 1.5°C temperature goal, a climate-policy hook for BCS/Bank.",
-          "answer": "26 November"
-        }
-      ],
+      "recall_cards": [],
       "keywords": [
-        "editorial & opinion",
         "climate",
         "advocacy",
         "must",
         "move",
-        "protest",
-        "practical",
-        "action"
+        "protest"
       ],
-      "detail": "Columnist Bidhan Chandra Pal argues climate advocacy must move from protest to practical action. He says success is measured not by how loudly demands are expressed but by how effectively they become lasting change. Writing on 26 November, he notes a persistent gap between international climate commitments and implementation, citing the UN Environment Programme's Emissions Gap Report, which shows current policies remain insufficient to meet the Paris Agreement's 1.5°C temperature goal, a climate-policy hook for BCS/Bank."
+      "detail": "The United Nations Environment Programme's Emissions Gap Report highlights the continuing gap between current climate policies and the Paris Agreement's temperature goals."
     },
     {
       "id": "CA16",
       "headline": "Gazipur workers clash with police over new wages, 30 factories declare holiday",
       "category": "Bangladesh",
+      "image_url": "",
       "event_date": "2026-11-26",
       "article_date": "2026-11-26",
-      "summary": "Garment workers clashed with police in Gazipur for a second consecutive day on 26 November. They rejected the wage board's new pay structure; at least 30 factories declared a holiday. Workers blocked the Dhaka-Tangail and Dhaka-Mymensingh highways around 11:30 am, set fire to rubbish on the road, vandalised a police motorcycle and briefly held an industrial police inspector captive before he was rescued. Police, Border Guard Bangladesh and Ansar dispersed them with tear gas, sound grenades and batons, while 32 factories closed indefinitely stayed shut, a labour-unrest hook for BCS/Bank.",
-      "exam_facts": "Protests also broke out in Sreepur, where workers blocked the Dhaka-Mymensingh Highway at about 11:30 am, and three days' leave was announced at several factories in Bagher Bazar and Bhabanipur in Gazipur Sadar upazila. Gazipur Industrial Police Superintendent Amzad Hossain confirmed the incident, saying a police motorcycle had been vandalised. Businessman Akbar Ali said outsiders had joined the workers and attacked the police. The protests follow the 25 November announcement of a Tk 17,000 minimum wage, after workers had demanded Tk 30,000.",
-      "figures": "At least 30 factories declared a holiday on 26 November; 32 factories closed indefinitely have not reopened; clashes around 11:30 am in Naojor, Bhogra, Salna and Sreepur",
-      "key_people": "Amzad Hossain, Gazipur Industrial Police Superintendent; Akbar Ali, businessman in Naojor",
-      "why_it_matters": "The second-day clashes and the 30-factory holiday show BCS/Bank candidates that the Tk 17,000 wage award did not end the unrest, and the Gazipur highway blockades are the concrete follow-up to the wage-board story that examiners ask about next.",
-      "exam_relevance": "Garment wages, labour unrest, minimum wage board, industrial relations — core BCS/Bank topics on Bangladesh's garment economy and labour policy.",
+      "summary": "The 32 factories that had been declared closed indefinitely have also not reopened. Gazipur Industrial Police Superintendent Amzad Hossain confirmed the incident. The incident took place in the Naojor area of the city at around 11:30 am on 26 November 2026.",
+      "why_it_matters": "Key fact to remember: The 32 factories that had been declared closed indefinitely have also not reopened. This is the one to carry into BCS/Bank questions on Bangladesh affairs.",
+      "exam_facts": "Law enforcement personnel fire tear gas to disperse protesting workers in the Nayanpur area of Sreepur at around 11:45 am on 26 November 2026.",
+      "exam_relevance": "Bangladesh affairs -- core BCS/Bank topic.",
+      "key_people": "",
+      "figures": "32",
       "sources": [
         {
           "publication": "Prothom Alo English",
@@ -1000,66 +880,48 @@
           "url": "https://en.prothomalo.com/bangladesh/local-news/abbfn6bafv"
         }
       ],
-      "one_liner": "Garment workers clashed with police in Gazipur for a second consecutive day on 26 November.",
+      "one_liner": "The 32 factories that had been declared closed indefinitely have also not reopened.",
       "key_facts": [
         {
-          "label": "At least factories declared a holiday…",
-          "value": "30",
-          "original": "At least 30 factories declared a holiday on 26 November"
-        },
-        {
-          "label": "factories closed indefinitely have not reopened",
-          "value": "32",
-          "original": "32 factories closed indefinitely have not reopened"
-        },
-        {
-          "label": "clashes around 11",
-          "value": "30 am in Naojor, Bhogra, Salna and Sreepur",
-          "original": "clashes around 11:30 am in Naojor, Bhogra, Salna and Sreepur"
-        },
-        {
-          "label": "Protests also broke out in Sreepur,…",
-          "value": "30",
-          "original": "Protests also broke out in Sreepur, where workers blocked the Dhaka-Mymensingh Highway at about 11:30 am, and three days' leave was announced at several factories in Bagher Bazar and Bhabanipur in Gazipur Sadar upazila. Gazipur Industrial Police Superintendent Amzad Hossain confirmed the incident, saying a police motorcycle had been vandalised. Businessman Akbar Ali said outsiders had joined the workers and attacked the police. The protests follow the 25 November announcement of a Tk 17,000 minimum wage, after workers had demanded Tk 30,000"
+          "label": "When was this published?",
+          "value": "26 November 2026",
+          "original": "Published on 26 November 2026."
         }
       ],
       "what_happened": [
-        "They rejected the wage board's new pay structure; at least 30 factories declared a holiday.",
-        "Workers blocked the Dhaka-Tangail and Dhaka-Mymensingh highways around 11:30 am, set fire to rubbish on the road,",
-        "vandalised a police motorcycle and briefly held an industrial police inspector captive before he was rescued."
+        "The 32 factories that had been declared closed indefinitely have also not reopened.",
+        "Law enforcement personnel fire tear gas to disperse protesting workers in the Nayanpur area of Sreepur at around 11:45 am on 26 November 2026.",
+        "Gazipur Industrial Police Superintendent Amzad Hossain confirmed the incident.",
+        "The incident took place in the Naojor area of the city at around 11:30 am on 26 November 2026."
       ],
       "exam_qa": [
         {
-          "q": "How many factories declared a holiday on 26 November?",
-          "a": "At least 30"
+          "q": "Protesting workers set fire to a pile of rubbish on the Dhaka–Tangail Highway in কী (2026-11-26 অনুযায়ী)?",
+          "a": "Protesting workers set fire to a pile of rubbish on the Dhaka–Tangail Highway in the Naojor area on 26 November 2026."
         },
         {
-          "q": "Where did workers block the Dhaka-Mymensingh Highway?",
-          "a": "Sreepur, at about 11:30 am"
+          "q": "In the Naojor area, businessman Akbar Ali said that outsiders had joined the workers কী (2026-11-25 অনুযায়ী)?",
+          "a": "25 Nov 2026 In the Naojor area, businessman Akbar Ali said that outsiders had joined the workers and attacked the police."
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Garment workers clashed with police in Gazipur for a second consecutive day on ______.",
-          "answer": "26 November"
+          "cloze": "The ______ factories that had been declared closed indefinitely have also not reopened.",
+          "answer": "32"
         },
         {
-          "cloze": "They rejected the wage board's new pay structure; at least ______ factories declared a holiday.",
-          "answer": "30"
+          "cloze": "Law enforcement personnel fire tear gas to disperse protesting workers in the Nayanpur area of Sreepur at around ______:45 am on 26 November 2026.",
+          "answer": "11"
         }
       ],
       "keywords": [
-        "bangladesh",
         "gazipur",
         "workers",
         "clash",
         "police",
-        "wages",
-        "factories",
-        "declare",
-        "holiday"
+        "wages"
       ],
-      "detail": "Garment workers clashed with police in Gazipur for a second consecutive day on 26 November. They rejected the wage board's new pay structure; at least 30 factories declared a holiday. Workers blocked the Dhaka-Tangail and Dhaka-Mymensingh highways around 11:30 am, set fire to rubbish on the road, vandalised a police motorcycle and briefly held an industrial police inspector captive before he was rescued. Police, Border Guard Bangladesh and Ansar dispersed them with tear gas, sound grenades and batons, while 32 factories closed indefinitely stayed shut, a labour-unrest hook for BCS/Bank."
+      "detail": "The 32 factories that had been declared closed indefinitely have also not reopened. Law enforcement personnel fire tear gas to disperse protesting workers in the Nayanpur area of Sreepur at around 11:45 am on 26 November 2026. Gazipur Industrial Police Superintendent Amzad Hossain confirmed the incident. The incident took place in the Naojor area of the city at around 11:30 am on 26 November 2026."
     }
   ],
   "words": [
@@ -1747,183 +1609,183 @@
     {
       "no": 1,
       "section": "Vocabulary",
-      "question": "What does “intrusion” mean in the sentence about saltwater intrusion?",
+      "question": "What does 'intrusion' mean?",
       "options": {
-        "A": "A sudden attack by an army",
-        "B": "The unwanted entry of something harmful into a place",
-        "C": "A formal introduction at a meeting",
-        "D": "A new idea in science"
+        "A": "The act of watching and checking that people or organisations do their work properly, especially a parliament checking the government.",
+        "B": "The state of being sure about something, or a fact known to be true; the predictability that investors and businesses can trust.",
+        "C": "The process of spreading activity, trade or investment across many different products or markets instead of depending on one.",
+        "D": "The unwanted entry of something harmful, such as seawater, into a place where it does not belong."
       },
-      "correct": "B",
-      "explanation": "Saltwater intrusion is seawater entering coastal land and water where it does not belong; the word means an unwanted entry, not an attack or an introduction.",
+      "correct": "D",
+      "explanation": "'intrusion' means: The unwanted entry of something harmful, such as seawater, into a place where it does not belong. E.g. Rising sea levels, cyclones, floods, river erosion, saltwater intrusion, droughts and heatwaves are steadily transforming the country's built environment and the way people live.",
       "source": "CA01"
     },
     {
       "no": 2,
       "section": "Vocabulary",
-      "question": "In the phrase “translating climate commitments into tangible action”, what does “tangible” mean?",
+      "question": "What does 'encroachment' mean?",
       "options": {
-        "A": "Temporary and easily forgotten",
-        "B": "Secret and hidden from the public",
-        "C": "Real and practical, able to be seen or achieved",
-        "D": "Expensive and difficult to afford"
+        "A": "The act of watching and checking that people or organisations do their work properly, especially a parliament checking the government.",
+        "B": "Gradually taking over land or space that belongs to someone else or should be left alone, such as wetlands or green spaces.",
+        "C": "The state of being sure about something, or a fact known to be true; the predictability that investors and businesses can trust.",
+        "D": "The process of spreading activity, trade or investment across many different products or markets instead of depending on one."
       },
-      "correct": "C",
-      "explanation": "Tangible action is real, practical action that can be seen and measured, as opposed to mere promises.",
+      "correct": "B",
+      "explanation": "'encroachment' means: Gradually taking over land or space that belongs to someone else or should be left alone, such as wetlands or green spaces. E.g. At the same time, major cities such as Dhaka and Chattogram are grappling with the consequences of uncontrolled urban growth, wetland encroachment, shrinking green spaces, traffic congestion, air pollution and rising urban temperatures.",
       "source": "CA01"
     },
     {
       "no": 3,
       "section": "Vocabulary",
-      "question": "What does “diversification” mean?",
+      "question": "What does 'tangible' mean?",
       "options": {
-        "A": "Reducing the number of products a country sells",
-        "B": "Depending on a single export item",
-        "C": "Raising taxes on imported goods",
-        "D": "Spreading trade and production across many different products and markets"
+        "A": "A period during which animals, people or goods are kept apart to stop a disease from spreading, or the rules for doing so.",
+        "B": "The introduction of semen into an animal to cause pregnancy, especially artificial insemination in livestock breeding.",
+        "C": "A relationship in which two or more people or organisations work together, sharing aims and responsibilities.",
+        "D": "Real and clear enough to be seen, touched or achieved; not just an idea or promise."
       },
       "correct": "D",
-      "explanation": "Diversification means spreading across many products and markets so a country does not depend on one export, as the editorial recommends for Bangladesh.",
-      "source": "CA02"
+      "explanation": "'tangible' means: Real and clear enough to be seen, touched or achieved; not just an idea or promise. E.g. The summit provided a valuable platform for strengthening global collaboration and translating climate commitments into tangible action.",
+      "source": "CA01"
     },
     {
       "no": 4,
       "section": "Vocabulary",
-      "question": "What does “overreliance” mean in the sentence about Bangladesh and garments?",
+      "question": "What does 'diversification' mean?",
       "options": {
-        "A": "Excessive dependence on one thing",
-        "B": "A strong, balanced and fast-growing economy",
-        "C": "Careful long-term planning by the government",
-        "D": "A new trade deal signed with a neighbour"
+        "A": "The act of watching and checking that people or organisations do their work properly, especially a parliament checking the government.",
+        "B": "The state of being sure about something, or a fact known to be true; the predictability that investors and businesses can trust.",
+        "C": "The process of spreading activity, trade or investment across many different products or markets instead of depending on one.",
+        "D": "The food and substances the body needs to stay healthy and grow, and the study of how food affects health."
       },
-      "correct": "A",
-      "explanation": "Overreliance means depending too much on one thing; here Bangladesh depends too heavily on garment exports.",
-      "source": "CA04"
+      "correct": "C",
+      "explanation": "'diversification' means: The process of spreading activity, trade or investment across many different products or markets instead of depending on one. E.g. Such diversification could reduce dependence on traditional export sectors and create new sources of foreign currency.",
+      "source": "CA02"
     },
     {
       "no": 5,
       "section": "Vocabulary",
-      "question": "In the sentence “Computers, electronics, and components alone earned $107.75 billion”, what are “components”?",
+      "question": "What does 'packaging' mean?",
       "options": {
-        "A": "Finished goods sold in shops",
-        "B": "Taxes paid on imported machines",
-        "C": "Parts used to make a larger product",
-        "D": "Workers employed in the big export factories"
+        "A": "The way a country, organisation or system is governed and managed, including its rules and institutions.",
+        "B": "The materials used to wrap and protect goods, and the process of putting goods into them.",
+        "C": "Possible to do easily or conveniently; able to be achieved with the available time and resources.",
+        "D": "The act of watching and checking that people or organisations do their work properly, especially a parliament checking the government."
       },
-      "correct": "C",
-      "explanation": "Components are the parts used to build a larger product, such as the parts inside computers and electronics.",
-      "source": "CA04"
+      "correct": "B",
+      "explanation": "'packaging' means: The materials used to wrap and protect goods, and the process of putting goods into them. E.g. However, the growing use of plastic packaging, rising waste generation and resource consumption have also created significant environmental challenges.",
+      "source": "CA02"
     },
     {
       "no": 6,
       "section": "Vocabulary",
-      "question": "What does “maritime” mean?",
+      "question": "What does 'collaboration' mean?",
       "options": {
-        "A": "Relating to the sea and ships",
-        "B": "Relating to mountains and high land",
-        "C": "Relating to deserts and dry weather",
-        "D": "Relating to forests and wild animals"
+        "A": "Depending too much on one thing, person or source, so that problems follow if it fails.",
+        "B": "A sloping road or path that joins a higher road, such as an expressway, to a lower one.",
+        "C": "Working together with another person or organisation to achieve something.",
+        "D": "The state of being crowded or blocked, especially with too much traffic on a road."
       },
-      "correct": "A",
-      "explanation": "Maritime means connected with the sea and ships; the article calls river-crossing work a maritime construction operation because it happens on the water.",
-      "source": "CA09"
+      "correct": "C",
+      "explanation": "'collaboration' means: Working together with another person or organisation to achieve something. E.g. The collaboration will focus on further integrating gender equality and protection into humanitarian planning and services; increasing women's representation and participation in camp governance and decision-making; enhancing support for Rohingya women-led groups; and expanding opportunities for education, skills development, livelihoods and leadership.",
+      "source": "CA03"
     },
     {
       "no": 7,
       "section": "Vocabulary",
-      "question": "What does “quarantine” mean in the livestock story?",
+      "question": "What does 'partnership' mean?",
       "options": {
-        "A": "A special tax charged on imported meat and milk",
-        "B": "A festival held for farmers every year",
-        "C": "A new breed of cattle developed by scientists",
-        "D": "Keeping animals apart to stop disease"
+        "A": "The act of watching and checking that people or organisations do their work properly, especially a parliament checking the government.",
+        "B": "The state of being sure about something, or a fact known to be true; the predictability that investors and businesses can trust.",
+        "C": "The process of spreading activity, trade or investment across many different products or markets instead of depending on one.",
+        "D": "A relationship in which two or more people or organisations work together, sharing aims and responsibilities."
       },
       "correct": "D",
-      "explanation": "Quarantine means keeping animals apart, or following rules to do so, to stop disease spreading; meeting international quarantine standards is essential for livestock exports.",
-      "source": "CA06"
+      "explanation": "'partnership' means: A relationship in which two or more people or organisations work together, sharing aims and responsibilities. E.g. The MoU builds on the long-standing partnership between the two agencies.",
+      "source": "CA03"
     },
     {
       "no": 8,
       "section": "Vocabulary",
-      "question": "What does “oversight” mean in the parliament story?",
+      "question": "What does 'overreliance' mean?",
       "options": {
-        "A": "Ignoring a problem completely",
-        "B": "Checking the executive's work",
-        "C": "A small mistake made by accident",
-        "D": "A long speech given by a minister in parliament"
+        "A": "Depending too much on one thing, person or source, so that problems follow if it fails.",
+        "B": "The act of watching and checking that people or organisations do their work properly, especially a parliament checking the government.",
+        "C": "The state of being sure about something, or a fact known to be true; the predictability that investors and businesses can trust.",
+        "D": "The process of spreading activity, trade or investment across many different products or markets instead of depending on one."
       },
-      "correct": "B",
-      "explanation": "Oversight is parliament watching and checking the government's work; MPs are urged to prioritise legislation and oversight.",
-      "source": "CA07"
+      "correct": "A",
+      "explanation": "'overreliance' means: Depending too much on one thing, person or source, so that problems follow if it fails. E.g. Bangladesh, meanwhile, remains constrained by regulatory uncertainty, weak infrastructure and an overreliance on garments.",
+      "source": "CA04"
     },
     {
       "no": 9,
       "section": "Vocabulary",
-      "question": "In the sentence about the Dhaka Elevated Expressway, what does “congestion” mean?",
+      "question": "What does 'certainty' mean?",
       "options": {
-        "A": "Too much traffic blocking the roads",
-        "B": "The construction of a new road through a crowded city area",
-        "C": "The toll charged on an expressway",
-        "D": "A new ramp joining a highway"
+        "A": "The act of watching and checking that people or organisations do their work properly, especially a parliament checking the government.",
+        "B": "The state of being sure about something, or a fact known to be true; the predictability that investors and businesses can trust.",
+        "C": "The separate parts from which a machine, product or system is made.",
+        "D": "Allowed by law or rules, or accepted as right and reasonable."
       },
-      "correct": "A",
-      "explanation": "Congestion is overcrowding that blocks movement; the expressway aims to reduce traffic congestion in the capital.",
-      "source": "CA10"
+      "correct": "B",
+      "explanation": "'certainty' means: The state of being sure about something, or a fact known to be true; the predictability that investors and businesses can trust. E.g. It falls in love with certainty.",
+      "source": "CA04"
     },
     {
       "no": 10,
       "section": "Vocabulary",
-      "question": "What does “legitimate” mean?",
+      "question": "What does 'components' mean?",
       "options": {
-        "A": "Secret and known to very few people",
-        "B": "New and never tried before",
-        "C": "Dangerous and likely to cause harm",
-        "D": "Lawful and accepted as right"
+        "A": "The separate parts from which a machine, product or system is made.",
+        "B": "The act of watching and checking that people or organisations do their work properly, especially a parliament checking the government.",
+        "C": "The state of being sure about something, or a fact known to be true; the predictability that investors and businesses can trust.",
+        "D": "The process of spreading activity, trade or investment across many different products or markets instead of depending on one."
       },
-      "correct": "D",
-      "explanation": "Legitimate means lawful and accepted as right; the columnist calls peaceful protest a legitimate form of civic participation.",
-      "source": "CA14"
+      "correct": "A",
+      "explanation": "'components' means: The separate parts from which a machine, product or system is made. E.g. Computers, electronics, and components alone earned $107.75 billion last year, nearly a quarter of its exports, with Samsung generating roughly one in every eight export dollars.",
+      "source": "CA04"
     },
     {
       "no": 11,
       "section": "Phrases",
-      "question": "In the parliament story, what does it mean when a parliament becomes a “rubber stamp”?",
+      "question": "What does the phrase 'rubber stamp' mean?",
       "options": {
-        "A": "It prints official stamps for government papers",
-        "B": "It moves its office to a new building",
-        "C": "It approves decisions without real debate",
-        "D": "It elects a new Speaker every year"
+        "A": "The idea that the burdens and benefits of climate change should be shared fairly, with vulnerable countries and communities protected.",
+        "B": "A deal between two or more countries to reduce or remove tariffs and other barriers so goods can be traded more freely.",
+        "C": "A person or body that formally approves decisions made by someone else without really examining them or having any real power.",
+        "D": "Making goods in a way that protects the environment, uses resources carefully and can continue for a long time."
       },
       "correct": "C",
-      "explanation": "A rubber-stamp parliament formally approves the executive's decisions without real debate or scrutiny; the article says some parliaments became rubber stamps for the executive.",
+      "explanation": "'rubber stamp' means: A person or body that formally approves decisions made by someone else without really examining them or having any real power. E.g. Speaking at a seminar in Dhaka on Thursday, he said Bangladesh’s parliamentary history had seen both democratic progress and serious setbacks, with some parliaments strengthening democratic institutions while others had weakened them and become rubber stamps for the executive.",
       "source": "CA07"
     },
     {
       "no": 12,
       "section": "Phrases",
-      "question": "What is a “free trade agreement”?",
+      "question": "What does the phrase 'as part of' mean?",
       "options": {
-        "A": "A complete ban on all imports from other countries",
-        "B": "A deal to cut tariffs between countries",
-        "C": "A tax on goods sold inside one country",
-        "D": "A loan from a bank to a trading company"
+        "A": "As one piece or element of something larger, such as an agreement or programme.",
+        "B": "Working together between countries on defence matters such as equipment, training, technology and security.",
+        "C": "Money in the currency of another country, earned through exports or held in reserves.",
+        "D": "Harmful smoke, dust and gases in the air that damage health and the environment."
       },
-      "correct": "B",
-      "explanation": "A free trade agreement is a deal between countries to cut tariffs and trade more freely; Vietnam has 17 in force, while Bangladesh has no major one in operation.",
-      "source": "CA04"
+      "correct": "A",
+      "explanation": "'as part of' means: As one piece or element of something larger, such as an agreement or programme. E.g. As part of the agreement, UNHCR and UN Women will work with humanitarian actors, government counterparts, refugee volunteers and community leaders to strengthen their capacities on refugee protection and gender equality, challenge harmful gender norms and promote positive masculinities, and jointly advocate for policies and programmes that respond to the needs of women, girls, men and boys.",
+      "source": "CA03"
     },
     {
       "no": 13,
       "section": "Current Affairs",
       "question": "Where and when was COP31 held?",
       "options": {
-        "A": "Antalya, Türkiye, 9–20 November 2026",
-        "B": "Dhaka, Bangladesh, 9–20 November 2026",
-        "C": "Paris, France, 9–20 November 2026",
+        "A": "Dhaka, Bangladesh, 9–20 November 2026",
+        "B": "Paris, France, 9–20 November 2026",
+        "C": "Antalya, Türkiye, 9–20 November 2026",
         "D": "Baku, Azerbaijan, 11–22 November 2024"
       },
-      "correct": "A",
-      "explanation": "COP31, the 2026 UN Climate Change Conference, was held from 9 to 20 November 2026 in Antalya, Türkiye.",
+      "correct": "C",
+      "explanation": "Correct answer: Antalya, Türkiye, 9–20 November 2026. Source: Held from 9 to 20 November 2026 in Antalya, Türkiye, COP31 brought together global leaders, policymakers, scientists, development partners, business representatives and civil society organisations under the United Nations Framework Convention on Climate Change (UNFCCC)",
       "source": "CA01"
     },
     {
@@ -1937,7 +1799,7 @@
         "D": "About 69,000 tonnes"
       },
       "correct": "D",
-      "explanation": "PRAN-RFL Group recycles approximately 69,000 tonnes of plastic annually; 33,000 tonnes is what Unilever removed from the urban waste stream between June 2022 and April 2026.",
+      "explanation": "Correct answer: About 69,000 tonnes. Source: Similarly, PRAN-RFL Group recycles approximately 69,000 tonnes of plastic annually, directly employing around 1,200 people and indirectly supporting another 10,000 livelihoods.",
       "source": "CA02"
     },
     {
@@ -1946,12 +1808,12 @@
       "question": "How many Rohingya refugees live in Bangladesh, according to the article?",
       "options": {
         "A": "About 800,000",
-        "B": "About 1.2 million",
-        "C": "About 2 million",
-        "D": "About half a million"
+        "B": "About 2 million",
+        "C": "About half a million",
+        "D": "About 1.2 million"
       },
-      "correct": "B",
-      "explanation": "Among the 1.2 million Rohingya refugees living in Bangladesh, more than half are women and girls.",
+      "correct": "D",
+      "explanation": "Correct answer: About 1.2 million. Source: We must match our commitments with concrete action and sustained investment to make this a reality for every Rohingya woman and girl.” “Among the 1.2 million Rohingya refugees living in Bangladesh, more than half are women and girls, and thousands of women already play a vital role in supporting the…",
       "source": "CA03"
     },
     {
@@ -1960,12 +1822,12 @@
       "question": "How much did Vietnam export in 2025?",
       "options": {
         "A": "$48 billion",
-        "B": "$107.75 billion",
-        "C": "$475 billion",
+        "B": "$475 billion",
+        "C": "$107.75 billion",
         "D": "$300 billion"
       },
-      "correct": "C",
-      "explanation": "In 2025, Vietnam exported $475 billion worth of goods, up 17%; $48 billion is Bangladesh's export figure and $107.75 billion is Vietnam's computers, electronics and components earnings alone.",
+      "correct": "B",
+      "explanation": "Correct answer: $475 billion. Source: In 2025, Vietnam exported $475 billion worth of goods, up 17%.",
       "source": "CA04"
     },
     {
@@ -1975,11 +1837,11 @@
       "options": {
         "A": "$2.72 billion",
         "B": "$1.29 billion",
-        "C": "$15 billion",
-        "D": "$3.6 billion"
+        "C": "$3.6 billion",
+        "D": "$15 billion"
       },
-      "correct": "D",
-      "explanation": "Imports from the US climbed to $3.6 billion in FY26, up from $2.72 billion the previous fiscal year; $1.29 billion was quarterly imports in April–June.",
+      "correct": "C",
+      "explanation": "Correct answer: $3.6 billion. Source: According to Bangladesh Bank's country-wise data, imports from the US climbed to $3.6 billion in FY26, up from $2.72 billion the previous fiscal year",
       "source": "CA05"
     },
     {
@@ -1987,13 +1849,13 @@
       "section": "Current Affairs",
       "question": "What share of Bangladesh's animal protein intake comes from milk, meat and eggs?",
       "options": {
-        "A": "56%",
-        "B": "36%",
-        "C": "80%",
-        "D": "17%"
+        "A": "36%",
+        "B": "80%",
+        "C": "17%",
+        "D": "56%"
       },
-      "correct": "A",
-      "explanation": "Milk, meat and eggs account for 56% of the country's animal protein intake.",
+      "correct": "D",
+      "explanation": "Correct answer: 56%. Source: Milk, meat and eggs account for 56% of the country's animal protein intake, he added.",
       "source": "CA06"
     },
     {
@@ -2001,13 +1863,13 @@
       "section": "Current Affairs",
       "question": "Which article of the Constitution did the Deputy Speaker say should be revised so that MPs can vote more independently?",
       "options": {
-        "A": "Article 76",
-        "B": "Article 70",
+        "A": "Article 70",
+        "B": "Article 76",
         "C": "Article 79",
         "D": "Article 77"
       },
-      "correct": "B",
-      "explanation": "The Deputy Speaker called for revising Article 70 to ensure MPs can exercise greater independence while retaining safeguards on matters of national interest.",
+      "correct": "A",
+      "explanation": "Correct answer: Article 70. Source: He called for revising Article 70 to ensure that MPs can exercise greater independence while retaining safeguards on matters of national interest.",
       "source": "CA07"
     },
     {
@@ -2015,13 +1877,13 @@
       "section": "Current Affairs",
       "question": "At which voltages does Power Grid Bangladesh operate its high-voltage network?",
       "options": {
-        "A": "110 kV, 220 kV and 330 kV",
-        "B": "132 kV and 230 kV only",
-        "C": "132 kV, 230 kV and 400 kV",
+        "A": "132 kV, 230 kV and 400 kV",
+        "B": "110 kV, 220 kV and 330 kV",
+        "C": "132 kV and 230 kV only",
         "D": "400 kV only"
       },
-      "correct": "C",
-      "explanation": "Power Grid Bangladesh PLC operates the high-voltage network principally at 132 kV, 230 kV and 400 kV.",
+      "correct": "A",
+      "explanation": "Correct answer: 132 kV, 230 kV and 400 kV. Source: It operates the high-voltage network principally at 132 kV, 230 kV and 400 kV.",
       "source": "CA09"
     },
     {
@@ -2029,13 +1891,13 @@
       "section": "Current Affairs",
       "question": "What is the estimated cost of the Dhaka Elevated Expressway project?",
       "options": {
-        "A": "Tk 89.4 billion",
-        "B": "Tk 24.13 billion",
-        "C": "Tk 10.68 billion",
+        "A": "Tk 24.13 billion",
+        "B": "Tk 10.68 billion",
+        "C": "Tk 89.4 billion",
         "D": "Tk 47 billion"
       },
-      "correct": "A",
-      "explanation": "The project cost is Tk 89.4 billion; Tk 24.13 billion is the government's viability gap funding and Tk 10.68 billion is what the government has paid so far.",
+      "correct": "C",
+      "explanation": "Correct answer: Tk 89.4 billion. Source: File photo The project cost is Tk 89.4 billion.",
       "source": "CA10"
     },
     {
@@ -2049,7 +1911,7 @@
         "D": "26 November 2026"
       },
       "correct": "B",
-      "explanation": "On 17 November 2025, International Crimes Tribunal-1 sentenced her to death in a case involving crimes against humanity committed during the July mass uprising.",
+      "explanation": "Correct answer: 17 Nov 2025. Source: On 17 November 2025, International Crimes Tribunal-1 sentenced her to death in a case involving crimes against humanity committed during the July mass uprising.",
       "source": "CA11"
     },
     {
@@ -2058,12 +1920,12 @@
       "question": "Which meeting of the India-UAE Joint Defence Cooperation Committee was held in Abu Dhabi?",
       "options": {
         "A": "The 12th meeting",
-        "B": "The 13th meeting",
-        "C": "The 10th meeting",
-        "D": "The 14th meeting"
+        "B": "The 14th meeting",
+        "C": "The 13th meeting",
+        "D": "The 10th meeting"
       },
-      "correct": "D",
-      "explanation": "The agreement was reached at the 14th meeting of the India-UAE Joint Defence Cooperation Committee (JDCC) in Abu Dhabi.",
+      "correct": "B",
+      "explanation": "Correct answer: The 14th meeting. Source: The agreement was reached at the 14th meeting of the India-UAE Joint Defence Cooperation Committee (JDCC) in Abu Dhabi yesterday.",
       "source": "CA12"
     },
     {
@@ -2073,11 +1935,11 @@
       "options": {
         "A": "2.5 years",
         "B": "7 years",
-        "C": "5.5 years",
-        "D": "10 years"
+        "C": "10 years",
+        "D": "5.5 years"
       },
-      "correct": "C",
-      "explanation": "Bangladesh loses more life expectancy to air pollution than any other country: 5.5 years for the average person.",
+      "correct": "D",
+      "explanation": "Correct answer: 5.5 years. Source: Martin Mattsson : Bangladesh loses more life expectancy to air pollution than any other country: 5.5 years for the average person (Air Quality Life Index, 2025).",
       "source": "CA13"
     },
     {
@@ -2085,13 +1947,13 @@
       "section": "Current Affairs",
       "question": "Which report highlights the gap between current climate policies and the Paris Agreement's temperature goals?",
       "options": {
-        "A": "The World Bank Climate Report",
-        "B": "The IPCC Annual Review",
-        "C": "The COP31 Final Statement",
-        "D": "The UNEP Emissions Gap Report"
+        "A": "The UNEP Emissions Gap Report",
+        "B": "The World Bank Climate Report",
+        "C": "The IPCC Annual Review",
+        "D": "The COP31 Final Statement"
       },
-      "correct": "D",
-      "explanation": "The United Nations Environment Programme's Emissions Gap Report highlights the continuing gap between current climate policies and the Paris Agreement's temperature goals.",
+      "correct": "A",
+      "explanation": "Correct answer: The UNEP Emissions Gap Report. Source: The United Nations Environment Programme's Emissions Gap Report highlights the continuing gap between current climate policies and the Paris Agreement's temperature goals.",
       "source": "CA14"
     }
   ],
@@ -2195,6 +2057,10 @@
       "Direct URL": "https://en.prothomalo.com/bangladesh/local-news/abbfn6bafv"
     }
   ],
-  "approved_by": "auto-17/17 (Rudro's v1 rule 2026-11-13)",
-  "approval_notes": "v1 fallback day: v2 failed (convert crash on period-less headline one-liner a397; Step 10 only 4 fresh words, word-bank exhaustion, 3rd straight day). publish.py --check 17/17 passed; longest-correct 3/25 gate-def (Q1, Q2, Q3); letter balance A6/B6/C6/D7 after option shuffle (answers unchanged). Manual spot-checks (operator, from collected source texts + one live TBS fetch): lead figures verified CA01 (COP31 9-20 Nov Antalya), CA03 (1.2m Rohingya, more than half women/girls, MoU through 2028), CA05 (113.11%, $605.6m->$1.29bn, 18% tariff, $3.6bn FY26), CA06 (56% animal protein, 15 lakh farmers, 17 diseases), CA10 (81%, 47km, Tk 89.4bn, Tk 24.13bn VGF). Opinion attribution verified CA01/02/04/09/13/14 (all claims attributed to columnist/editorial/analyst). URL-repeat check vs all 26 published editions (443 URLs): 0 repeats. Fixes in pack: 'viability' was a duplicate of Editions 6/7/13/15 (coordinator's check vs used_headwords txt missed it) -> replaced with 'congestion' (verbatim example from CA10 body, clean vs all 519 used headwords), MCQ 9 rewritten; CA13 summary trimmed 95->89 words; CA14 figure added (1.5C Paris target, verified in live TBS article fetch); MCQ options shuffled to balance letters (19A/4B/2C/0D -> 6/6/6/7). Pack: agent (coordinator + 3 writers), acting as the Claude Project. Honest limit: the 17 checks verify form, not content against sources (Edition 7 lesson); Bangla word meanings taken as written by the vocab writer, not re-checked entry by entry."
+  "bank2026": {
+    "analytical_skill": [],
+    "banking_knowledge": []
+  },
+  "approved_by": "dry-run -- not approved",
+  "approval_notes": "Backfill staging for 2026-11-27: live Nov 25-29 edition rebuilt in the new story style (question-first fact cards, complete Bengali sentences) from the reviewed pack + saved bodies via the staging engine. NOT published, NOT approved. Status is 'published' only because the edition validators hard-code that value; these files live in staging only."
 }
