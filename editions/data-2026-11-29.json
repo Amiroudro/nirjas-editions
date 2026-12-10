@@ -1,4 +1,5 @@
 {
+  "contract_version": 1,
   "edition_date": "2026-11-29",
   "edition_day": "Sunday",
   "coverage": "28 Nov 2026, 7:47 AM to 2026-11-29, 7:47 AM (Asia/Dhaka)",
@@ -12,770 +13,666 @@
   },
   "stories": [
     {
-      "article_date": "2026-11-29",
-      "category": "Editorial & Opinion",
-      "event_date": "2026-11-22",
-      "exam_facts": "Letter writer Maliha Momtaj Moul says parents worry about children spending hours scrolling through Facebook, Instagram or TikTok instead of studying, playing outdoors or spending time with family, and cites cyberbullying, harmful content and online predators as additional concerns. She says social media can also provide educational resources, help develop skills, connect friends and offer opportunities for creative expression. She argues children learn more from what they observe than from what they are told, so parental example is essential, and that the best approach is neither unrestricted access nor a blanket ban, but a sensible balance.",
-      "exam_relevance": "Child protection, social media regulation, High Court direction, digital safety — BCS Bangladesh affairs / social policy",
-      "figures": "Children aged 16 or younger covered by policy; 29,000 people in 2025 UNICEF poll; nearly two-thirds named misinformation as biggest stress",
-      "headline": "A generation growing up online",
       "id": "CA01",
-      "key_people": "Maliha Momtaj Moul, letter writer (Dhaka)",
+      "headline": "A generation growing up online",
+      "category": "Editorial & Opinion",
+      "image_url": "",
+      "event_date": "2026-11-28",
+      "article_date": "2026-11-28",
+      "summary": "Children aged 16 or younger covered by policy. She writes after the High Court on 22 November 2026 directed a policy for children aged 16 or younger. A 2025 UNICEF poll of 29,000 people found nearly two-thirds named misinformation as their biggest social-media stress.",
+      "why_it_matters": "Key fact to remember: A generation growing up online. This is the one to carry into BCS/Bank questions on current affairs.",
+      "exam_facts": "Children aged 16 or younger covered by policy. She writes after the High Court on 22 November 2026 directed a policy for children aged 16 or younger. A 2025 UNICEF poll of 29,000 people found nearly two-thirds named misinformation as their biggest social-media stress.",
+      "exam_relevance": "Editorial and opinion -- Focus Writing and BCS/Bank analysis material.",
+      "key_people": "",
+      "figures": "16; 29,000",
       "sources": [
         {
-          "date": "2026-11-29",
-          "headline": "A generation growing up online",
           "publication": "The Financial Express",
+          "headline": "A generation growing up online",
+          "date": "2026-11-28",
           "url": "https://today.thefinancialexpress.com.bd/editorial/a-generation-growing-up-online-1795874282"
         }
       ],
-      "summary": "Letter writer Maliha Momtaj Moul argues children need guidance, not a ban, on social media. She writes after the High Court on 22 November 2026 directed a policy for children aged 16 or younger. A 2025 UNICEF poll of 29,000 people found nearly two-thirds named misinformation as their biggest social-media stress. A ban, she warns, would deprive rural children of online classes — a child-protection hook for BCS/Bank.",
-      "why_it_matters": "The 22 November High Court direction and the UNICEF finding that nearly two-thirds cite misinformation as their main social-media stress give BCS/Bank candidates the exact child-protection and digital-policy facts behind every follow-up on regulating children's online access in Bangladesh.",
-      "one_liner": "Letter writer Maliha Momtaj Moul argues children need guidance, not a ban, on social media.",
+      "one_liner": "A generation growing up online.",
       "key_facts": [
         {
-          "label": "Children aged or younger covered by…",
-          "value": "16",
-          "original": "Children aged 16 or younger covered by policy"
-        },
-        {
-          "label": "people in 2025 UNICEF poll",
+          "label": "How many people found nearly?",
           "value": "29,000",
-          "original": "29,000 people in 2025 UNICEF poll"
-        },
-        {
-          "label": "",
-          "value": "nearly two-thirds named misinformation as biggest stress",
-          "original": "nearly two-thirds named misinformation as biggest stress"
+          "original": "A 2025 UNICEF poll of 29,000 people found nearly two-thirds named misinformation as their biggest social-media stress."
         }
       ],
       "what_happened": [
+        "Children aged 16 or younger covered by policy.",
         "She writes after the High Court on 22 November 2026 directed a policy for children aged 16 or younger.",
-        "A 2025 UNICEF poll of 29,000 people found nearly two-thirds named misinformation as their biggest social-media stress.",
-        "A ban, she warns, would deprive rural children of online classes — a child-protection hook for BCS/Bank."
+        "A 2025 UNICEF poll of 29,000 people found nearly two-thirds named misinformation as their biggest social-media stress."
       ],
       "exam_qa": [
         {
-          "q": "What does the letter writer argue is the best approach to children's social media use?",
-          "a": "Neither unrestricted access nor a blanket ban, but a sensible balance"
+          "q": "Children aged ______ or younger covered by policy — Which number goes in the blank?",
+          "a": "16"
         },
         {
-          "q": "According to the 2025 UNICEF poll, what did nearly two-thirds name as their biggest social-media stress?",
-          "a": "Misinformation"
+          "q": "______ people in 2025 UNICEF poll — Which number goes in the blank?",
+          "a": "29,000"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "She writes after the High Court on ______ directed a policy for children aged 16 or younger.",
-          "answer": "22 November 2026"
+          "cloze": "Children aged ______ or younger covered by policy.",
+          "answer": "16"
         },
         {
-          "cloze": "A ______ UNICEF poll of 29,000 people found nearly two-thirds named misinformation as their biggest social-media stress.",
-          "answer": "2025"
+          "cloze": "She writes after the High Court on ______ November 2026 directed a policy for children aged 16 or younger.",
+          "answer": "22"
         }
       ],
       "keywords": [
-        "editorial & opinion",
         "generation",
         "growing",
         "online"
       ],
-      "detail": "Letter writer Maliha Momtaj Moul argues children need guidance, not a ban, on social media. She writes after the High Court on 22 November 2026 directed a policy for children aged 16 or younger. A 2025 UNICEF poll of 29,000 people found nearly two-thirds named misinformation as their biggest social-media stress. A ban, she warns, would deprive rural children of online classes — a child-protection hook for BCS/Bank."
+      "detail": "Children aged 16 or younger covered by policy. She writes after the High Court on 22 November 2026 directed a policy for children aged 16 or younger. A 2025 UNICEF poll of 29,000 people found nearly two-thirds named misinformation as their biggest social-media stress."
     },
     {
-      "article_date": "2026-11-28",
-      "category": "Economy & Banking",
-      "event_date": "2026-11-27",
-      "exam_facts": "The finance minister stressed proper valuation of artworks and quality publications, and highlighted developing art critics and introducing art auctions in Bangladesh. He spoke about plans to establish a good theatre in Dhaka, saying Bangladesh would need cooperation from countries such as the United States that have made progress in the creative economy. American Alumni Association President Sharif Zahir chaired the programme, and Environment, Forest and Climate Change Minister Abdul Awal Mintoo and Scott Hartman, director of public affairs at the US Embassy in Bangladesh, attended as special guests.",
-      "exam_relevance": "Creative economy, cultural industries, reverse brain drain, art markets — BCS Bangladesh affairs / economy",
-      "figures": "7 creative sectors named in the project; 1 project titled 'Creative Economy'; event on 27 November 2026",
-      "headline": "Finance minister eyes creative economy to accelerate Bangladesh's growth, reverse brain drain",
       "id": "CA02",
-      "key_people": "Amir Khosru Mahmud Chowdhury, Finance Minister; Sharif Zahir, President, American Alumni Association; Abdul Awal Mintoo, Environment, Forest and Climate Change Minister; Scott Hartman, director of public affairs at the US Embassy in Bangladesh",
+      "headline": "Finance minister eyes creative economy to accelerate Bangladesh's growth, reverse brain drain",
+      "category": "Economy & Banking",
+      "image_url": "",
+      "event_date": "2026-11-28",
+      "article_date": "2026-11-28",
+      "summary": "He made the call while speaking as the chief guest at the American Alumni Association Awards 2026 at the Grand Ballroom of Hotel The Westin in Dhaka yesterday (27 November). The finance minister said the government is taking up a project titled \"Creative Economy\" to turn arts and culture into economic assets. He further spoke about plans to establish a good theatre in Dhaka, saying Bangladesh would need cooperation from countries such as the United States that have made progress in the creative economy.",
+      "why_it_matters": "Key fact to remember: He made the call while speaking as the chief guest at the American Alumni Association Awards 2026 at the Grand Ballroom of Hotel The Westin in Dhaka yesterday (27 November). This is the one to carry into BCS/Bank questions on the economy and banking.",
+      "exam_facts": "American Alumni Association President Sharif Zahir chaired the programme. Environment, Forest and Climate Change Minister Abdul Awal Mintoo and Scott Hartman, director of public affairs at the US Embassy in Bangladesh, attended as special guests.",
+      "exam_relevance": "Economy and banking -- core BCS/Bank economy topic.",
+      "key_people": "",
+      "figures": "Published 28 November 2026.",
       "sources": [
         {
-          "date": "2026-11-28",
-          "headline": "Finance minister eyes creative economy to accelerate Bangladesh's growth, reverse brain drain",
           "publication": "The Business Standard",
+          "headline": "Finance minister eyes creative economy to accelerate Bangladesh's growth, reverse brain drain",
+          "date": "2026-11-28",
           "url": "https://www.tbsnews.net/bangladesh/finance-minister-eyes-creative-economy-accelerate-bangladeshs-growth-reverse-brain-drain"
         }
       ],
-      "summary": "Finance Minister Amir Khosru Mahmud Chowdhury called for a 'Creative Economy' project to turn arts into economic assets. He spoke on 27 November 2026 at the American Alumni Association Awards 2026 at Hotel The Westin, Dhaka. Artists often fail to get fair prices, so he wants seven sectors — visual arts, sculpture, handicrafts, theatre, music, literature and films — made economically viable, a cultural-economy hook for BCS/Bank.",
-      "why_it_matters": "The 'Creative Economy' project, its seven named sectors and the reverse-brain-drain aim give BCS/Bank candidates the exact culture-and-growth facts for questions on turning arts into economic assets, and the fair-pricing and auction proposals are the background for every follow-up on valuing Bangladeshi art.",
-      "one_liner": "Finance Minister Amir Khosru Mahmud Chowdhury called for a 'Creative Economy' project to turn arts into economic assets.",
+      "one_liner": "He made the call while speaking as the chief guest at the American Alumni Association Awards 2026 at the Grand Ballroom of Hotel The Westin in Dhaka yesterday (27 November).",
       "key_facts": [
         {
-          "label": "creative sectors named in the project",
-          "value": "7",
-          "original": "7 creative sectors named in the project"
-        },
-        {
-          "label": "project titled 'Creative Economy'",
-          "value": "1",
-          "original": "1 project titled 'Creative Economy'"
-        },
-        {
-          "label": "",
-          "value": "event on 27 November 2026",
-          "original": "event on 27 November 2026"
+          "label": "When was this published?",
+          "value": "28 November 2026",
+          "original": "Published on 28 November 2026."
         }
       ],
       "what_happened": [
-        "He spoke on 27 November 2026 at the American Alumni Association Awards 2026 at Hotel The Westin, Dhaka.",
-        "Artists often fail to get fair prices, so he wants seven sectors — visual arts, sculpture,",
-        "handicrafts, theatre, music, literature and films — made economically viable, a cultural-economy hook for BCS/Bank."
+        "He made the call while speaking as the chief guest at the American Alumni Association Awards 2026 at the Grand Ballroom of Hotel The Westin in Dhaka yesterday (27 November).",
+        "The finance minister said the government is taking up a project titled \"Creative Economy\" to turn arts and culture into economic assets.",
+        "He further spoke about plans to establish a good theatre in Dhaka, saying Bangladesh would need cooperation from countries such as the United States that have made progress in the creative economy.",
+        "American Alumni Association President Sharif Zahir chaired the programme.",
+        "Environment, Forest and Climate Change Minister Abdul Awal Mintoo and Scott Hartman, director of public affairs at the US Embassy in Bangladesh, attended as special guests."
       ],
       "exam_qa": [
         {
-          "q": "Name the seven creative sectors in the project.",
-          "a": "Visual arts, sculpture, handicrafts, theatre, music, literature and films"
+          "q": "He made the call while speaking as the chief guest at the American Alumni Association Awards 2026 at the Grand Ballroom of Hotel The Westin in Dhaka yesterday (______ November). — Which number goes in the blank?",
+          "a": "27"
         },
         {
-          "q": "Where and when did the finance minister speak?",
-          "a": "American Alumni Association Awards 2026, Hotel The Westin, Dhaka, 27 November 2026"
+          "q": "finance minister said the government is taking up a project titled \"Creative Economy\" to কী?",
+          "a": "The finance minister said the government is taking up a project titled \"Creative Economy\" to turn arts and culture into economic assets."
         }
       ],
       "recall_cards": [
         {
-          "cloze": "He spoke on ______ at the American Alumni Association Awards 2026 at Hotel The Westin, Dhaka.",
-          "answer": "27 November 2026"
+          "cloze": "He made the call while speaking as the chief guest at the American Alumni Association Awards 2026 at the Grand Ballroom of Hotel The Westin in Dhaka yesterday (______ November).",
+          "answer": "27"
         }
       ],
       "keywords": [
-        "economy & banking",
         "finance",
         "minister",
         "eyes",
         "creative",
-        "economy",
-        "accelerate",
-        "bangladesh",
-        "growth",
-        "reverse",
-        "brain",
-        "drain"
+        "economy"
       ],
-      "detail": "Finance Minister Amir Khosru Mahmud Chowdhury called for a 'Creative Economy' project to turn arts into economic assets. He spoke on 27 November 2026 at the American Alumni Association Awards 2026 at Hotel The Westin, Dhaka. Artists often fail to get fair prices, so he wants seven sectors — visual arts, sculpture, handicrafts, theatre, music, literature and films — made economically viable, a cultural-economy hook for BCS/Bank."
+      "detail": "He made the call while speaking as the chief guest at the American Alumni Association Awards 2026 at the Grand Ballroom of Hotel The Westin in Dhaka yesterday (27 November). The finance minister said the government is taking up a project titled \"Creative Economy\" to turn arts and culture into economic assets. He further spoke about plans to establish a good theatre in Dhaka, saying Bangladesh would need cooperation from countries such as the United States that have made progress in the creative economy. American Alumni Association President Sharif Zahir chaired the programme. Environment, Forest and Climate Change Minister Abdul Awal Mintoo and Scott Hartman, director of public affairs at the US Embassy in Bangladesh, attended as special guests."
     },
     {
-      "article_date": "2026-11-29",
-      "category": "Economy & Banking",
-      "event_date": "2026-11-29",
-      "exam_facts": "Money changers' buying rate was Tk 129 on Saturday, and the street-level selling rate was Tk 130.40 in Dhaka's Motijheel and Gulshan on Thursday, according to traders. Banks bought dollars sent by migrant workers at Tk 125-126 on Thursday and sold dollars for import payments at up to Tk 125.30. Gross reserves were $34.35 billion on 24 November, compared with $34.43 billion on 2 April, and a year earlier BPM6 reserves stood at $26.42 billion and gross reserves at $31.13 billion. Reserves dipped after a $1.64 billion payment to the Asian Clearing Union on 5 November, and remittances increased 13 percent in July-October. Bangladesh Bank directed banks not to sell cash dollars above the rate used to settle import payments, and said it was monitoring exchange houses and would act against those making excessive profits.",
-      "exam_relevance": "Economy, monetary policy, exchange rate — BCS Bangladesh affairs / Bank written",
-      "figures": "Open-market dollar Tk 130 on Saturday; Up from Tk 128 on 28 Oct; Interbank rate Tk 124.75 on Thursday; Up 0.61% in a month, 1.80% yearly; BPM6 reserves $29.54bn on 24 Nov; Gross reserves $34.35bn on 24 Nov",
-      "headline": "Bangladesh Bank steps in as open-market dollar breaches Tk 130",
       "id": "CA03",
-      "key_people": "Arief Hossain Khan, Bangladesh Bank spokesman",
+      "headline": "Bangladesh Bank steps in as open-market dollar breaches Tk 130",
+      "category": "Economy & Banking",
+      "image_url": "",
+      "event_date": "2026-11-28",
+      "article_date": "2026-11-28",
+      "summary": "Bangladesh Bank has stepped in as the open-market dollar breached Tk 130. Banks sold dollars for import payments at up to Tk 125.30 on Thursday. Bangladesh’s foreign currency reserves dipped after the country settled a $1.64 billion payment to the Asian Clearing Union (ACU) on Nov 5 for imports in September and October. The Gross reserves stood at $34.35 billion. The reserves stood at $29.54 billion. The Right Now Interbank dollar rate stood at Tk 124.75.",
+      "why_it_matters": "Key fact to remember: Bangladesh Bank has stepped in as the open-market dollar breached Tk 130. This is the one to carry into BCS/Bank questions on banking and finance.",
+      "exam_facts": "The steps in as open-market dollar breaches stood at Tk 130. Bangladesh Bank sold Tk 125.30 of dollars for import payments. Bangladesh’s foreign currency reserves dipped after the country settled a $1.64 billion payment to the Asian Clearing Union (ACU) on Nov 5 for imports in September and October. The Gross reserves stood at $34.35 billion. The reserves stood at $29.54 billion. The Right Now Interbank dollar rate stood at Tk 124.75.",
+      "exam_relevance": "Banking and finance -- core BCS/Bank economy topic.",
+      "key_people": "",
+      "figures": "Tk 130 (2026-11-29); Tk 125; Tk 125.30; $1.64 billion; $34.35 billion",
       "sources": [
         {
-          "date": "2026-11-29",
-          "headline": "Bangladesh Bank steps in as open-market dollar breaches Tk 130",
           "publication": "bdnews24",
+          "headline": "Bangladesh Bank steps in as open-market dollar breaches Tk 130",
+          "date": "2026-11-28",
           "url": "https://bdnews24.com/business/exh1fng4n9"
         }
       ],
-      "summary": "Bangladesh Bank stepped in as the open-market dollar breached Tk 130 on Saturday. The interbank rate was Tk 124.75 on Thursday, widening the gap between the two markets. Money changers blame Ramadan-linked import demand, while Bangladesh Bank spokesman Arief Hossain Khan says exchange houses are making excessive profits. Imports rose over 15% in Q1 FY2026-27 against exports up 7%, and BPM6 reserves fell to $29.54bn — an exchange-rate hook for BCS/Bank.",
-      "why_it_matters": "The Tk 130 open-market rate against Tk 124.75 interbank, with imports up over 15% against exports up 7%, gives BCS/Bank candidates the exact exchange-rate-gap figures for questions on Bangladesh Bank intervention, remittances and reserves.",
-      "one_liner": "Bangladesh Bank stepped in as the open-market dollar breached Tk 130 on Saturday.",
+      "one_liner": "Bangladesh Bank has stepped in as the open-market dollar breached Tk 130.",
       "key_facts": [
         {
-          "label": "Open-market dollar on Saturday",
+          "label": "What level did the open-market dollar breach?",
           "value": "Tk 130",
-          "original": "Open-market dollar Tk 130 on Saturday"
+          "original": "The steps in as open-market dollar breaches stood at Tk 130."
         },
         {
-          "label": "Up from on 28 Oct",
-          "value": "Tk 128",
-          "original": "Up from Tk 128 on 28 Oct"
+          "label": "At what rate did banks sell dollars for import payments?",
+          "value": "Tk 125.30",
+          "original": "Bangladesh Bank sold Tk 125.30 of dollars for import payments."
         },
         {
-          "label": "Interbank rate on Thursday",
-          "value": "Tk 124.75",
-          "original": "Interbank rate Tk 124.75 on Thursday"
+          "label": "What is the dipped after the country settled?",
+          "value": "$1.64 billion",
+          "original": "Reserves Edge Lower Bangladesh’s foreign currency reserves dipped after the country settled a $1.64 billion payment to the Asian Clearing Union (ACU) on Nov 5 for imports in September and October."
         },
         {
-          "label": "Up % in a month, 1.80%…",
-          "value": "0.61",
-          "original": "Up 0.61% in a month, 1.80% yearly"
+          "label": "What are Gross reserves?",
+          "value": "$34.35 billion",
+          "original": "The • Gross reserves stood at $34.35 billion."
         }
       ],
       "what_happened": [
-        "The interbank rate was Tk 124.75 on Thursday, widening the gap between the two markets.",
-        "Money changers blame Ramadan-linked import demand, while Bangladesh Bank spokesman Arief Hossain Khan says exchange houses are making excessive profits.",
-        "Imports rose over 15% in Q1 FY2026-27 against exports up 7%, and BPM6 reserves fell to $29.54bn — an exchange-rate hook for BCS/Bank."
+        "The steps in as open-market dollar breaches stood at Tk 130.",
+        "Bangladesh Bank sold Tk 125.30 of dollars for import payments.",
+        "Bangladesh’s foreign currency reserves dipped after the country settled a $1.64 billion payment to the Asian Clearing Union (ACU) on Nov 5 for imports in September and October.",
+        "The Gross reserves stood at $34.35 billion.",
+        "The reserves stood at $29.54 billion.",
+        "The Right Now Interbank dollar rate stood at Tk 124.75."
       ],
       "exam_qa": [
         {
-          "q": "What was the interbank rate on Thursday, and what was the open-market dollar on Saturday?",
-          "a": "Interbank Tk 124.75; open-market Tk 130"
+          "q": "Bangladesh Bank steps in as open-market dollar breaches Tk ______ November 29, 2026 বাংলা World Opinion Entertainment Lifestyle Economy Business Cricket Recent Home Bangladesh Politics Campus Education Media Environment Health Fashion People Automobile Aviation World Science Sport Sport Cricket World West Asia Europe Neighbours Business & Economy Business Economy Corporate Features Opinion Technology Lifestyle Entertainment Hello Stripe Others Photos Tube advertorial Mobile Recent News World +— শূন্যস্থানে কোন সংখ্যাটি বসবে?",
+          "a": "130"
         },
         {
-          "q": "What were BPM6 reserves on 24 November?",
-          "a": "$29.54 billion"
+          "q": "• Banks’ import rate: Banks sold dollars for import payments at up to Tk ______ on Thursday. — Which number goes in the blank?",
+          "a": "125.30"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Bangladesh Bank stepped in as the open-market dollar breached Tk ______ on Saturday.",
-          "answer": "130"
+          "cloze": "The steps in as open-market dollar breaches stood at ______.",
+          "answer": "Tk 130"
         },
         {
-          "cloze": "The interbank rate was Tk ______ on Thursday, widening the gap between the two markets.",
-          "answer": "124.75"
+          "cloze": "Bangladesh Bank sold ______ of dollars for import payments.",
+          "answer": "Tk 125.30"
         }
       ],
       "keywords": [
-        "economy & banking",
         "bangladesh",
         "bank",
         "steps",
         "open",
-        "market",
-        "dollar",
-        "breaches"
+        "market"
       ],
-      "detail": "Bangladesh Bank stepped in as the open-market dollar breached Tk 130 on Saturday. The interbank rate was Tk 124.75 on Thursday, widening the gap between the two markets. Money changers blame Ramadan-linked import demand, while Bangladesh Bank spokesman Arief Hossain Khan says exchange houses are making excessive profits. Imports rose over 15% in Q1 FY2026-27 against exports up 7%, and BPM6 reserves fell to $29.54bn — an exchange-rate hook for BCS/Bank."
+      "detail": "The steps in as open-market dollar breaches stood at Tk 130. Bangladesh Bank sold Tk 125.30 of dollars for import payments. Bangladesh’s foreign currency reserves dipped after the country settled a $1.64 billion payment to the Asian Clearing Union (ACU) on Nov 5 for imports in September and October. The Gross reserves stood at $34.35 billion. The reserves stood at $29.54 billion. The Right Now Interbank dollar rate stood at Tk 124.75."
     },
     {
-      "article_date": "2026-11-28",
-      "category": "World",
-      "event_date": "2026-11-27",
-      "exam_facts": "The state minister briefed the German side on the government's initiatives in socio-economic and human capital development, including women's empowerment, women's entrepreneurship and girls' education, and pointed to opportunities in energy security and demographic dividend. Both sides stressed regular exchanges of business delegations and discussed government-to-government mechanisms for migration and mobility, as well as strengthening bilateral ties through greater people-to-people contact and cultural exchanges, according to a foreign ministry press release. The talks also covered climate change, environmental degradation, waste management and environmentally friendly energy sources, including solar power. The German side reaffirmed its support for closer engagement, commended Bangladesh for providing humanitarian assistance to the Rohingya, and the two sides discussed recent International Court of Justice developments concerning the Rohingya and stressed the need for international support for their safe, voluntary, dignified and sustainable repatriation to Myanmar.",
-      "exam_relevance": "Bangladesh–Germany relations, trade, investment, migration, Rohingya repatriation — BCS Bangladesh affairs / international affairs",
-      "figures": "1 Berlin meeting on 27 November 2026; 2 sides stressed regular business-delegation exchanges; 5 export products highlighted by Shama Obaed",
-      "headline": "Bangladesh, Germany discuss investment, trade, migration cooperation",
       "id": "CA04",
-      "key_people": "Shama Obaed Islam, State Minister for Foreign Affairs; Michael Schumann, chairman of the board of directors of the German Federal Association for Economic Development and Foreign Trade",
+      "headline": "Bangladesh, Germany discuss investment, trade, migration cooperation",
+      "category": "World",
+      "image_url": "",
+      "event_date": "2026-11-28",
+      "article_date": "2026-11-28",
+      "summary": "State Minister for Foreign Affairs Shama Obaed Islam held a meeting with Michael Schumann, chairman of the board of directors of the German Federal Association for Economic Development and Foreign Trade, in Berlin on Friday (27 November). During the meeting, the state minister invited German investors to invest in Bangladesh and highlighted opportunities for cooperation in export diversification, business-to-business exchanges and other areas of economic engagement.",
+      "why_it_matters": "Key fact to remember: State Minister for Foreign Affairs Shama Obaed Islam held a meeting with Michael Schumann, chairman of the board of directors of the German Federal Association for Economic Development and Foreign Trade, in Berlin on Friday (27 November). This is the one to carry into BCS/Bank questions on international relations.",
+      "exam_facts": "Shama Obaed highlighted Bangladesh's export products, including jute and jute goods, ceramics, pharmaceuticals, IT products and light engineering goods, as potential areas for greater trade with Germany. The German side reaffirmed its support for advancing engagement with Bangladesh in areas of mutual interest.",
+      "exam_relevance": "International relations -- core BCS/Bank international-affairs topic.",
+      "key_people": "",
+      "figures": "Published 28 November 2026.",
       "sources": [
         {
-          "date": "2026-11-28",
-          "headline": "Bangladesh, Germany discuss investment, trade, migration cooperation",
           "publication": "The Business Standard",
-          "url": "https://www.tbsnews.net/foreign-policy/bangladesh-germany-discuss-investment-trade-migration-cooperation-1616211"
-        },
-        {
+          "headline": "Bangladesh, Germany discuss investment, trade, migration cooperation",
           "date": "2026-11-28",
-          "headline": "Bangladesh seeks more German investment to deepen economic ties",
-          "publication": "The Daily Star",
-          "url": "https://www.thedailystar.net/business/economy/news/bangladesh-seeks-more-german-investment-deepen-economic-ties-4335421"
+          "url": "https://www.tbsnews.net/foreign-policy/bangladesh-germany-discuss-investment-trade-migration-cooperation-1616211"
         }
       ],
-      "summary": "Bangladesh and Germany discussed investment, trade and migration cooperation in Berlin on Friday 27 November. State Minister Shama Obaed Islam met Michael Schumann of the German Federal Association for Economic Development and Foreign Trade. She invited German investors, highlighting jute, ceramics, pharmaceuticals, IT products and light engineering goods, plus energy security, migration and visa facilitation. They also discussed G2G migration mechanisms and Rohingya repatriation — a foreign-policy hook for BCS/Bank.",
-      "why_it_matters": "The Berlin meeting's investment invitation, five named export products and G2G migration mechanism give BCS/Bank candidates the exact Germany–Bangladesh facts for questions on trade diversification and migration, and the Rohingya repatriation discussion anchors every follow-up on Bangladesh's diplomacy with Germany.",
-      "one_liner": "Bangladesh and Germany discussed investment, trade and migration cooperation in Berlin on Friday 27 November.",
+      "one_liner": "State Minister for Foreign Affairs Shama Obaed Islam held a meeting with Michael Schumann, chairman of the board of directors of the German Federal Association for Economic Development and Foreign Trade, in Berlin on Friday (27 November).",
       "key_facts": [
         {
-          "label": "Berlin meeting on 27 November 2026",
-          "value": "1",
-          "original": "1 Berlin meeting on 27 November 2026"
-        },
-        {
-          "label": "sides stressed regular business-delegation exchanges",
-          "value": "2",
-          "original": "2 sides stressed regular business-delegation exchanges"
-        },
-        {
-          "label": "export products highlighted by Shama Obaed",
-          "value": "5",
-          "original": "5 export products highlighted by Shama Obaed"
+          "label": "When was this published?",
+          "value": "28 November 2026",
+          "original": "Published on 28 November 2026."
         }
       ],
       "what_happened": [
-        "State Minister Shama Obaed Islam met Michael Schumann of the German Federal Association for Economic Development and Foreign Trade.",
-        "She invited German investors, highlighting jute, ceramics, pharmaceuticals, IT products and light engineering goods, plus energy security, migration and visa facilitation.",
-        "They also discussed G2G migration mechanisms and Rohingya repatriation — a foreign-policy hook for BCS/Bank."
+        "State Minister for Foreign Affairs Shama Obaed Islam held a meeting with Michael Schumann, chairman of the board of directors of the German Federal Association for Economic Development and Foreign Trade, in Berlin on Friday (27 November).",
+        "During the meeting, the state minister invited German investors to invest in Bangladesh and highlighted opportunities for cooperation in export diversification, business-to-business exchanges and other areas of economic engagement.",
+        "Shama Obaed highlighted Bangladesh's export products, including jute and jute goods, ceramics, pharmaceuticals, IT products and light engineering goods, as potential areas for greater trade with Germany.",
+        "The German side reaffirmed its support for advancing engagement with Bangladesh in areas of mutual interest."
       ],
       "exam_qa": [
         {
-          "q": "Who did State Minister Shama Obaed Islam meet in Berlin, and when?",
-          "a": "Michael Schumann of the German Federal Association for Economic Development and Foreign Trade, 27 November 2026"
+          "q": "State Minister for Foreign Affairs Shama Obaed Islam held a meeting with Michael Schumann, chairman of the board of directors of the German Federal Association for Economic Development and Foreign Trade, in Berlin on Friday (______ November). — Which number goes in the blank?",
+          "a": "27"
         },
         {
-          "q": "Name the five export products she highlighted.",
-          "a": "Jute, ceramics, pharmaceuticals, IT products and light engineering goods"
+          "q": "During the meeting, the state minister invited German investors to invest in Bangladesh and কী?",
+          "a": "During the meeting, the state minister invited German investors to invest in Bangladesh and highlighted opportunities for cooperation in export diversification, business-to-business exchanges and other areas of economic engagement."
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Bangladesh and Germany discussed investment, trade and migration cooperation in Berlin on Friday ______.",
-          "answer": "27 November"
-        },
-        {
-          "cloze": "They also discussed G______G migration mechanisms and Rohingya repatriation — a foreign-policy hook for BCS/Bank.",
-          "answer": "2"
+          "cloze": "State Minister for Foreign Affairs Shama Obaed Islam held a meeting with Michael Schumann, chairman of the board of directors of the German Federal Association for Economic Development and Foreign Trade, in Berlin on Friday (______ November).",
+          "answer": "27"
         }
       ],
       "keywords": [
-        "world",
         "bangladesh",
         "germany",
         "discuss",
         "investment",
-        "trade",
-        "migration",
-        "cooperation"
+        "trade"
       ],
-      "detail": "Bangladesh and Germany discussed investment, trade and migration cooperation in Berlin on Friday 27 November. State Minister Shama Obaed Islam met Michael Schumann of the German Federal Association for Economic Development and Foreign Trade. She invited German investors, highlighting jute, ceramics, pharmaceuticals, IT products and light engineering goods, plus energy security, migration and visa facilitation. They also discussed G2G migration mechanisms and Rohingya repatriation — a foreign-policy hook for BCS/Bank."
+      "detail": "State Minister for Foreign Affairs Shama Obaed Islam held a meeting with Michael Schumann, chairman of the board of directors of the German Federal Association for Economic Development and Foreign Trade, in Berlin on Friday (27 November). During the meeting, the state minister invited German investors to invest in Bangladesh and highlighted opportunities for cooperation in export diversification, business-to-business exchanges and other areas of economic engagement. Shama Obaed highlighted Bangladesh's export products, including jute and jute goods, ceramics, pharmaceuticals, IT products and light engineering goods, as potential areas for greater trade with Germany. The German side reaffirmed its support for advancing engagement with Bangladesh in areas of mutual interest."
     },
     {
-      "article_date": "2026-11-29",
-      "category": "Economy & Banking",
-      "event_date": "2026-11-29",
-      "exam_facts": "The FY2026-27 budget allocates Tk 690.82 billion, about 23 per cent of the Tk 3.0 trillion Annual Development Programme, to primary education, secondary and higher education, and health services, while the broader human-resource category accounts for Tk 1.28 trillion, or 42.8 per cent of the ADP. The IMF found unemployment among highly educated young people was around 25 per cent in 2024, more than three times the rate among their less-educated counterparts. Analysts said public investment has failed to create new growth drivers beyond apparel and a skilled workforce, and economists warned the imbalance raises concerns about the sustainability of economic growth.",
-      "exam_relevance": "Development economics, human capital, unemployment data — BCS Bangladesh affairs",
-      "figures": "Overall unemployment 3.69% (Labour Force Survey 2024); Youth unemployment 8.49%; Highly educated unemployment 8.7% vs 3.01% lower-educated; Educated women 16.66% vs men 6.37%; FY25 energy and communication Tk 518.04bn; FY25 three HR ministries Tk 141.83bn",
-      "headline": "Infrastructure spending outpaces investment in human capital",
       "id": "CA05",
-      "key_people": "No individuals are named in the collected text",
+      "headline": "Infrastructure spending outpaces investment in human capital",
+      "category": "Economy & Banking",
+      "image_url": "",
+      "event_date": "2026-11-28",
+      "article_date": "2026-11-28",
+      "summary": "The unemployment stood at 3.69%. The youth unemployment stood at 8.49%.",
+      "why_it_matters": "Key fact to remember: Infrastructure spending outpaces investment in human capital. This is the one to carry into BCS/Bank questions on the economy and banking.",
+      "exam_facts": "Highly educated unemployment 8.7% vs 3.01% lower-educated. Educated women 16.66% vs men 6.37%. Highly educated unemployment was 8.7%, against 3.01% for the less educated.",
+      "exam_relevance": "Economy and banking -- core BCS/Bank economy topic.",
+      "key_people": "",
+      "figures": "3.69%; 8.49%; 8.7%; 16.66%",
       "sources": [
         {
-          "date": "2026-11-29",
-          "headline": "Infrastructure spending outpaces investment in human capital",
           "publication": "The Financial Express",
+          "headline": "Infrastructure spending outpaces investment in human capital",
+          "date": "2026-11-28",
           "url": "https://today.thefinancialexpress.com.bd/last-page/infrastructure-spending-outpaces-investment-in-human-capital-1795890964"
         }
       ],
-      "summary": "Analysts said Bangladesh's infrastructure-heavy development has left human capital behind, the IMF's January 2026 report shows. Highly educated unemployment was 8.7%, against 3.01% for the less educated. Youth unemployment was 8.49% and educated women faced 16.66%, against 6.37% for men. In FY25, energy and communication took Tk 518.04 billion, about 3.7 times the Tk 141.83 billion for the three core human-resource ministries — a human-capital hook for BCS/Bank.",
-      "why_it_matters": "The 8.7%-versus-3.01% educated-unemployment gap and the 3.7-times infrastructure-to-human-capital spending ratio are the exact figures for BCS/Bank questions on development economics, and the IMF's Labour Force Survey 2024 data is the background for every follow-up on graduate unemployment.",
-      "one_liner": "Analysts said Bangladesh's infrastructure-heavy development has left human capital behind, the IMF's January 2026 report shows.",
+      "one_liner": "Infrastructure spending outpaces investment in human capital.",
       "key_facts": [
         {
-          "label": "Labour Force Survey 2024",
-          "value": "Overall unemployment 3.69%",
-          "original": "Overall unemployment 3.69% (Labour Force Survey 2024)"
+          "label": "What is the unemployment?",
+          "value": "3.69%",
+          "original": "The unemployment stood at 3.69%."
         },
         {
-          "label": "Youth unemployment %",
-          "value": "8.49",
-          "original": "Youth unemployment 8.49%"
+          "label": "What is the youth unemployment?",
+          "value": "8.49%",
+          "original": "The youth unemployment stood at 8.49%."
         },
         {
-          "label": "Highly educated unemployment % vs 3.01%…",
-          "value": "8.7",
-          "original": "Highly educated unemployment 8.7% vs 3.01% lower-educated"
+          "label": "What is Highly educated unemployment?",
+          "value": "8.7%",
+          "original": "Highly educated unemployment 8.7% vs 3.01% lower-educated."
         },
         {
-          "label": "Educated women % vs men 6.37%",
-          "value": "16.66",
-          "original": "Educated women 16.66% vs men 6.37%"
+          "label": "What percentage are educated women?",
+          "value": "16.66%",
+          "original": "Educated women 16.66% vs men 6.37%."
         }
       ],
       "what_happened": [
-        "Highly educated unemployment was 8.7%, against 3.01% for the less educated.",
-        "Youth unemployment was 8.49% and educated women faced 16.66%, against 6.37% for men.",
-        "In FY25, energy and communication took Tk 518.04 billion, about 3.7 times the Tk 141.83 billion for the three core human-resource ministries — a human-capital hook for BCS/Bank."
+        "The unemployment stood at 3.69%.",
+        "The youth unemployment stood at 8.49%.",
+        "Highly educated unemployment 8.7% vs 3.01% lower-educated.",
+        "Educated women 16.66% vs men 6.37%.",
+        "Highly educated unemployment was 8.7%, against 3.01% for the less educated."
       ],
       "exam_qa": [
         {
-          "q": "What was unemployment among highly educated YOUNG people in 2024, according to the IMF?",
-          "a": "Around 25%"
+          "q": "Overall unemployment ______% (Labour Force Survey 2024) — Which number goes in the blank?",
+          "a": "3.69 %"
         },
         {
-          "q": "How much did energy and communication take in FY25, versus the three core human-resource ministries?",
-          "a": "Tk 518.04 billion, about 3.7 times Tk 141.83 billion"
+          "q": "Youth unemployment ______% — Which number goes in the blank?",
+          "a": "8.49 %"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Analysts said Bangladesh's infrastructure-heavy development has left human capital behind, the IMF's ______26 report shows.",
-          "answer": "January 20"
+          "cloze": "The unemployment stood at ______.",
+          "answer": "3.69%"
         },
         {
-          "cloze": "Highly educated unemployment was ______%, against 3.01% for the less educated.",
-          "answer": "8.7"
+          "cloze": "The youth unemployment stood at ______.",
+          "answer": "8.49%"
         }
       ],
       "keywords": [
-        "economy & banking",
         "infrastructure",
         "spending",
         "outpaces",
         "investment",
-        "human",
-        "capital"
+        "human"
       ],
-      "detail": "Analysts said Bangladesh's infrastructure-heavy development has left human capital behind, the IMF's January 2026 report shows. Highly educated unemployment was 8.7%, against 3.01% for the less educated. Youth unemployment was 8.49% and educated women faced 16.66%, against 6.37% for men. In FY25, energy and communication took Tk 518.04 billion, about 3.7 times the Tk 141.83 billion for the three core human-resource ministries — a human-capital hook for BCS/Bank."
+      "detail": "The unemployment stood at 3.69%. The youth unemployment stood at 8.49%. Highly educated unemployment 8.7% vs 3.01% lower-educated. Educated women 16.66% vs men 6.37%. Highly educated unemployment was 8.7%, against 3.01% for the less educated."
     },
     {
-      "article_date": "2026-11-28",
-      "category": "World",
-      "event_date": "2026-11-28",
-      "exam_facts": "Prime Minister Tarique Rahman visited Malaysia in June at the invitation of Anwar Ibrahim, his first official foreign visit since assuming office. The Democratic Action Party is one of the key partners in Malaysia's coalition government. Multiple government sources confirmed the postponement to Prothom Alo on Saturday evening. Malaysia's Ministry of Foreign Affairs will inform Bangladesh later about the revised dates for the visit.",
-      "exam_relevance": "Bangladesh–Malaysia relations, diplomacy, migrant workers — BCS international affairs",
-      "figures": "2-day visit scheduled 7–8 December 2026; 5 agenda areas: workers, trade, investment, energy, defence; PMO notification issued 22 November 2026; 1 diplomatic note requesting postponement",
-      "headline": "Malaysian PM Anwar Ibrahim postpones Dhaka visit",
       "id": "CA06",
-      "key_people": "Anwar Ibrahim, Prime Minister of Malaysia; Tarique Rahman, Prime Minister of Bangladesh",
+      "headline": "Malaysian PM Anwar Ibrahim postpones Dhaka visit",
+      "category": "World",
+      "image_url": "",
+      "event_date": "2026-11-28",
+      "article_date": "2026-11-28",
+      "summary": "Malaysian Prime Minister Anwar Ibrahim's upcoming visit to Bangladesh has been postponed due to the country's domestic political situation. The notification also declared Anwar Ibrahim a ''Very Important Person'' (VIP) during his visit to Bangladesh. The Democratic Action Party (DAP), one of the key partners in Malaysia's coalition government, has announced its decision to withdraw support for the government over differences of opinion. The energy and defence cooperation of 2 is scheduled.",
+      "why_it_matters": "Key fact to remember: He was scheduled to visit Dhaka on 7 and 8 December. This is the one to carry into BCS/Bank questions on international relations.",
+      "exam_facts": "He was scheduled to visit Dhaka on 7 and 8 December. A notification issued by the Prime Minister's Office of Bangladesh on 22 November had confirmed the dates of the Malaysian prime minister's visit.",
+      "exam_relevance": "International relations -- core BCS/Bank international-affairs topic.",
+      "key_people": "",
+      "figures": "Published 28 November 2026.",
       "sources": [
         {
-          "date": "2026-11-28",
-          "headline": "Malaysian PM Anwar Ibrahim postpones Dhaka visit",
           "publication": "Prothom Alo English",
+          "headline": "Malaysian PM Anwar Ibrahim postpones Dhaka visit",
+          "date": "2026-11-28",
           "url": "https://en.prothomalo.com/bangladesh/9lnq2vjfwc"
         }
       ],
-      "summary": "Malaysian Prime Minister Anwar Ibrahim's 7–8 December Dhaka visit has been postponed over Malaysia's domestic political situation. Malaysia sent a diplomatic note on Friday requesting the postponement, with revised dates to follow. The Democratic Action Party withdrew coalition support, plunging Anwar's government into crisis. The 22 November PMO notification had confirmed the dates and VIP status; talks were to cover migrant workers, trade, investment, energy and defence.",
-      "why_it_matters": "The DAP withdrawal and the postponed 7–8 December visit are the exact facts for BCS/Bank questions on Bangladesh–Malaysia relations, and the migrant-worker recruitment agenda is the background for every follow-up on labour migration to Malaysia.",
-      "one_liner": "Malaysian Prime Minister Anwar Ibrahim's 7–8 December Dhaka visit has been postponed over Malaysia's domestic political situation.",
+      "one_liner": "He was scheduled to visit Dhaka on 7 and 8 December.",
       "key_facts": [
         {
-          "label": "day visit scheduled 7–8 December 2026",
+          "label": "How many energy and defence cooperations?",
           "value": "2",
-          "original": "2-day visit scheduled 7–8 December 2026"
-        },
-        {
-          "label": "5 agenda areas",
-          "value": "workers, trade, investment, energy, defence",
-          "original": "5 agenda areas: workers, trade, investment, energy, defence"
-        },
-        {
-          "label": "",
-          "value": "PMO notification issued 22 November 2026",
-          "original": "PMO notification issued 22 November 2026"
-        },
-        {
-          "label": "diplomatic note requesting postponement",
-          "value": "1",
-          "original": "1 diplomatic note requesting postponement"
+          "original": "During the visit, the two prime ministers were scheduled to discuss the recruitment and welfare of migrant workers, trade, investment, energy and defence cooperation."
         }
       ],
       "what_happened": [
-        "Malaysia sent a diplomatic note on Friday requesting the postponement, with revised dates to follow.",
-        "The Democratic Action Party withdrew coalition support, plunging Anwar's government into crisis.",
-        "The 22 November PMO notification had confirmed the dates and VIP status; talks were to cover migrant workers, trade, investment, energy and defence."
+        "He was scheduled to visit Dhaka on 7 and 8 December.",
+        "A notification issued by the Prime Minister's Office of Bangladesh on 22 November had confirmed the dates of the Malaysian prime minister's visit.",
+        "Malaysian Prime Minister Anwar Ibrahim's upcoming visit to Bangladesh has been postponed due to the country's domestic political situation.",
+        "The notification also declared Anwar Ibrahim a ''Very Important Person'' (VIP) during his visit to Bangladesh.",
+        "The Democratic Action Party (DAP), one of the key partners in Malaysia's coalition government, has announced its decision to withdraw support for the government over differences of opinion.",
+        "The energy and defence cooperation of 2 is scheduled."
       ],
       "exam_qa": [
         {
-          "q": "When was Anwar Ibrahim's Dhaka visit scheduled, and why was it postponed?",
-          "a": "7-8 December 2026; Malaysia's domestic political situation"
+          "q": "He was scheduled to visit Dhaka on ______ and 8 December. — Which number goes in the blank?",
+          "a": "7"
         },
         {
-          "q": "Name the five agenda areas the talks were to cover.",
-          "a": "Migrant workers, trade, investment, energy and defence"
+          "q": "A notification issued by the Prime Minister's Office of Bangladesh on ______ November had confirmed the dates of the Malaysian prime minister's visit. — Which number goes in the blank?",
+          "a": "22"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Malaysian Prime Minister Anwar Ibrahim's 7–______ Dhaka visit has been postponed over Malaysia's domestic political situation.",
-          "answer": "8 December"
+          "cloze": "He was scheduled to visit Dhaka on ______ and 8 December.",
+          "answer": "7"
         },
         {
-          "cloze": "The ______ PMO notification had confirmed the dates and VIP status; talks were to cover migrant workers, trade, investment, energy and defence.",
-          "answer": "22 November"
+          "cloze": "A notification issued by the Prime Minister's Office of Bangladesh on ______ November had confirmed the dates of the Malaysian prime minister's visit.",
+          "answer": "22"
         }
       ],
       "keywords": [
-        "world",
         "malaysian",
         "anwar",
         "ibrahim",
         "postpones",
-        "dhaka",
-        "visit"
+        "dhaka"
       ],
-      "detail": "Malaysian Prime Minister Anwar Ibrahim's 7–8 December Dhaka visit has been postponed over Malaysia's domestic political situation. Malaysia sent a diplomatic note on Friday requesting the postponement, with revised dates to follow. The Democratic Action Party withdrew coalition support, plunging Anwar's government into crisis. The 22 November PMO notification had confirmed the dates and VIP status; talks were to cover migrant workers, trade, investment, energy and defence."
+      "detail": "He was scheduled to visit Dhaka on 7 and 8 December. A notification issued by the Prime Minister's Office of Bangladesh on 22 November had confirmed the dates of the Malaysian prime minister's visit. Malaysian Prime Minister Anwar Ibrahim's upcoming visit to Bangladesh has been postponed due to the country's domestic political situation. The notification also declared Anwar Ibrahim a ''Very Important Person'' (VIP) during his visit to Bangladesh. The Democratic Action Party (DAP), one of the key partners in Malaysia's coalition government, has announced its decision to withdraw support for the government over differences of opinion. The energy and defence cooperation of 2 is scheduled."
     },
     {
-      "article_date": "2026-11-29",
-      "category": "Bangladesh",
-      "event_date": "2026-11-29",
-      "exam_facts": "A green-blue network integrates green spaces, including parks, trees and forests, with blue spaces such as rivers, canals, ponds and other water bodies to create a connected network across a city. The ban covers both banks of the rivers and applies to new public and private infrastructure. The 4 October meeting of the central cell also discussed controlling pollution in the rivers and adjoining canals and drains, removing and managing waste, ensuring navigability and developing the circular waterways, and the decision was linked to facilitating an inner circular road.",
-      "exam_relevance": "Urban planning, river protection, environment — BCS Bangladesh affairs",
-      "figures": "100-metre buffer from both river banks; No new infrastructure within 100 metres; Central cell meeting 4 October 2026",
-      "headline": "100-metre river buffer to strengthen Dhaka's green-blue network",
       "id": "CA07",
-      "key_people": "No individuals are named in the collected text",
+      "headline": "100-metre river buffer to strengthen Dhaka's green-blue network",
+      "category": "Bangladesh",
+      "image_url": "",
+      "event_date": "2026-11-28",
+      "article_date": "2026-11-28",
+      "summary": "There are 100 -metre buffer. There are 100 metres. The government has barred new infrastructure within 100 metres of the banks of rivers around Dhaka. A central cell meeting on 4 October discussed river pollution, waste, navigability and circular waterways.",
+      "why_it_matters": "Key fact to remember: There are 100 -metre buffer. This is the one to carry into BCS/Bank questions on Bangladesh affairs.",
+      "exam_facts": "Central cell meeting 4 October 2026.",
+      "exam_relevance": "Bangladesh affairs -- core BCS/Bank topic.",
+      "key_people": "",
+      "figures": "100",
       "sources": [
         {
-          "date": "2026-11-29",
-          "headline": "100-metre river buffer to strengthen Dhaka's green-blue network",
           "publication": "The Financial Express",
+          "headline": "100-metre river buffer to strengthen Dhaka's green-blue network",
+          "date": "2026-11-28",
           "url": "https://today.thefinancialexpress.com.bd/metro-news/100-metre-river-buffer-to-strengthen-dhakas-green-blue-network-1795890662"
         }
       ],
-      "summary": "The government has barred new infrastructure within 100 metres of the banks of rivers around Dhaka. The Prime Minister's Office took the decision to strengthen Dhaka's green-blue network and keep urban temperatures tolerable. A central cell meeting on 4 October discussed river pollution, waste, navigability and circular waterways. The Housing Ministry and RAJUK will implement the ban immediately, and planners said it would improve environmental balance.",
-      "why_it_matters": "The 100-metre buffer and the green-blue network concept are the exact facts for BCS/Bank questions on urban planning and river protection, and RAJUK's implementation role is the background for every follow-up on Dhaka's rivers.",
-      "one_liner": "The government has barred new infrastructure within 100 metres of the banks of rivers around Dhaka.",
+      "one_liner": "There are 100 -metre buffer.",
       "key_facts": [
         {
-          "label": "metre buffer from both river banks",
+          "label": "How many no new infrastructure withins?",
           "value": "100",
-          "original": "100-metre buffer from both river banks"
-        },
-        {
-          "label": "No new infrastructure within metres",
-          "value": "100",
-          "original": "No new infrastructure within 100 metres"
-        },
-        {
-          "label": "",
-          "value": "Central cell meeting 4 October 2026",
-          "original": "Central cell meeting 4 October 2026"
+          "original": "There are 100 metres."
         }
       ],
       "what_happened": [
-        "The Prime Minister's Office took the decision to strengthen Dhaka's green-blue network and keep urban temperatures tolerable.",
-        "A central cell meeting on 4 October discussed river pollution, waste, navigability and circular waterways.",
-        "The Housing Ministry and RAJUK will implement the ban immediately, and planners said it would improve environmental balance."
+        "There are 100 -metre buffer.",
+        "There are 100 metres.",
+        "Central cell meeting 4 October 2026.",
+        "The government has barred new infrastructure within 100 metres of the banks of rivers around Dhaka.",
+        "A central cell meeting on 4 October discussed river pollution, waste, navigability and circular waterways."
       ],
       "exam_qa": [
         {
-          "q": "How wide is the buffer zone barred to new infrastructure along Dhaka's rivers?",
-          "a": "100 metres from both banks"
+          "q": "______-metre buffer from both river banks — Which number goes in the blank?",
+          "a": "100"
         },
         {
-          "q": "Which two bodies will implement the ban immediately?",
-          "a": "The Housing Ministry and RAJUK"
+          "q": "No new infrastructure within ______ metres — Which number goes in the blank?",
+          "a": "100"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "The government has barred new infrastructure within ______ metres of the banks of rivers around Dhaka.",
+          "cloze": "There are ______ -metre buffer.",
           "answer": "100"
         },
         {
-          "cloze": "A central cell meeting on ______ discussed river pollution, waste, navigability and circular waterways.",
-          "answer": "4 October"
+          "cloze": "There are ______ metres.",
+          "answer": "100"
         }
       ],
       "keywords": [
-        "bangladesh",
         "metre",
         "river",
         "buffer",
         "strengthen",
-        "dhaka",
-        "green",
-        "blue",
-        "network"
+        "dhaka's"
       ],
-      "detail": "The government has barred new infrastructure within 100 metres of the banks of rivers around Dhaka. The Prime Minister's Office took the decision to strengthen Dhaka's green-blue network and keep urban temperatures tolerable. A central cell meeting on 4 October discussed river pollution, waste, navigability and circular waterways. The Housing Ministry and RAJUK will implement the ban immediately, and planners said it would improve environmental balance."
+      "detail": "There are 100 -metre buffer. There are 100 metres. Central cell meeting 4 October 2026. The government has barred new infrastructure within 100 metres of the banks of rivers around Dhaka. A central cell meeting on 4 October discussed river pollution, waste, navigability and circular waterways."
     },
     {
-      "article_date": "2026-11-28",
-      "category": "Editorial & Opinion",
-      "event_date": "2026-11-28",
-      "exam_facts": "The author says the Suborno Nagorik Card, an identity card for disabled people managed by the Department of Social Services, is necessary to receive rural allowances, educational stipends and subsidised public transport. She says the over 100 one-stop disability service and help centres provide free physiotherapy, occupational therapy, speech and language therapy, hearing tests, vision screening and counselling. She argues stigma forces many families to hide disabled family members from sight, and that the informal sector does not invest in disabled people, who remain the truly left out in the rural world. She says the data range is large, so data reconciliation is important, and that the Ministry of Social Welfare works through the Department of Social Services and the Jatiya Protibandhi Unnayan Foundation.",
-      "exam_relevance": "Disability rights, social welfare, inclusive development — BCS Bangladesh affairs",
-      "figures": "Government estimate 2.8–7.1% of population (4.5–12m people); WHO estimate 10–15%; Protibandhi Bhata Tk 1,000 per month; Over 100 one-stop centres in all 64 districts",
-      "headline": "Disability in rural Bangladesh: From charity to rights-based model",
       "id": "CA08",
-      "key_people": "Nadia Chowdhury, author of the op-ed",
+      "headline": "Disability in rural Bangladesh: From charity to rights-based model",
+      "category": "Editorial & Opinion",
+      "image_url": "",
+      "event_date": "2026-11-27",
+      "article_date": "2026-11-27",
+      "summary": "The amount is Taka BDT 1000 per month and has to be applied for through the Upazila Social Services Offices and local union parishads. There are 100 one-stop service centers-otherwise. The estimate the figure to be closer stood at 10 percent.",
+      "why_it_matters": "Key fact to remember: Disability in rural Bangladesh: From charity to rights-based model. This is the one to carry into BCS/Bank questions on current affairs.",
+      "exam_facts": "Official government data estimates that roughly 2.8 per cent to 7.1 per cent of the population (about 4.5 million to 12 million people) has some sort of disability or functional difficulty. The urban sphere has been impacted though not significantly by the passing of laws like the National Building Code in 2020 requiring accessibility standards to be met in public buildings.",
+      "exam_relevance": "Editorial and opinion -- Focus Writing and BCS/Bank analysis material.",
+      "key_people": "",
+      "figures": "1000; 100; 2.8 percent; 10 percent; 2020",
       "sources": [
         {
-          "date": "2026-11-28",
-          "headline": "Disability in rural Bangladesh: From charity to rights-based model",
           "publication": "Prothom Alo English",
+          "headline": "Disability in rural Bangladesh: From charity to rights-based model",
+          "date": "2026-11-27",
           "url": "https://en.prothomalo.com/opinion/op-ed/3n2ua9jtva"
         }
       ],
-      "summary": "Nadia Chowdhury argues rural disabled people in Bangladesh remain invisible despite the shift from charity to rights. She cites government data putting disability at 2.8–7.1% of the population, against the WHO's 10–15% estimate. She says the 2013 Rights and Protection Act replaced the 2001 welfare law, but rural areas lack urban accessibility standards. Protibandhi Bhata pays Tk 1,000 a month, she notes, and over 100 centres serve all 64 districts.",
-      "why_it_matters": "The 2013 Act's charity-to-rights shift and the 2.8–7.1% government estimate against the WHO's 10–15% are the exact facts for BCS/Bank questions on disability policy, and the rural–urban accessibility gap is the background for every follow-up on inclusive development.",
-      "one_liner": "Nadia Chowdhury argues rural disabled people in Bangladesh remain invisible despite the shift from charity to rights.",
+      "one_liner": "Disability in rural Bangladesh: From charity to rights-based model.",
       "key_facts": [
         {
-          "label": "4.5–12m people",
-          "value": "Government estimate 2.8–7.1% of population",
-          "original": "Government estimate 2.8–7.1% of population (4.5–12m people)"
+          "label": "What is the official government data estimates that roughly?",
+          "value": "2.8 percent",
+          "original": "Official government data estimates that roughly 2.8 per cent to 7.1 per cent of the population (about 4.5 million to 12 million people) has some sort of disability or functional difficulty."
         },
         {
-          "label": "WHO estimate %",
-          "value": "10–15",
-          "original": "WHO estimate 10–15%"
-        },
-        {
-          "label": "Protibandhi Bhata per month",
-          "value": "Tk 1,000",
-          "original": "Protibandhi Bhata Tk 1,000 per month"
-        },
-        {
-          "label": "Over one-stop centres in all 64…",
-          "value": "100",
-          "original": "Over 100 one-stop centres in all 64 districts"
+          "label": "What is the estimate the figure to be closer?",
+          "value": "10 percent",
+          "original": "The estimate the figure to be closer stood at 10 percent."
         }
       ],
       "what_happened": [
-        "She cites government data putting disability at 2.8–7.1% of the population, against the WHO's 10–15% estimate.",
-        "She says the 2013 Rights and Protection Act replaced the 2001 welfare law, but rural areas lack urban accessibility standards.",
-        "Protibandhi Bhata pays Tk 1,000 a month, she notes, and over 100 centres serve all 64 districts."
+        "The amount is Taka BDT 1000 per month and has to be applied for through the Upazila Social Services Offices and local union parishads.",
+        "There are 100 one-stop service centers-otherwise.",
+        "Official government data estimates that roughly 2.8 per cent to 7.1 per cent of the population (about 4.5 million to 12 million people) has some sort of disability or functional difficulty.",
+        "The estimate the figure to be closer stood at 10 percent.",
+        "The urban sphere has been impacted though not significantly by the passing of laws like the National Building Code in 2020 requiring accessibility standards to be met in public buildings."
       ],
       "exam_qa": [
         {
-          "q": "According to the author, which law replaced the 2001 welfare law?",
-          "a": "The 2013 Rights and Protection Act"
+          "q": "The amount is Taka BDT ______ per month and has to be applied for through the Upazila Social Services Offices and local union parishads. — Which number goes in the blank?",
+          "a": "1000"
         },
         {
-          "q": "How much is the Protibandhi Bhata, and how many one-stop centres serve the districts?",
-          "a": "Tk 1,000 a month; over 100 centres in all 64 districts"
+          "q": "· Over ______ one-stop service centers-otherwise known as disability service and help centers, operate across all 64 districts and selected rural upazilas. — Which number goes in the blank?",
+          "a": "100"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "She cites government data putting disability at ______% of the population, against the WHO's 10–15% estimate.",
-          "answer": "2.8–7.1"
+          "cloze": "The amount is Taka BDT ______ per month and has to be applied for through the Upazila Social Services Offices and local union parishads.",
+          "answer": "1000"
         },
         {
-          "cloze": "She says the ______ Rights and Protection Act replaced the 2001 welfare law, but rural areas lack urban accessibility standards.",
-          "answer": "2013"
+          "cloze": "There are ______ one-stop service centers-otherwise.",
+          "answer": "100"
         }
       ],
       "keywords": [
-        "editorial & opinion",
         "disability",
         "rural",
         "bangladesh",
         "charity",
-        "rights",
-        "based",
-        "model"
+        "rights"
       ],
-      "detail": "Nadia Chowdhury argues rural disabled people in Bangladesh remain invisible despite the shift from charity to rights. She cites government data putting disability at 2.8–7.1% of the population, against the WHO's 10–15% estimate. She says the 2013 Rights and Protection Act replaced the 2001 welfare law, but rural areas lack urban accessibility standards. Protibandhi Bhata pays Tk 1,000 a month, she notes, and over 100 centres serve all 64 districts."
+      "detail": "The amount is Taka BDT 1000 per month and has to be applied for through the Upazila Social Services Offices and local union parishads. There are 100 one-stop service centers-otherwise. Official government data estimates that roughly 2.8 per cent to 7.1 per cent of the population (about 4.5 million to 12 million people) has some sort of disability or functional difficulty. The estimate the figure to be closer stood at 10 percent. The urban sphere has been impacted though not significantly by the passing of laws like the National Building Code in 2020 requiring accessibility standards to be met in public buildings."
     },
     {
-      "article_date": "2026-11-29",
-      "category": "Bangladesh",
-      "event_date": "2026-11-28",
-      "exam_facts": "The two sources count the attacks differently: the Daily Star reports 14 arson attacks in Dhaka and eight districts, while TBS reports violence, arson and crude-bomb explosions in at least 14 districts with more than 20 incidents in 24 hours. In Sylhet, attackers hurled a petrol bomb at the home of Sylhet-3 MP and BNP Chairperson's Adviser MA Malek in Tetli, Dakshin Surma, between 2:30am and 3am on 28 November. A bus was torched in Mirpur-10 around 7:30pm on 28 November, and a non-functional SPBn vehicle was torched around 4:30am outside its workshop in Mohammadpur. Three more buses were set ablaze in Savar and Ashulia, and buses were also torched in Rajshahi's Shah Makhdum and Narayanganj's Sanarpar, with a minibus set on fire in Manikganj's Uchutia. Miscreants also attacked the Paba-2 Palli Bidyut substation, holding employees at gunpoint, and attacked Grameen Bank offices.",
-      "exam_relevance": "Political violence, arson, law and order, banned Awami League lockdown — BCS Bangladesh affairs / politics.",
-      "figures": "101 vehicles torched, 7–27 November; 100 crude bombs detonated nationwide; 4 police installations attacked; 28 police vehicles attacked or damaged; 20+ incidents in 24 hours; 14 arson attacks, Dhaka and 8 districts",
-      "headline": "14 arson attacks in Dhaka, 8 districts",
       "id": "CA09",
-      "key_people": "MA Malek, Sylhet-3 MP and BNP Chairperson's Adviser",
+      "headline": "14 arson attacks in Dhaka, 8 districts",
+      "category": "Bangladesh",
+      "image_url": "",
+      "event_date": "2026-11-28",
+      "article_date": "2026-11-28",
+      "summary": "At least 14 arson attacks hit Dhaka and eight districts between Friday and 28 November. There are 100 crude bombs detonated. There are 4 police installations attacked. There are 28 police vehicles attacked.",
+      "why_it_matters": "Key fact to remember: At least 14 arson attacks hit Dhaka and eight districts between Friday and 28 November. This is the one to carry into BCS/Bank questions on Bangladesh affairs.",
+      "exam_facts": "There are 101 vehicles torched.",
+      "exam_relevance": "Bangladesh affairs -- core BCS/Bank topic.",
+      "key_people": "",
+      "figures": "14; 101; 100; 4; 28",
       "sources": [
         {
-          "date": "2026-11-29",
-          "headline": "14 arson attacks in Dhaka, 8 districts",
           "publication": "The Daily Star",
+          "headline": "14 arson attacks in Dhaka, 8 districts",
+          "date": "2026-11-28",
           "url": "https://www.thedailystar.net/news/crime-justice/news/14-arson-attacks-dhaka-8-districts-4335591"
-        },
-        {
-          "date": "2026-11-29",
-          "headline": "Violence, arson attacks spread in 14 districts ahead of banned-AL lockdown",
-          "publication": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangladesh/violence-arson-attacks-spread-14-districts-ahead-banned-al-lockdown-1616976"
         }
       ],
-      "summary": "At least 14 arson attacks hit Dhaka and eight districts between Friday and 28 November, police and reports said. More than 20 incidents were reported in 24 hours ahead of the banned Awami League's 29–30 November lockdown. From 7 to 27 November, 101 vehicles were torched and 100 crude bombs detonated, and four police installations and 28 police vehicles were attacked.",
-      "why_it_matters": "The 101 torched vehicles and 100 crude bombs in 7–27 November, ahead of the banned Awami League's 29–30 November lockdown, are the exact figures for BCS/Bank questions on pre-election political violence, and the two sources' different counts show why candidates must check how arson incidents are tallied.",
-      "one_liner": "At least 14 arson attacks hit Dhaka and eight districts between Friday and 28 November, police and reports said.",
+      "one_liner": "At least 14 arson attacks hit Dhaka and eight districts between Friday and 28 November.",
       "key_facts": [
         {
-          "label": "vehicles torched, 7–27 November",
-          "value": "101",
-          "original": "101 vehicles torched, 7–27 November"
-        },
-        {
-          "label": "crude bombs detonated nationwide",
+          "label": "How many crude bombs?",
           "value": "100",
-          "original": "100 crude bombs detonated nationwide"
+          "original": "There are 100 crude bombs detonated."
         },
         {
-          "label": "police installations attacked",
+          "label": "How many police installations?",
           "value": "4",
-          "original": "4 police installations attacked"
-        },
-        {
-          "label": "police vehicles attacked or damaged",
-          "value": "28",
-          "original": "28 police vehicles attacked or damaged"
+          "original": "There are 4 police installations attacked."
         }
       ],
       "what_happened": [
-        "More than 20 incidents were reported in 24 hours ahead of the banned Awami League's 29–30 November lockdown.",
-        "From 7 to 27 November, 101 vehicles were torched and 100 crude bombs detonated, and four police installations and 28 police vehicles were attacked."
+        "At least 14 arson attacks hit Dhaka and eight districts between Friday and 28 November.",
+        "There are 101 vehicles torched.",
+        "There are 100 crude bombs detonated.",
+        "There are 4 police installations attacked.",
+        "There are 28 police vehicles attacked."
       ],
       "exam_qa": [
         {
-          "q": "How many vehicles were torched and how many crude bombs detonated between 7 and 27 November?",
-          "a": "101 vehicles torched; 100 crude bombs detonated"
+          "q": "______ vehicles torched, 7–27 November — Which number goes in the blank?",
+          "a": "101"
         },
         {
-          "q": "Ahead of which event were more than 20 incidents reported in 24 hours?",
-          "a": "The banned Awami League's 29-30 November lockdown"
+          "q": "______ crude bombs detonated nationwide — Which number goes in the blank?",
+          "a": "100"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "At least 14 arson attacks hit Dhaka and eight districts between Friday and ______, police and reports said.",
-          "answer": "28 November"
+          "cloze": "At least ______ arson attacks hit Dhaka and eight districts between Friday and 28 November.",
+          "answer": "14"
         },
         {
-          "cloze": "More than 20 incidents were reported in 24 hours ahead of the banned Awami League's 29–______ lockdown.",
-          "answer": "30 November"
+          "cloze": "There are ______ vehicles torched.",
+          "answer": "101"
         }
       ],
       "keywords": [
-        "bangladesh",
         "arson",
         "attacks",
         "dhaka",
         "districts"
       ],
-      "detail": "At least 14 arson attacks hit Dhaka and eight districts between Friday and 28 November, police and reports said. More than 20 incidents were reported in 24 hours ahead of the banned Awami League's 29–30 November lockdown. From 7 to 27 November, 101 vehicles were torched and 100 crude bombs detonated, and four police installations and 28 police vehicles were attacked."
+      "detail": "At least 14 arson attacks hit Dhaka and eight districts between Friday and 28 November. There are 101 vehicles torched. There are 100 crude bombs detonated. There are 4 police installations attacked. There are 28 police vehicles attacked."
     },
     {
-      "article_date": "2026-11-29",
-      "category": "Economy & Banking",
-      "event_date": "2026-11-28",
-      "exam_facts": "Nirongon Chandra Bhowmik, Additional Director of Bangladesh Bank's Bank Supervision Department (BSD)-6, conducted a session titled 'Implementation of RBS: An Overview'. A Mannan Khan is Chairman of the bank's Risk Management Committee of the Board of Directors. Those attending included Arab Fazlur Rahman, Deputy Managing Director and Chief Business Officer; Arif Hasan Khan, Deputy Managing Director and Chief Risk Officer; and Md. Ehethesham Rahman, Deputy Managing Director and Head of Corporate and Investment Banking, along with head-office Management Committee members and branch managers of the Dhaka Region.",
-      "exam_relevance": "Banking supervision, risk management, Bangladesh Bank, commercial banks — BCS economy and banking.",
-      "figures": "More than 100 officials joined virtually; 1 session on RBS implementation; chief guest from BSD-6, Bangladesh Bank; conference held 28 November 2026",
-      "headline": "MODHUMOTI BANK HOSTS ANNUAL RISK CONFERENCE-2026",
       "id": "CA10",
-      "key_people": "Muhammad Zakiqul Islam, Director, Bank Supervision Department (BSD)-6, Bangladesh Bank; A Mannan Khan, Chairman, Risk Management Committee; Md. Shafiul Azam, Managing Director, Modhumoti Bank; Nirongon Chandra Bhowmik, Additional Director, BSD-6, Bangladesh Bank",
+      "headline": "MODHUMOTI BANK HOSTS ANNUAL RISK CONFERENCE-2026",
+      "category": "Economy & Banking",
+      "image_url": "",
+      "event_date": "2026-11-28",
+      "article_date": "2026-11-28",
+      "summary": "There is 1 session. Shafiul Azam presided, A Mannan Khan attended as special guest, and more than 100 officials joined virtually from across the country.",
+      "why_it_matters": "Key fact to remember: There is 1 session. This is the one to carry into BCS/Bank questions on banking and finance.",
+      "exam_facts": "Nirongon Chandra Bhowmik, Additional Director of Bangladesh Bank's Bank Supervision Department (BSD)-6, conducted a session titled 'Implementation of RBS: An Overview'. A Mannan Khan is Chairman of the bank's Risk Management Committee of the Board of Directors. Those attending included Arab Fazlur Rahman, Deputy Managing Director and Chief Business Officer.",
+      "exam_relevance": "Banking and finance -- core BCS/Bank economy topic.",
+      "key_people": "",
+      "figures": "1; 6; 100",
       "sources": [
         {
-          "date": "2026-11-29",
-          "headline": "MODHUMOTI BANK HOSTS ANNUAL RISK CONFERENCE-2026",
           "publication": "The Financial Express",
+          "headline": "MODHUMOTI BANK HOSTS ANNUAL RISK CONFERENCE-2026",
+          "date": "2026-11-28",
           "url": "https://today.thefinancialexpress.com.bd/stock-corporate/modhumoti-bank-hosts-annual-risk-conference-2026-1795885837"
         }
       ],
-      "summary": "Modhumoti Bank held its Annual Risk Conference-2026 at its Dhaka head office on Saturday. The theme was 'Resilient Banking through Proactive Risk Intelligence', with Bangladesh Bank's Muhammad Zakiqul Islam as chief guest. Managing Director Md. Shafiul Azam presided, A Mannan Khan attended as special guest, and more than 100 officials joined virtually from across the country.",
-      "why_it_matters": "The conference's theme and the Bangladesh Bank supervision officials' presence give BCS/Bank candidates a current example of risk-based supervision in practice, and the RBS session is the detail that links the story to central-bank oversight of commercial banks.",
-      "one_liner": "Modhumoti Bank held its Annual Risk Conference-2026 at its Dhaka head office on Saturday.",
+      "one_liner": "There is 1 session.",
       "key_facts": [
         {
-          "label": "session on RBS implementation",
-          "value": "1",
-          "original": "1 session on RBS implementation"
-        },
-        {
-          "label": "chief guest from BSD- Bangladesh Bank",
-          "value": "6,",
-          "original": "chief guest from BSD-6, Bangladesh Bank"
-        },
-        {
-          "label": "",
-          "value": "conference held 28 November 2026",
-          "original": "conference held 28 November 2026"
-        },
-        {
-          "label": "Nirongon Chandra Bhowmik, Additional Director of…",
-          "value": "6,",
-          "original": "Nirongon Chandra Bhowmik, Additional Director of Bangladesh Bank's Bank Supervision Department (BSD)-6, conducted a session titled 'Implementation of RBS: An Overview'. A Mannan Khan is Chairman of the bank's Risk Management Committee of the Board of Directors. Those attending included Arab Fazlur Rahman, Deputy Managing Director and Chief Business Officer"
+          "label": "How many officials joined virtually?",
+          "value": "More than 100",
+          "original": "Shafiul Azam presided, A Mannan Khan attended as special guest, and more than 100 officials joined virtually from across the country."
         }
       ],
       "what_happened": [
-        "The theme was 'Resilient Banking through Proactive Risk Intelligence', with Bangladesh Bank's Muhammad Zakiqul Islam as chief guest.",
-        "Managing Director Md.",
+        "There is 1 session.",
+        "Nirongon Chandra Bhowmik, Additional Director of Bangladesh Bank's Bank Supervision Department (BSD)-6, conducted a session titled 'Implementation of RBS: An Overview'. A Mannan Khan is Chairman of the bank's Risk Management Committee of the Board of Directors. Those attending included Arab Fazlur Rahman, Deputy Managing Director and Chief Business Officer.",
         "Shafiul Azam presided, A Mannan Khan attended as special guest, and more than 100 officials joined virtually from across the country."
       ],
       "exam_qa": [
         {
-          "q": "What was the theme of Modhumoti Bank's Annual Risk Conference-2026?",
-          "a": "'Resilient Banking through Proactive Risk Intelligence'"
+          "q": "______ session on RBS implementation — Which number goes in the blank?",
+          "a": "1"
         },
         {
-          "q": "Who conducted the session on RBS implementation?",
-          "a": "Nirongon Chandra Bhowmik, Additional Director, Bangladesh Bank BSD-6"
+          "q": "chief guest from BSD Bangladesh Bank কী (not stated অনুযায়ী)?",
+          "a": "chief guest from BSD-6, Bangladesh Bank"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Modhumoti Bank held its Annual Risk Conference-______ at its Dhaka head office on Saturday.",
-          "answer": "2026"
+          "cloze": "There is ______ session.",
+          "answer": "1"
         },
         {
           "cloze": "Shafiul Azam presided, A Mannan Khan attended as special guest, and more than ______ officials joined virtually from across the country.",
@@ -783,175 +680,153 @@
         }
       ],
       "keywords": [
-        "economy & banking",
         "modhumoti",
         "bank",
         "hosts",
         "annual",
-        "risk",
-        "conference"
+        "risk"
       ],
-      "detail": "Modhumoti Bank held its Annual Risk Conference-2026 at its Dhaka head office on Saturday. The theme was 'Resilient Banking through Proactive Risk Intelligence', with Bangladesh Bank's Muhammad Zakiqul Islam as chief guest. Managing Director Md. Shafiul Azam presided, A Mannan Khan attended as special guest, and more than 100 officials joined virtually from across the country."
+      "detail": "There is 1 session. Nirongon Chandra Bhowmik, Additional Director of Bangladesh Bank's Bank Supervision Department (BSD)-6, conducted a session titled 'Implementation of RBS: An Overview'. A Mannan Khan is Chairman of the bank's Risk Management Committee of the Board of Directors. Those attending included Arab Fazlur Rahman, Deputy Managing Director and Chief Business Officer. Shafiul Azam presided, A Mannan Khan attended as special guest, and more than 100 officials joined virtually from across the country."
     },
     {
-      "article_date": "2026-11-28",
-      "category": "Editorial & Opinion",
-      "event_date": "2026-11-28",
-      "exam_facts": "This is a new development on a story covered in earlier editions (26 November CA09 and 20 November CA11): the new facts are the 12 December expiry date, the minister's 17 November letter and the 91st Joint River Commission meeting. On 17 November, Water Resources Minister Shahid Uddin Chowdhury Anee wrote to India's Jal Shakti Minister CR Patil urging immediate discussions, but no formal timetable has been announced. On 22–23 November, the 91st meeting of the Joint Committee of the Joint River Commission in Dhaka finalised the 2026 implementation report, but held no talks on a new treaty. The analysis notes the 1977 treaty guaranteed at least 80 per cent of Bangladesh's allocated share even if flows fell, a provision later agreements dropped; if Farakka flow drops below 50,000 cusecs, the two governments must consult urgently, but there is no independent arbitration or binding mechanism. Bangladesh formed a high-level technical committee in June, and the consular dialogue scheduled for 17–18 November was postponed. The analysis warns reduced Ganges flow disrupts the Gorai, raising salinity in the south-west and threatening agriculture and the Sundarbans, and notes the long stalemate over the Teesta agreement and 54 shared rivers.",
-      "exam_relevance": "Ganges water-sharing treaty, Bangladesh–India relations, transboundary rivers — BCS Bangladesh affairs / international affairs.",
-      "figures": "Treaty expires 12 December 2026; 35,000 cusecs guaranteed to both sides; 3 ten-day cycles, 11 March–10 May; consultation if Farakka flow below 50,000 cusecs; 54 shared rivers with India; 1977 treaty guaranteed 80% of share",
-      "headline": "Ganges treaty: Prudent diplomacy needed as expiry looms",
       "id": "CA11",
-      "key_people": "Golam Rasul, author of the analysis; Shahid Uddin Chowdhury Anee, Water Resources Minister; CR Patil, India's Minister for Jal Shakti",
+      "headline": "Ganges treaty: Prudent diplomacy needed as expiry looms",
+      "category": "Editorial & Opinion",
+      "image_url": "",
+      "event_date": "2026-11-28",
+      "article_date": "2026-11-28",
+      "summary": "The cusecs stood at 35,000 cusecs. The 1977 treaty included such a provision. It stipulated that at least 80 per cent of the allocated share should be given to Bangladesh, even if the water flow decreased.",
+      "why_it_matters": "Key fact to remember: Ganges treaty: Prudent diplomacy needed as expiry looms. This is the one to carry into BCS/Bank questions on current affairs.",
+      "exam_facts": "Amidst this, the 30-year Ganges water-sharing treaty, which is vital for the livelihoods of millions, is set to expire on 12 December. Without a new agreement, legal and institutional uncertainties could arise over the water-sharing of the Padma River during the dry season of 2027. The 1996 Ganges Treaty was a major diplomatic achievement. After a long-standing dispute over the dry-season water distribution at Farakka, the two countries agreed on a formula for sharing water on a 10-day basis from 1 January to 31 May. If the flow at Farakka drops below 50,000 cusecs, the two governments are required to consult urgently.",
+      "exam_relevance": "Editorial and opinion -- Focus Writing and BCS/Bank analysis material.",
+      "key_people": "",
+      "figures": "2027; 1996; 35,000 cusecs",
       "sources": [
         {
-          "date": "2026-11-28",
-          "headline": "Ganges treaty: Prudent diplomacy needed as expiry looms",
           "publication": "Prothom Alo English",
+          "headline": "Ganges treaty: Prudent diplomacy needed as expiry looms",
+          "date": "2026-11-28",
           "url": "https://en.prothomalo.com/opinion/op-ed/xsbjrrgqt5"
         }
       ],
-      "summary": "Analyst Golam Rasul argues the 30-year Ganges treaty expires on 12 December 2026. He warns the new water-sharing season begins less than three weeks later, with no new agreement in place. He argues Bangladesh needs a guarantee clause or minimum flow: the 1996 treaty guarantees 35,000 cusecs to both sides for three 10-day cycles from 11 March, but has no arbitration mechanism.",
-      "why_it_matters": "The 12 December expiry, the 35,000-cusec guarantee and the missing arbitration mechanism are the exact facts for BCS/Bank questions on the Ganges treaty, and the stalled talks — with the minister's 17 November letter unanswered by a timetable — are the background for every follow-up on Bangladesh–India water sharing.",
-      "one_liner": "Analyst Golam Rasul argues the 30-year Ganges treaty expires on 12 December 2026.",
+      "one_liner": "Ganges treaty: Prudent diplomacy needed as expiry looms.",
       "key_facts": [
         {
-          "label": "",
-          "value": "Treaty expires 12 December 2026",
-          "original": "Treaty expires 12 December 2026"
+          "label": "How much were cusecs?",
+          "value": "35,000 cusecs",
+          "original": "The cusecs stood at 35,000 cusecs."
         },
         {
-          "label": "cusecs guaranteed to both sides",
-          "value": "35,000",
-          "original": "35,000 cusecs guaranteed to both sides"
-        },
-        {
-          "label": "ten-day cycles, 11 March–10 May",
-          "value": "3",
-          "original": "3 ten-day cycles, 11 March–10 May"
-        },
-        {
-          "label": "consultation if Farakka flow below cusecs",
-          "value": "50,000",
-          "original": "consultation if Farakka flow below 50,000 cusecs"
+          "label": "How many treaty included suches?",
+          "value": "1977",
+          "original": "The 1977 treaty included such a provision."
         }
       ],
       "what_happened": [
-        "He warns the new water-sharing season begins less than three weeks later, with no new agreement in place.",
-        "He argues Bangladesh needs a guarantee clause or minimum flow: the 1996 treaty guarantees 35,000 cusecs to both sides for three 10-day cycles from 11 March,",
-        "but has no arbitration mechanism."
+        "Amidst this, the 30-year Ganges water-sharing treaty, which is vital for the livelihoods of millions, is set to expire on 12 December.",
+        "Without a new agreement, legal and institutional uncertainties could arise over the water-sharing of the Padma River during the dry season of 2027.",
+        "The 1996 Ganges Treaty was a major diplomatic achievement.",
+        "After a long-standing dispute over the dry-season water distribution at Farakka, the two countries agreed on a formula for sharing water on a 10-day basis from 1 January to 31 May.",
+        "The cusecs stood at 35,000 cusecs.",
+        "If the flow at Farakka drops below 50,000 cusecs, the two governments are required to consult urgently.",
+        "The 1977 treaty included such a provision.",
+        "It stipulated that at least 80 per cent of the allocated share should be given to Bangladesh, even if the water flow decreased."
       ],
       "exam_qa": [
         {
-          "q": "When does the analyst say the 30-year Ganges treaty expires?",
-          "a": "12 December 2026"
+          "q": "Amidst this, the 30-year Ganges water-sharing treaty, which is vital for the livelihoods of millions, is set to expire on ______ December. — Which number goes in the blank?",
+          "a": "12"
         },
         {
-          "q": "What flow does the 1996 treaty guarantee to both sides, and for which cycles?",
-          "a": "35,000 cusecs for three 10-day cycles from 11 March"
+          "q": "Without a new agreement, legal and institutional uncertainties could arise over the water-sharing of কী?",
+          "a": "Without a new agreement, legal and institutional uncertainties could arise over the water-sharing of the Padma River during the dry season of 2027."
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Analyst Golam Rasul argues the 30-year Ganges treaty expires on ______.",
-          "answer": "12 December 2026"
+          "cloze": "Amidst this, the 30-year Ganges water-sharing treaty, which is vital for the livelihoods of millions, is set to expire on ______ December.",
+          "answer": "12"
         },
         {
-          "cloze": "He argues Bangladesh needs a guarantee clause or minimum flow: the 1996 treaty guarantees 35,000 cusecs to both sides for three 10-day cycles from ______, but has no arbitration mechanism.",
-          "answer": "11 March"
+          "cloze": "Without a new agreement, legal and institutional uncertainties could arise over the water-sharing of the Padma River during the dry season of ______.",
+          "answer": "2027"
         }
       ],
       "keywords": [
-        "editorial & opinion",
         "ganges",
         "treaty",
         "prudent",
         "diplomacy",
-        "needed",
-        "expiry",
-        "looms"
+        "needed"
       ],
-      "detail": "Analyst Golam Rasul argues the 30-year Ganges treaty expires on 12 December 2026. He warns the new water-sharing season begins less than three weeks later, with no new agreement in place. He argues Bangladesh needs a guarantee clause or minimum flow: the 1996 treaty guarantees 35,000 cusecs to both sides for three 10-day cycles from 11 March, but has no arbitration mechanism."
+      "detail": "Amidst this, the 30-year Ganges water-sharing treaty, which is vital for the livelihoods of millions, is set to expire on 12 December. Without a new agreement, legal and institutional uncertainties could arise over the water-sharing of the Padma River during the dry season of 2027. The 1996 Ganges Treaty was a major diplomatic achievement. After a long-standing dispute over the dry-season water distribution at Farakka, the two countries agreed on a formula for sharing water on a 10-day basis from 1 January to 31 May. The cusecs stood at 35,000 cusecs. If the flow at Farakka drops below 50,000 cusecs, the two governments are required to consult urgently. The 1977 treaty included such a provision. It stipulated that at least 80 per cent of the allocated share should be given to Bangladesh, even if the water flow decreased."
     },
     {
-      "article_date": "2026-11-28",
-      "category": "Economy & Banking",
-      "event_date": "2026-11-28",
-      "exam_facts": "The report, titled 'LNG's Last Ditch: The MIDI Master Plan for Bangladesh', is jointly published by Market Forces, Waterkeepers Bangladesh and Dhoritri Rokhhay Amra (DHORA). It estimates the $20 billion Moheshkhali-Matarbari Integrated Infrastructure Development Initiative (MIDI), designed by JICA, at $19 billion for gas-fired plants and $1 billion for the terminal, and warns the plants could emit more than one billion tonnes of greenhouse gases over their lifetimes, over ten times Bangladesh's current fossil-fuel emissions. Even in a lower-price scenario, the report estimates the annual LNG bill at $7 billion. It draws attention to the 1,200MW Matarbari 1 coal plant, an approximately $6 billion Japan-backed project: JICA signed its first loan in 2014, with further commitments to 2021, the plant began operating in 2024, and JICA provided a further $381 million loan in 2025; the report says more than 20,000 salt farmers, fisherfolk and other local producers lost livelihoods during construction. The government has set a 10GW renewable target for 2030, with zero per cent tax for solar until 2035 and zero duty on solar-component imports, and the report warns the garment sector, naming Uniqlo among brands, is vulnerable to energy price shocks.",
-      "exam_relevance": "Energy security, LNG imports, climate policy — BCS Bangladesh affairs.",
-      "figures": "Up to $25.8bn annual LNG import costs; $20bn MIDI plan ($19bn plants + $1bn terminal); about 13GW new LNG-fired generation; terminal capacity 1,000 mmcfd; over 1bn tonnes GHG over lifetimes; 240GW solar and 30GW wind potential",
-      "headline": "Bangladesh risks $26bn annual LNG bill under $20bn fossil fuel expansion plan",
       "id": "CA12",
-      "key_people": "Munira Chowdhury, Asia Energy Transition Director, Market Forces; Sharif Jamil, coordinator, Waterkeepers Bangladesh and member secretary, DHORA",
+      "headline": "Bangladesh risks $26bn annual LNG bill under $20bn fossil fuel expansion plan",
+      "category": "Economy & Banking",
+      "image_url": "",
+      "event_date": "2026-11-28",
+      "article_date": "2026-11-28",
+      "summary": "There are 1,000 mmcfd. A new report warns Bangladesh could face a $25.8 billion annual LNG import bill.",
+      "why_it_matters": "Key fact to remember: There are 1,000 mmcfd. This is the one to carry into BCS/Bank questions on the economy and banking.",
+      "exam_facts": "There are 1,000 mmcfd. A new report warns Bangladesh could face a $25.8 billion annual LNG import bill.",
+      "exam_relevance": "Economy and banking -- core BCS/Bank economy topic.",
+      "key_people": "",
+      "figures": "1,000; 25.8; 20; 13; $25.8 billion",
       "sources": [
         {
-          "date": "2026-11-28",
-          "headline": "Bangladesh risks $26bn annual LNG bill under $20bn fossil fuel expansion plan",
           "publication": "Dhaka Tribune",
+          "headline": "Bangladesh risks $26bn annual LNG bill under $20bn fossil fuel expansion plan",
+          "date": "2026-11-28",
           "url": "https://www.dhakatribune.com/bangladesh/power-energy/426001/bangladesh-risks-26bn-annual-lng-bill-under-20bn"
         }
       ],
-      "summary": "A new report warns Bangladesh could face a $25.8 billion annual LNG import bill. The bill follows a proposed $20 billion fossil-fuel expansion plan in Chattogram, the report estimates. The plan includes about 13GW of new LNG-fired generation and a 1,000 mmcfd terminal, while the report puts renewable potential at 240GW of solar and 30GW of wind.",
-      "why_it_matters": "The report's $25.8 billion LNG bill against 240GW of solar potential is the exact contrast for BCS/Bank questions on energy security versus renewables, and the MIDI plan's lock-in of imported gas is the background for every follow-up on electricity prices and garment competitiveness.",
-      "one_liner": "A new report warns Bangladesh could face a $25.8 billion annual LNG import bill.",
+      "one_liner": "There are 1,000 mmcfd.",
       "key_facts": [
         {
-          "label": "Up to annual LNG import costs",
-          "value": "$25.8bn",
-          "original": "Up to $25.8bn annual LNG import costs"
-        },
-        {
-          "label": "$19bn plants + $1bn terminal",
-          "value": "$20bn MIDI plan",
-          "original": "$20bn MIDI plan ($19bn plants + $1bn terminal)"
-        },
-        {
-          "label": "about GW new LNG-fired generation",
-          "value": "13",
-          "original": "about 13GW new LNG-fired generation"
-        },
-        {
-          "label": "terminal capacity mmcfd",
+          "label": "How many mmcfds?",
           "value": "1,000",
-          "original": "terminal capacity 1,000 mmcfd"
+          "original": "There are 1,000 mmcfd."
+        },
+        {
+          "label": "What is the new report warns Bangladesh?",
+          "value": "$25.8 billion",
+          "original": "A new report warns Bangladesh could face a $25.8 billion annual LNG import bill."
         }
       ],
       "what_happened": [
-        "The bill follows a proposed $20 billion fossil-fuel expansion plan in Chattogram, the report estimates.",
-        "The plan includes about 13GW of new LNG-fired generation and a 1,000 mmcfd terminal, while the report puts renewable potential at 240GW of solar and 30GW of wind."
+        "There are 1,000 mmcfd.",
+        "A new report warns Bangladesh could face a $25.8 billion annual LNG import bill."
       ],
       "exam_qa": [
         {
-          "q": "How large an annual LNG import bill does the report warn Bangladesh could face?",
-          "a": "Up to $25.8 billion"
+          "q": "Up to bn annual LNG import costs কী (not stated অনুযায়ী)?",
+          "a": "Up to $25.8bn annual LNG import costs"
         },
         {
-          "q": "What renewable potential does the report put at?",
-          "a": "240GW of solar and 30GW of wind"
+          "q": "bn MIDI plan ($19bn plants + $1bn terminal) কী (not stated অনুযায়ী)?",
+          "a": "$20bn MIDI plan ($19bn plants + $1bn terminal)"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "A new report warns Bangladesh could face a $______ billion annual LNG import bill.",
-          "answer": "25.8"
+          "cloze": "There are ______ mmcfd.",
+          "answer": "1,000"
         },
         {
-          "cloze": "The bill follows a proposed $______ billion fossil-fuel expansion plan in Chattogram, the report estimates.",
-          "answer": "20"
+          "cloze": "A new report warns Bangladesh could face a ______ annual LNG import bill.",
+          "answer": "$25.8 billion"
         }
       ],
       "keywords": [
-        "economy & banking",
         "bangladesh",
         "risks",
+        "26bn",
         "annual",
-        "bill",
-        "fossil",
-        "fuel",
-        "expansion",
-        "plan"
+        "bill"
       ],
-      "detail": "A new report warns Bangladesh could face a $25.8 billion annual LNG import bill. The bill follows a proposed $20 billion fossil-fuel expansion plan in Chattogram, the report estimates. The plan includes about 13GW of new LNG-fired generation and a 1,000 mmcfd terminal, while the report puts renewable potential at 240GW of solar and 30GW of wind."
+      "detail": "There are 1,000 mmcfd. A new report warns Bangladesh could face a $25.8 billion annual LNG import bill."
     }
   ],
   "words": [
@@ -1001,17 +876,17 @@
       "Antonyms": "preserved; utilised; safeguarded",
       "Article headline": "Ganges treaty: Prudent diplomacy needed as expiry looms",
       "BCS / Bank relevance": "High-frequency BCS English word for essays and comprehension on waste of opportunity, resources and diplomatic gains.",
-      "Bangla meaning": "নষ্ট করা হয়েছে; অপচয় করা হয়েছে (সুযোগ বা অর্জন)",
-      "Bangla phonetic": "স্কোয়ান্ডার্ড",
-      "Collocations / patterns": "squandered opportunity; squandered achievements; squandered goodwill",
+      "Bangla meaning": "নষ্ট করা; অপচয় করা (সুযোগ বা অর্জন)",
+      "Bangla phonetic": "স্কোয়ান্ডার",
+      "Collocations / patterns": "squander an opportunity; squander achievements; squander goodwill",
       "Difficulty": "Advanced",
       "Direct source URL": "https://en.prothomalo.com/opinion/op-ed/xsbjrrgqt5",
-      "English definition": "Wasted or lost through carelessness or inaction, especially an opportunity or an achievement.",
-      "Headword / phrase": "squandered",
-      "IPA": "/ˈskwɒndərd/",
+      "English definition": "To waste or lose something through carelessness or inaction, especially an opportunity or an achievement.",
+      "Headword / phrase": "squander",
+      "IPA": "/ˈskwɒndər/",
       "Newspaper context note": "The analysis closes by asking whether decades of Ganges talks will be squandered by political tension and indecision as the treaty expiry approaches.",
       "Original example": "Will we let the achievements of decades of discussions be squandered by political tensions and diplomatic indecision, or will we take this opportunity to build a fairer, more effective, and climate-resilient framework?",
-      "Part of speech / type": "Verb (past participle)",
+      "Part of speech / type": "Verb",
       "Priority": "High",
       "Publication date": "2026-11-28",
       "Source publication": "Prothom Alo English",
@@ -1212,16 +1087,16 @@
       "Article headline": "Bangladesh risks $26bn annual LNG bill under $20bn fossil fuel expansion plan",
       "BCS / Bank relevance": "Vivid newspaper verb for economy and industry passages; the batter/battered family is useful for BCS/Bank descriptive writing.",
       "Bangla meaning": "আঘাত করে করে দুর্বল করা; বিপর্যস্ত করা",
-      "Bangla phonetic": "ব্যাটারিং",
-      "Collocations / patterns": "battering the manufacturing sector; battering the economy; battering livelihoods",
+      "Bangla phonetic": "ব্যাটার",
+      "Collocations / patterns": "batter the manufacturing sector; batter the economy; batter livelihoods",
       "Difficulty": "Advanced",
       "Direct source URL": "https://www.dhakatribune.com/bangladesh/power-energy/426001/bangladesh-risks-26bn-annual-lng-bill-under-20bn",
-      "English definition": "Hitting something repeatedly and violently, so that it is damaged or weakened; in news use, causing severe economic harm.",
-      "Headword / phrase": "battering",
-      "IPA": "/ˈbætərɪŋ/",
+      "English definition": "To hit something repeatedly and violently, so that it is damaged or weakened; in news use, to cause severe economic harm.",
+      "Headword / phrase": "batter",
+      "IPA": "/ˈbætər/",
       "Newspaper context note": "Munira Chowdhury says the soaring costs of imported gas are battering the manufacturing sector and costing livelihoods and lost production.",
       "Original example": "'Locking in new, expensive fossil fuels places Bangladesh in double jeopardy: thousands already die from toxic pollution, and the soaring costs of imported gas are battering the manufacturing sector, costing livelihoods and hundreds of millions of dollars in lost production,' she added.",
-      "Part of speech / type": "Verb (present participle)",
+      "Part of speech / type": "Verb",
       "Priority": "Medium",
       "Publication date": "2026-11-28",
       "Source publication": "Dhaka Tribune",
@@ -1295,17 +1170,17 @@
       "Antonyms": "lagged behind; fallen short of; trailed",
       "Article headline": "Bangladesh Bank steps in as open-market dollar breaches Tk 130",
       "BCS / Bank relevance": "Strong BCS/Bank verb for economics passages on demand, supply and growth; the outstrip/exceed pair is a standard exam contrast.",
-      "Bangla meaning": "ছাড়িয়ে গেছে; চাহিদা জোগানের চেয়ে বেশি হয়েছে",
-      "Bangla phonetic": "আউটস্ট্রিপ্ট",
-      "Collocations / patterns": "demand outstripped supply; outstripped expectations; outstripped growth",
+      "Bangla meaning": "ছাড়িয়ে যাওয়া; চাহিদা জোগানের চেয়ে বেশি হওয়া",
+      "Bangla phonetic": "আউটস্ট্রিপ",
+      "Collocations / patterns": "demand outstrips supply; outstrip expectations; outstrip growth",
       "Difficulty": "Advanced",
       "Direct source URL": "https://bdnews24.com/business/exh1fng4n9",
-      "English definition": "Gone beyond or exceeded something, especially demand exceeding supply.",
-      "Headword / phrase": "outstripped",
-      "IPA": "/aʊtˈstrɪpt/",
+      "English definition": "To go beyond or exceed something, especially demand exceeding supply.",
+      "Headword / phrase": "outstrip",
+      "IPA": "/aʊtˈstrɪp/",
       "Newspaper context note": "Money changers say dollar demand has outstripped supply ahead of Ramadan, pushing the open-market rate to Tk 130 against an interbank rate of Tk 124.75.",
       "Original example": "Money changers say demand for US dollars has outstripped supply as import costs rise ahead of Ramadan, while global conflicts, instability and inflation have added to the pressure.",
-      "Part of speech / type": "Verb (past participle)",
+      "Part of speech / type": "Verb",
       "Priority": "High",
       "Publication date": "2026-11-28",
       "Source publication": "Bdnews24.com",
@@ -1334,24 +1209,24 @@
       "Word family / derivatives": "attain; attainable; attainments"
     },
     {
-      "Antonyms": "law-abiding citizens; innocents",
+      "Antonyms": "law-abiding citizen; innocent",
       "Article headline": "Violence, arson attacks spread in 14 districts ahead of banned-AL lockdown",
       "BCS / Bank relevance": "Standard newspaper noun for law-and-order passages in BCS/Bank; appears constantly in crime and violence reporting.",
       "Bangla meaning": "দুষ্কৃতকারী; অপরাধী",
-      "Bangla phonetic": "মিসক্রিয়েন্টস",
-      "Collocations / patterns": "miscreants torched; miscreants set fire; miscreants attacked",
+      "Bangla phonetic": "মিসক্রিয়েন্ট",
+      "Collocations / patterns": "miscreant torched; miscreant set fire; miscreant attacked",
       "Difficulty": "Intermediate",
       "Direct source URL": "https://www.tbsnews.net/bangladesh/violence-arson-attacks-spread-14-districts-ahead-banned-al-lockdown-1616976",
-      "English definition": "People who behave badly or break the law, especially those who commit violent or criminal acts.",
-      "Headword / phrase": "miscreants",
-      "IPA": "/ˈmɪskriənts/",
+      "English definition": "A person who behaves badly or breaks the law, especially someone who commits violent or criminal acts.",
+      "Headword / phrase": "miscreant",
+      "IPA": "/ˈmɪskriənt/",
       "Newspaper context note": "The report says miscreants set fire to buses and attacked political leaders' homes and power installations in at least 14 districts ahead of the lockdown.",
       "Original example": "Miscreants set fire to a bus in Dhaka's Mirpur-10 around 7:30pm yesterday (28 November).",
-      "Part of speech / type": "Noun (plural)",
+      "Part of speech / type": "Noun",
       "Priority": "High",
       "Publication date": "2026-11-29",
       "Source publication": "The Business Standard",
-      "Synonyms": "wrongdoers; culprits; offenders",
+      "Synonyms": "wrongdoer; culprit; offender",
       "Word family / derivatives": "miscreant; miscreancy"
     },
     {
@@ -1637,354 +1512,354 @@
   ],
   "mcqs": [
     {
-      "correct": "B",
-      "explanation": "The pack defines 'misinformation' as false or inaccurate information, especially spread on social media; the 2025 UNICEF poll cited in CA01 found nearly two-thirds of 29,000 people named it their biggest social-media stress.",
       "no": 1,
-      "options": {
-        "A": "News stories that have been checked and confirmed by independent experts",
-        "B": "False or inaccurate information, especially on social media",
-        "C": "A law that controls what can be published online",
-        "D": "A government report on how people use the internet"
-      },
-      "question": "What does 'misinformation' mean?",
       "section": "Vocabulary",
-      "source": "CA01"
+      "question": "What does 'juncture' mean?",
+      "options": {
+        "A": "False or inaccurate information, especially information spread on social media whether or not it is deliberately misleading.",
+        "B": "To hit something repeatedly and violently, so that it is damaged or weakened; in news use, to cause severe economic harm.",
+        "C": "The process of making two different sets of figures, facts or views agree with each other; bringing into harmony.",
+        "D": "A critical point in time, especially a turning point in a situation or in relations between countries."
+      },
+      "correct": "D",
+      "explanation": "'juncture' means: A critical point in time, especially a turning point in a situation or in relations between countries. E.g. The relationship between Bangladesh and India is now at a critical juncture.",
+      "source": "CA11"
     },
     {
-      "correct": "D",
-      "explanation": "The pack defines 'outstripped' as gone beyond or exceeded something, especially demand exceeding supply; in CA03 money changers say dollar demand has outstripped supply ahead of Ramadan.",
       "no": 2,
-      "options": {
-        "A": "Fallen far behind something else",
-        "B": "Stayed exactly equal to something else",
-        "C": "Been ignored or overlooked by traders",
-        "D": "Gone beyond or exceeded something else"
-      },
-      "question": "In the sentence 'demand for US dollars has outstripped supply', what does 'outstripped' mean?",
       "section": "Vocabulary",
-      "source": "CA03"
+      "question": "What does 'stalemate' mean?",
+      "options": {
+        "A": "A strong feeling of disapproval or shame that society attaches to a particular condition or group of people.",
+        "B": "To waste or lose something through carelessness or inaction, especially an opportunity or an achievement.",
+        "C": "A situation in which neither side in a dispute can win or make progress; a deadlock.",
+        "D": "A person who behaves badly or breaks the law, especially someone who commits violent or criminal acts."
+      },
+      "correct": "C",
+      "explanation": "'stalemate' means: A situation in which neither side in a dispute can win or make progress; a deadlock. E.g. The long-standing stalemate over the Teesta Agreement has shown how challenging it is to translate political assurances into actual agreements.",
+      "source": "CA11"
     },
     {
-      "correct": "A",
-      "explanation": "The pack defines 'attainment' as the level of education reached, or something achieved through effort; in CA05 the IMF report compares unemployment among the highly educated with those of lower educational attainment.",
       "no": 3,
-      "options": {
-        "A": "The level of education a person has reached",
-        "B": "The number of schools built in a district",
-        "C": "The fees charged for university admission",
-        "D": "The age at which children start school"
-      },
-      "question": "What does 'educational attainment' mean?",
       "section": "Vocabulary",
-      "source": "CA05"
+      "question": "What does 'squander' mean?",
+      "options": {
+        "A": "False or inaccurate information, especially information spread on social media whether or not it is deliberately misleading.",
+        "B": "To hit something repeatedly and violently, so that it is damaged or weakened; in news use, to cause severe economic harm.",
+        "C": "To waste or lose something through carelessness or inaction, especially an opportunity or an achievement.",
+        "D": "The process of making two different sets of figures, facts or views agree with each other; bringing into harmony."
+      },
+      "correct": "C",
+      "explanation": "'squander' means: To waste or lose something through carelessness or inaction, especially an opportunity or an achievement. E.g. Will we let the achievements of decades of discussions be squandered by political tensions and diplomatic indecision, or will we take this opportunity to build a fairer, more effective, and climate-resilient framework?",
+      "source": "CA11"
     },
     {
-      "correct": "C",
-      "explanation": "The pack defines 'stigma' as a strong feeling of disapproval or shame society attaches to a condition; in CA08 high stigma forces many families to hide disabled family members from sight.",
       "no": 4,
-      "options": {
-        "A": "A monthly government allowance paid to disabled people in rural areas",
-        "B": "A new law protecting disabled people's rights",
-        "C": "Disapproval or shame that society attaches to a condition",
-        "D": "A medical treatment for physical disability"
-      },
-      "question": "What does 'stigma' mean in the op-ed on disability in rural Bangladesh?",
       "section": "Vocabulary",
-      "source": "CA08"
+      "question": "What does 'paralyze' mean?",
+      "options": {
+        "A": "Fair and impartial; treating all sides according to what is just rather than what is equal in amount.",
+        "B": "To make something unable to function or act, as if paralysed.",
+        "C": "Situated in the direction in which a river flows; relating to a country or area lower down a river.",
+        "D": "To come to the end of a period of validity, especially of a treaty, agreement or contract."
+      },
+      "correct": "B",
+      "explanation": "'paralyze' means: To make something unable to function or act, as if paralysed. E.g. Mature diplomacy does not require agreement on every issue; it requires that disagreements in one area do not paralyze cooperation in another.",
+      "source": "CA11"
     },
     {
-      "correct": "B",
-      "explanation": "The pack defines 'miscreants' as people who behave badly or break the law, especially those who commit violent or criminal acts; in CA09 miscreants set fire to buses and attacked power installations ahead of the lockdown.",
       "no": 5,
-      "options": {
-        "A": "Police officers investigating the arson attacks",
-        "B": "People who break the law, especially violently",
-        "C": "Journalists reporting on the violence",
-        "D": "Firefighters putting out the blazes"
-      },
-      "question": "Who are the 'miscreants' in the arson reports?",
       "section": "Vocabulary",
-      "source": "CA09"
-    },
-    {
-      "correct": "D",
-      "explanation": "The pack defines 'juncture' as a critical point in time, especially a turning point; the CA11 analysis opens by saying Bangladesh-India relations are at a critical juncture as the Ganges treaty expires.",
-      "no": 6,
-      "options": {
-        "A": "A formal agreement signed by two countries",
-        "B": "A river shared by two neighbouring countries",
-        "C": "A meeting held every ten days",
-        "D": "A critical point in time, a turning point"
-      },
-      "question": "What does 'juncture' mean in the sentence 'The relationship between Bangladesh and India is now at a critical juncture'?",
-      "section": "Vocabulary",
-      "source": "CA11"
-    },
-    {
-      "correct": "A",
-      "explanation": "The pack defines 'stalemate' as a situation in which neither side in a dispute can win or make progress, a deadlock; in CA11 the long-standing Teesta stalemate is the warning example for the Ganges talks.",
-      "no": 7,
-      "options": {
-        "A": "Neither side can win or make progress; a deadlock",
-        "B": "A quick agreement reached after short and friendly talks",
-        "C": "A treaty that guarantees a minimum share of water",
-        "D": "A formal letter written between two ministers"
-      },
-      "question": "What is a 'stalemate'?",
-      "section": "Vocabulary",
-      "source": "CA11"
-    },
-    {
-      "correct": "C",
-      "explanation": "The pack defines 'steadfast' as firm and unwavering in purpose, loyalty or attitude; in CA11 Bangladesh is urged to remain steadfast in protecting its national interests in the Ganges talks.",
-      "no": 8,
-      "options": {
-        "A": "Willing to change position quickly",
-        "B": "Uncertain and hesitant about a decision",
-        "C": "Firm and unwavering in purpose or loyalty",
-        "D": "Secretly opposed to an agreement"
-      },
       "question": "What does 'steadfast' mean?",
-      "section": "Vocabulary",
+      "options": {
+        "A": "Existing in small amounts and spread over a wide area; thinly distributed and not enough.",
+        "B": "The level of education reached, or something achieved through effort; an achievement.",
+        "C": "Firm and unwavering in purpose, loyalty or attitude; not changing.",
+        "D": "The quality of changing rapidly and unpredictably, especially of prices or markets."
+      },
+      "correct": "C",
+      "explanation": "'steadfast' means: Firm and unwavering in purpose, loyalty or attitude; not changing. E.g. Bangladesh must pursue consistent and evidence-based water diplomacy, remain steadfast in protecting national interests, and keep open paths for dialogue.",
       "source": "CA11"
     },
     {
-      "correct": "A",
-      "explanation": "The pack defines 'coercing' as forcing someone to do something by threats, pressure or intimidation; in CA12 Munira Chowdhury says Japanese companies are coercing Bangladesh into dependence on imported LNG.",
-      "no": 9,
-      "options": {
-        "A": "Forcing someone by threats, pressure or intimidation",
-        "B": "Encouraging someone with rewards, praise and public recognition",
-        "C": "Advising a government on energy policy",
-        "D": "Investing money in a new power plant"
-      },
-      "question": "What does 'coercing' mean in the LNG report's claim about Japanese companies?",
+      "no": 6,
       "section": "Vocabulary",
-      "source": "CA12"
-    },
-    {
-      "correct": "D",
-      "explanation": "The pack defines 'volatility' as the quality of changing rapidly and unpredictably, especially of prices or markets; in CA12 the report warns LNG dependence would expose Bangladesh to international market volatility.",
-      "no": 10,
+      "question": "What does 'downstream' mean?",
       "options": {
-        "A": "A steady and predictable price over time",
-        "B": "A government tax on imported fuel",
-        "C": "The total amount of gas a country imports",
-        "D": "The quality of changing rapidly and unpredictably, especially prices"
+        "A": "False or inaccurate information, especially information spread on social media whether or not it is deliberately misleading.",
+        "B": "Situated in the direction in which a river flows; relating to a country or area lower down a river.",
+        "C": "To hit something repeatedly and violently, so that it is damaged or weakened; in news use, to cause severe economic harm.",
+        "D": "The process of making two different sets of figures, facts or views agree with each other; bringing into harmony."
       },
-      "question": "What does 'volatility' mean?",
-      "section": "Vocabulary",
-      "source": "CA12"
-    },
-    {
       "correct": "B",
-      "explanation": "The phrase means an economy built on arts, culture and creative industries treated as economic assets; in CA02 the finance minister's 'Creative Economy' project covers seven sectors including visual arts, theatre, music, literature and films.",
-      "no": 11,
+      "explanation": "'downstream' means: Situated in the direction in which a river flows; relating to a country or area lower down a river. E.g. As a major upstream country, India has a special responsibility to consider the legitimate concerns of its downstream neighbour.",
+      "source": "CA11"
+    },
+    {
+      "no": 7,
+      "section": "Vocabulary",
+      "question": "What does 'equitable' mean?",
       "options": {
-        "A": "An economy based only on farming, fishing and rural cottage crafts today",
-        "B": "An economy built on arts, culture and creative industries as assets",
-        "C": "A system of taxing artists and performers",
-        "D": "A market for buying and selling foreign currency"
+        "A": "Fair and impartial; treating all sides according to what is just rather than what is equal in amount.",
+        "B": "False or inaccurate information, especially information spread on social media whether or not it is deliberately misleading.",
+        "C": "To hit something repeatedly and violently, so that it is damaged or weakened; in news use, to cause severe economic harm.",
+        "D": "The process of making two different sets of figures, facts or views agree with each other; bringing into harmony."
       },
-      "question": "What is the 'creative economy' the finance minister wants to develop?",
+      "correct": "A",
+      "explanation": "'equitable' means: Fair and impartial; treating all sides according to what is just rather than what is equal in amount. E.g. The new treaty must take into account the equitable needs of both countries.",
+      "source": "CA11"
+    },
+    {
+      "no": 8,
+      "section": "Vocabulary",
+      "question": "What does 'proximity' mean?",
+      "options": {
+        "A": "No longer useful or valid because it belongs to an earlier time; old-fashioned.",
+        "B": "Forcing someone to do something by using threats, pressure or intimidation.",
+        "C": "The state of being near in space or in relationship; closeness.",
+        "D": "To go beyond or exceed something, especially demand exceeding supply."
+      },
+      "correct": "C",
+      "explanation": "'proximity' means: The state of being near in space or in relationship; closeness. E.g. The Ganges is not just about water-sharing; it tests whether Bangladesh and India can translate geographical proximity into real cooperation.",
+      "source": "CA11"
+    },
+    {
+      "no": 9,
+      "section": "Vocabulary",
+      "question": "What does 'expire' mean?",
+      "options": {
+        "A": "To come to the end of a period of validity, especially of a treaty, agreement or contract.",
+        "B": "False or inaccurate information, especially information spread on social media whether or not it is deliberately misleading.",
+        "C": "To hit something repeatedly and violently, so that it is damaged or weakened; in news use, to cause severe economic harm.",
+        "D": "The process of making two different sets of figures, facts or views agree with each other; bringing into harmony."
+      },
+      "correct": "A",
+      "explanation": "'expire' means: To come to the end of a period of validity, especially of a treaty, agreement or contract. E.g. Amidst this, the 30-year Ganges water-sharing treaty, which is vital for the livelihoods of millions, is set to expire on 12 December.",
+      "source": "CA11"
+    },
+    {
+      "no": 10,
+      "section": "Vocabulary",
+      "question": "What does 'coercing' mean?",
+      "options": {
+        "A": "False or inaccurate information, especially information spread on social media whether or not it is deliberately misleading.",
+        "B": "To hit something repeatedly and violently, so that it is damaged or weakened; in news use, to cause severe economic harm.",
+        "C": "The process of making two different sets of figures, facts or views agree with each other; bringing into harmony.",
+        "D": "Forcing someone to do something by using threats, pressure or intimidation."
+      },
+      "correct": "D",
+      "explanation": "'coercing' means: Forcing someone to do something by using threats, pressure or intimidation. E.g. 'Japanese companies and interests are coercing Bangladesh into a last-ditch dangerous dependence on liquefied natural gas, risking the lives of millions of people and a safe climate,' she said.",
+      "source": "CA12"
+    },
+    {
+      "no": 11,
       "section": "Phrases",
+      "question": "What does the phrase 'creative economy' mean?",
+      "options": {
+        "A": "An economy built on arts, culture and creative industries — painting, sculpture, handicrafts, theatre, music, literature and films — treated as economic assets.",
+        "B": "A connected system of green spaces (parks, trees, forests) and blue spaces (rivers, canals, ponds) across a city, used in urban planning and environmental management.",
+        "C": "The smallest amount of water flow in a river that must be maintained or guaranteed, especially under a water-sharing treaty.",
+        "D": "Direct contact and exchange between the ordinary people of two countries, rather than only between their governments."
+      },
+      "correct": "A",
+      "explanation": "'creative economy' means: An economy built on arts, culture and creative industries — painting, sculpture, handicrafts, theatre, music, literature and films — treated as economic assets. E.g. Finance Minister Amir Khosru Mahmud Chowdhury has called for developing Bangladesh's creative economy and encouraging reverse brain drain by bringing expatriate professionals back to contribute to the country's development.",
       "source": "CA02"
     },
     {
-      "correct": "C",
-      "explanation": "In CA11 the Ganges water-sharing treaty governs how Bangladesh and India share the river's water; the analysis discusses the 1996 treaty's sharing formula and the demand for a guaranteed minimum flow.",
       "no": 12,
-      "options": {
-        "A": "A dam built across a river to store water for power generation",
-        "B": "A tax charged on water used by farmers for irrigation",
-        "C": "The sharing of a river's water between countries under an agreement",
-        "D": "A canal dug to carry river water to the sea"
-      },
-      "question": "What does 'water-sharing' mean in the Ganges treaty analysis?",
       "section": "Phrases",
+      "question": "What does the phrase 'minimum flow' mean?",
+      "options": {
+        "A": "A connected system of green spaces (parks, trees, forests) and blue spaces (rivers, canals, ponds) across a city, used in urban planning and environmental management.",
+        "B": "The smallest amount of water flow in a river that must be maintained or guaranteed, especially under a water-sharing treaty.",
+        "C": "An economy built on arts, culture and creative industries — painting, sculpture, handicrafts, theatre, music, literature and films — treated as economic assets.",
+        "D": "Direct dealings between two governments, often shortened to G2G, as opposed to private or business channels."
+      },
+      "correct": "B",
+      "explanation": "'minimum flow' means: The smallest amount of water flow in a river that must be maintained or guaranteed, especially under a water-sharing treaty. E.g. Although there is a guarantee of 35,000 cusecs of water to both countries for three 10-day cycles between 11 March and 10 May, there is no specific minimum flow ensured for Bangladesh for the entire dry season.",
       "source": "CA11"
     },
     {
-      "correct": "A",
-      "explanation": "In CA01 the High Court on 22 November 2026 directed a policy for children aged 16 or younger; the letter writer argues for guidance and a sensible balance, not a blanket ban.",
       "no": 13,
-      "options": {
-        "A": "A policy for children aged 16 or younger",
-        "B": "A complete ban on social media for all users",
-        "C": "Free internet for all rural schoolchildren",
-        "D": "A ban on online classes for children under 16"
-      },
-      "question": "On 22 November 2026, what did the High Court direct regarding children and social media?",
       "section": "Current Affairs",
+      "question": "On 22 November 2026, what did the High Court direct regarding children and social media?",
+      "options": {
+        "A": "A complete ban on social media for all users",
+        "B": "Free internet for all rural schoolchildren",
+        "C": "A ban on online classes for children under 16",
+        "D": "A policy for children aged 16 or younger"
+      },
+      "correct": "D",
+      "explanation": "Correct answer: A policy for children aged 16 or younger. Source: She writes after the High Court on 22 November 2026 directed a policy for children aged 16 or younger.",
       "source": "CA01"
     },
     {
-      "correct": "D",
-      "explanation": "In CA02 the finance minister's 'Creative Economy' project names seven sectors: visual arts, sculpture, handicrafts, theatre, music, literature and films.",
       "no": 14,
-      "options": {
-        "A": "Three",
-        "B": "Five",
-        "C": "Nine",
-        "D": "Seven"
-      },
-      "question": "How many creative sectors did the finance minister name in the 'Creative Economy' project?",
       "section": "Current Affairs",
+      "question": "He made the call while speaking as the chief guest at the American Alumni Association Awards 2026 at the Grand Ballroom of Hotel The Westin in Dhaka yesterday (______ November). — Which number goes in the blank?",
+      "options": {
+        "A": "20",
+        "B": "40",
+        "C": "50",
+        "D": "27"
+      },
+      "correct": "D",
+      "explanation": "Correct answer: 27. Source: He made the call while speaking as the chief guest at the American Alumni Association Awards 2026 at the Grand Ballroom of Hotel The Westin in Dhaka yesterday (27 November).",
       "source": "CA02"
     },
     {
-      "correct": "B",
-      "explanation": "In CA03 the open-market dollar breached Tk 130 on Saturday, against an interbank rate of Tk 124.75 on Thursday, prompting Bangladesh Bank to step in.",
       "no": 15,
-      "options": {
-        "A": "Tk 124.75",
-        "B": "Tk 130",
-        "C": "Tk 128",
-        "D": "Tk 125.30"
-      },
-      "question": "What was the open-market dollar rate on Saturday when Bangladesh Bank stepped in?",
       "section": "Current Affairs",
-      "source": "CA03"
-    },
-    {
-      "correct": "C",
-      "explanation": "In CA03 BPM6 reserves stood at $29.54 billion on 24 November 2026, while gross reserves were $34.35 billion on the same date.",
-      "no": 16,
+      "question": "What were Bangladesh's BPM6 reserves on 24 November 2026?",
       "options": {
         "A": "$34.35 billion",
-        "B": "$26.42 billion",
-        "C": "$29.54 billion",
+        "B": "$29.54 billion",
+        "C": "$26.42 billion",
         "D": "$31.13 billion"
       },
-      "question": "What were Bangladesh's BPM6 reserves on 24 November 2026?",
-      "section": "Current Affairs",
+      "correct": "B",
+      "explanation": "Correct answer: $29.54 billion. Source: • BPM6 reserves: $29.54 billion on Nov 24, down from $29.81 billion on Apr 2.",
       "source": "CA03"
     },
     {
-      "correct": "A",
-      "explanation": "In CA04 State Minister Shama Obaed Islam invited German investors in Berlin on 27 November, highlighting jute, ceramics, pharmaceuticals, IT products and light engineering goods.",
-      "no": 17,
+      "no": 16,
+      "section": "Current Affairs",
+      "question": "Which export products did State Minister Shama Obaed Islam highlight to German investors?",
       "options": {
-        "A": "Jute, ceramics, pharmaceuticals, IT and light engineering goods",
-        "B": "Shipbuilding, steel, cement, leather goods and tea exports combined",
+        "A": "Shipbuilding, steel, cement, leather goods and tea exports combined",
+        "B": "Jute, ceramics, pharmaceuticals, IT and light engineering goods",
         "C": "Cotton, sugar, wheat, rice and frozen fish exports",
         "D": "Software services alone, with no other products named"
       },
-      "question": "Which export products did State Minister Shama Obaed Islam highlight to German investors?",
-      "section": "Current Affairs",
+      "correct": "B",
+      "explanation": "Correct answer: Jute, ceramics, pharmaceuticals, IT and light engineering goods. Source: Shama Obaed highlighted Bangladesh's export products, including jute and jute goods, ceramics, pharmaceuticals, IT products and light engineering goods, as potential areas for greater trade with Germany.",
       "source": "CA04"
     },
     {
-      "correct": "D",
-      "explanation": "In CA05 the Labour Force Survey 2024 puts overall unemployment at 3.69%, while youth unemployment was 8.49% and highly educated unemployment was 8.7%.",
-      "no": 18,
+      "no": 17,
+      "section": "Current Affairs",
+      "question": "According to the Labour Force Survey 2024 cited in the story, what was Bangladesh's overall unemployment rate?",
       "options": {
         "A": "8.49%",
         "B": "8.7%",
         "C": "25%",
         "D": "3.69%"
       },
-      "question": "According to the Labour Force Survey 2024 cited in the story, what was Bangladesh's overall unemployment rate?",
-      "section": "Current Affairs",
+      "correct": "D",
+      "explanation": "Correct answer: 3.69%. Source: Overall unemployment 3.69% (Labour Force Survey 2024)",
       "source": "CA05"
     },
     {
-      "correct": "B",
-      "explanation": "In CA06 Malaysian Prime Minister Anwar Ibrahim's two-day Dhaka visit was scheduled for 7-8 December 2026 before Malaysia sent a diplomatic note requesting its postponement.",
-      "no": 19,
-      "options": {
-        "A": "17-18 November 2026",
-        "B": "7-8 December 2026",
-        "C": "22 November 2026",
-        "D": "June 2026"
-      },
-      "question": "When was Malaysian Prime Minister Anwar Ibrahim's Dhaka visit scheduled before it was postponed?",
+      "no": 18,
       "section": "Current Affairs",
+      "question": "He was scheduled to visit Dhaka on ______ and 8 December. — Which number goes in the blank?",
+      "options": {
+        "A": "8",
+        "B": "9",
+        "C": "6",
+        "D": "7"
+      },
+      "correct": "D",
+      "explanation": "Correct answer: 7. Source: He was scheduled to visit Dhaka on 7 and 8 December.",
       "source": "CA06"
     },
     {
-      "correct": "C",
-      "explanation": "In CA07 the government barred new infrastructure within 100 metres of the banks of rivers around Dhaka to strengthen the city's green-blue network.",
-      "no": 20,
+      "no": 19,
+      "section": "Current Affairs",
+      "question": "How wide is the buffer in which no new infrastructure may be built beside Dhaka's rivers?",
       "options": {
         "A": "10 metres",
         "B": "50 metres",
         "C": "100 metres",
         "D": "500 metres"
       },
-      "question": "How wide is the buffer in which no new infrastructure may be built beside Dhaka's rivers?",
-      "section": "Current Affairs",
+      "correct": "C",
+      "explanation": "Correct answer: 100 metres. Source: The government has barred new infrastructure within 100 metres of the banks of rivers around Dhaka.",
       "source": "CA07"
     },
     {
-      "correct": "A",
-      "explanation": "In CA08 Protibandhi Bhata pays Tk 1,000 a month to disabled people, who need the Suborno Nagorik Card to receive it and other allowances.",
-      "no": 21,
+      "no": 20,
+      "section": "Current Affairs",
+      "question": "How much is the monthly Protibandhi Bhata allowance?",
       "options": {
         "A": "Tk 1,000 per month",
         "B": "Tk 500 per month",
         "C": "Tk 2,000 per month",
         "D": "Tk 5,000 per month"
       },
-      "question": "How much is the monthly Protibandhi Bhata allowance?",
-      "section": "Current Affairs",
+      "correct": "A",
+      "explanation": "Correct answer: Tk 1,000 per month. Source: The amount is Taka BDT 1000 per month and has to be applied for through the Upazila Social Services Offices and local union parishads.",
       "source": "CA08"
     },
     {
-      "correct": "D",
-      "explanation": "In CA09, from 7 to 27 November, 101 vehicles were torched and 100 crude bombs were detonated nationwide ahead of the banned Awami League's 29-30 November lockdown.",
-      "no": 22,
-      "options": {
-        "A": "14",
-        "B": "28",
-        "C": "100",
-        "D": "101"
-      },
-      "question": "Between 7 and 27 November, how many vehicles were torched, according to the reports?",
+      "no": 21,
       "section": "Current Affairs",
+      "question": "Between 7 and 27 November, how many vehicles were torched, according to the reports?",
+      "options": {
+        "A": "101",
+        "B": "14",
+        "C": "28",
+        "D": "100"
+      },
+      "correct": "A",
+      "explanation": "Correct answer: 101. Source: 101 vehicles torched, 7–27 November",
       "source": "CA09"
     },
     {
+      "no": 22,
+      "section": "Current Affairs",
+      "question": "Amidst this, the 30-year Ganges water-sharing treaty, which is vital for the livelihoods of millions, is set to expire on ______ December. — Which number goes in the blank?",
+      "options": {
+        "A": "20",
+        "B": "12",
+        "C": "30",
+        "D": "40"
+      },
       "correct": "B",
-      "explanation": "In CA10 Modhumoti Bank held its Annual Risk Conference-2026 on 28 November under the theme 'Resilient Banking through Proactive Risk Intelligence', with more than 100 officials joining virtually.",
-      "no": 23,
-      "options": {
-        "A": "Digital Banking for the Future",
-        "B": "Resilient Banking through Proactive Risk Intelligence",
-        "C": "Green Finance and Climate Action",
-        "D": "Financial Inclusion for Rural Bangladesh and Small Farmers"
-      },
-      "question": "What was the theme of Modhumoti Bank's Annual Risk Conference-2026?",
-      "section": "Current Affairs",
-      "source": "CA10"
-    },
-    {
-      "correct": "C",
-      "explanation": "In CA11 the 30-year Ganges water-sharing treaty expires on 12 December 2026, less than three weeks before the new water-sharing season begins.",
-      "no": 24,
-      "options": {
-        "A": "11 March 2027",
-        "B": "17 November 2026",
-        "C": "12 December 2026",
-        "D": "22 November 2026"
-      },
-      "question": "When does the 30-year Ganges water-sharing treaty expire?",
-      "section": "Current Affairs",
+      "explanation": "Correct answer: 12. Source: Amidst this, the 30-year Ganges water-sharing treaty, which is vital for the livelihoods of millions, is set to expire on 12 December.",
       "source": "CA11"
     },
     {
-      "correct": "A",
-      "explanation": "In CA12 the report 'LNG's Last Ditch' warns Bangladesh could face a $25.8 billion annual LNG import bill under the $20 billion MIDI fossil-fuel expansion plan.",
-      "no": 25,
-      "options": {
-        "A": "$25.8 billion",
-        "B": "$7 billion",
-        "C": "$20 billion per year",
-        "D": "$1 billion"
-      },
-      "question": "According to the report 'LNG's Last Ditch', how large could Bangladesh's annual LNG import bill become?",
+      "no": 23,
       "section": "Current Affairs",
+      "question": "According to the report 'LNG's Last Ditch', how large could Bangladesh's annual LNG import bill become?",
+      "options": {
+        "A": "$7 billion",
+        "B": "$20 billion per year",
+        "C": "$1 billion",
+        "D": "$25.8 billion"
+      },
+      "correct": "D",
+      "explanation": "Correct answer: $25.8 billion. Source: A new report warns Bangladesh could face a $25.8 billion annual LNG import bill.",
       "source": "CA12"
+    },
+    {
+      "no": 24,
+      "section": "Current Affairs",
+      "question": "What was the open-market dollar rate on Saturday when Bangladesh Bank stepped in?",
+      "options": {
+        "A": "Tk 124.75",
+        "B": "Tk 128",
+        "C": "Tk 130",
+        "D": "Tk 125.30"
+      },
+      "correct": "C",
+      "explanation": "Correct answer: Tk 130. Source: Bangladesh Bank steps in as open-market dollar breaches Tk 130 November 29, 2026 বাংলা World Opinion Entertainment Lifestyle Economy Business Cricket Recent Home Bangladesh Politics Campus Education Media Environment Health Fashion People Automobile Aviation World Science Sport Sport Cricket World W…",
+      "source": "CA03"
+    },
+    {
+      "no": 25,
+      "section": "Current Affairs",
+      "question": "State Minister for Foreign Affairs Shama Obaed Islam held a meeting with Michael Schumann, chairman of the board of directors of the German Federal Association for Economic Development and Foreign Trade, in Berlin on Friday (______ November). — Which number goes in the blank?",
+      "options": {
+        "A": "27",
+        "B": "20",
+        "C": "40",
+        "D": "50"
+      },
+      "correct": "A",
+      "explanation": "Correct answer: 27. Source: State Minister for Foreign Affairs Shama Obaed Islam held a meeting with Michael Schumann, chairman of the board of directors of the German Federal Association for Economic Development and Foreign Trade, in Berlin on Friday (27 November).",
+      "source": "CA04"
     }
   ],
   "sources": [
@@ -2087,6 +1962,10 @@
       "Direct URL": "https://www.dhakatribune.com/bangladesh/power-energy/426001/bangladesh-risks-26bn-annual-lng-bill-under-20bn"
     }
   ],
-  "approved_by": "auto-17/17",
-  "approval_notes": "Auto-approval per Rudro's rule (2026-11-15): review 17/17 passed, longest-correct 4/25 gate-def (6/25 validator-def; gate limit <=10). v1 fallback edition (v2 failed: convert crash on BN one-liner a343 + only 1 fresh word vs 20 required, word-bank exhaustion 5th straight day). Manual spot-checks done by operator: 5 lead figures verified against sources (CA03 dollar/reserves/imports, CA05 unemployment/spending, CA09 arson counts, CA11 treaty expiry/cusecs, CA12 LNG figures — live fetches for CA03/CA09; CA05/CA11/CA12 from live-fetched bodies); opinion attribution verified CA01/CA08/CA11. CA02 7-sector and CA04 5-product counts verified by counting named items in source bodies. Honest limit: the 17 checks verify form, not content against sources."
+  "bank2026": {
+    "analytical_skill": [],
+    "banking_knowledge": []
+  },
+  "approved_by": "dry-run -- not approved",
+  "approval_notes": "Backfill staging for 2026-11-29: live Nov 25-29 edition rebuilt in the new story style (question-first fact cards, complete Bengali sentences) from the reviewed pack + saved bodies via the staging engine. NOT published, NOT approved. Status is 'published' only because the edition validators hard-code that value; these files live in staging only."
 }

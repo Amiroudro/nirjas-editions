@@ -43,27 +43,17 @@
      "url": "https://www.thedailystar.net/news/news/10-bgb-platoons-deployed-gazipur-amid-rmg-workers-unrest-4313401"
     }
    ],
-   "one_liner": "Garment unrest spread on 2 November as 264 factories in Savar and Ashulia declared holidays and more than 150 shut…",
+   "one_liner": "Garment unrest spread on 2 November as 264 factories in Savar and Ashulia declared holidays and more than 150 shut in Gazipur, a day after the wage board was formed.",
    "key_facts": [
     {
-     "label": "Savar-Ashulia",
-     "value": "264 factories shut",
-     "original": "264 factories shut (Savar-Ashulia)"
-    },
-    {
-     "label": "Gazipur",
-     "value": "150+ shut",
-     "original": "150+ shut (Gazipur)"
-    },
-    {
-     "label": "BGB platoons",
-     "value": "10",
-     "original": "10 BGB platoons"
-    },
-    {
-     "label": "factories shut in Savar-Ashulia",
+     "label": "How many factories?",
      "value": "264",
-     "original": "264 factories shut in Savar-Ashulia"
+     "original": "Mohammad Mominul Islam Bhuiyan, superintendent of Industrial Police-1 in Ashulia, confirmed the closure of 264 factories in a WhatsApp message to The Daily Star around 3:30pm."
+    },
+    {
+     "label": "How much was demanded?",
+     "value": "Tk 30,000",
+     "original": "According to eyewitnesses and police, workers at New Age Group factories first walked out at around 9:30am, demanding that the minimum monthly wage be raised to Tk 30,000."
     }
    ],
    "what_happened": [
@@ -82,12 +72,12 @@
    ],
    "recall_cards": [
     {
-     "cloze": "Garment unrest spread on ______ as 264 factories in Savar and Ashulia declared holidays and more than 150 shut in Gazipur, a day after the wage board was formed.",
-     "answer": "2 November"
+     "cloze": "Mohammad Mominul Islam Bhuiyan, superintendent of Industrial Police-1 in Ashulia, confirmed the closure of ______ factories in a WhatsApp message to The Daily Star around 3:30pm.",
+     "answer": "264"
     },
     {
-     "cloze": "Ten Border Guard Bangladesh platoons and ______ executive magistrates were deployed in Gazipur, and the Dhaka-Tangail highway was blocked for hours, causing 10km tailbacks.",
-     "answer": "21"
+     "cloze": "According to eyewitnesses and police, workers at New Age Group factories first walked out at around 9:30am, demanding that the minimum monthly wage be raised to ______.",
+     "answer": "Tk 30,000"
     }
    ],
    "keywords": [
@@ -104,7 +94,7 @@
    "learning_module": {
     "hero": {
      "figure": "২৬৪",
-     "label": "সাভার-আশুলিয়ায় বন্ধ কারখানা (২ নভেম্বর ২০২৬)"
+     "label": "কারখানা"
     },
     "news_summary": {
      "text": "২ নভেম্বর সাভার-আশুলিয়ায় ২৬৪টি পোশাক কারখানা ছুটি ঘোষণা করে এবং গাজীপুরে ১৫০টির বেশি কারখানা বন্ধ হয়ে যায়। মজুরি বোর্ড গঠনের এক দিন পর ছড়িয়ে পড়া এই অস্থিরতায় গাজীপুরে ১০ প্লাটুন বিজিবি ও ২১ জন নির্বাহী ম্যাজিস্ট্রেট মোতায়েন করা হয়। ঢাকা-টাঙ্গাইল মহাসড়ক ঘণ্টার পর ঘণ্টা বন্ধ থাকায় ১০ কিলোমিটার যানজট তৈরি হয়। সূত্র: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬।",
@@ -116,33 +106,23 @@
     },
     "verified_facts": [
      {
-      "fact": "সাভার-আশুলিয়ায় ২৬৪টি কারখানা বন্ধ ঘোষণা করা হয়",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
+      "label": "কতটি কারখানা?",
+      "value": "২৬৪",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "The Daily Star"
      },
      {
-      "fact": "গাজীপুরে ১৫০টির বেশি কারখানা বন্ধ হয়",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "গাজীপুরে ১০ প্লাটুন বিজিবি ও ২১ জন নির্বাহী ম্যাজিস্ট্রেট মোতায়েন করা হয়",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "ঢাকা-টাঙ্গাইল মহাসড়ক বন্ধ থাকায় ১০ কিলোমিটার যানজট হয়",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "শ্রমিকদের দাবি: ৩০,০০০ টাকা ন্যূনতম মজুরি, কালো তালিকাভুক্তি বন্ধ ও ছাঁটাই হওয়া শ্রমিকদের পুনর্বহাল",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "বিক্ষোভকারীরা পুলিশের গাড়ি ও একটি কাভার্ড ভ্যানে আগুন দেয়; পুলিশ কাঁদানে গ্যাস ও জলকামান ব্যবহার করে",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
+      "label": "দাবি করা মজুরি কত?",
+      "value": "৩০,০০০ টাকা",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "The Daily Star"
      }
     ],
     "topic_gk": {
      "distinctions": [
-      "নিটওয়্যার বনাম ওভেন: নিটওয়্যার বোনা কাপড় (যেমন টি-শার্ট) থেকে তৈরি হয়; ওভেন পোশাক বয়ন করা কাপড় (যেমন শার্ট, ট্রাউজার) থেকে তৈরি হয়। অক্টোবরে নিটওয়্যার রপ্তানি ১.৭৭ বিলিয়ন ডলার, ওভেন ১.৪ বিলিয়ন ডলার।"
+      {
+       "text": "নিটওয়্যার বনাম ওভেন: নিটওয়্যার বোনা কাপড় (যেমন টি-শার্ট) থেকে তৈরি হয়; ওভেন পোশাক বয়ন করা কাপড় (যেমন শার্ট, ট্রাউজার) থেকে তৈরি হয়। অক্টোবরে নিটওয়্যার রপ্তানি ১.৭৭ বিলিয়ন ডলার, ওভেন ১.৪ বিলিয়ন ডলার।"
+      }
      ],
      "facts": [
       "বাংলাদেশ থেকে প্রথম পোশাকের চালান রপ্তানি হয় ১৯৭৮ সালে; তখন সারা দেশে মাত্র ৯টি পোশাক কারখানা ছিল।",
@@ -187,48 +167,48 @@
     ],
     "mcq_practice": [
      {
-      "question": "২ নভেম্বর ২০২৬ সাভার-আশুলিয়ায় কতটি পোশাক কারখানা বন্ধ ঘোষণা করা হয়?",
+      "question": "Mohammad Mominul Islam Bhuiyan, superintendent of Industrial Police-1 in Ashulia, confirmed the closure of ______ factories in a WhatsApp message to The Daily Star around 3:30pm. — Which number goes in the blank?",
       "options": [
-       "১৫০টি",
-       "২৬৪টি",
-       "১৭৭টি",
-       "৫২৯টি"
+       "২৫০",
+       "২৬৪",
+       "২৭০",
+       "২৮০"
       ],
       "correct": 1,
-      "explanation": "সাভার-আশুলিয়ায় ২৬৪টি কারখানা ছুটি ঘোষণা করে; ১৫০টির বেশি বন্ধ হয় গাজীপুরে।"
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
      },
      {
-      "question": "বাংলাদেশের প্রথম শতভাগ রপ্তানিমুখী পোশাক কারখানা কোনটি?",
+      "question": "According to eyewitnesses and police, workers at New Age Group factories first walked out at around 9:30am, demanding that the minimum monthly wage be raised to Tk ______. — Which number goes in the blank?",
       "options": [
-       "রিয়াজ গার্মেন্টস",
-       "প্যারিস গার্মেন্টস",
-       "বৈশাখী গার্মেন্টস",
-       "দেশ গার্মেন্টস"
-      ],
-      "correct": 3,
-      "explanation": "দেশ গার্মেন্টস ১৯৭৯ সালে প্রতিষ্ঠিত প্রথম শতভাগ রপ্তানিমুখী কারখানা; একে আরএমজি শিল্পের 'মা' বলা হয়।"
-     },
-     {
-      "question": "পোশাক শ্রমিকরা ন্যূনতম মজুরি হিসেবে কত টাকা দাবি করছিলেন?",
-      "options": [
-       "৩০,০০০ টাকা",
-       "১২,৫০০ টাকা",
-       "৮,০০০ টাকা",
-       "২৫,০০০ টাকা"
+       "৩০,০০০",
+       "২৯,০০০",
+       "৩১,০০০",
+       "৩২,০০০"
       ],
       "correct": 0,
-      "explanation": "শ্রমিকরা ৩০,০০০ টাকা ন্যূনতম মজুরির দাবি জানিয়েছিলেন; ১২,৫০০ টাকা ছিল ২০২৩ সালের নির্ধারিত মজুরি।"
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
      },
      {
-      "question": "বিজিএমইএ (BGMEA) কোন পক্ষের সংগঠন?",
+      "question": "এই খবরটি কোন তারিখে প্রকাশিত হয়েছে?",
       "options": [
-       "শ্রমিকদের",
-       "সরকারের",
-       "পোশাক কারখানা মালিকদের",
-       "ব্যাংকারদের"
+       "৩ নভেম্বর ২০২৬",
+       "১ নভেম্বর ২০২৬",
+       "৪ নভেম্বর ২০২৬",
+       "২ নভেম্বর ২০২৬"
+      ],
+      "correct": 3,
+      "explanation": "সঠিক উত্তর: ২ নভেম্বর ২০২৬।"
+     },
+     {
+      "question": "এই খবরটি কোন বিভাগের?",
+      "options": [
+       "Politics",
+       "Bangladesh",
+       "Economy & Banking",
+       "World"
       ],
       "correct": 2,
-      "explanation": "বিজিএমইএ পোশাক প্রস্তুতকারক ও রপ্তানিকারক মালিকদের সংগঠন।"
+      "explanation": "সঠিক উত্তর: Economy & Banking।"
      }
     ],
     "written_prep": {
@@ -282,28 +262,6 @@
       "antonyms": [
        "firefighting"
       ]
-     },
-     {
-      "word": "blockade",
-      "meaning_bn": "অবরোধ; পথ বন্ধ করা",
-      "example": "Workers blocked the Dhaka-Tangail highway for hours.",
-      "synonyms": [
-       "obstruction"
-      ],
-      "antonyms": [
-       "free passage"
-      ]
-     },
-     {
-      "word": "shutdown",
-      "meaning_bn": "বন্ধ; কার্যক্রম স্থগিত",
-      "example": "264 factories in Savar and Ashulia declared holidays amid the shutdown.",
-      "synonyms": [
-       "closure"
-      ],
-      "antonyms": [
-       "reopening"
-      ]
      }
     ],
     "revision": {
@@ -326,8 +284,8 @@
       }
      ],
      "next_revision": [
-      "বাংলাদেশ বিশ্বের কততম বৃহত্তম পোশাক রপ্তানিকারক?",
-      "মজুরি বোর্ড কোন আইনের কোন ধারায় গঠিত হয়?"
+      "Tension escalated as protesters attempted twice to block the Nabinagar-Chandra highway in the Kabirpur কী (2026-11-02 অনুযায়ী)?",
+      "এই খবরের মূল তথ্যগুলো সংক্ষেপে লেখো।"
      ]
     },
     "deep_prep": [
@@ -337,7 +295,8 @@
      "শ্রম আইন ২০০৬: ধারা ১৩ ও ধারা ১৩৮",
      "রপ্তানি খাতে পোশাকের অংশীদারিত্ব ও বহুমুখীকরণ"
     ]
-   }
+   },
+   "image_url": ""
   },
   {
    "id": "CA02",
@@ -371,27 +330,12 @@
      "url": "https://www.thedailystar.net/news/crime-justice/news/domestic-foreign-conspiracies-behind-garment-unrest-senior-police-officials-say-4313776"
     }
    ],
-   "one_liner": "Home Minister Salahuddin Ahmed alleged that factory owners linked to the Awami League, former MPs and former state ministers were…",
+   "one_liner": "Home Minister Salahuddin Ahmed alleged that factory owners linked to the Awami League, former MPs and former state ministers were behind the garment unrest, and said video footage showed masked men who were not workers infiltrating the protests to create disorder.",
    "key_facts": [
     {
-     "label": "hour surveillance ordered",
-     "value": "24",
-     "original": "24-hour surveillance ordered"
-    },
-    {
-     "label": "",
-     "value": "control room at police headquarters",
-     "original": "control room at police headquarters"
-    },
-    {
-     "label": "Home Minister Salahuddin Ahmed",
-     "value": "factory owners linked to the Awami League, former MPs and state ministers involved",
-     "original": "Home Minister Salahuddin Ahmed: factory owners linked to the Awami League, former MPs and state ministers involved"
-    },
-    {
-     "label": "video footage",
-     "value": "masked men infiltrated protests",
-     "original": "masked men infiltrated protests (video footage)"
+     "label": "When was this published?",
+     "value": "02 November 2026",
+     "original": "Published on 02 November 2026."
     }
    ],
    "what_happened": [
@@ -422,8 +366,8 @@
    "detail": "Home Minister Salahuddin Ahmed alleged that factory owners linked to the Awami League, former MPs and former state ministers were behind the garment unrest, and said video footage showed masked men who were not workers infiltrating the protests to create disorder. The Prime Minister's adviser Mahdi Amin said evidence showed 'fugitive malign forces' infiltrating the labour movement, while senior police alleged domestic and foreign conspiracies and third-party instigation.",
    "learning_module": {
     "hero": {
-     "figure": "২৪ ঘণ্টা",
-     "label": "পোশাক শিল্পে নজরদারির নির্দেশ"
+     "figure": "২০২৬-১১-০২",
+     "label": "পোশাক অস্থিরতার পেছনে মুখোশধারী বহিরাগত ও ষড়যন্ত্রের অভিযোগ মন্ত্রীদের"
     },
     "news_summary": {
      "text": "স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমেদ অভিযোগ করেন, আওয়ামী লীগ-সংশ্লিষ্ট কারখানা মালিক, সাবেক সংসদ সদস্য ও সাবেক প্রতিমন্ত্রীরা পোশাক অস্থিরতার পেছনে রয়েছেন। তাঁর দাবি, ভিডিও ফুটেজে দেখা গেছে মুখোশধারী লোকেরা—যারা শ্রমিক নয়—বিক্ষোভে ঢুকে বিশৃঙ্খলা সৃষ্টি করছে। প্রধানমন্ত্রীর উপদেষ্টা মাহদী আমিন 'পলাতক কুমতলবি শক্তি'র অনুপ্রবেশের কথা বলেন, আর জ্যেষ্ঠ পুলিশ কর্মকর্তারা দেশি-বিদেশি ষড়যন্ত্রের অভিযোগ তোলেন। সূত্র: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬।",
@@ -435,29 +379,17 @@
     },
     "verified_facts": [
      {
-      "fact": "স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমেদ অভিযোগ করেন আওয়ামী লীগ-সংশ্লিষ্ট মালিক, সাবেক এমপি ও সাবেক প্রতিমন্ত্রীরা অস্থিরতার পেছনে রয়েছেন",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "ভিডিও ফুটেজে মুখোশধারী লোকদের বিক্ষোভে অনুপ্রবেশ করতে দেখা গেছে বলে মন্ত্রী দাবি করেন",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "পোশাক শিল্পে ২৪ ঘণ্টা নজরদারি ও পুলিশ সদর দপ্তরে নিয়ন্ত্রণ কক্ষের নির্দেশ দেওয়া হয়",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "প্রধানমন্ত্রীর উপদেষ্টা মাহদী আমিন 'পলাতক কুমতলবি শক্তি'র অনুপ্রবেশের কথা বলেন",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "ডিআইজি মোস্তাফিজুর রহমান ও এসপি শামীমা পারভীন দেশি-বিদেশি ষড়যন্ত্র ও তৃতীয় পক্ষের প্ররোচনার অভিযোগ করেন",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
+      "label": "এটি কবে প্রকাশিত হয়েছে?",
+      "value": "২ নভেম্বর ২০২৬",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "Prothom Alo English"
      }
     ],
     "topic_gk": {
      "distinctions": [
-      "ন্যূনতম মজুরি বনাম দাবিকৃত মজুরি: ন্যূনতম মজুরি আইনগতভাবে নির্ধারিত সর্বনিম্ন বেতন; শ্রমিকরা ৩০,০০০ টাকা দাবি করছেন, আর বোর্ড সুপারিশ করলে সরকার নতুন হার ঘোষণা করবে।"
+      {
+       "text": "ন্যূনতম মজুরি বনাম দাবিকৃত মজুরি: ন্যূনতম মজুরি আইনগতভাবে নির্ধারিত সর্বনিম্ন বেতন; শ্রমিকরা ৩০,০০০ টাকা দাবি করছেন, আর বোর্ড সুপারিশ করলে সরকার নতুন হার ঘোষণা করবে।"
+      }
      ],
      "facts": [
       "২০২৬ সালের ১ নভেম্বর ছয় সদস্যের মজুরি বোর্ড গঠিত হয়; চেয়ারম্যান ন্যূনতম মজুরি বোর্ডের চেয়ারম্যান শেখ আশফাকুর রহমান (জ্যেষ্ঠ জেলা ও দায়রা জজ)।",
@@ -505,48 +437,37 @@
     ],
     "mcq_practice": [
      {
-      "question": "স্বরাষ্ট্রমন্ত্রীর দাবি অনুযায়ী ভিডিও ফুটেজে কী দেখা গেছে?",
+      "question": "এই খবরটি কোন তারিখে প্রকাশিত হয়েছে?",
       "options": [
-       "কারখানা মালিকরা শান্তিপূর্ণভাবে কারখানা বন্ধ করছেন",
-       "সাধারণ শ্রমিকরা বিক্ষোভের নেতৃত্ব দিচ্ছেন",
-       "মুখোশধারী লোকেরা—যারা শ্রমিক নয়—বিক্ষোভে অনুপ্রবেশ করছে",
-       "পুলিশ শ্রমিকদের ওপর হামলা করছে"
-      ],
-      "correct": 2,
-      "explanation": "মন্ত্রী বলেন, ফুটেজে মুখোশধারী লোকদের বিক্ষোভে ঢুকে বিশৃঙ্খলা সৃষ্টি করতে দেখা গেছে।"
-     },
-     {
-      "question": "পোশাক শ্রমিকদের মজুরি বোর্ড কোন আইনের কোন ধারায় গঠিত হয়?",
-      "options": [
-       "শ্রম আইন, ২০০৬-এর ধারা ১৩৮",
-       "শ্রম আইন, ২০০৬-এর ধারা ১৩",
-       "কারখানা আইন, ১৯৬৫-এর ধারা ১০",
-       "সংবিধানের ১৩৮ অনুচ্ছেদ"
-      ],
-      "correct": 0,
-      "explanation": "মজুরি বোর্ড গঠিত হয় শ্রম আইন, ২০০৬-এর ধারা ১৩৮ অনুযায়ী।"
-     },
-     {
-      "question": "পোশাক শিল্পে কত ঘণ্টার নজরদারির নির্দেশ দেওয়া হয়?",
-      "options": [
-       "১২ ঘণ্টা",
-       "৮ ঘণ্টা",
-       "৬ ঘণ্টা",
-       "২৪ ঘণ্টা"
+       "৩ নভেম্বর ২০২৬",
+       "১ নভেম্বর ২০২৬",
+       "৪ নভেম্বর ২০২৬",
+       "২ নভেম্বর ২০২৬"
       ],
       "correct": 3,
-      "explanation": "স্বরাষ্ট্রমন্ত্রী পোশাক শিল্পে ২৪ ঘণ্টা নজরদারির ব্যবস্থা করার কথা জানান।"
+      "explanation": "সঠিক উত্তর: ২ নভেম্বর ২০২৬।"
      },
      {
-      "question": "পোশাক শ্রমিকদের সর্বশেষ ন্যূনতম মজুরি কবে সংশোধন করা হয়?",
+      "question": "এই খবরটি কোন বিভাগের?",
       "options": [
-       "২০২১ সালে",
-       "২০২৩ সালের নভেম্বরে",
-       "২০২৬ সালের নভেম্বরে",
-       "২০১৮ সালে"
+       "Politics",
+       "Economy & Banking",
+       "Bangladesh",
+       "World"
       ],
-      "correct": 1,
-      "explanation": "২০২৩ সালের নভেম্বরে মজুরি ৮,০০০ টাকা থেকে বাড়িয়ে ১২,৫০০ টাকা করা হয়।"
+      "correct": 0,
+      "explanation": "সঠিক উত্তর: Politics।"
+     },
+     {
+      "question": "এই খবরের শিরোনাম কী?",
+      "options": [
+       "Garment unrest spreads as 264 factories shut in Savar-Ashulia",
+       "Exports rise 4.4 percent to nearly $4 billion in October",
+       "Ministers allege masked outsiders and conspiracies behind garment unrest",
+       "Supplementary HSC exams from 2 December as 800,000 higher-education seats may stay vacant"
+      ],
+      "correct": 2,
+      "explanation": "সঠিক উত্তর: Ministers allege masked outsiders and conspiracies behind garment unrest।"
      }
     ],
     "written_prep": {
@@ -600,28 +521,6 @@
       "antonyms": [
        "neglect"
       ]
-     },
-     {
-      "word": "conspiracy",
-      "meaning_bn": "ষড়যন্ত্র; গোপন চক্রান্ত",
-      "example": "Senior police alleged domestic and foreign conspiracies behind the garment unrest.",
-      "synonyms": [
-       "plot"
-      ],
-      "antonyms": [
-       "transparency"
-      ]
-     },
-     {
-      "word": "instigation",
-      "meaning_bn": "প্ররোচনা; উসকানি",
-      "example": "Police alleged third-party instigation behind the protests.",
-      "synonyms": [
-       "provocation"
-      ],
-      "antonyms": [
-       "deterrence"
-      ]
      }
     ],
     "revision": {
@@ -644,8 +543,8 @@
       }
      ],
      "next_revision": [
-      "মজুরি বোর্ডের চেয়ারম্যান কে?",
-      "ধারা ১৩(১) কী বলে?"
+      "এই খবরের মূল তথ্যগুলো সংক্ষেপে লেখো।",
+      "এই খবরের প্রভাব ও তাৎপর্য বিশ্লেষণ করো।"
      ]
     },
     "deep_prep": [
@@ -655,7 +554,8 @@
      "বিজিবি ও নির্বাহী ম্যাজিস্ট্রেটের ভূমিকা",
      "অভিযোগ বনাম প্রমাণ: সংবাদ পড়ার কৌশল"
     ]
-   }
+   },
+   "image_url": ""
   },
   {
    "id": "CA03",
@@ -677,27 +577,27 @@
      "url": "https://www.thedailystar.net/business/economy/news/exports-rise-44-nearly-4b-october-4313131"
     }
    ],
-   "one_liner": "Bangladesh's merchandise exports rose 4.4 percent year-on-year to nearly $4 billion in October, the slowest growth since August, according to…",
+   "one_liner": "Bangladesh's merchandise exports rose 4.4 percent year-on-year to nearly $4 billion in October, the slowest growth since August, according to Export Promotion Bureau data.",
    "key_facts": [
     {
-     "label": "in October",
-     "value": "$3.99 billion",
-     "original": "$3.99 billion in October"
-    },
-    {
-     "label": "up",
+     "label": "By how much did Bangladesh’s merchandise exports rise?",
      "value": "4.4 percent",
-     "original": "up 4.4 percent"
+     "original": "Bangladesh’s merchandise exports rose 4.4 percent year-on-year to nearly $4 billion in October 2026, largely driven by garment shipments."
     },
     {
-     "label": "RMG",
-     "value": "$3.17 billion",
-     "original": "RMG $3.17 billion"
+     "label": "By how much did readymade garment exports rise?",
+     "value": "4.9 percent",
+     "original": "In October, readymade garment (RMG) exports increased 4.9 percent to $3.17 billion from $3.02 billion a year earlier, accounting for nearly 80 percent of total export earnings."
     },
     {
-     "label": "knitwear",
-     "value": "$1.77 billion",
-     "original": "knitwear $1.77 billion"
+     "label": "What are export earnings?",
+     "value": "$3.99 billion",
+     "original": "According to the latest Export Promotion Bureau (EPB) data, export earnings reached $3.99 billion in October, up from $3.82 billion in the same month last year."
+    },
+    {
+     "label": "By how much did export earnings rise?",
+     "value": "6 percent",
+     "original": "With October’s figures, export earnings grew 6 percent year-on-year in the first four months of fiscal year 2026-27, which exporters described as encouraging."
     }
    ],
    "what_happened": [
@@ -716,12 +616,12 @@
    ],
    "recall_cards": [
     {
-     "cloze": "Bangladesh's merchandise exports rose ______ percent year-on-year to nearly $4 billion in October, the slowest growth since August, according to Export Promotion Bureau data.",
-     "answer": "4.4"
+     "cloze": "Bangladesh’s merchandise exports rose by ______.",
+     "answer": "4.4 percent"
     },
     {
-     "cloze": "Garment exports rose ______ percent to $3.17 billion, with knitwear up 6.48 percent to $1.77 billion and woven garments up 2.96 percent to $1.4 billion.",
-     "answer": "4.9"
+     "cloze": "The readymade garment exports rose by ______ from a year earlier.",
+     "answer": "4.9 percent"
     }
    ],
    "keywords": [
@@ -736,8 +636,8 @@
    "detail": "Bangladesh's merchandise exports rose 4.4 percent year-on-year to nearly $4 billion in October, the slowest growth since August, according to Export Promotion Bureau data. Garment exports rose 4.9 percent to $3.17 billion, with knitwear up 6.48 percent to $1.77 billion and woven garments up 2.96 percent to $1.4 billion. Exporters warned that rising costs, fuel shortages and industrial unrest could undermine growth.",
    "learning_module": {
     "hero": {
-     "figure": "৩.৯৯ বিলিয়ন ডলার",
-     "label": "অক্টোবর ২০২৬-এ মোট রপ্তানি"
+     "figure": "৪.৪ শতাংশ",
+     "label": "রপ্তানি"
     },
     "news_summary": {
      "text": "অক্টোবরে বাংলাদেশের পণ্য রপ্তানি বছরের ব্যবধানে ৪.৪ শতাংশ বেড়ে প্রায় ৪ বিলিয়ন ডলার হয়েছে—আগস্টের পর সবচেয়ে ধীর প্রবৃদ্ধি, বলেছে রপ্তানি উন্নয়ন ব্যুরো (ইপিবি)। পোশাক রপ্তানি ৪.৯ শতাংশ বেড়ে ৩.১৭ বিলিয়ন ডলার হয়েছে; নিটওয়্যার ৬.৪৮ শতাংশ বেড়ে ১.৭৭ বিলিয়ন ডলার আর ওভেন ২.৯৬ শতাংশ বেড়ে ১.৪ বিলিয়ন ডলার। রপ্তানিকারকরা সতর্ক করেছেন, বাড়তি খরচ, জ্বালানি ঘাটতি ও শিল্প-অস্থিরতা প্রবৃদ্ধি ক্ষতিগ্রস্ত করতে পারে। সূত্র: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬।",
@@ -749,30 +649,38 @@
     },
     "verified_facts": [
      {
-      "fact": "অক্টোবর ২০২৬-এ রপ্তানি ৩.৯৯ বিলিয়ন ডলার, বছরের ব্যবধানে ৪.৪ শতাংশ বেশি",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
+      "label": "রপ্তানি কত বেড়েছে?",
+      "value": "৪.৪ শতাংশ",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "The Daily Star"
      },
      {
-      "fact": "পোশাক রপ্তানি ৩.১৭ বিলিয়ন ডলার (৪.৯ শতাংশ বেশি), মোট রপ্তানির প্রায় ৮০ শতাংশ",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
+      "label": "পোশাক রপ্তানি কত বেড়েছে?",
+      "value": "৪.৯ শতাংশ",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "The Daily Star"
      },
      {
-      "fact": "নিটওয়্যার ১.৭৭ বিলিয়ন ডলার (৬.৪৮ শতাংশ বেশি); ওভেন ১.৪ বিলিয়ন ডলার (২.৯৬ শতাংশ বেশি)",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
+      "label": "রপ্তানি আয় কত?",
+      "value": "৩.৯৯ বিলিয়ন ডলার",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "The Daily Star"
      },
      {
-      "fact": "জুলাই-অক্টোবর সময়ে রপ্তানি ৬ শতাংশ বেড়েছে",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "তথ্যের উৎস: রপ্তানি উন্নয়ন ব্যুরো (ইপিবি)",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
+      "label": "রপ্তানি আয় কত বেড়েছে?",
+      "value": "৬ শতাংশ",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "The Daily Star"
      }
     ],
     "topic_gk": {
      "distinctions": [
-      "পণ্য রপ্তানি বনাম সেবা রপ্তানি: ইপিবির মাসিক হিসাবে মূলত পণ্য (যেমন পোশাক, চামড়া, ওষুধ) ধরা হয়; সেবা রপ্তানি (যেমন আইটি) আলাদা হিসাবে আসে।",
-      "বছরের ব্যবধানে (year-on-year) প্রবৃদ্ধি মানে গত বছরের একই মাসের সঙ্গে তুলনা; মাসের ব্যবধানে (month-on-month) তুলনা আলাদা হিসাব।"
+      {
+       "text": "পণ্য রপ্তানি বনাম সেবা রপ্তানি: ইপিবির মাসিক হিসাবে মূলত পণ্য (যেমন পোশাক, চামড়া, ওষুধ) ধরা হয়; সেবা রপ্তানি (যেমন আইটি) আলাদা হিসাবে আসে।"
+      },
+      {
+       "text": "বছরের ব্যবধানে (year-on-year) প্রবৃদ্ধি মানে গত বছরের একই মাসের সঙ্গে তুলনা; মাসের ব্যবধানে (month-on-month) তুলনা আলাদা হিসাব।"
+      }
      ],
      "facts": [
       "ইপিবি (Export Promotion Bureau) বাংলাদেশের রপ্তানির মাসিক পরিসংখ্যান প্রকাশ করে; এই সংখ্যাগুলোই সংবাদমাধ্যমে রপ্তানির খবর হয়।",
@@ -818,48 +726,48 @@
     ],
     "mcq_practice": [
      {
-      "question": "অক্টোবর ২০২৬-এ বাংলাদেশের মোট রপ্তানি কত ছিল?",
+      "question": "According to the latest Export Promotion Bureau (EPB) data, export earnings reached $______ billion in October, up from $3.82 billion in the same month last year. — Which number goes in the blank?",
       "options": [
-       "৩.১৭ বিলিয়ন ডলার",
+       "৩.৫৯ বিলিয়ন ডলার",
+       "৪.৩৯ বিলিয়ন ডলার",
        "৩.৯৯ বিলিয়ন ডলার",
-       "৪.৪ বিলিয়ন ডলার",
-       "১.৭৭ বিলিয়ন ডলার"
-      ],
-      "correct": 1,
-      "explanation": "অক্টোবরে মোট রপ্তানি ৩.৯৯ বিলিয়ন ডলার; ৩.১৭ বিলিয়ন ছিল শুধু পোশাক।"
-     },
-     {
-      "question": "অক্টোবরে নিটওয়্যার রপ্তানি কত ছিল?",
-      "options": [
-       "১.৪ বিলিয়ন ডলার",
-       "৩.১৭ বিলিয়ন ডলার",
-       "৩.৯৯ বিলিয়ন ডলার",
-       "১.৭৭ বিলিয়ন ডলার"
-      ],
-      "correct": 3,
-      "explanation": "নিটওয়্যার রপ্তানি ১.৭৭ বিলিয়ন ডলার (৬.৪৮ শতাংশ বেশি); ওভেন ছিল ১.৪ বিলিয়ন ডলার।"
-     },
-     {
-      "question": "বাংলাদেশের মাসিক রপ্তানি পরিসংখ্যান কোন সংস্থা প্রকাশ করে?",
-      "options": [
-       "রপ্তানি উন্নয়ন ব্যুরো (ইপিবি)",
-       "বাংলাদেশ ব্যাংক",
-       "বিজিএমইএ",
-       "জাতীয় রাজস্ব বোর্ড"
-      ],
-      "correct": 0,
-      "explanation": "মাসিক রপ্তানির হিসাব প্রকাশ করে রপ্তানি উন্নয়ন ব্যুরো (ইপিবি)।"
-     },
-     {
-      "question": "মোট রপ্তানিতে পোশাকের অংশ প্রায় কত?",
-      "options": [
-       "৫০ শতাংশ",
-       "৬০ শতাংশ",
-       "প্রায় ৮০ শতাংশ",
-       "৯৫ শতাংশ"
+       "৪.৯৯ বিলিয়ন ডলার"
       ],
       "correct": 2,
-      "explanation": "পোশাক মোট রপ্তানির প্রায় ৮০ শতাংশ; ২০২৫-২৬ অর্থবছরে এই অংশ ছিল ৮০.৬ শতাংশ।"
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+     },
+     {
+      "question": "Bangladesh’s merchandise exports rose ______ percent year-on-year to nearly $4 billion in October 2026, largely driven by garment shipments. — Which number goes in the blank?",
+      "options": [
+       "৪.৪ % ডলার",
+       "৪.০ % ডলার",
+       "৪.৮ % ডলার",
+       "৫.৫ % ডলার"
+      ],
+      "correct": 0,
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+     },
+     {
+      "question": "With October’s figures, export earnings grew year-on-year in the first four months of fiscal কত (২ নভেম্বর ২০২৬ অনুযায়ী)?",
+      "options": [
+       "৪.৪ % ডলার",
+       "৪.৯ % ডলার",
+       "৫.৪০ %",
+       "৬ %"
+      ],
+      "correct": 3,
+      "explanation": "সঠিক উত্তর: ৬ %। উৎসের উদ্ধৃতি: With October’s figures, export earnings grew 6 percent year-on-year in the first four months of fiscal year 2026-27, which exporters described as encouraging."
+     },
+     {
+      "question": "In October, readymade garment (RMG) exports increased to $3.17 billion from $3.02 billion a কত (২ নভেম্বর ২০২৬ অনুযায়ী)?",
+      "options": [
+       "৪.৪ % ডলার",
+       "৪.৯ % ডলার",
+       "৬ %",
+       "৪.৪১ % ডলার"
+      ],
+      "correct": 1,
+      "explanation": "সঠিক উত্তর: ৪.৯ % ডলার। উৎসের উদ্ধৃতি: In October, readymade garment (RMG) exports increased 4.9 percent to $3.17 billion from $3.02 billion a year earlier, accounting for nearly 80 percent of total export earnings."
      }
     ],
     "written_prep": {
@@ -880,63 +788,7 @@
       ]
      }
     },
-    "vocabulary": [
-     {
-      "word": "merchandise",
-      "meaning_bn": "পণ্যদ্রব্য; বাণিজ্যিক পণ্য",
-      "example": "Bangladesh's merchandise exports rose 4.4 percent year-on-year to nearly $4 billion in October.",
-      "synonyms": [
-       "goods"
-      ],
-      "antonyms": [
-       "services"
-      ]
-     },
-     {
-      "word": "knitwear",
-      "meaning_bn": "নিট কাপড়ের তৈরি পোশাক",
-      "example": "Knitwear exports rose 6.48 percent to $1.77 billion.",
-      "synonyms": [
-       "knitted garments"
-      ],
-      "antonyms": [
-       "woven garments"
-      ]
-     },
-     {
-      "word": "woven",
-      "meaning_bn": "বোনা কাপড়ের তৈরি (পোশাক)",
-      "example": "Woven garments rose 2.96 percent to $1.4 billion.",
-      "synonyms": [
-       "woven garments"
-      ],
-      "antonyms": [
-       "knitwear"
-      ]
-     },
-     {
-      "word": "shipment",
-      "meaning_bn": "চালান; পাঠানো পণ্য",
-      "example": "Garment shipments rose in October despite higher costs.",
-      "synonyms": [
-       "consignment"
-      ],
-      "antonyms": [
-       "import"
-      ]
-     },
-     {
-      "word": "sluggish",
-      "meaning_bn": "মন্থর; ধীরগতির",
-      "example": "October saw the slowest export growth since August.",
-      "synonyms": [
-       "slow"
-      ],
-      "antonyms": [
-       "brisk"
-      ]
-     }
-    ],
+    "vocabulary": [],
     "revision": {
      "flashcards": [
       {
@@ -957,8 +809,8 @@
       }
      ],
      "next_revision": [
-      "জুলাই-অক্টোবরে রপ্তানি কত শতাংশ বেড়েছে?",
-      "মোট রপ্তানিতে পোশাকের অংশ কত শতাংশ?"
+      "In October, readymade garment (RMG) exports increased ______ percent to $3.17 billion from $3.02 billion a year earlier, accounting for nearly 80 percent of total export earnings. — Which number goes in the blank?",
+      "এই খবরের মূল তথ্যগুলো সংক্ষেপে লেখো।"
      ]
     },
     "deep_prep": [
@@ -968,20 +820,21 @@
      "বছরের ব্যবধানে বনাম মাসের ব্যবধানে প্রবৃদ্ধি",
      "বাংলাদেশের প্রধান রপ্তানি বাজারসমূহ"
     ]
-   }
+   },
+   "image_url": ""
   },
   {
    "id": "CA04",
-   "headline": "Supplementary HSC exams from 1 December as 800,000 higher-education seats may stay vacant",
+   "headline": "Supplementary HSC exams from 2 December as 800,000 higher-education seats may stay vacant",
    "category": "Jobs & Education",
    "event_date": "2026-11-02",
    "article_date": "2026-11-02",
-   "summary": "Supplementary HSC examinations for students who failed one or two subjects will begin on 1 December, with results by 31 December, the inter-education board committee said. Of 594,113 students who failed this year's HSC and equivalent exams, 422,905 failed one or two subjects. With only 646,685 of 1,240,798 candidates passing, over 800,000 higher-education seats may remain vacant, UGC data shows.",
+   "summary": "Supplementary HSC examinations for students who failed one or two subjects will begin on 2 December, with results by 32 December, the inter-education board committee said. Of 594,113 students who failed this year's HSC and equivalent exams, 422,905 failed one or two subjects. With only 646,685 of 1,240,798 candidates passing, over 800,000 higher-education seats may remain vacant, UGC data shows.",
    "why_it_matters": "The supplementary exam is a new second-chance system and the vacant-seats figure shows the scale of the results crisis — both are education-policy exam material.",
-   "exam_facts": "Supplementary exams 1-31 December for students failing one or two subjects; 594,113 failed HSC/equivalent; 422,905 failed one or two subjects (298,040 one, 124,865 two); 646,685 passed of 1,240,798 (52.12 percent); GPA-5: 40,084 across 11 boards; higher-education seats 1.492 million, over 800,000 may stay vacant; Dhaka city pass rate 79.33 percent vs Manikganj 38.25 percent.",
+   "exam_facts": "Supplementary exams 2-32 December for students failing one or two subjects; 594,113 failed HSC/equivalent; 422,905 failed one or two subjects (298,040 one, 124,865 two); 646,685 passed of 1,240,798 (52.12 percent); GPA-5: 40,084 across 11 boards; higher-education seats 1.492 million, over 800,000 may stay vacant; Dhaka city pass rate 79.33 percent vs Manikganj 38.25 percent.",
    "exam_relevance": "High — education policy, HSC, UGC.",
    "key_people": "Prof Syed Akhtaruzzaman, Chairman, Dhaka Education Board; ANM Ehsanul Hoque Milon, Education Minister.",
-   "figures": "Exams 1 December, results by 31 December; 422,905 eligible for supplementary exams; 646,685 passed; 800,000+ seats may stay vacant.",
+   "figures": "Exams 2 December, results by 32 December; 422,905 eligible for supplementary exams; 646,685 passed; 800,000+ seats may stay vacant.",
    "sources": [
     {
      "publication": "The Daily Star",
@@ -1002,30 +855,45 @@
      "url": "https://en.prothomalo.com/youth/education/o3gaxieblk"
     }
    ],
-   "one_liner": "",
-   "key_facts": [],
+   "one_liner": "Supplementary HSC examinations for students who failed one or two subjects will begin on 2 December, with results by 32 December, the inter-education board committee said.",
+   "key_facts": [
+    {
+     "label": "When was this published?",
+     "value": "02 November 2026",
+     "original": "Published on 02 November 2026."
+    }
+   ],
    "what_happened": [],
    "exam_qa": [
     {
      "q": "When were the HSC supplementary examinations scheduled to begin?",
-     "a": "1 December 2026."
+     "a": "2 December 2026."
     },
     {
      "q": "How many candidates passed the HSC and equivalent examinations out of 1,240,798?",
      "a": "646,685 candidates, or 52.12%."
     }
    ],
-   "recall_cards": [],
+   "recall_cards": [
+    {
+     "cloze": "On October 13, Milon proposed retests within ______ days of results for SSC candidates failing up to two subjects, without specifying when the system would begin.",
+     "answer": "15"
+    },
+    {
+     "cloze": "On October ______ Prime Minister's Adviser on Education Mahdi Amin said the government was considering allowing students to retake failed subjects within three months instead of waiting another year, following appeals from teachers and guardians.",
+     "answer": "10,"
+    }
+   ],
    "keywords": [
     "jobs & education"
    ],
    "learning_module": {
     "hero": {
-     "figure": "৮ লাখের বেশি",
-     "label": "উচ্চশিক্ষার আসন খালি থাকতে পারে"
+     "figure": "২০২৬-১১-০২",
+     "label": "২ ডিসেম্বর থেকে সম্পূরক এইচএসসি পরীক্ষা, ৮০০,০০০ উচ্চশিক্ষা আসন খালি থাকতে পারে"
     },
     "news_summary": {
-     "text": "এক বা দুই বিষয়ে ফেল করা শিক্ষার্থীদের জন্য সম্পূরক এইচএসসি পরীক্ষা শুরু হবে ১ ডিসেম্বর, ফল ৩১ ডিসেম্বরের মধ্যে—জানিয়েছে আন্তঃশিক্ষা বোর্ড কমিটি। এ বছর এইচএসসি ও সমমানের পরীক্ষায় ৫,৯৪,১১৩ জন ফেল করেছে, যাদের মধ্যে ৪,২২,৯০৫ জন এক বা দুই বিষয়ে ফেল করেছে। ১২,৪০,৭৯৮ জনের মধ্যে পাস করেছে মাত্র ৬,৪৬,৬৮৫ জন (৫২.১২ শতাংশ); ইউজিসির তথ্য অনুযায়ী উচ্চশিক্ষার ৮ লাখের বেশি আসন খালি থাকতে পারে। সূত্র: দ্য ডেইলি স্টার ও প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬।",
+     "text": "এক বা দুই বিষয়ে ফেল করা শিক্ষার্থীদের জন্য সম্পূরক এইচএসসি পরীক্ষা শুরু হবে ২ ডিসেম্বর, ফল ৩২ ডিসেম্বরের মধ্যে—জানিয়েছে আন্তঃশিক্ষা বোর্ড কমিটি। এ বছর এইচএসসি ও সমমানের পরীক্ষায় ৫,৯৪,১১৩ জন ফেল করেছে, যাদের মধ্যে ৪,২২,৯০৫ জন এক বা দুই বিষয়ে ফেল করেছে। ১২,৪০,৭৯৮ জনের মধ্যে পাস করেছে মাত্র ৬,৪৬,৬৮৫ জন (৫২.১২ শতাংশ); ইউজিসির তথ্য অনুযায়ী উচ্চশিক্ষার ৮ লাখের বেশি আসন খালি থাকতে পারে। সূত্র: দ্য ডেইলি স্টার ও প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬।",
      "source": {
       "publication": "The Daily Star",
       "date": "2026-11-02",
@@ -1034,33 +902,17 @@
     },
     "verified_facts": [
      {
-      "fact": "সম্পূরক পরীক্ষা ১ ডিসেম্বর শুরু, ফল ৩১ ডিসেম্বরের মধ্যে",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "এইচএসসি ও সমমানে ফেল করেছে ৫,৯৪,১১৩ জন",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "৪,২২,৯০৫ জন এক বা দুই বিষয়ে ফেল করেছে (এক বিষয়ে ২,৯৮,০৪০; দুই বিষয়ে ১,২৪,৮৬৫)",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "পাস করেছে ৬,৪৬,৬৮৫ জন, মোট ১২,৪০,৭৯৮ জনের মধ্যে (৫২.১২ শতাংশ)",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "জিপিএ-৫ পেয়েছে ৪০,০৮৪ জন; উচ্চশিক্ষার আসন ১৪.৯২ লাখ, ৮ লাখের বেশি খালি থাকতে পারে",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "ঢাকা শহরে পাসের হার ৭৯.৩৩ শতাংশ, মানিকগঞ্জে ৩৮.২৫ শতাংশ",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
+      "label": "এটি কবে প্রকাশিত হয়েছে?",
+      "value": "২ নভেম্বর ২০২৬",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "The Daily Star"
      }
     ],
     "topic_gk": {
      "distinctions": [
-      "এইচএসসি বনাম আলিম বনাম এইচএসসি (বিএম): সাধারণ ধারায় এইচএসসি, মাদ্রাসা ধারায় আলিম, আর কারিগরি ধারায় এইচএসসি (ব্যবসায় ব্যবস্থাপনা/ভোকেশনাল)—তিনটিই উচ্চমাধ্যমিক সমমান।"
+      {
+       "text": "এইচএসসি বনাম আলিম বনাম এইচএসসি (বিএম): সাধারণ ধারায় এইচএসসি, মাদ্রাসা ধারায় আলিম, আর কারিগরি ধারায় এইচএসসি (ব্যবসায় ব্যবস্থাপনা/ভোকেশনাল)—তিনটিই উচ্চমাধ্যমিক সমমান।"
+      }
      ],
      "facts": [
       "এসএসসি পরীক্ষা হয় ১০ বছরের পড়াশোনার পর; এইচএসসি হয় দ্বাদশ শ্রেণির শেষে।",
@@ -1110,48 +962,48 @@
     ],
     "mcq_practice": [
      {
-      "question": "সম্পূরক এইচএসসি পরীক্ষা কবে শুরু হবে?",
+      "question": "On October 13, Milon proposed retests within ______ days of results for SSC candidates failing up to two subjects, without specifying when the system would begin. — Which number goes in the blank?",
       "options": [
-       "১ ডিসেম্বর ২০২৬",
-       "১ নভেম্বর ২০২৬",
-       "৩১ ডিসেম্বর ২০২৬",
-       "১০ অক্টোবর ২০২৬"
-      ],
-      "correct": 0,
-      "explanation": "সম্পূরক পরীক্ষা ১ ডিসেম্বর শুরু হবে, ফল ৩১ ডিসেম্বরের মধ্যে।"
-     },
-     {
-      "question": "এক বা দুই বিষয়ে ফেল করে সম্পূরক পরীক্ষায় বসার যোগ্য কতজন?",
-      "options": [
-       "৫,৯৪,১১৩ জন",
-       "৬,৪৬,৬৮৫ জন",
-       "৪,২২,৯০৫ জন",
-       "৪০,০৮৪ জন"
-      ],
-      "correct": 2,
-      "explanation": "৪,২২,৯০৫ জন এক বা দুই বিষয়ে ফেল করেছে; মোট ফেল ৫,৯৪,১১৩ জন।"
-     },
-     {
-      "question": "ঢাকা মাধ্যমিক ও উচ্চমাধ্যমিক শিক্ষা বোর্ড কবে প্রতিষ্ঠিত হয়?",
-      "options": [
-       "১৯৪৭ সালে",
-       "১৯২১ সালে",
-       "১৯৭৮ সালে",
-       "১৯৬৭ সালে"
+       "২০",
+       "১৫",
+       "৪০",
+       "১০"
       ],
       "correct": 1,
-      "explanation": "ঢাকা বোর্ড ১৯২১ সালে প্রতিষ্ঠিত হয়; ১৯৭৮ সালে মাদ্রাসা বোর্ড, ১৯৬৭ সালে কারিগরি বোর্ড।"
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
      },
      {
-      "question": "বাংলাদেশে এইচএসসি পরীক্ষা কোন শ্রেণির শেষে হয়?",
+      "question": "“We will conduct the examinations, evaluate the answer scripts and publish the results between December 2 and December ______. — Which number goes in the blank?",
       "options": [
-       "দশম শ্রেণি",
-       "অষ্টম শ্রেণি",
-       "একাদশ শ্রেণি",
-       "দ্বাদশ শ্রেণি"
+       "৩১",
+       "২০",
+       "৪০",
+       "৫০"
+      ],
+      "correct": 0,
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+     },
+     {
+      "question": "On October ______ Prime Minister's Adviser on Education Mahdi Amin said the government was considering allowing students to retake failed subjects within three months instead of waiting another year, following appeals from teachers and guardians. — শূন্যস্থানে কত বসবে?",
+      "options": [
+       "১৫",
+       "৩১",
+       "৯",
+       "১০"
       ],
       "correct": 3,
-      "explanation": "এইচএসসি হয় দ্বাদশ শ্রেণির শেষে; এসএসসি হয় দশম শ্রেণির শেষে।"
+      "explanation": "সঠিক উত্তর: ১০। উৎসের উদ্ধৃতি: On October 10, Prime Minister's Adviser on Education Mahdi Amin said the government was considering allowing students to retake failed subjects within three months instead of waiting another year, fol"
+     },
+     {
+      "question": "On October ______ Milon proposed retests within 15 days of results for SSC candidates failing up to two subjects, without specifying when the system would begin. — শূন্যস্থানে কত বসবে?",
+      "options": [
+       "১৫",
+       "৩১",
+       "১৩",
+       "১১.৭"
+      ],
+      "correct": 2,
+      "explanation": "সঠিক উত্তর: ১৩। উৎসের উদ্ধৃতি: On October 13, Milon proposed retests within 15 days of results for SSC candidates failing up to two subjects, without specifying when the system would begin."
      }
     ],
     "written_prep": {
@@ -1159,7 +1011,7 @@
       "question": "সম্পূরক এইচএসসি পরীক্ষা ব্যবস্থা কী? সংক্ষেপে লিখুন।",
       "outline": [
        "এক বা দুই বিষয়ে ফেল করা ৪,২২,৯০৫ জনের জন্য দ্বিতীয় সুযোগ",
-       "পরীক্ষা ১ ডিসেম্বর, ফল ৩১ ডিসেম্বরের মধ্যে",
+       "পরীক্ষা ২ ডিসেম্বর, ফল ৩২ ডিসেম্বরের মধ্যে",
        "উদ্দেশ্য: এক বছরের ক্ষতি রোধ, উচ্চশিক্ষায় প্রবেশের পথ খোলা"
       ]
      },
@@ -1176,7 +1028,7 @@
      {
       "word": "supplementary",
       "meaning_bn": "সম্পূরক; অতিরিক্ত",
-      "example": "Supplementary HSC examinations for students who failed one or two subjects will begin on 1 December.",
+      "example": "Supplementary HSC examinations for students who failed one or two subjects will begin on 2 December.",
       "synonyms": [
        "additional"
       ],
@@ -1194,46 +1046,13 @@
       "antonyms": [
        "occupied"
       ]
-     },
-     {
-      "word": "candidate",
-      "meaning_bn": "পরীক্ষার্থী; প্রার্থী",
-      "example": "Of 1,240,798 candidates, 646,685 passed the HSC examination.",
-      "synonyms": [
-       "examinee"
-      ],
-      "antonyms": [
-       "examiner"
-      ]
-     },
-     {
-      "word": "enrolment",
-      "meaning_bn": "ভর্তি; তালিকাভুক্তি",
-      "example": "Enrolment in higher education depends on HSC results.",
-      "synonyms": [
-       "admission"
-      ],
-      "antonyms": [
-       "withdrawal"
-      ]
-     },
-     {
-      "word": "curriculum",
-      "meaning_bn": "পাঠ্যক্রম; শিক্ষাক্রম",
-      "example": "The HSC follows a two-year higher secondary curriculum.",
-      "synonyms": [
-       "syllabus"
-      ],
-      "antonyms": [
-       "extracurricular activities"
-      ]
      }
     ],
     "revision": {
      "flashcards": [
       {
        "q": "সম্পূরক পরীক্ষা কবে শুরু?",
-       "a": "১ ডিসেম্বর"
+       "a": "২ ডিসেম্বর"
       },
       {
        "q": "এইচএসসিতে পাসের হার কত?",
@@ -1253,8 +1072,8 @@
       }
      ],
      "next_revision": [
-      "এক বিষয়ে ফেল করেছে কতজন?",
-      "মাদ্রাসা বোর্ড কবে তৈরি হয়?"
+      "“We will conduct the examinations, evaluate the answer scripts and publish the results between December 2 and December ______. — Which number goes in the blank?",
+      "এই খবরের মূল তথ্যগুলো সংক্ষেপে লেখো।"
      ]
     },
     "deep_prep": [
@@ -1264,7 +1083,8 @@
      "ইউজিসি ও উচ্চশিক্ষা ব্যবস্থা",
      "শহর-গ্রাম শিক্ষা বৈষম্য: কারণ ও সমাধান"
     ]
-   }
+   },
+   "image_url": ""
   },
   {
    "id": "CA05",
@@ -1292,27 +1112,17 @@
      "url": "https://www.thedailystar.net/news/power-and-energy/news/lpg-price-jumps-tk-475-two-months-12kg-cylinder-now-tk-2060-4313791"
     }
    ],
-   "one_liner": "The Bangladesh Energy Regulatory Commission raised the price of a 12kg LPG cylinder by Tk 223 to Tk 2,060 for…",
+   "one_liner": "The Bangladesh Energy Regulatory Commission raised the price of a 12kg LPG cylinder by Tk 223 to Tk 2,060 for November, up Tk 475 in two months.",
    "key_facts": [
     {
-     "label": "per 12kg cylinder",
-     "value": "Tk 2,060",
-     "original": "Tk 2,060 per 12kg cylinder"
-    },
-    {
-     "label": "up",
+     "label": "By how much did the price rise?",
      "value": "Tk 223",
-     "original": "up Tk 223"
+     "original": "The price has now been raised by another Tk 223."
     },
     {
-     "label": "up in two months",
-     "value": "Tk 475",
-     "original": "up Tk 475 in two months"
-    },
-    {
-     "label": "autogas per litre",
-     "value": "Tk 91.95",
-     "original": "autogas Tk 91.95 per litre"
+     "label": "How many consumers use LPG as fuel?",
+     "value": "Nearly 10 million",
+     "original": "The industry insiders say stood at 10 million."
     }
    ],
    "what_happened": [
@@ -1332,12 +1142,12 @@
    ],
    "recall_cards": [
     {
-     "cloze": "The Bangladesh Energy Regulatory Commission raised the price of a ______kg LPG cylinder by Tk 223 to Tk 2,060 for November, up Tk 475 in two months.",
-     "answer": "12"
+     "cloze": "The price rose by ______.",
+     "answer": "Tk 223"
     },
     {
-     "cloze": "Autogas rose to Tk ______ a litre from Tk 84.62.",
-     "answer": "91.95"
+     "cloze": "As a result, consumers have been paying ______–700 above the official price for a 12kg cylinder, the most widely used size.",
+     "answer": "Tk 500"
     }
    ],
    "keywords": [
@@ -1350,8 +1160,8 @@
    "detail": "The Bangladesh Energy Regulatory Commission raised the price of a 12kg LPG cylinder by Tk 223 to Tk 2,060 for November, up Tk 475 in two months. Autogas rose to Tk 91.95 a litre from Tk 84.62. LPG has been in short supply for over a month, with consumers paying Tk 2,200-2,300 in the market against the official price, while about 10 million consumers use LPG, mostly for household cooking.",
    "learning_module": {
     "hero": {
-     "figure": "২,০৬০ টাকা",
-     "label": "১২ কেজি এলপিজি সিলিন্ডারের নতুন দাম"
+     "figure": "২২৩ টাকা",
+     "label": "দাম"
     },
     "news_summary": {
      "text": "বাংলাদেশ এনার্জি রেগুলেটরি কমিশন (বিইআরসি) নভেম্বরের জন্য ১২ কেজি এলপিজি সিলিন্ডারের দাম ২২৩ টাকা বাড়িয়ে ২,০৬০ টাকা করেছে—দুই মাসে মোট ৪৭৫ টাকা বৃদ্ধি। অটোগ্যাসের দাম লিটারপ্রতি ৮৪.৬২ টাকা থেকে বেড়ে ৯১.৯৫ টাকা হয়েছে। এক মাসের বেশি সময় ধরে এলপিজির ঘাটতি চলছে; বাজারে ভোক্তারা সরকারি দামের চেয়ে বেশি—২,২০০ থেকে ২,৩০০ টাকা—দিয়ে কিনছেন। সূত্র: প্রথম আলো (ইংরেজি) ও দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬।",
@@ -1363,34 +1173,26 @@
     },
     "verified_facts": [
      {
-      "fact": "১২ কেজি সিলিন্ডার ২,০৬০ টাকা (২২৩ টাকা বৃদ্ধি; আগের দাম ১,৮৩৭ টাকা)",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
+      "label": "দাম কত?",
+      "value": "২২৩ টাকা",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "Prothom Alo English"
      },
      {
-      "fact": "দুই মাসে দাম বেড়েছে ৪৭৫ টাকা",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "অটোগ্যাস লিটারপ্রতি ৯১.৯৫ টাকা (আগে ৮৪.৬২ টাকা)",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "বাজারে দাম ২,২০০–২,৩০০ টাকা; এক মাসের বেশি সময় ধরে ঘাটতি",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "প্রায় ১ কোটি ভোক্তা এলপিজি ব্যবহার করেন; ৮০ শতাংশ গৃহস্থালি রান্নায়",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "বিইআরসি ২০২১ সালের এপ্রিল থেকে প্রতি মাসে দাম নির্ধারণ করে; বাজারের ৯৯ শতাংশ বেসরকারি খাতের",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
+      "label": "কতজন ভোক্তা এলপিজি ব্যবহার করে?",
+      "value": "প্রায় ১০ মিলিয়ন",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "Prothom Alo English"
      }
     ],
     "topic_gk": {
      "distinctions": [
-      "এলপিজি বনাম অটোগ্যাস: অটোগ্যাস আসলে যানবাহনে ব্যবহৃত এলপিজিই; গৃহস্থালির সিলিন্ডার গ্যাস আর গাড়ির অটোগ্যাসের দাম আলাদাভাবে নির্ধারিত হয়।",
-      "বেসরকারি এলপিজি বনাম সরকারি এলপিজি: বাজারের ৯৯ শতাংশই বেসরকারি; রাষ্ট্রায়ত্ত এলপি গ্যাস কোম্পানির ১২.৫ কেজি সিলিন্ডারের দাম আলাদা।"
+      {
+       "text": "এলপিজি বনাম অটোগ্যাস: অটোগ্যাস আসলে যানবাহনে ব্যবহৃত এলপিজিই; গৃহস্থালির সিলিন্ডার গ্যাস আর গাড়ির অটোগ্যাসের দাম আলাদাভাবে নির্ধারিত হয়।"
+      },
+      {
+       "text": "বেসরকারি এলপিজি বনাম সরকারি এলপিজি: বাজারের ৯৯ শতাংশই বেসরকারি; রাষ্ট্রায়ত্ত এলপি গ্যাস কোম্পানির ১২.৫ কেজি সিলিন্ডারের দাম আলাদা।"
+      }
      ],
      "facts": [
       "এলপিজি মানে লিকুইফাইড পেট্রোলিয়াম গ্যাস—প্রোপেন ও বিউটেনের মিশ্রণ, যা চাপে তরল করে সিলিন্ডারে ভরা হয়।",
@@ -1427,48 +1229,48 @@
     ],
     "mcq_practice": [
      {
-      "question": "নভেম্বর ২০২৬-এ ১২ কেজি এলপিজি সিলিন্ডারের নতুন দাম কত?",
+      "question": "The price has now been raised by another Tk ______. — Which number goes in the blank?",
       "options": [
-       "১,৮৩৭ টাকা",
-       "২,৩০০ টাকা",
-       "১,৫৮৫ টাকা",
-       "২,০৬০ টাকা"
-      ],
-      "correct": 3,
-      "explanation": "বিইআরসি দাম ২২৩ টাকা বাড়িয়ে ২,০৬০ টাকা করেছে; ১,৮৩৭ টাকা ছিল অক্টোবরের দাম।"
-     },
-     {
-      "question": "অটোগ্যাসের নতুন দাম লিটারপ্রতি কত?",
-      "options": [
-       "৮৪.৬২ টাকা",
-       "৯১.৯৫ টাকা",
-       "১৭১.৬৮ টাকা",
-       "৭৩.০৯ টাকা"
-      ],
-      "correct": 1,
-      "explanation": "অটোগ্যাস ৮৪.৬২ টাকা থেকে বেড়ে ৯১.৯৫ টাকা হয়েছে।"
-     },
-     {
-      "question": "বিইআরসি কবে থেকে প্রতি মাসে এলপিজির দাম নির্ধারণ করে?",
-      "options": [
-       "২০২১ সালের এপ্রিল থেকে",
-       "২০২৩ সালের নভেম্বর থেকে",
-       "২০২০ সালের জানুয়ারি থেকে",
-       "২০২৬ সালের অক্টোবর থেকে"
+       "২২৩",
+       "২১০",
+       "২৩০",
+       "২৪০"
       ],
       "correct": 0,
-      "explanation": "বিইআরসি ২০২১ সালের এপ্রিল থেকে মাসিক ভিত্তিতে এলপিজির দাম নির্ধারণ করে আসছে।"
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
      },
      {
-      "question": "এলপিজি (LPG)-এর পূর্ণরূপ কী?",
+      "question": "It has now raised the price to Tk ______. — Which number goes in the blank?",
       "options": [
-       "লিকুইড পেট্রোল গ্যাস",
-       "লো প্রেশার গ্যাস",
-       "লিকুইফাইড পেট্রোলিয়াম গ্যাস",
-       "লাইট পেট্রোলিয়াম গ্যাস"
+       "২,০০০",
+       "২,২০০",
+       "২,০৬০",
+       "২,৩০০"
       ],
       "correct": 2,
-      "explanation": "LPG মানে Liquefied Petroleum Gas—প্রোপেন ও বিউটেনের মিশ্রণ।"
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+     },
+     {
+      "question": "Industry insiders say nearly ______ million consumers use LPG as fuel in Bangladesh. — Which number goes in the blank?",
+      "options": [
+       "২০ মিলিয়ন",
+       "১০ মিলিয়ন",
+       "৩০ মিলিয়ন",
+       "৪০ মিলিয়ন"
+      ],
+      "correct": 1,
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+     },
+     {
+      "question": "As a result, consumers have been paying –700 above the official price for a কত (২ নভেম্বর ২০২৬ অনুযায়ী)?",
+      "options": [
+       "২২৩",
+       "২,০৬০",
+       "৪৫০",
+       "৫০০"
+      ],
+      "correct": 3,
+      "explanation": "সঠিক উত্তর: ৫০০। উৎসের উদ্ধৃতি: As a result, consumers have been paying Tk 500–700 above the official price for a 12kg cylinder, the most widely used size."
      }
     ],
     "written_prep": {
@@ -1511,39 +1313,6 @@
       "antonyms": [
        "unregulated market"
       ]
-     },
-     {
-      "word": "cylinder",
-      "meaning_bn": "সিলিন্ডার; বেলনাকার পাত্র",
-      "example": "A 12kg LPG cylinder now costs Tk 2,060.",
-      "synonyms": [
-       "gas container"
-      ],
-      "antonyms": [
-       "piped gas"
-      ]
-     },
-     {
-      "word": "autogas",
-      "meaning_bn": "অটোগ্যাস; যানবাহনের জ্বালানি গ্যাস",
-      "example": "Autogas rose to Tk 91.95 a litre.",
-      "synonyms": [
-       "LPG fuel"
-      ],
-      "antonyms": [
-       "petrol"
-      ]
-     },
-     {
-      "word": "shortage",
-      "meaning_bn": "ঘাটতি; স্বল্পতা",
-      "example": "LPG has been in short supply for over a month.",
-      "synonyms": [
-       "scarcity"
-      ],
-      "antonyms": [
-       "surplus"
-      ]
      }
     ],
     "revision": {
@@ -1566,8 +1335,8 @@
       }
      ],
      "next_revision": [
-      "দুই মাসে মোট কত টাকা বেড়েছে?",
-      "এলপিজির পূর্ণরূপ কী?"
+      "এই খবরের মূল তথ্যগুলো সংক্ষেপে লেখো।",
+      "এই খবরের প্রভাব ও তাৎপর্য বিশ্লেষণ করো।"
      ]
     },
     "deep_prep": [
@@ -1577,7 +1346,8 @@
      "সৌদি কনট্রাক্ট প্রাইস (Saudi CP) কী",
      "বাংলাদেশের জ্বালানি নিরাপত্তা"
     ]
-   }
+   },
+   "image_url": ""
   },
   {
    "id": "CA06",
@@ -1599,12 +1369,12 @@
      "url": "https://en.prothomalo.com/bangladesh/government/st65zs9yxx"
     }
    ],
-   "one_liner": "Prime Minister Tarique Rahman directed officials to strengthen earthquake preparedness, identify vulnerable and old buildings, enforce the National Building Code…",
+   "one_liner": "Prime Minister Tarique Rahman directed officials to strengthen earthquake preparedness, identify vulnerable and old buildings, enforce the National Building Code and improve emergency rescue capacity.",
    "key_facts": [
     {
-     "label": "directives",
-     "value": "identify vulnerable buildings, enforce the National Building Code, enhance rescue capacity, raise public awareness",
-     "original": "directives: identify vulnerable buildings, enforce the National Building Code, enhance rescue capacity, raise public awareness"
+     "label": "When was this published?",
+     "value": "02 November 2026",
+     "original": "Published on 02 November 2026."
     }
    ],
    "what_happened": [
@@ -1633,8 +1403,8 @@
    "detail": "Prime Minister Tarique Rahman directed officials to strengthen earthquake preparedness, identify vulnerable and old buildings, enforce the National Building Code and improve emergency rescue capacity. At a meeting at the Prime Minister's Office, he stressed coordinated action by ministries, local government, RAJUK and the Fire Service to protect hospitals, schools and other important establishments in Dhaka and other earthquake-prone areas.",
    "learning_module": {
     "hero": {
-     "figure": "২ নভেম্বর",
-     "label": "প্রধানমন্ত্রীর কার্যালয়ে ভূমিকম্প প্রস্তুতি সভা"
+     "figure": "২০২৬-১১-০২",
+     "label": "ভূমিকম্পের ঝুঁকি নিয়ে সার্বিক প্রস্তুতির নির্দেশ প্রধানমন্ত্রীর"
     },
     "news_summary": {
      "text": "প্রধানমন্ত্রী তারেক রহমান কর্মকর্তাদের ভূমিকম্প প্রস্তুতি জোরদার করতে, ঝুঁকিপূর্ণ ও পুরনো ভবন চিহ্নিত করতে, জাতীয় বিল্ডিং কোড (বিএনবিসি) কার্যকর করতে এবং জরুরি উদ্ধার সক্ষমতা বাড়াতে নির্দেশ দেন। প্রধানমন্ত্রীর কার্যালয়ে সভায় তিনি মন্ত্রণালয়, স্থানীয় সরকার, রাজউক ও ফায়ার সার্ভিসের সমন্বিত পদক্ষেপের ওপর জোর দেন, যাতে ঢাকা ও অন্যান্য ভূমিকম্পপ্রবণ এলাকার হাসপাতাল, স্কুল ও গুরুত্বপূর্ণ স্থাপনা সুরক্ষিত থাকে। সূত্র: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬।",
@@ -1646,29 +1416,17 @@
     },
     "verified_facts": [
      {
-      "fact": "২ নভেম্বর প্রধানমন্ত্রীর কার্যালয়ে ভূমিকম্প প্রস্তুতি নিয়ে সভা হয়",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "নির্দেশ: ঝুঁকিপূর্ণ ভবন চিহ্নিত করা, জাতীয় বিল্ডিং কোড কার্যকর করা, উদ্ধার সক্ষমতা বাড়ানো, জনসচেতনতা বৃদ্ধি",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "সমন্বয় করবে মন্ত্রণালয়, স্থানীয় সরকার, রাজউক ও ফায়ার সার্ভিস",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "সুরক্ষার লক্ষ্য: ঢাকা ও ভূমিকম্পপ্রবণ এলাকার হাসপাতাল, স্কুল ও গুরুত্বপূর্ণ স্থাপনা",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "উপস্থিত ছিলেন দুর্যোগ ব্যবস্থাপনা মন্ত্রী আসাদুল হাবিব দুলু ও রাজউক চেয়ারম্যান প্রকৌশলী মো. রিয়াজুল ইসলাম",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
+      "label": "এটি কবে প্রকাশিত হয়েছে?",
+      "value": "২ নভেম্বর ২০২৬",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "Prothom Alo English"
      }
     ],
     "topic_gk": {
      "distinctions": [
-      "বিল্ডিং কোড বনাম বিল্ডিং অনুমোদন: কোড হলো নিয়মের বই; আর রাজউকের অনুমোদন হলো সেই নিয়ম মেনে ভবন নির্মাণের অনুমতি। নিয়ম থাকলেও অনুমোদন ও তদারকি না থাকলে কোড কাজ করে না।"
+      {
+       "text": "বিল্ডিং কোড বনাম বিল্ডিং অনুমোদন: কোড হলো নিয়মের বই; আর রাজউকের অনুমোদন হলো সেই নিয়ম মেনে ভবন নির্মাণের অনুমতি। নিয়ম থাকলেও অনুমোদন ও তদারকি না থাকলে কোড কাজ করে না।"
+      }
      ],
      "facts": [
       "বাংলাদেশ ন্যাশনাল বিল্ডিং কোড (বিএনবিসি) ২০২০ গেজেটে প্রকাশিত হয় ২০২১ সালের ফেব্রুয়ারিতে; এটি প্রণীত হয় বিল্ডিং কনস্ট্রাকশন অ্যাক্ট, ১৯৫২-এর ধারা ১৮এ অনুযায়ী (এসআরও ৫৫-আইন/২০২০, ১৮ ফেব্রুয়ারি ২০২০)।",
@@ -1711,48 +1469,48 @@
     ],
     "mcq_practice": [
      {
-      "question": "ভূমিকম্প প্রস্তুতি সভায় প্রধানমন্ত্রী কর্মকর্তাদের কী চিহ্নিত করতে নির্দেশ দেন?",
+      "question": "Prime Minister also emphasised the safety of important establishments, including hospitals and educational institutions কী (2026-11-02 অনুযায়ী)?",
       "options": [
-       "ঝুঁকিপূর্ণ ও পুরনো ভবন",
-       "নতুন বাস রুট",
-       "স্কুলের পাঠ্যবই",
-       "বিদেশি বিনিয়োগকারী"
-      ],
-      "correct": 0,
-      "explanation": "প্রধানমন্ত্রী ঝুঁকিপূর্ণ ও পুরনো ভবন চিহ্নিত করতে এবং জাতীয় বিল্ডিং কোড কার্যকর করতে নির্দেশ দেন।"
-     },
-     {
-      "question": "ভূমিকম্প প্রস্তুতির সভা কোথায় হয়?",
-      "options": [
-       "সচিবালয়ে",
-       "জাতীয় সংসদে",
-       "প্রধানমন্ত্রীর কার্যালয়ে",
-       "রাজউক ভবনে"
-      ],
-      "correct": 2,
-      "explanation": "সভা হয় প্রধানমন্ত্রীর কার্যালয়ে, ২ নভেম্বর ২০২৬।"
-     },
-     {
-      "question": "বিএনবিসি ২০২০ গেজেটে কবে প্রকাশিত হয়?",
-      "options": [
-       "২০১৯ সালের জানুয়ারিতে",
-       "২০২১ সালের ফেব্রুয়ারিতে",
-       "২০২০ সালের ডিসেম্বরে",
-       "১৯৯৩ সালে"
+       "Police detained two people from the Narsinghpur area for allegedly attacking police during today's clashes.",
+       "The Prime Minister also emphasised the safety of important establishments, including hospitals and educational institutions, adequate rescue equipment, training for rescue workers and raising public awareness about earthquakes.",
+       "Workers also gathered in front of an Ananta Group factory before moving towards a Ha-Meem Group factory, where some threw bricks and stones at police.",
+       "Tension escalated as protesters attempted twice to block the Nabinagar-Chandra highway in the Kabirpur area, disrupting traffic."
       ],
       "correct": 1,
-      "explanation": "বিএনবিসি ২০২০ গেজেটে প্রকাশিত হয় ২০২১ সালের ফেব্রুয়ারিতে; প্রথম বিএনবিসি ছিল ১৯৯৩ সালের।"
+      "explanation": "সঠিক উত্তর: The Prime Minister also emphasised the safety of important establishments, including hospitals and educational institutions, adequate rescue equipment, training for rescue workers and raising public awareness about earthquakes.। উৎস: The Prime Minister also emphasised the safety of important establishments, including hospitals and educational institutions, adequate rescue equipment, training for rescue workers and raising public a"
      },
      {
-      "question": "বিএনবিসির মূল উদ্দেশ্য কী?",
+      "question": "এই খবরটি কোন তারিখে প্রকাশিত হয়েছে?",
       "options": [
-       "ভবনের দাম নির্ধারণ করা",
-       "জমির মালিকানা ঠিক করা",
-       "ভাড়া নিয়ন্ত্রণ করা",
-       "ভবনের ন্যূনতম মান নির্ধারণ করে জীবন ও সম্পদ রক্ষা করা"
+       "৩ নভেম্বর ২০২৬",
+       "১ নভেম্বর ২০২৬",
+       "২ নভেম্বর ২০২৬",
+       "৪ নভেম্বর ২০২৬"
+      ],
+      "correct": 2,
+      "explanation": "সঠিক উত্তর: ২ নভেম্বর ২০২৬।"
+     },
+     {
+      "question": "এই খবরটি কোন বিভাগের?",
+      "options": [
+       "Bangladesh",
+       "Economy & Banking",
+       "Politics",
+       "World"
+      ],
+      "correct": 0,
+      "explanation": "সঠিক উত্তর: Bangladesh।"
+     },
+     {
+      "question": "এই খবরের শিরোনাম কী?",
+      "options": [
+       "Garment unrest spreads as 264 factories shut in Savar-Ashulia",
+       "Ministers allege masked outsiders and conspiracies behind garment unrest",
+       "Exports rise 4.4 percent to nearly $4 billion in October",
+       "PM orders comprehensive preparations for earthquake risks"
       ],
       "correct": 3,
-      "explanation": "কোডের উদ্দেশ্য ভবনের নকশা, নির্মাণ ও উপকরণের ন্যূনতম মান নির্ধারণ করে জীবন, স্বাস্থ্য ও সম্পদ রক্ষা করা।"
+      "explanation": "সঠিক উত্তর: PM orders comprehensive preparations for earthquake risks।"
      }
     ],
     "written_prep": {
@@ -1806,28 +1564,6 @@
       "antonyms": [
        "violation"
       ]
-     },
-     {
-      "word": "rescue",
-      "meaning_bn": "উদ্ধার; রক্ষা করা",
-      "example": "Officials were told to improve emergency rescue capacity.",
-      "synonyms": [
-       "saving"
-      ],
-      "antonyms": [
-       "abandonment"
-      ]
-     },
-     {
-      "word": "retrofit",
-      "meaning_bn": "পুরনো ভবনে সংস্কার করে শক্তিশালী করা",
-      "example": "Old buildings should be retrofitted to resist earthquakes.",
-      "synonyms": [
-       "strengthen"
-      ],
-      "antonyms": [
-       "demolition"
-      ]
      }
     ],
     "revision": {
@@ -1850,8 +1586,8 @@
       }
      ],
      "next_revision": [
-      "প্রথম বিএনবিসি কবে প্রণীত হয়?",
-      "বিএনবিসি ২০২০ কোন আইনের অধীনে প্রণীত?"
+      "Prime Minister also emphasised the safety of important establishments, including hospitals and educational institutions কী (2026-11-02 অনুযায়ী)?",
+      "এই খবরের মূল তথ্যগুলো সংক্ষেপে লেখো।"
      ]
     },
     "deep_prep": [
@@ -1861,7 +1597,8 @@
      "দুর্যোগ ব্যবস্থাপনা: প্রস্তুতি, সাড়া ও পুনরুদ্ধার",
      "ফায়ার সার্ভিস ও উদ্ধার ব্যবস্থা"
     ]
-   }
+   },
+   "image_url": ""
   },
   {
    "id": "CA07",
@@ -1889,27 +1626,17 @@
      "url": "https://www.thedailystar.net/news/bangladesh/news/eight-more-die-dengue-4313191"
     }
    ],
-   "one_liner": "At least six dengue patients died and 1,970 were hospitalised in 24 hours, taking the year's death toll to 433…",
+   "one_liner": "At least six dengue patients died and 1,970 were hospitalised in 24 hours, taking the year's death toll to 433 and cases to 138,899, the Directorate General of Health Services said.",
    "key_facts": [
     {
-     "label": "deaths in 24 hours",
-     "value": "6",
-     "original": "6 deaths in 24 hours"
-    },
-    {
-     "label": "hospitalised",
+     "label": "How many dengue patients were hospitalised in 24 hours?",
      "value": "1,970",
-     "original": "1,970 hospitalised"
+     "original": "At least six dengue patients died and 1,970 others were hospitalised in 24 hours till 8:00am today."
     },
     {
-     "label": "total deaths",
-     "value": "433",
-     "original": "total deaths 433"
-    },
-    {
-     "label": "total cases",
-     "value": "138,899",
-     "original": "total cases 138,899"
+     "label": "How many dengue patients?",
+     "value": "6,017",
+     "original": "Currently, 6,017 dengue patients are undergoing treatment at different hospitals across the country."
     }
    ],
    "what_happened": [
@@ -1928,12 +1655,12 @@
    ],
    "recall_cards": [
     {
-     "cloze": "At least six dengue patients died and ______ were hospitalised in 24 hours, taking the year's death toll to 433 and cases to 138,899, the Directorate General of Health Services said.",
+     "cloze": "At least six dengue patients died and ______ others were hospitalised in 24 hours.",
      "answer": "1,970"
     },
     {
-     "cloze": "A day earlier, eight more patients had died and ______ were hospitalised, with 6,114 patients under treatment across the country.",
-     "answer": "1,929"
+     "cloze": "Currently, ______ dengue patients are undergoing treatment at different hospitals across the country.",
+     "answer": "6,017"
     }
    ],
    "keywords": [
@@ -1945,8 +1672,8 @@
    "detail": "At least six dengue patients died and 1,970 were hospitalised in 24 hours, taking the year's death toll to 433 and cases to 138,899, the Directorate General of Health Services said. Three deaths were reported in Dhaka division, two in Mymensingh and one in Sylhet. A day earlier, eight more patients had died and 1,929 were hospitalised, with 6,114 patients under treatment across the country.",
    "learning_module": {
     "hero": {
-     "figure": "৪৩৩",
-     "label": "২০২৬ সালে ডেঙ্গুতে মোট মৃত্যু (২ নভেম্বর পর্যন্ত)"
+     "figure": "১,৯৭০",
+     "label": "হাসপাতালে ভর্তি"
     },
     "news_summary": {
      "text": "২৪ ঘণ্টায় অন্তত ছয়জন ডেঙ্গু রোগী মারা গেছেন এবং ১,৯৭০ জন হাসপাতালে ভর্তি হয়েছেন; এতে বছরের মৃত্যু ৪৩৩ ও মোট আক্রান্ত ১,৩৮,৮৯৯ জনে দাঁড়িয়েছে বলে জানিয়েছে স্বাস্থ্য অধিদপ্তর (ডিজিএইচএস)। তিনজন মারা গেছেন ঢাকা বিভাগে, দুজন ময়মনসিংহে ও একজন সিলেটে। আগের দিন আরও আটজন মারা যান ও ১,৯২৯ জন ভর্তি হন। সূত্র: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬।",
@@ -1958,29 +1685,23 @@
     },
     "verified_facts": [
      {
-      "fact": "২৪ ঘণ্টায় ৬ জনের মৃত্যু, ১,৯৭০ জন হাসপাতালে ভর্তি",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
+      "label": "২৪ ঘণ্টায় হাসপাতালে ভর্তি কত?",
+      "value": "১,৯৭০ জন",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "The Daily Star"
      },
      {
-      "fact": "বছরের মোট মৃত্যু ৪৩৩, মোট আক্রান্ত ১,৩৮,৮৯৯",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "ঢাকা বিভাগে ৩, ময়মনসিংহে ২ ও সিলেটে ১ জনের মৃত্যু",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "আগের দিন ৮ জনের মৃত্যু, ১,৯২৯ জন ভর্তি; তখন মোট মৃত্যু ছিল ৪২৭",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "তথ্যের উৎস: স্বাস্থ্য অধিদপ্তর (ডিজিএইচএস)",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
+      "label": "কতজন ডেঙ্গু রোগী?",
+      "value": "৬,০১৭",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "The Daily Star"
      }
     ],
     "topic_gk": {
      "distinctions": [
-      "ডেঙ্গু বনাম ম্যালেরিয়া: ডেঙ্গু ছড়ায় দিনের বেলা কামড়ানো এডিস মশায়; ম্যালেরিয়া ছড়ায় রাতে কামড়ানো অ্যানোফিলিস মশায়। দুটি আলাদা রোগ, আলাদা মশা।"
+      {
+       "text": "ডেঙ্গু বনাম ম্যালেরিয়া: ডেঙ্গু ছড়ায় দিনের বেলা কামড়ানো এডিস মশায়; ম্যালেরিয়া ছড়ায় রাতে কামড়ানো অ্যানোফিলিস মশায়। দুটি আলাদা রোগ, আলাদা মশা।"
+      }
      ],
      "facts": [
       "ডেঙ্গু একটি ভাইরাসজনিত রোগ; ছড়ায় এডিস মশার (বিশেষ করে এডিস ইজিপ্টি) কামড়ে।",
@@ -2019,48 +1740,48 @@
     ],
     "mcq_practice": [
      {
-      "question": "২ নভেম্বর ২০২৬ পর্যন্ত ২০২৬ সালে ডেঙ্গুতে মোট কতজনের মৃত্যু হয়?",
+      "question": "At least six dengue patients died and ______ others were hospitalised in 24 hours till 8:00am today. — Which number goes in the blank?",
       "options": [
-       "১,৯৭০ জন",
-       "৪২৭ জন",
-       "৪৩৩ জন",
-       "১,৩৮,৮৯৯ জন"
-      ],
-      "correct": 2,
-      "explanation": "মোট মৃত্যু ৪৩৩; ৪২৭ ছিল আগের দিনের সংখ্যা, ১,৯৭০ ছিল ২৪ ঘণ্টায় ভর্তি।"
-     },
-     {
-      "question": "২৪ ঘণ্টায় কতজন ডেঙ্গু রোগী হাসপাতালে ভর্তি হন?",
-      "options": [
-       "১,৯৭০ জন",
-       "১,৯২৯ জন",
-       "৪৩৩ জন",
-       "৬,০১৭ জন"
-      ],
-      "correct": 0,
-      "explanation": "২৪ ঘণ্টায় ১,৯৭০ জন ভর্তি হন; ১,৯২৯ জন ছিল আগের দিনের সংখ্যা।"
-     },
-     {
-      "question": "ডেঙ্গু কোন মশার কামড়ে ছড়ায়?",
-      "options": [
-       "অ্যানোফিলিস মশা",
-       "কিউলেক্স মশা",
-       "মাছি",
-       "এডিস মশা"
+       "১,৯০০",
+       "২,১০০",
+       "২,২০০",
+       "১,৯৭০"
       ],
       "correct": 3,
-      "explanation": "ডেঙ্গু ছড়ায় এডিস মশার (বিশেষ করে এডিস ইজিপ্টি) কামড়ে।"
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
      },
      {
-      "question": "ডেঙ্গুর লক্ষণ সাধারণত কামড়ের কত দিন পর দেখা দেয়?",
+      "question": "Currently, ______ dengue patients are undergoing treatment at different hospitals across the country. — Which number goes in the blank?",
       "options": [
-       "১–২ দিন",
-       "৪–১০ দিন",
-       "৩০ দিন",
-       "৬ মাস"
+       "৫,৯০০",
+       "৬,০১৭",
+       "৬,১০০",
+       "৬,২০০"
       ],
       "correct": 1,
-      "explanation": "ডেঙ্গুর লক্ষণ সাধারণত কামড়ের ৪–১০ দিন পর দেখা দেয়।"
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+     },
+     {
+      "question": "At least six dengue patients died and 1,970 others were hospitalised in ______ hours till 8:00am today. — শূন্যস্থানে কত বসবে?",
+      "options": [
+       "১,৯৭০",
+       "৬,০১৭",
+       "২৪",
+       "২১.৬"
+      ],
+      "correct": 2,
+      "explanation": "সঠিক উত্তর: ২৪। উৎসের উদ্ধৃতি: At least six dengue patients died and 1,970 others were hospitalised in 24 hours till 8:00am today."
+     },
+     {
+      "question": "এই খবরটি কোন তারিখে প্রকাশিত হয়েছে?",
+      "options": [
+       "২ নভেম্বর ২০২৬",
+       "৩ নভেম্বর ২০২৬",
+       "১ নভেম্বর ২০২৬",
+       "৪ নভেম্বর ২০২৬"
+      ],
+      "correct": 0,
+      "explanation": "সঠিক উত্তর: ২ নভেম্বর ২০২৬।"
      }
     ],
     "written_prep": {
@@ -2081,63 +1802,7 @@
       ]
      }
     },
-    "vocabulary": [
-     {
-      "word": "outbreak",
-      "meaning_bn": "প্রাদুর্ভাব; হঠাৎ ছড়িয়ে পড়া",
-      "example": "The dengue outbreak continued into November.",
-      "synonyms": [
-       "epidemic"
-      ],
-      "antonyms": [
-       "containment"
-      ]
-     },
-     {
-      "word": "hospitalised",
-      "meaning_bn": "হাসপাতালে ভর্তি",
-      "example": "1,970 patients were hospitalised in 24 hours.",
-      "synonyms": [
-       "admitted"
-      ],
-      "antonyms": [
-       "discharged"
-      ]
-     },
-     {
-      "word": "vector",
-      "meaning_bn": "রোগবাহক (পতঙ্গ)",
-      "example": "Dengue is spread by the Aedes mosquito, the vector of the virus.",
-      "synonyms": [
-       "carrier"
-      ],
-      "antonyms": [
-       "prophylactic"
-      ]
-     },
-     {
-      "word": "symptom",
-      "meaning_bn": "উপসর্গ; লক্ষণ",
-      "example": "High fever and body aches are common dengue symptoms.",
-      "synonyms": [
-       "sign"
-      ],
-      "antonyms": [
-       "recovery"
-      ]
-     },
-     {
-      "word": "epidemic",
-      "meaning_bn": "মহামারি; ব্যাপক প্রাদুর্ভাব",
-      "example": "Dengue is Bangladesh's recurring public-health emergency.",
-      "synonyms": [
-       "outbreak"
-      ],
-      "antonyms": [
-       "containment"
-      ]
-     }
-    ],
+    "vocabulary": [],
     "revision": {
      "flashcards": [
       {
@@ -2158,8 +1823,8 @@
       }
      ],
      "next_revision": [
-      "২৪ ঘণ্টায় কতজন ভর্তি হয়েছিলেন?",
-      "ডেঙ্গুর সতর্ক সংকেতগুলো কী কী?"
+      "এই খবরের মূল তথ্যগুলো সংক্ষেপে লেখো।",
+      "এই খবরের প্রভাব ও তাৎপর্য বিশ্লেষণ করো।"
      ]
     },
     "deep_prep": [
@@ -2169,7 +1834,8 @@
      "বাংলাদেশে জনস্বাস্থ্য সংকট ব্যবস্থাপনা",
      "স্বাস্থ্য বাতায়ন (১৬২৬৩) ও জরুরি সেবা ৯৯৯"
     ]
-   }
+   },
+   "image_url": ""
   },
   {
    "id": "CA08",
@@ -2191,27 +1857,17 @@
      "url": "https://www.thedailystar.net/news/crime-justice/news/acc-approves-three-cases-against-salman-son-shayan-over-alleged-tk-1121cr-embezzlement-4313846"
     }
    ],
-   "one_liner": "The Anti-Corruption Commission approved three cases against former prime minister Sheikh Hasina's adviser Salman F Rahman, his son Ahmed Shayan…",
+   "one_liner": "The Anti-Corruption Commission approved three cases against former prime minister Sheikh Hasina's adviser Salman F Rahman, his son Ahmed Shayan Fazlur Rahman and 35 others over the alleged embezzlement and laundering of Tk 1,121.49 crore from Janata Bank through fake import and export transactions.",
    "key_facts": [
     {
-     "label": "crore",
-     "value": "Tk 1,121.49",
-     "original": "Tk 1,121.49 crore"
+     "label": "How many others?",
+     "value": "35",
+     "original": "Anti-Corruption Commission (ACC) has approved three cases against ousted prime minister Sheikh Hasina's adviser Salman F Rahman, his son Ahmed Shayan Fazlur Rahman and 35 others over the alleged embezzlement and laundering of Tk 1,121.49 crore obtained from Janata Bank through fake import and export transactions."
     },
     {
-     "label": "accused in total across the cases",
-     "value": "37",
-     "original": "37 accused in total across the cases"
-    },
-    {
-     "label": "Amount",
-     "value": "Tk 1,121.49 crore allegedly embezzled and laundered",
-     "original": "Amount: Tk 1,121.49 crore allegedly embezzled and laundered"
-    },
-    {
-     "label": "Tk 563.16 crore",
-     "value": "companies: Springful Apparels (Tk 141.28 crore), Urban Fashions (Tk 417.04 crore), Midwest Garments",
-     "original": "companies: Springful Apparels (Tk 141.28 crore), Urban Fashions (Tk 417.04 crore), Midwest Garments (Tk 563.16 crore)"
+     "label": "How much was allegedly embezzled through the three companies?",
+     "value": "Tk 1,121.49 crore",
+     "original": "According to the commission, the total amount allegedly embezzled through the three companies stands at Tk 1,121.49 crore."
     }
    ],
    "what_happened": [
@@ -2229,7 +1885,11 @@
    ],
    "recall_cards": [
     {
-     "cloze": "The Anti-Corruption Commission approved three cases against former prime minister Sheikh Hasina's adviser Salman F Rahman, his son Ahmed Shayan Fazlur Rahman and ______ others over the alleged embezzlement and laundering of Tk 1,121.49 crore from Janata Bank through fake import and export transactions.",
+     "cloze": "The ACC found alleged embezzlement of ______ through Springful Apparels, Tk 417.04 crore through Urban Fashions and Tk 563.16 crore through Midwest Garments.",
+     "answer": "Tk 141.28 crore"
+    },
+    {
+     "cloze": "The authorities approved ______ for the son Ahmed Shayan Fazlur Rahman.",
      "answer": "35"
     }
    ],
@@ -2243,8 +1903,8 @@
    "detail": "The Anti-Corruption Commission approved three cases against former prime minister Sheikh Hasina's adviser Salman F Rahman, his son Ahmed Shayan Fazlur Rahman and 35 others over the alleged embezzlement and laundering of Tk 1,121.49 crore from Janata Bank through fake import and export transactions. The ACC said loans were taken in the names of three companies with no prior business experience, in collusion with bank officials.",
    "learning_module": {
     "hero": {
-     "figure": "১,১২১.৪৯ কোটি টাকা",
-     "label": "জনতা ব্যাংক থেকে আত্মসাতের অভিযোগ"
+     "figure": "৩৫",
+     "label": "অন্য অভিযুক্ত"
     },
     "news_summary": {
      "text": "দুর্নীতি দমন কমিশন (দুদক) সাবেক প্রধানমন্ত্রী শেখ হাসিনার উপদেষ্টা সালমান এফ রহমান, তাঁর ছেলে আহমেদ শায়ান ফজলুর রহমান ও আরও ৩৫ জনের বিরুদ্ধে তিনটি মামলা অনুমোদন করেছে। অভিযোগ, ভুয়া আমদানি-রপ্তানি লেনদেনের মাধ্যমে জনতা ব্যাংক থেকে ১,১২১.৪৯ কোটি টাকা আত্মসাৎ ও পাচার করা হয়েছে। দুদকের ভাষ্য, ব্যবসার কোনো পূর্ব অভিজ্ঞতা নেই এমন তিনটি কোম্পানির নামে ব্যাংক কর্মকর্তাদের যোগসাজশে ঋণ নেওয়া হয়। সূত্র: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬।",
@@ -2256,29 +1916,23 @@
     },
     "verified_facts": [
      {
-      "fact": "অভিযুক্ত অর্থ: ১,১২১.৪৯ কোটি টাকা আত্মসাৎ ও পাচারের অভিযোগ",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
+      "label": "অন্য অভিযুক্ত কতজন?",
+      "value": "৩৫",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "The Daily Star"
      },
      {
-      "fact": "তিনটি কোম্পানি: স্প্রিংফুল অ্যাপারেলস (১৪১.২৮ কোটি), আরবান ফ্যাশনস (৪১৭.০৪ কোটি), মিডওয়েস্ট গার্মেন্টস (৫৬৩.১৬ কোটি)",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "জনতা ব্যাংকের ঢাকা লোকাল অফিস থেকে ঋণ, যার মধ্যে রপ্তানি উন্নয়ন তহবিলের (ইডিএফ) সুবিধাও ছিল",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "মামলা তিনটি, মোট আসামি ৩৭ জন (প্রতিটিতে ২২, ২২ ও ২৫ জন)",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "সালমান এফ রহমান বেক্সিমকো গ্রুপের ভাইস চেয়ারম্যান",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
+      "label": "তিন কোম্পানির মাধ্যমে আত্মসাৎ কত?",
+      "value": "১,১২১.৪৯ কোটি টাকা",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "The Daily Star"
      }
     ],
     "topic_gk": {
      "distinctions": [
-      "আত্মসাৎ (embezzlement) বনাম অর্থ পাচার (money laundering): আত্মসাৎ মানে নিজের তত্ত্বাবধানে থাকা অর্থ চুরি করা; অর্থ পাচার মানে অবৈধ অর্থের উৎস গোপন করে তা বৈধ দেখানো। এই মামলায় দুটি অভিযোগই আছে।"
+      {
+       "text": "আত্মসাৎ (embezzlement) বনাম অর্থ পাচার (money laundering): আত্মসাৎ মানে নিজের তত্ত্বাবধানে থাকা অর্থ চুরি করা; অর্থ পাচার মানে অবৈধ অর্থের উৎস গোপন করে তা বৈধ দেখানো। এই মামলায় দুটি অভিযোগই আছে।"
+      }
      ],
      "facts": [
       "দুদক গঠিত হয় দুর্নীতি দমন কমিশন আইন, ২০০৪ অনুযায়ী; আইনটি জারি হয় ২০০৪ সালের ২৩ ফেব্রুয়ারি, কার্যকর হয় ২০০৪ সালের ৯ মে।",
@@ -2321,48 +1975,48 @@
     ],
     "mcq_practice": [
      {
-      "question": "জনতা ব্যাংক থেকে কত টাকা আত্মসাতের অভিযোগ উঠেছে?",
+      "question": "The ACC found alleged embezzlement of Tk ______ crore through Springful Apparels, Tk 417.04 crore through Urban Fashions and Tk 563.16 crore through Midwest Garments. — Which number goes in the blank?",
       "options": [
-       "৫৬৩ কোটি টাকা",
-       "১,১২১.৪৯ কোটি টাকা",
-       "৪৫ বিলিয়ন টাকা",
-       "১৪১ কোটি টাকা"
-      ],
-      "correct": 1,
-      "explanation": "দুদকের অভিযোগ ১,১২১.৪৯ কোটি টাকা আত্মসাৎ ও পাচারের; ৫৬৩ ও ১৪১ কোটি ছিল দুটি কোম্পানির অংশ।"
-     },
-     {
-      "question": "তিনটি কোম্পানির মধ্যে সবচেয়ে বেশি অর্থ কোনটির নামে নেওয়া হয়?",
-      "options": [
-       "স্প্রিংফুল অ্যাপারেলস",
-       "আরবান ফ্যাশনস",
-       "বেক্সিমকো গ্রুপ",
-       "মিডওয়েস্ট গার্মেন্টস"
-      ],
-      "correct": 3,
-      "explanation": "মিডওয়েস্ট গার্মেন্টসের নামে ৫৬৩.১৬ কোটি টাকা; আরবান ফ্যাশনস ৪১৭.০৪ কোটি, স্প্রিংফুল ১৪১.২৮ কোটি।"
-     },
-     {
-      "question": "দুদক কোন আইনে গঠিত হয়?",
-      "options": [
-       "দুর্নীতি দমন কমিশন আইন, ২০০৪",
-       "দুর্নীতি দমন আইন, ১৯৫৭",
-       "ব্যাংক কোম্পানি আইন, ১৯৯১",
-       "মানি লন্ডারিং প্রতিরোধ আইন, ২০১২"
-      ],
-      "correct": 0,
-      "explanation": "দুদক গঠিত হয় দুর্নীতি দমন কমিশন আইন, ২০০৪ অনুযায়ী; আইনটি কার্যকর হয় ২০০৪ সালের ৯ মে।"
-     },
-     {
-      "question": "দুদকে কতজন কমিশনার থাকেন (চেয়ারম্যানসহ)?",
-      "options": [
-       "একজন",
-       "পাঁচজন",
-       "তিনজন",
-       "সাতজন"
+       "১২৭.১৫ কোটি টাকা",
+       "১৫৫.৪১ কোটি টাকা",
+       "১৪১.২৮ কোটি টাকা",
+       "১৭৬.৬০ কোটি টাকা"
       ],
       "correct": 2,
-      "explanation": "দুদকে তিনজন কমিশনার থাকেন—একজন চেয়ারম্যান ও দুজন কমিশনার।"
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+     },
+     {
+      "question": "Anti-Corruption Commission (ACC) has approved three cases against ousted prime minister Sheikh Hasina's adviser Salman F Rahman, his son Ahmed Shayan Fazlur Rahman and ______ others over the alleged embezzlement and laundering of Tk 1,121.49 crore obtained from Janata Bank through fake import and export transactions. — Which number goes in the blank?",
+      "options": [
+       "২০",
+       "৪০",
+       "৬০",
+       "৩৫"
+      ],
+      "correct": 3,
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+     },
+     {
+      "question": "According to the commission, the total amount allegedly embezzled through the three companies stands at Tk ______ crore. — Which number goes in the blank?",
+      "options": [
+       "১,০০৯.৩৪ কোটি টাকা",
+       "১,১২১.৪৯ কোটি টাকা",
+       "১,২৩৩.৬৪ কোটি টাকা",
+       "১,৪০১.৮৬ কোটি টাকা"
+      ],
+      "correct": 1,
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+     },
+     {
+      "question": "The ACC found alleged embezzlement of Tk 141.28 crore through Springful Apparels, Tk ______ crore through Urban Fashions and Tk 563.16 crore through Midwest Garments. — শূন্যস্থানে কত বসবে?",
+      "options": [
+       "৪১৭.০৪ কোটি টাকা",
+       "১৪১.২৮ কোটি টাকা",
+       "১,১২১.৪৯ কোটি টাকা",
+       "৫৬৩.১৬ কোটি টাকা"
+      ],
+      "correct": 0,
+      "explanation": "সঠিক উত্তর: ৪১৭.০৪ কোটি টাকা। উৎসের উদ্ধৃতি: The ACC found alleged embezzlement of Tk 141.28 crore through Springful Apparels, Tk 417.04 crore through Urban Fashions and Tk 563.16 crore through Midwest Garments."
      }
     ],
     "written_prep": {
@@ -2394,50 +2048,6 @@
       "antonyms": [
        "restitution"
       ]
-     },
-     {
-      "word": "laundering",
-      "meaning_bn": "অর্থ পাচার; অবৈধ অর্থ বৈধ দেখানো",
-      "example": "Tk 1,121.49 crore was allegedly embezzled and laundered through fake transactions.",
-      "synonyms": [
-       "money laundering"
-      ],
-      "antonyms": [
-       "legitimate transfer"
-      ]
-     },
-     {
-      "word": "collusion",
-      "meaning_bn": "যোগসাজশ; গোপন আঁতাত",
-      "example": "Loans were taken in the names of three companies in collusion with bank officials.",
-      "synonyms": [
-       "conspiracy"
-      ],
-      "antonyms": [
-       "transparency"
-      ]
-     },
-     {
-      "word": "fraudulent",
-      "meaning_bn": "প্রতারণামূলক; জালিয়াতিপূর্ণ",
-      "example": "Fake import and export transactions were used to take the loans.",
-      "synonyms": [
-       "deceitful"
-      ],
-      "antonyms": [
-       "genuine"
-      ]
-     },
-     {
-      "word": "misappropriation",
-      "meaning_bn": "আত্মসাৎ; তহবিলের অপব্যবহার",
-      "example": "The ACC alleged misappropriation of bank funds through shell companies.",
-      "synonyms": [
-       "embezzlement"
-      ],
-      "antonyms": [
-       "restitution"
-      ]
      }
     ],
     "revision": {
@@ -2460,8 +2070,8 @@
       }
      ],
      "next_revision": [
-      "দুদকের চেয়ারম্যানসহ কতজন কমিশনার?",
-      "ইডিএফের পূর্ণরূপ কী?"
+      "According to the commission, the total amount allegedly embezzled through the three companies stands at Tk ______ crore. — Which number goes in the blank?",
+      "এই খবরের মূল তথ্যগুলো সংক্ষেপে লেখো।"
      ]
     },
     "deep_prep": [
@@ -2471,7 +2081,8 @@
      "ইডিএফ (Export Development Fund)",
      "ব্যাংক তদারকিতে বাংলাদেশ ব্যাংকের ভূমিকা"
     ]
-   }
+   },
+   "image_url": ""
   },
   {
    "id": "CA09",
@@ -2493,27 +2104,12 @@
      "url": "https://www.thedailystar.net/news/crime-justice/news/131-deadlines-missed-sagar-runi-families-still-wait-justice-4313496"
     }
    ],
-   "one_liner": "Investigators have failed to complete the probe into the murders of journalist Sagar Sarowar and Meherun Runi nearly 15 years…",
+   "one_liner": "Investigators have failed to complete the probe into the murders of journalist Sagar Sarowar and Meherun Runi nearly 15 years ago despite 131 deadlines for submitting the investigation report, leaving their families waiting for justice.",
    "key_facts": [
     {
-     "label": "deadlines missed",
-     "value": "131",
-     "original": "131 deadlines missed"
-    },
-    {
-     "label": "nearly years since the murders",
-     "value": "15",
-     "original": "nearly 15 years since the murders"
-    },
-    {
-     "label": "",
-     "value": "six more months granted to the task force",
-     "original": "six more months granted to the task force"
-    },
-    {
-     "label": "Victims",
-     "value": "journalist Sagar Sarowar and Meherun Runi, murdered in February 2012",
-     "original": "Victims: journalist Sagar Sarowar and Meherun Runi, murdered in February 2012"
+     "label": "When was this published?",
+     "value": "02 November 2026",
+     "original": "Published on 02 November 2026."
     }
    ],
    "what_happened": [
@@ -2532,12 +2128,12 @@
    ],
    "recall_cards": [
     {
-     "cloze": "Investigators have failed to complete the probe into the murders of journalist Sagar Sarowar and Meherun Runi nearly ______ years ago despite 131 deadlines for submitting the investigation report, leaving their families waiting for justice.",
-     "answer": "15"
+     "cloze": "On September 30 this year, Dhaka Metropolitan Magistrate Ariful Islam set November ______ as the deadline for submitting the investigation report.",
+     "answer": "5"
     },
     {
-     "cloze": "The task force has been given another six months, but Sagar's ______-year-old mother Saleha Monir said no one from the team had contacted her, and the High Court has summoned the ICT prosecutor and the task force head.",
-     "answer": "74"
+     "cloze": "On October ______ 2024, a four-member task force was formed to investigate the case following a High Court order, with the head of the Police Bureau of Investigation (PBI) as its convener.",
+     "answer": "23,"
     }
    ],
    "keywords": [
@@ -2553,8 +2149,8 @@
    "detail": "Investigators have failed to complete the probe into the murders of journalist Sagar Sarowar and Meherun Runi nearly 15 years ago despite 131 deadlines for submitting the investigation report, leaving their families waiting for justice. The task force has been given another six months, but Sagar's 74-year-old mother Saleha Monir said no one from the team had contacted her, and the High Court has summoned the ICT prosecutor and the task force head.",
    "learning_module": {
     "hero": {
-     "figure": "১৩১",
-     "label": "তদন্ত প্রতিবেদন জমা দেওয়ার সময়সীমা মিস হয়েছে"
+     "figure": "২০২৬-১১-০২",
+     "label": "১৩১টি সময়সীমা পার হলেও অমীমাংসিত সাগর-রুনি তদন্ত"
     },
     "news_summary": {
      "text": "সাংবাদিক সাগর সারোয়ার ও মেহেরুন রুনি হত্যার প্রায় ১৫ বছর পরও তদন্ত শেষ হয়নি—তদন্ত প্রতিবেদন জমা দেওয়ার ১৩১টি সময়সীমা মিস হয়েছে। টাস্কফোর্সকে আরও ছয় মাস সময় দেওয়া হয়েছে, কিন্তু সাগরের ৭৪ বছর বয়সী মা সালেহা মনির বলেছেন, দলের কেউ তাঁর সঙ্গে যোগাযোগ করেনি। হাইকোর্ট আইসিটি প্রসিকিউটর ও টাস্কফোর্স প্রধানকে তলব করেছেন। সূত্র: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬।",
@@ -2566,28 +2162,10 @@
     },
     "verified_facts": [
      {
-      "fact": "ভুক্তভোগী: সাংবাদিক সাগর সারোয়ার ও মেহেরুন রুনি, ২০১২ সালের ফেব্রুয়ারিতে নিহত",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "তদন্ত প্রতিবেদন জমা দেওয়ার ১৩১টি সময়সীমা মিস হয়েছে (মোট ১৩২টি নির্ধারিত)",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "টাস্কফোর্সকে আরও ছয় মাস সময় দেওয়া হয়েছে",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "সাগরের মা সালেহা মনির (৭৪) বলেছেন, টাস্কফোর্সের কেউ তাঁর সঙ্গে যোগাযোগ করেনি",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "হাইকোর্ট আইসিটি প্রসিকিউটর তানভীর হাসান জোহা ও টাস্কফোর্স প্রধানকে তলব করেছেন",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "মামলা করেন রুনির ভাই নওশের আলম রোমান, শেরেবাংলা নগর থানায়",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
+      "label": "এটি কবে প্রকাশিত হয়েছে?",
+      "value": "২ নভেম্বর ২০২৬",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "The Daily Star"
      }
     ],
     "topic_gk": "যাচাই করা যায়নি — ফাঁকা রাখা হয়েছে",
@@ -2595,48 +2173,48 @@
     "extra_knowledge": "যাচাই করা যায়নি — ফাঁকা রাখা হয়েছে",
     "mcq_practice": [
      {
-      "question": "সাগর-রুনি তদন্ত প্রতিবেদন জমা দেওয়ার কতটি সময়সীমা মিস হয়েছে?",
+      "question": "On September 30 this year, Dhaka Metropolitan Magistrate Ariful Islam set November ______ as the deadline for submitting the investigation report, a police officer said. — Which number goes in the blank?",
       "options": [
-       "১৩১টি",
-       "১৫টি",
-       "১৩২টি",
-       "৬৬টি"
-      ],
-      "correct": 0,
-      "explanation": "তদন্ত প্রতিবেদন জমা দেওয়ার ১৩১টি সময়সীমা মিস হয়েছে; মোট ১৩২টি নির্ধারণ করা হয়েছিল।"
-     },
-     {
-      "question": "সাগর সারোয়ার ও মেহেরুন রুনি কবে খুন হন?",
-      "options": [
-       "২০১০ সালে",
-       "২০১১ সালে",
-       "২০১২ সালের ফেব্রুয়ারিতে",
-       "২০১৫ সালে"
-      ],
-      "correct": 2,
-      "explanation": "সাগর সারোয়ার ও মেহেরুন রুনি ২০১২ সালের ফেব্রুয়ারিতে খুন হন।"
-     },
-     {
-      "question": "তদন্ত টাস্কফোর্সকে আরও কত সময় দেওয়া হয়েছে?",
-      "options": [
-       "তিন মাস",
-       "ছয় মাস",
-       "এক বছর",
-       "এক মাস"
-      ],
-      "correct": 1,
-      "explanation": "তদন্ত টাস্কফোর্সকে আরও ছয় মাস সময় দেওয়া হয়েছে।"
-     },
-     {
-      "question": "সাগর-রুনি হত্যা মামলাটি কে করেন?",
-      "options": [
-       "সাগরের মা সালেহা মনির",
-       "সাগরের বাবা",
-       "রুনির স্বামী",
-       "রুনির ভাই নওশের আলম রোমান"
+       "৬",
+       "৭",
+       "৪",
+       "৫"
       ],
       "correct": 3,
-      "explanation": "মামলাটি করেন রুনির ভাই নওশের আলম রোমান, শেরেবাংলা নগর থানায়।"
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+     },
+     {
+      "question": "Whom should I turn to for justice?” At ______ Saleha Monir broke down in tears as she spoke of her son, journalist Sagar Sarowar, and daughter-in-law, Meherun Runi, who were murdered nearly 15 years ago. — Which number goes in the blank?",
+      "options": [
+       "৭৪",
+       "৬০",
+       "৮০",
+       "৯০"
+      ],
+      "correct": 0,
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+     },
+     {
+      "question": "On September ______ this year, Dhaka Metropolitan Magistrate Ariful Islam set November 5 as the deadline for submitting the investigation report, a police officer said. — শূন্যস্থানে কত বসবে?",
+      "options": [
+       "৫",
+       "৩০",
+       "৭৪",
+       "২৭"
+      ],
+      "correct": 1,
+      "explanation": "সঠিক উত্তর: ৩০। উৎসের উদ্ধৃতি: On September 30 this year, Dhaka Metropolitan Magistrate Ariful Islam set November 5 as the deadline for submitting the investigation report, a police officer said."
+     },
+     {
+      "question": "On October ______ 2024, a four-member task force was formed to investigate the case following a High Court order, with the head of the Police Bureau of Investigation (PBI) as its convener. — শূন্যস্থানে কত বসবে?",
+      "options": [
+       "৫",
+       "৭৪",
+       "২৩",
+       "২০.৭"
+      ],
+      "correct": 2,
+      "explanation": "সঠিক উত্তর: ২৩। উৎসের উদ্ধৃতি: On October 23, 2024, a four-member task force was formed to investigate the case following a High Court order, with the head of the Police Bureau of Investigation (PBI) as its convener."
      }
     ],
     "written_prep": {
@@ -2668,50 +2246,6 @@
       "antonyms": [
        "meeting a deadline"
       ]
-     },
-     {
-      "word": "investigation",
-      "meaning_bn": "তদন্ত; অনুসন্ধান",
-      "example": "Investigators failed to complete the probe into the murders of Sagar Sarowar and Meherun Runi.",
-      "synonyms": [
-       "inquiry"
-      ],
-      "antonyms": [
-       "cover-up"
-      ]
-     },
-     {
-      "word": "summon",
-      "meaning_bn": "তলব করা; হাজির হতে বলা",
-      "example": "The High Court summoned the ICT prosecutor and the task force head.",
-      "synonyms": [
-       "call upon"
-      ],
-      "antonyms": [
-       "dismiss"
-      ]
-     },
-     {
-      "word": "impunity",
-      "meaning_bn": "দায়মুক্তি; শাস্তি না পাওয়া",
-      "example": "The long delay raised fears of impunity in the Sagar-Runi case.",
-      "synonyms": [
-       "exemption from punishment"
-      ],
-      "antonyms": [
-       "accountability"
-      ]
-     },
-     {
-      "word": "probe",
-      "meaning_bn": "তদন্ত; অনুসন্ধান",
-      "example": "The Sagar-Runi probe is still unfinished after 131 missed deadlines.",
-      "synonyms": [
-       "investigation"
-      ],
-      "antonyms": [
-       "cover-up"
-      ]
      }
     ],
     "revision": {
@@ -2734,8 +2268,8 @@
       }
      ],
      "next_revision": [
-      "মামলাটি কোন থানায় করা হয়?",
-      "হাইকোর্ট কাদের তলব করেছেন?"
+      "Whom should I turn to for justice?” At ______ Saleha Monir broke down in tears as she spoke of her son, journalist Sagar Sarowar, and daughter-in-law, Meherun Runi, who were murdered nearly 15 years ago. — Which number goes in the blank?",
+      "এই খবরের মূল তথ্যগুলো সংক্ষেপে লেখো।"
      ]
     },
     "deep_prep": [
@@ -2745,7 +2279,8 @@
      "আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল (আইসিটি)",
      "সংবাদমাধ্যমের স্বাধীনতা ও গণতন্ত্র"
     ]
-   }
+   },
+   "image_url": ""
   },
   {
    "id": "CA10",
@@ -2767,27 +2302,12 @@
      "url": "https://www.thedailystar.net/news/crime-justice/news/ict-prosecution-submits-formal-charge-against-seven-al-leaders-4313591"
     }
    ],
-   "one_liner": "The prosecution submitted a formal charge to the International Crimes Tribunal against seven Awami League leaders over alleged crimes against…",
+   "one_liner": "The prosecution submitted a formal charge to the International Crimes Tribunal against seven Awami League leaders over alleged crimes against humanity during the July 2024 uprising.",
    "key_facts": [
     {
-     "label": "",
-     "value": "Seven accused",
-     "original": "Seven accused"
-    },
-    {
-     "label": "about dead",
-     "value": "1,400",
-     "original": "about 1,400 dead"
-    },
-    {
-     "label": "",
-     "value": "six in jail, one absconding",
-     "original": "six in jail, one absconding"
-    },
-    {
-     "label": "",
-     "value": "Formal charge submitted to the ICT registrar",
-     "original": "Formal charge submitted to the ICT registrar"
+     "label": "When was this published?",
+     "value": "02 November 2026",
+     "original": "Published on 02 November 2026."
     }
    ],
    "what_happened": [
@@ -2807,12 +2327,12 @@
    ],
    "recall_cards": [
     {
-     "cloze": "The prosecution submitted a formal charge to the International Crimes Tribunal against seven Awami League leaders over alleged crimes against humanity during the ______24 uprising.",
-     "answer": "July 20"
+     "cloze": "Referring to the UN report, Tamim said that at a meeting on July ______ 2024, Hasina instructed senior law enforcement officials to arrest protest leaders and protesters, kill them and hide their bodies.",
+     "answer": "19,"
     },
     {
-     "cloze": "The crackdown left around ______ protesters dead and 25,000 injured, the prosecution said.",
-     "answer": "1,400"
+     "cloze": "The prosecution has submitted a formal charge to the registrar's office of the International Crimes Tribunal (ICT) against seven Awami League leaders over alleged crimes against humanity during the July uprising in ______.",
+     "answer": "2024"
     }
    ],
    "keywords": [
@@ -2828,8 +2348,8 @@
    "detail": "The prosecution submitted a formal charge to the International Crimes Tribunal against seven Awami League leaders over alleged crimes against humanity during the July 2024 uprising. The accused include former ministers Amir Hossain Amu, Abdur Razzaque, Shahjahan Khan, Dipu Moni, Mirza Azam and Faruk Khan, and former energy adviser Taufiq-e-Elahi Chowdhury. Six are in jail; Mirza Azam is absconding. The crackdown left around 1,400 protesters dead and 25,000 injured, the prosecution said.",
    "learning_module": {
     "hero": {
-     "figure": "৭",
-     "label": "আনুষ্ঠানিক অভিযোগে অভিযুক্ত আওয়ামী লীগ নেতা"
+     "figure": "২০২৬-১১-০২",
+     "label": "সাত আওয়ামী লীগ নেতার বিরুদ্ধে আইসিটিতে আনুষ্ঠানিক অভিযোগ"
     },
     "news_summary": {
      "text": "আন্তর্জাতিক অপরাধ ট্রাইব্যুনালের (আইসিটি) প্রসিকিউশন জুলাই ২০২৪ অভ্যুত্থানের সময় মানবতাবিরোধী অপরাধের অভিযোগে সাতজন আওয়ামী লীগ নেতার বিরুদ্ধে আনুষ্ঠানিক অভিযোগ দাখিল করেছে। অভিযুক্তদের মধ্যে রয়েছেন সাবেক মন্ত্রী আমির হোসেন আমু, আবদুর রাজ্জাক, শাহজাহান খান, দীপু মনি, মির্জা আজম ও ফারুক খান এবং সাবেক জ্বালানি উপদেষ্টা তৌফিক-ই-ইলাহী চৌধুরী। ছয়জন কারাগারে; মির্জা আজম পলাতক। প্রসিকিউশনের ভাষ্য, দমন-পীড়নে প্রায় ১,৪০০ বিক্ষোভকারী নিহত ও ২৫,০০০ আহত হন। সূত্র: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬।",
@@ -2841,29 +2361,17 @@
     },
     "verified_facts": [
      {
-      "fact": "আইসিটি রেজিস্ট্রারের কাছে সাতজন আওয়ামী লীগ নেতার বিরুদ্ধে আনুষ্ঠানিক অভিযোগ দাখিল করা হয়",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "অভিযুক্ত: আমির হোসেন আমু, আবদুর রাজ্জাক, শাহজাহান খান, দীপু মনি, মির্জা আজম, ফারুক খান, তৌফিক-ই-ইলাহী চৌধুরী",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "ছয়জন কারাগারে, মির্জা আজম পলাতক",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "প্রসিকিউশনের ভাষ্য: দমন-পীড়নে প্রায় ১,৪০০ বিক্ষোভকারী নিহত ও ২৫,০০০ আহত",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "প্রমাণের মধ্যে রয়েছে জাতিসংঘের তথ্যানুসন্ধান প্রতিবেদন ও রেকর্ড করা কথোপকথন",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
+      "label": "এটি কবে প্রকাশিত হয়েছে?",
+      "value": "২ নভেম্বর ২০২৬",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "The Daily Star"
      }
     ],
     "topic_gk": {
      "distinctions": [
-      "মানবতাবিরোধী অপরাধ বনাম যুদ্ধাপরাধ বনাম গণহত্যা: মানবতাবিরোধী অপরাধ বেসামরিক জনগোষ্ঠীর বিরুদ্ধে ব্যাপক হামলা; যুদ্ধাপরাধ যুদ্ধের আইন লঙ্ঘন; গণহত্যা কোনো জাতিগত বা ধর্মীয় গোষ্ঠীকে ধ্বংসের উদ্দেশ্যে সংঘটিত অপরাধ। তিনটিই আইসিটি আইনের আওতায় পড়ে।"
+      {
+       "text": "মানবতাবিরোধী অপরাধ বনাম যুদ্ধাপরাধ বনাম গণহত্যা: মানবতাবিরোধী অপরাধ বেসামরিক জনগোষ্ঠীর বিরুদ্ধে ব্যাপক হামলা; যুদ্ধাপরাধ যুদ্ধের আইন লঙ্ঘন; গণহত্যা কোনো জাতিগত বা ধর্মীয় গোষ্ঠীকে ধ্বংসের উদ্দেশ্যে সংঘটিত অপরাধ। তিনটিই আইসিটি আইনের আওতায় পড়ে।"
+      }
      ],
      "facts": [
       "আন্তর্জাতিক অপরাধ (ট্রাইব্যুনাল) আইন, ১৯৭৩ (আইন নং ১৯) প্রণীত হয় ১৯৭৩ সালের ২০ জুলাই।",
@@ -2884,7 +2392,7 @@
       }
      ]
     },
-    "institutions": [],
+    "institutions": "যাচাই করা যায়নি — ফাঁকা রাখা হয়েছে",
     "extra_knowledge": [
      {
       "term": "আইসিটি আইনের ৩ ধারায় অপরাধগুলো",
@@ -2909,48 +2417,48 @@
     ],
     "mcq_practice": [
      {
-      "question": "জুলাই ২০২৪ অভ্যুত্থান নিয়ে আইসিটিতে কতজন আওয়ামী লীগ নেতার বিরুদ্ধে আনুষ্ঠানিক অভিযোগ দেওয়া হয়?",
+      "question": "Referring to the UN report, Tamim said that at a meeting on July ______ 2024, Hasina instructed senior law enforcement officials to arrest protest leaders and protesters, kill them and hide their bodies. — শূন্যস্থানে কত বসবে?",
       "options": [
-       "পাঁচজন",
-       "নয়জন",
-       "ছয়জন",
-       "সাতজন"
-      ],
-      "correct": 3,
-      "explanation": "সাতজন আওয়ামী লীগ নেতার বিরুদ্ধে আনুষ্ঠানিক অভিযোগ দেওয়া হয়; ছয়জন কারাগারে, মির্জা আজম পলাতক।"
-     },
-     {
-      "question": "সাত অভিযুক্তের মধ্যে কে পলাতক রয়েছেন?",
-      "options": [
-       "আমির হোসেন আমু",
-       "মির্জা আজম",
-       "দীপু মনি",
-       "ফারুক খান"
-      ],
-      "correct": 1,
-      "explanation": "মির্জা আজম পলাতক; বাকি ছয়জন কারাগারে রয়েছেন।"
-     },
-     {
-      "question": "আন্তর্জাতিক অপরাধ (ট্রাইব্যুনাল) আইন কবে প্রণীত হয়?",
-      "options": [
-       "১৯৭৩ সালের ২০ জুলাই",
-       "১৯৭২ সালের ১৬ ডিসেম্বর",
-       "২০১০ সালের ২৫ মার্চ",
-       "২০০৯ সালের ৬ জানুয়ারি"
-      ],
-      "correct": 0,
-      "explanation": "আন্তর্জাতিক অপরাধ (ট্রাইব্যুনাল) আইন, ১৯৭৩ (আইন নং ১৯) ১৯৭৩ সালের ২০ জুলাই প্রণীত হয়।"
-     },
-     {
-      "question": "আইসিটি আইনে 'মানবতাবিরোধী অপরাধ' বলতে কী বোঝায়?",
-      "options": [
-       "শুধু যুদ্ধের সময় সংঘটিত অপরাধ",
-       "শুধু সম্পত্তি ধ্বংস",
-       "বেসামরিক জনগোষ্ঠীর বিরুদ্ধে ব্যাপক হামলার অংশ হিসেবে হত্যা, নির্যাতন, ধর্ষণ, গুম",
-       "শুধু অর্থনৈতিক অপরাধ"
+       "১৭.১",
+       "২০.৯",
+       "১৯",
+       "২২.৮"
       ],
       "correct": 2,
-      "explanation": "মানবতাবিরোধী অপরাধে রয়েছে হত্যা, নির্যাতন, ধর্ষণ, গুম ও অন্যান্য অমানবিক কাজ—বেসামরিক জনগোষ্ঠীর বিরুদ্ধে ব্যাপক বা সুপরিকল্পিত হামলার অংশ হিসেবে।"
+      "explanation": "সঠিক উত্তর: ১৯। উৎসের উদ্ধৃতি: Referring to the UN report, Tamim said that at a meeting on July 19, 2024, Hasina instructed senior law enforcement officials to arrest protest leaders and protesters, kill them and hide their bodies."
+     },
+     {
+      "question": "prosecution has submitted a formal charge to the registrar's office of the International Crimes কী (2026-11-02 অনুযায়ী)?",
+      "options": [
+       "২৪",
+       "২০২৪",
+       "৩.৯৯ বিলিয়ন",
+       "৪.৪ %"
+      ],
+      "correct": 1,
+      "explanation": "সঠিক উত্তর: ২০২৪। উৎস: The prosecution has submitted a formal charge to the registrar's office of the International Crimes Tribunal (ICT) against seven Awami League leaders over alleged crimes against humanity during the Ju"
+     },
+     {
+      "question": "He said the then government had adopted the suppression of the movement as state কী (2026-11-02 অনুযায়ী)?",
+      "options": [
+       "২৪",
+       "৩.৯৯ বিলিয়ন",
+       "৪.৪ %",
+       "১৪"
+      ],
+      "correct": 3,
+      "explanation": "সঠিক উত্তর: ১৪। উৎস: He said the then government had adopted the suppression of the movement as state policy, while the Awami League and the 14-party alliance had taken political decisions to crush the uprising."
+     },
+     {
+      "question": "accused are former ministers Amir Hossain Amu, Abdur Razzaque, Shahjahan Khan, Dipu Moni, Mirza কী (2026-11-02 অনুযায়ী)?",
+      "options": [
+       "The accused are former ministers Amir Hossain Amu, Abdur Razzaque, Shahjahan Khan, Dipu Moni, Mirza Azam and Faruk Khan, and former prime minister Sheikh Hasina's energy adviser Taufiq-e-Elahi Chowdhury.",
+       "Police detained two people from the Narsinghpur area for allegedly attacking police during today's clashes.",
+       "Workers also gathered in front of an Ananta Group factory before moving towards a Ha-Meem Group factory, where some threw bricks and stones at police.",
+       "Tension escalated as protesters attempted twice to block the Nabinagar-Chandra highway in the Kabirpur area, disrupting traffic."
+      ],
+      "correct": 0,
+      "explanation": "সঠিক উত্তর: The accused are former ministers Amir Hossain Amu, Abdur Razzaque, Shahjahan Khan, Dipu Moni, Mirza Azam and Faruk Khan, and former prime minister Sheikh Hasina's energy adviser Taufiq-e-Elahi Chowdhury.। উৎস: The accused are former ministers Amir Hossain Amu, Abdur Razzaque, Shahjahan Khan, Dipu Moni, Mirza Azam and Faruk Khan, and former prime minister Sheikh Hasina's energy adviser Taufiq-e-Elahi Chowdhu"
      }
     ],
     "written_prep": {
@@ -2993,39 +2501,6 @@
       "antonyms": [
        "tolerance"
       ]
-     },
-     {
-      "word": "tribunal",
-      "meaning_bn": "ট্রাইব্যুনাল; বিশেষ আদালত",
-      "example": "The prosecution submitted a formal charge to the International Crimes Tribunal.",
-      "synonyms": [
-       "court"
-      ],
-      "antonyms": [
-       "settlement"
-      ]
-     },
-     {
-      "word": "prosecution",
-      "meaning_bn": "রাষ্ট্রপক্ষ; অভিযোজন",
-      "example": "The ICT prosecution submitted the formal charge.",
-      "synonyms": [
-       "the prosecuting side"
-      ],
-      "antonyms": [
-       "defence"
-      ]
-     },
-     {
-      "word": "charge",
-      "meaning_bn": "অভিযোগ; আনুষ্ঠানিক অভিযোগপত্র",
-      "example": "Seven leaders face a formal charge of crimes against humanity.",
-      "synonyms": [
-       "accusation"
-      ],
-      "antonyms": [
-       "acquittal"
-      ]
      }
     ],
     "revision": {
@@ -3048,8 +2523,8 @@
       }
      ],
      "next_revision": [
-      "আইসিটি আইনে কোন কোন অপরাধ বিচার করা যায়?",
-      "প্রথম ট্রাইব্যুনাল কবে গঠিত হয়?"
+      "Six of them are currently in jail, while Mirza Azam remains absconding, the prosecution কী (2026-11-02 অনুযায়ী)?",
+      "এই খবরের মূল তথ্যগুলো সংক্ষেপে লেখো।"
      ]
     },
     "deep_prep": [
@@ -3059,7 +2534,8 @@
      "রোম সংবিধি ও আন্তর্জাতিক অপরাধ আদালত (আইসিসি)",
      "আনুষ্ঠানিক অভিযোগ (ফরমাল চার্জ) প্রক্রিয়া"
     ]
-   }
+   },
+   "image_url": ""
   },
   {
    "id": "CA11",
@@ -3087,27 +2563,12 @@
      "url": "https://www.thedailystar.net/business/economy/news/4000mw-rooftop-solar-ambition-demands-2b-fund-4313141"
     }
    ],
-   "one_liner": "The Cabinet approved the draft Special Solar Power Installation Act, 2026, to turn the Special Solar Power Ordinance into law…",
+   "one_liner": "The Cabinet approved the draft Special Solar Power Installation Act, 2026, to turn the Special Solar Power Ordinance into law and speed up solar installations, subject to vetting by the Legislative Division.",
    "key_facts": [
     {
-     "label": "MW rooftop solar target",
-     "value": "4,000",
-     "original": "4,000MW rooftop solar target"
-    },
-    {
-     "label": "about needed",
-     "value": "$2 billion",
-     "original": "about $2 billion needed"
-    },
-    {
-     "label": "per kWh buyback rate",
-     "value": "Tk 10.50",
-     "original": "Tk 10.50 per kWh buyback rate"
-    },
-    {
-     "label": "in principle and final",
-     "value": "Draft Special Solar Power Installation Act, 2026 approved by Cabinet",
-     "original": "Draft Special Solar Power Installation Act, 2026 approved by Cabinet (in principle and final)"
+     "label": "When was this published?",
+     "value": "02 November 2026",
+     "original": "Published on 02 November 2026."
     }
    ],
    "what_happened": [
@@ -3126,12 +2587,12 @@
    ],
    "recall_cards": [
     {
-     "cloze": "The Cabinet approved the draft Special Solar Power Installation Act, ______ to turn the Special Solar Power Ordinance into law and speed up solar installations, subject to vetting by the Legislative Division.",
-     "answer": "2026,"
+     "cloze": "Cabinet members attend a meeting chaired by Prime Minister Tarique Rahman at the Bangladesh Secretariat in Dhaka on Monday (______ November), where the Cabinet approved the draft Special Solar Power Installation Act, 2026.",
+     "answer": "2"
     },
     {
-     "cloze": "Separately, energy specialists said Bangladesh needs about $______ billion to install 4,000MW of rooftop solar within a year, with households needing stronger incentives as the grid buys surplus power at Tk 10.50 per unit.",
-     "answer": "2"
+     "cloze": "The draft law was placed to turn the Special Solar Power Ordinance, ______ already promulgated, into an act.",
+     "answer": "2026,"
     }
    ],
    "keywords": [
@@ -3147,8 +2608,8 @@
    "detail": "The Cabinet approved the draft Special Solar Power Installation Act, 2026, to turn the Special Solar Power Ordinance into law and speed up solar installations, subject to vetting by the Legislative Division. Separately, energy specialists said Bangladesh needs about $2 billion to install 4,000MW of rooftop solar within a year, with households needing stronger incentives as the grid buys surplus power at Tk 10.50 per unit.",
    "learning_module": {
     "hero": {
-     "figure": "৪,০০০ মেগাওয়াট",
-     "label": "এক বছরে ছাদ-সৌর স্থাপনের লক্ষ্য"
+     "figure": "২০২৬-১১-০২",
+     "label": "মন্ত্রিসভায় সৌর আইন অনুমোদন, ৪,০০০ মেগাওয়াট ছাদ-সৌর লক্ষ্যে ২ বিলিয়ন ডলার লাগবে"
     },
     "news_summary": {
      "text": "মন্ত্রিসভা বিশেষ সৌরবিদ্যুৎ স্থাপনা অধ্যাদেশকে আইনে রূপ দিতে 'বিশেষ সৌরবিদ্যুৎ স্থাপনা আইন, ২০২৬'-এর খসড়া অনুমোদন করেছে। অন্যদিকে জ্বালানি বিশেষজ্ঞরা জানিয়েছেন, এক বছরে ৪,০০০ মেগাওয়াট ছাদ-সৌর বসাতে প্রায় ২ বিলিয়ন ডলার লাগবে; গৃহস্থালিকে বাড়তি প্রণোদনা দিতে হবে, কারণ গ্রিড উদ্বৃত্ত বিদ্যুৎ প্রতি ইউনিট ১০.৫০ টাকায় কিনছে। সূত্র: দ্য বিজনেস স্ট্যান্ডার্ড ও দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬।",
@@ -3160,29 +2621,17 @@
     },
     "verified_facts": [
      {
-      "fact": "মন্ত্রিসভা 'বিশেষ সৌরবিদ্যুৎ স্থাপনা আইন, ২০২৬'-এর খসড়া অনুমোদন করেছে (নীতিগত ও চূড়ান্ত)",
-      "source": "সংবাদ: দ্য বিজনেস স্ট্যান্ডার্ড, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "আইনটি বিশেষ সৌরবিদ্যুৎ স্থাপনা অধ্যাদেশ, ২০২৬-কে আইনে রূপ দেবে; সংবিধানের ৯৩(১) অনুচ্ছেদের অধীনে অধ্যাদেশ জারি হয়েছিল",
-      "source": "সংবাদ: দ্য বিজনেস স্ট্যান্ডার্ড, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "ছাদ-সৌর লক্ষ্য: এক বছরে ৪,০০০ মেগাওয়াট",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "বিনিয়োগ প্রয়োজন: প্রায় ২ বিলিয়ন ডলার",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "গ্রিড উদ্বৃত্ত বিদ্যুৎ কেনে প্রতি কিলোওয়াট-ঘণ্টা ১০.৫০ টাকায়",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
+      "label": "এটি কবে প্রকাশিত হয়েছে?",
+      "value": "২ নভেম্বর ২০২৬",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "The Business Standard"
      }
     ],
     "topic_gk": {
      "distinctions": [
-      "ছাদের সৌর বনাম সৌর পার্ক: ছাদের সৌর হয় ভবনের ছাদে, ছোট পরিসরে, ভোক্তার নিজের ব্যবহারের জন্য; সৌর পার্ক হয় বড় জমিতে, ইউটিলিটি-পর্যায়ে, গ্রিডে বিদ্যুৎ সরবরাহের জন্য।"
+      {
+       "text": "ছাদের সৌর বনাম সৌর পার্ক: ছাদের সৌর হয় ভবনের ছাদে, ছোট পরিসরে, ভোক্তার নিজের ব্যবহারের জন্য; সৌর পার্ক হয় বড় জমিতে, ইউটিলিটি-পর্যায়ে, গ্রিডে বিদ্যুৎ সরবরাহের জন্য।"
+      }
      ],
      "facts": [
       "নবায়নযোগ্য জ্বালানি নীতি ২০২৫-এর লক্ষ্য: ২০৩০ সালের মধ্যে মোট বিদ্যুৎ চাহিদার ২০ শতাংশ ও ২০৪০ সালের মধ্যে ৩০ শতাংশ নবায়নযোগ্য উৎস থেকে মেটানো।",
@@ -3229,48 +2678,48 @@
     ],
     "mcq_practice": [
      {
-      "question": "বাংলাদেশের ছাদ-সৌর স্থাপনের লক্ষ্য কত?",
+      "question": "He said the Special Solar Power Ordinance, 2026, was promulgated under Article ______(1) of the Constitution to expedite the expansion of special solar power installation activities. — শূন্যস্থানে কত বসবে?",
       "options": [
-       "৪,০০০ মেগাওয়াট",
-       "২,০০০ মেগাওয়াট",
-       "১০,০০০ মেগাওয়াট",
-       "৪০০ মেগাওয়াট"
-      ],
-      "correct": 0,
-      "explanation": "ছাদ-সৌর লক্ষ্য এক বছরে ৪,০০০ মেগাওয়াট; এতে প্রায় ২ বিলিয়ন ডলার বিনিয়োগ লাগবে।"
-     },
-     {
-      "question": "লক্ষ্য পূরণে কত বিনিয়োগ প্রয়োজন বলে জানানো হয়েছে?",
-      "options": [
-       "১ বিলিয়ন ডলার",
-       "৫ বিলিয়ন ডলার",
-       "প্রায় ২ বিলিয়ন ডলার",
-       "১০ বিলিয়ন ডলার"
+       "৮৩.৭",
+       "১০২.৩",
+       "৯৩",
+       "১১১.৬"
       ],
       "correct": 2,
-      "explanation": "৪,০০০ মেগাওয়াট ছাদ-সৌর স্থাপনে প্রায় ২ বিলিয়ন ডলার লাগবে বলে বিশেষজ্ঞরা জানান।"
+      "explanation": "সঠিক উত্তর: ৯৩। উৎসের উদ্ধৃতি: He said the Special Solar Power Ordinance, 2026, was promulgated under Article 93(1) of the Constitution to expedite the expansion of special solar power installation activities."
      },
      {
-      "question": "নবায়নযোগ্য জ্বালানি নীতি ২০২৫-এর ২০৩০ সালের লক্ষ্য কী?",
+      "question": "Explaining the rationale for the draft law, Nasimul Ghani said an ordinance promulgated under Article 93(1) of the Constitution must be placed before Parliament at its first meeting following the promulgation, as stipulated in Article 93(______). — শূন্যস্থানে কত বসবে?",
       "options": [
-       "২০৩০ সালের মধ্যে ১০ শতাংশ",
-       "২০৩০ সালের মধ্যে ২০ শতাংশ",
-       "২০৩০ সালের মধ্যে ৩০ শতাংশ",
-       "২০৪১ সালের মধ্যে ২০ শতাংশ"
+       "২",
+       "৯৩",
+       "১.৮",
+       "২.২"
       ],
-      "correct": 1,
-      "explanation": "নবায়নযোগ্য জ্বালানি নীতি ২০২৫-এর লক্ষ্য ২০৩০ সালের মধ্যে ২০ শতাংশ নবায়নযোগ্য জ্বালানি।"
+      "correct": 0,
+      "explanation": "সঠিক উত্তর: ২। উৎসের উদ্ধৃতি: Explaining the rationale for the draft law, Nasimul Ghani said an ordinance promulgated under Article 93(1) of the Constitution must be placed before Parliament at its first meeting following the prom"
      },
      {
-      "question": "নেট মিটারিং কীভাবে কাজ করে?",
+      "question": "approval came at the Cabinet meeting held at the Bangladesh Secretariat with Prime Minister কী (2026-11-02 অনুযায়ী)?",
       "options": [
-       "বিদ্যুৎ শুধু ব্যাটারিতে জমা হয়",
-       "বিদ্যুৎ বিনামূল্যে প্রতিবেশীকে দেওয়া হয়",
-       "বিদ্যুৎ উৎপাদন বন্ধ থাকে",
-       "অতিরিক্ত বিদ্যুৎ গ্রিডে যায় ও বিলে ছাড় পাওয়া যায়"
+       "Police detained two people from the Narsinghpur area for allegedly attacking police during today's clashes.",
+       "Workers also gathered in front of an Ananta Group factory before moving towards a Ha-Meem Group factory, where some threw bricks and stones at police.",
+       "Tension escalated as protesters attempted twice to block the Nabinagar-Chandra highway in the Kabirpur area, disrupting traffic.",
+       "The approval came at the Cabinet meeting held at the Bangladesh Secretariat with Prime Minister Tarique Rahman in the chair."
       ],
       "correct": 3,
-      "explanation": "নেট মিটারিংয়ে ছাদের সৌরবিদ্যুতের অতিরিক্ত অংশ গ্রিডে যায় এবং বিলে ছাড় পাওয়া যায়।"
+      "explanation": "সঠিক উত্তর: The approval came at the Cabinet meeting held at the Bangladesh Secretariat with Prime Minister Tarique Rahman in the chair.। উৎস: The approval came at the Cabinet meeting held at the Bangladesh Secretariat with Prime Minister Tarique Rahman in the chair."
+     },
+     {
+      "question": "The draft law was placed to turn the Special Solar Power Ordinance, ______ already promulgated, into an act. — শূন্যস্থানে কত বসবে?",
+      "options": [
+       "১,৮২৩.৪",
+       "২০২৬",
+       "২,২২৮.৬",
+       "২,৪৩১.২"
+      ],
+      "correct": 1,
+      "explanation": "সঠিক উত্তর: ২০২৬।"
      }
     ],
     "written_prep": {
@@ -3291,63 +2740,7 @@
       ]
      }
     },
-    "vocabulary": [
-     {
-      "word": "rooftop",
-      "meaning_bn": "ছাদের (উপরের)",
-      "example": "Bangladesh needs about $2 billion to install 4,000MW of rooftop solar within a year.",
-      "synonyms": [
-       "roof-mounted"
-      ],
-      "antonyms": [
-       "ground-mounted"
-      ]
-     },
-     {
-      "word": "renewable",
-      "meaning_bn": "নবায়নযোগ্য",
-      "example": "Renewable energy law and the rooftop solar target are energy-policy exam topics.",
-      "synonyms": [
-       "sustainable"
-      ],
-      "antonyms": [
-       "non-renewable"
-      ]
-     },
-     {
-      "word": "installation",
-      "meaning_bn": "স্থাপন; বসানো",
-      "example": "The Act aims to speed up solar installations.",
-      "synonyms": [
-       "setup"
-      ],
-      "antonyms": [
-       "removal"
-      ]
-     },
-     {
-      "word": "incentive",
-      "meaning_bn": "প্রণোদনা; উৎসাহ",
-      "example": "Households need stronger incentives to install rooftop solar.",
-      "synonyms": [
-       "encouragement"
-      ],
-      "antonyms": [
-       "disincentive"
-      ]
-     },
-     {
-      "word": "net metering",
-      "meaning_bn": "নেট মিটারিং; গ্রিডে উদ্বৃত্ত বিদ্যুৎ পাঠিয়ে বিলে ছাড় পাওয়া",
-      "example": "Under net metering, surplus rooftop power flows to the grid.",
-      "synonyms": [
-       "grid export billing"
-      ],
-      "antonyms": [
-       "standalone use"
-      ]
-     }
-    ],
+    "vocabulary": [],
     "revision": {
      "flashcards": [
       {
@@ -3368,8 +2761,8 @@
       }
      ],
      "next_revision": [
-      "স্রেডা কী?",
-      "জাতীয় ছাদ-সৌর কর্মসূচির লক্ষ্য কত মেগাওয়াট?"
+      "approval came at the Cabinet meeting held at the Bangladesh Secretariat with Prime Minister কী (2026-11-02 অনুযায়ী)?",
+      "এই খবরের মূল তথ্যগুলো সংক্ষেপে লেখো।"
      ]
     },
     "deep_prep": [
@@ -3379,7 +2772,8 @@
      "জাতীয় ছাদ-সৌর কর্মসূচি",
      "জলবায়ু লক্ষ্য ও বাংলাদেশের প্রতিশ্রুতি"
     ]
-   }
+   },
+   "image_url": ""
   },
   {
    "id": "CA12",
@@ -3404,24 +2798,19 @@
    "one_liner": "Short-term borrowing costs fell in September as liquidity eased, Bangladesh Bank's Money Market Dynamics report showed.",
    "key_facts": [
     {
-     "label": "end-September",
-     "value": "Call money 8.48 percent",
-     "original": "Call money 8.48 percent (end-September)"
+     "label": "By how much did the rate in the call money market fall?",
+     "value": "8.48 percent",
+     "original": "The weighted average interest rate in the call money market fell to 8.48 percent at the end of September from 9.25 percent at the beginning of the month, according to the Bangladesh Bank’s latest Money Market Dynamics report."
     },
     {
-     "label": "monthly average",
+     "label": "What is the monthly average?",
+     "value": "Around 8.90 percent",
+     "original": "Its monthly average stood at around 8.90 percent, compared with around 9.70 percent in July, and was about 105 basis points lower than in September 2025."
+    },
+    {
+     "label": "What is the monthly average rate?",
      "value": "8.86 percent",
-     "original": "monthly average 8.86 percent"
-    },
-    {
-     "label": "repo about",
-     "value": "8.90 percent",
-     "original": "repo about 8.90 percent"
-    },
-    {
-     "label": "seven-day share about",
-     "value": "50 percent",
-     "original": "seven-day share about 50 percent"
+     "original": "The monthly average rate stood at 8.86 percent, down from 9.68 percent in July and 118 basis points lower than in September last year."
     }
    ],
    "what_happened": [
@@ -3440,12 +2829,12 @@
    ],
    "recall_cards": [
     {
-     "cloze": "The weighted average call money rate fell to ______ percent at the end of September from 9.25 percent at the start, with the monthly average at 8.86 percent.",
-     "answer": "8.48"
+     "cloze": "The weighted average interest rate in the call money market fell to ______ at the end of September from 9.25 percent at the beginning of the month, according to the Bangladesh Bank’s latest Money Market Dynamics report.",
+     "answer": "8.48 percent"
     },
     {
-     "cloze": "The repo rate's monthly average was about ______ percent, and banks increasingly borrowed for seven days rather than overnight.",
-     "answer": "8.90"
+     "cloze": "Its monthly average stood at around ______, compared with around 9.70 percent in July, and was about 105 basis points lower than in September 2025.",
+     "answer": "8.90 percent"
     }
    ],
    "keywords": [
@@ -3461,8 +2850,8 @@
    "detail": "Short-term borrowing costs fell in September as liquidity eased, Bangladesh Bank's Money Market Dynamics report showed. The weighted average call money rate fell to 8.48 percent at the end of September from 9.25 percent at the start, with the monthly average at 8.86 percent. The repo rate's monthly average was about 8.90 percent, and banks increasingly borrowed for seven days rather than overnight.",
    "learning_module": {
     "hero": {
-     "figure": "৮.৪৮%",
-     "label": "সেপ্টেম্বর শেষে কল মানি হার (ওজনযুক্ত গড়)"
+     "figure": "৮.৪৮ শতাংশ",
+     "label": "কল মানি বাজার"
     },
     "news_summary": {
      "text": "বাংলাদেশ ব্যাংকের Money Market Dynamics প্রতিবেদন অনুযায়ী, সেপ্টেম্বরে তারল্য সহজ হওয়ায় স্বল্পমেয়াদি ধারের খরচ কমেছে। কল মানির ওজনযুক্ত গড় হার মাসের শুরুতে ৯.২৫ শতাংশ থেকে কমে মাস শেষে ৮.৪৮ শতাংশ হয়েছে; মাসিক গড় ছিল ৮.৮৬ শতাংশ। রেপো হারের মাসিক গড় ছিল প্রায় ৮.৯০ শতাংশ, আর ব্যাংকগুলো রাতারাতির বদলে বেশি করে সাত দিনের জন্য ধার নিচ্ছে। সূত্র: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬।",
@@ -3474,30 +2863,32 @@
     },
     "verified_facts": [
      {
-      "fact": "সেপ্টেম্বর শেষে কল মানি ওজনযুক্ত গড় হার ৮.৪৮ শতাংশ (মাসের শুরুতে ৯.২৫ শতাংশ)",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
+      "label": "কল মানি বাজার কত?",
+      "value": "৮.৪৮ শতাংশ",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "The Daily Star"
      },
      {
-      "fact": "কল মানির মাসিক গড় ৮.৮৬ শতাংশ (জুলাইয়ে ৯.৬৮ শতাংশ ছিল; গত বছরের সেপ্টেম্বরের চেয়ে ১১৮ বেসিস পয়েন্ট কম)",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
+      "label": "মাসিক গড় কত?",
+      "value": "প্রায় ৮.৯০ শতাংশ",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "The Daily Star"
      },
      {
-      "fact": "রেপোর মাসিক গড় প্রায় ৮.৯০ শতাংশ",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "সাত দিনের লেনদেন বাজারের প্রায় ৫০ শতাংশ (মে মাসে ছিল ৯ শতাংশ)",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "তথ্যের উৎস: বাংলাদেশ ব্যাংকের Money Market Dynamics প্রতিবেদন",
-      "source": "সংবাদ: দ্য ডেইলি স্টার, ২ নভেম্বর ২০২৬"
+      "label": "মাসিক গড় হার কত?",
+      "value": "৮.৮৬ শতাংশ",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "The Daily Star"
      }
     ],
     "topic_gk": {
      "distinctions": [
-      "কল মানি বনাম রেপো: কল মানি জামানত ছাড়া ধার; রেপোতে সরকারি ঋণপত্র জামানত হিসেবে দেওয়া হয়। দুটিই স্বল্পমেয়াদি, কিন্তু রেপো তুলনামূলক নিরাপদ বলে হার আলাদা হয়।",
-      "ওজনযুক্ত গড় হার (WAR) বনাম সাধারণ গড়: WAR-এ বড় লেনদেনের ওজন বেশি থাকে; তাই এটি বাজারের প্রকৃত হার ভালোভাবে দেখায়।"
+      {
+       "text": "কল মানি বনাম রেপো: কল মানি জামানত ছাড়া ধার; রেপোতে সরকারি ঋণপত্র জামানত হিসেবে দেওয়া হয়। দুটিই স্বল্পমেয়াদি, কিন্তু রেপো তুলনামূলক নিরাপদ বলে হার আলাদা হয়।"
+      },
+      {
+       "text": "ওজনযুক্ত গড় হার (WAR) বনাম সাধারণ গড়: WAR-এ বড় লেনদেনের ওজন বেশি থাকে; তাই এটি বাজারের প্রকৃত হার ভালোভাবে দেখায়।"
+      }
      ],
      "facts": [
       "অর্থবাজার ব্যাংক ও আর্থিক প্রতিষ্ঠানগুলোর মধ্যে স্বল্পমেয়াদি ধার-দেওয়া নেওয়ার জায়গা; এটি তারল্য ধরে রাখে ও মুদ্রানীতিকে কাজ করতে সাহায্য করে।",
@@ -3546,48 +2937,48 @@
     ],
     "mcq_practice": [
      {
-      "question": "সেপ্টেম্বর ২০২৬-এর শেষে কল মানি হার (ওজনযুক্ত গড়) কত ছিল?",
+      "question": "The weighted average interest rate in the call money market fell to ______ percent at the end of September from 9.25 percent at the beginning of the month, according to the Bangladesh Bank’s latest Money Market Dynamics report. — Which number goes in the blank?",
       "options": [
-       "৯.২৫ শতাংশ",
-       "৮.৮৬ শতাংশ",
-       "৮.৪৮ শতাংশ",
-       "৮.৯০ শতাংশ"
+       "৭.৬৩ %",
+       "৯.৩৩ %",
+       "৮.৪৮ %",
+       "১০.৬০ %"
       ],
       "correct": 2,
-      "explanation": "কল মানি হার সেপ্টেম্বরের শুরুতে ৯.২৫ শতাংশ থেকে কমে মাস শেষে ৮.৪৮ শতাংশ হয়।"
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
      },
      {
-      "question": "সেপ্টেম্বরে সাত দিনের লেনদেন বাজারের কত অংশ ছিল?",
+      "question": "Its monthly average stood at around ______ percent, compared with around 9.70 percent in July, and was about 105 basis points lower than in September 2025. — Which number goes in the blank?",
       "options": [
-       "প্রায় ৫০ শতাংশ",
-       "প্রায় ৯ শতাংশ",
-       "প্রায় ২৫ শতাংশ",
-       "প্রায় ৭৫ শতাংশ"
+       "৮.৯০ %",
+       "৮.০১ %",
+       "৯.৭৯ %",
+       "১১.১২ %"
       ],
       "correct": 0,
-      "explanation": "সাত দিনের লেনদেন বাজারের প্রায় ৫০ শতাংশ হয়; মে মাসে ছিল মাত্র ৯ শতাংশ।"
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
      },
      {
-      "question": "কল মানি বাজার কী ধরনের বাজার?",
+      "question": "The monthly average rate stood at ______ percent, down from 9.68 percent in July and 118 basis points lower than in September last year. — Which number goes in the blank?",
       "options": [
-       "জামানতযুক্ত দীর্ঘমেয়াদি বাজার",
-       "শেয়ারবাজার",
-       "বৈদেশিক মুদ্রার বাজার",
-       "জামানত ছাড়া স্বল্পমেয়াদি আন্তঃব্যাংক বাজার"
+       "৭.৯৭ %",
+       "৯.৭৫ %",
+       "১১.০৭ %",
+       "৮.৮৬ %"
       ],
       "correct": 3,
-      "explanation": "কল মানি বাজার অর্থবাজারের জামানত ছাড়া (uncollateralised) অংশ।"
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
      },
      {
-      "question": "অর্থবাজারের উপকরণগুলো সাধারণত কত দিনের মধ্যে মেয়াদোত্তীর্ণ হয়?",
+      "question": "share of transactions with a seven-day maturity rose to around in September from around কত (২ নভেম্বর ২০২৬ অনুযায়ী)?",
       "options": [
-       "পাঁচ বছরের মধ্যে",
-       "এক বছরের মধ্যে",
-       "দশ বছরের মধ্যে",
-       "ত্রিশ বছরের মধ্যে"
+       "৮.৪৮ %",
+       "৫০ %",
+       "৮.৯০ %",
+       "৮.৮৬ %"
       ],
       "correct": 1,
-      "explanation": "অর্থবাজারের উপকরণগুলো এক বছরের মধ্যে মেয়াদোত্তীর্ণ হয়; এগুলো অত্যন্ত তরল ও কম ঝুঁকির।"
+      "explanation": "সঠিক উত্তর: ৫০ %। উৎসের উদ্ধৃতি: The share of transactions with a seven-day maturity rose to around 50 percent in September from around 9 percent in May, overtaking overnight transactions."
      }
     ],
     "written_prep": {
@@ -3608,63 +2999,7 @@
       ]
      }
     },
-    "vocabulary": [
-     {
-      "word": "liquidity",
-      "meaning_bn": "তারল্য; নগদ অর্থের সহজলভ্যতা",
-      "example": "Short-term borrowing costs fell in September as liquidity eased.",
-      "synonyms": [
-       "cash availability"
-      ],
-      "antonyms": [
-       "illiquidity"
-      ]
-     },
-     {
-      "word": "repo",
-      "meaning_bn": "রেপো; জামানতের বিনিময়ে স্বল্পমেয়াদি ধার",
-      "example": "The repo rate's monthly average was about 8.90 percent.",
-      "synonyms": [
-       "repurchase agreement"
-      ],
-      "antonyms": [
-       "reverse repo"
-      ]
-     },
-     {
-      "word": "call money",
-      "meaning_bn": "কল মানি; স্বল্পমেয়াদি আন্তঃব্যাংক ধার",
-      "example": "The call money rate fell to 8.48 percent at the end of September.",
-      "synonyms": [
-       "overnight money"
-      ],
-      "antonyms": [
-       "term loan"
-      ]
-     },
-     {
-      "word": "tenor",
-      "meaning_bn": "মেয়াদ; ধারের সময়কাল",
-      "example": "Banks increasingly borrowed for seven days rather than overnight.",
-      "synonyms": [
-       "maturity period"
-      ],
-      "antonyms": [
-       "indefinite period"
-      ]
-     },
-     {
-      "word": "borrowing",
-      "meaning_bn": "ধার করা; ঋণ নেওয়া",
-      "example": "Banks borrowed for seven days rather than overnight.",
-      "synonyms": [
-       "loan-taking"
-      ],
-      "antonyms": [
-       "lending"
-      ]
-     }
-    ],
+    "vocabulary": [],
     "revision": {
      "flashcards": [
       {
@@ -3685,8 +3020,8 @@
       }
      ],
      "next_revision": [
-      "সাত দিনের লেনদেনের অংশ কত ছিল?",
-      "Money Market Dynamics কে প্রকাশ করে?"
+      "এই খবরের মূল তথ্যগুলো সংক্ষেপে লেখো।",
+      "এই খবরের প্রভাব ও তাৎপর্য বিশ্লেষণ করো।"
      ]
     },
     "deep_prep": [
@@ -3696,7 +3031,8 @@
      "তারল্য ও সুদের হার: সম্পর্ক",
      "মুদ্রানীতি বিভাগের Money Market Dynamics"
     ]
-   }
+   },
+   "image_url": ""
   },
   {
    "id": "CA13",
@@ -3718,27 +3054,12 @@
      "url": "https://en.prothomalo.com/international/americas/uksdxj47lr"
     }
    ],
-   "one_liner": "Donald Trump and the Democrats held their final rallies before the US midterm elections, with polls suggesting Democrats are near…",
+   "one_liner": "Donald Trump and the Democrats held their final rallies before the US midterm elections, with polls suggesting Democrats are near certain to win the House and have a real chance of taking the Senate.",
    "key_facts": [
     {
-     "label": "",
-     "value": "Midterms on 3 November 2026",
-     "original": "Midterms on 3 November 2026"
-    },
-    {
-     "label": "",
-     "value": "House and Senate at stake",
-     "original": "House and Senate at stake"
-    },
-    {
-     "label": "",
-     "value": "Midterm elections 3 November 2026",
-     "original": "Midterm elections 3 November 2026"
-    },
-    {
-     "label": "",
-     "value": "Trump closed at the Lincoln Memorial Reflecting Pool",
-     "original": "Trump closed at the Lincoln Memorial Reflecting Pool"
+     "label": "How many people cast ballots?",
+     "value": "54 million",
+     "original": "The people cast ballots stood at 54 million."
     }
    ],
    "what_happened": [
@@ -3755,7 +3076,16 @@
      "a": "At the Lincoln Memorial Reflecting Pool in Washington."
     }
    ],
-   "recall_cards": [],
+   "recall_cards": [
+    {
+     "cloze": "An NBC News poll released on Sunday showed ______ per cent disapprove of his performance, particularly over high prices exacerbated by his now eight-month-long war against Iran.",
+     "answer": "60"
+    },
+    {
+     "cloze": "The number of people who cast ballots stood at ______.",
+     "answer": "54 million"
+    }
+   ],
    "keywords": [
     "world",
     "trump",
@@ -3769,8 +3099,8 @@
    "detail": "Donald Trump and the Democrats held their final rallies before the US midterm elections, with polls suggesting Democrats are near certain to win the House and have a real chance of taking the Senate. Trump closed his campaign with a speech at the Lincoln Memorial Reflecting Pool in Washington. Democrats also faced internal divisions, including a Michigan congresswoman endorsing a Republican against a progressive Democrat in a key Senate race.",
    "learning_module": {
     "hero": {
-     "figure": "৩ নভেম্বর",
-     "label": "মার্কিন মধ্যবর্তী নির্বাচনের দিন (২০২৬)"
+     "figure": "৫৪ মিলিয়ন",
+     "label": "মানুষ"
     },
     "news_summary": {
      "text": "ডোনাল্ড ট্রাম্প ও ডেমোক্র্যাটরা মার্কিন মধ্যবর্তী নির্বাচনের আগে শেষ সমাবেশ করেছেন; জরিপ বলছে ডেমোক্র্যাটরা হাউস জেতার পথে প্রায় নিশ্চিত এবং সিনেটেও জয়ের বাস্তব সুযোগ রয়েছে। ট্রাম্প ওয়াশিংটনের লিংকন মেমোরিয়াল রিফ্লেক্টিং পুলে বক্তৃতা দিয়ে প্রচার শেষ করেন। ডেমোক্র্যাটদের মধ্যে অন্তর্দ্বন্দ্বও দেখা গেছে: মিশিগানের একজন কংগ্রেসওম্যান গুরুত্বপূর্ণ সিনেট প্রতিদ্বন্দ্বিতায় একজন প্রগতিশীল ডেমোক্র্যাটের বিরুদ্ধে রিপাবলিকান প্রার্থীকে সমর্থন দিয়েছেন। সূত্র: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬।",
@@ -3782,30 +3112,20 @@
     },
     "verified_facts": [
      {
-      "fact": "মধ্যবর্তী নির্বাচন ৩ নভেম্বর ২০২৬",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "জরিপের ইঙ্গিত: ডেমোক্র্যাটরা হাউস জেতার পথে প্রায় নিশ্চিত; সিনেটে জয়ের বাস্তব সুযোগ",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "ট্রাম্প লিংকন মেমোরিয়াল রিফ্লেক্টিং পুলে বক্তৃতা দিয়ে প্রচার শেষ করেন",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "ডেমোক্র্যাট সিনেট প্রার্থী: জেমস টালারিকো (টেক্সাস) ও অ্যাডাম হ্যামিলটন (কানসাস)",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "মিশিগানের কংগ্রেসওম্যান হ্যালি স্টিভেনস আবদুল এল-সায়েদের বিরুদ্ধে রিপাবলিকান মাইক রজার্সকে সমর্থন দেন",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
+      "label": "মানুষ কতজন?",
+      "value": "৫৪ মিলিয়ন",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "Prothom Alo English"
      }
     ],
     "topic_gk": {
      "distinctions": [
-      "মধ্যবর্তী নির্বাচন বনাম প্রেসিডেন্ট নির্বাচন: মধ্যবর্তী নির্বাচন হয় প্রেসিডেন্টের চার বছরের মেয়াদের মাঝামাঝি; এতে প্রেসিডেন্ট নির্বাচিত হন না, শুধু কংগ্রেসের আসনগুলোতে ভোট হয়।",
-      "হাউস বনাম সিনেট: হাউসের সব ৪৩৫ আসনে প্রতি দুই বছর ভোট হয়; সিনেটের ১০০ আসনের মাত্র এক-তৃতীয়াংশ প্রতি চক্রে ভোটে আসে।"
+      {
+       "text": "মধ্যবর্তী নির্বাচন বনাম প্রেসিডেন্ট নির্বাচন: মধ্যবর্তী নির্বাচন হয় প্রেসিডেন্টের চার বছরের মেয়াদের মাঝামাঝি; এতে প্রেসিডেন্ট নির্বাচিত হন না, শুধু কংগ্রেসের আসনগুলোতে ভোট হয়।"
+      },
+      {
+       "text": "হাউস বনাম সিনেট: হাউসের সব ৪৩৫ আসনে প্রতি দুই বছর ভোট হয়; সিনেটের ১০০ আসনের মাত্র এক-তৃতীয়াংশ প্রতি চক্রে ভোটে আসে।"
+      }
      ],
      "facts": [
       "কংগ্রেসের নির্বাচন প্রতি দুই বছর হয়; মধ্যবর্তী নির্বাচন হয় দুটি প্রেসিডেন্ট নির্বাচনের মাঝামাঝি সময়ে।",
@@ -3822,7 +3142,32 @@
       }
      ]
     },
-    "institutions": [],
+    "institutions": [
+     {
+      "full_name": "Election Commission of Bangladesh",
+      "name": "Election Commission",
+      "role": "স্বাধীন সাংবিধানিক সংস্থা — রাষ্ট্রপতি ও সংসদ নির্বাচনের ভোটার তালিকা, সীমানা নির্ধারণ ও নির্বাচন পরিচালনার দায়িত্বে।",
+      "source": "Laws of Bangladesh — Constitution, Art. 118–119"
+     },
+     {
+      "full_name": "Chief Election Commissioner (CEC)",
+      "name": "Chief Election Commissioner",
+      "role": "কমিশনের সভাপতি — কমিশন একাধিক সদস্যের হলে তিনিই সভাপতিত্ব করেন (অনুচ্ছেদ ১১৮(২))।",
+      "source": "Laws of Bangladesh — Constitution, Art. 118"
+     },
+     {
+      "full_name": "Election Commission Secretariat",
+      "name": "EC Secretariat",
+      "role": "কমিশনের সচিবালয় — সচিবের নেতৃত্বে নির্বাচন পরিচালনার প্রশাসনিক কাজ করে (EC Secretariat Act, 2009)।",
+      "source": "Dhaka Tribune — Election laws in Bangladesh"
+     },
+     {
+      "full_name": "Regional, District, Upazila and Thana Election Offices",
+      "name": "Field Election Offices",
+      "role": "মাঠ পর্যায়ের কাঠামো — ভোটার তালিকা হালনাগাদ, নির্বাচন পরিচালনা ও ভোটারদের সঙ্গে সরাসরি যোগাযোগ রাখে।",
+      "source": "Election Commission of Bangladesh — official site"
+     }
+    ],
     "extra_knowledge": [
      {
       "term": "মার্কিন কংগ্রেস দ্বিকক্ষবিশিষ্ট",
@@ -3837,48 +3182,48 @@
     ],
     "mcq_practice": [
      {
-      "question": "২০২৬ সালের মার্কিন মধ্যবর্তী নির্বাচন কবে?",
+      "question": "An NBC News poll released on Sunday showed ______ per cent disapprove of his performance, particularly over high prices exacerbated by his now eight-month-long war against Iran. — Which number goes in the blank?",
       "options": [
-       "২ নভেম্বর ২০২৬",
-       "৩ নভেম্বর ২০২৬",
-       "৫ নভেম্বর ২০২৪",
-       "৩ জানুয়ারি ২০২৭"
-      ],
-      "correct": 1,
-      "explanation": "মধ্যবর্তী নির্বাচন ৩ নভেম্বর ২০২৬; ট্রাম্প লিংকন মেমোরিয়াল রিফ্লেক্টিং পুলে প্রচার শেষ করেন।"
-     },
-     {
-      "question": "ট্রাম্প কোথায় প্রচারের শেষ বক্তৃতা দেন?",
-      "options": [
-       "হোয়াইট হাউসে",
-       "ক্যাপিটল হিলে",
-       "টাইমস স্কয়ারে",
-       "লিংকন মেমোরিয়াল রিফ্লেক্টিং পুলে"
-      ],
-      "correct": 3,
-      "explanation": "ট্রাম্প ওয়াশিংটনের লিংকন মেমোরিয়াল রিফ্লেক্টিং পুলে বক্তৃতা দিয়ে প্রচার শেষ করেন।"
-     },
-     {
-      "question": "মার্কিন হাউস অব রিপ্রেজেনটেটিভসে কতটি আসন ও সদস্যদের মেয়াদ কত?",
-      "options": [
-       "৪৩৫টি আসন, দুই বছরের মেয়াদ",
-       "১০০টি আসন, ছয় বছরের মেয়াদ",
-       "৫৩৫টি আসন, চার বছরের মেয়াদ",
-       "৪৩৫টি আসন, ছয় বছরের মেয়াদ"
+       "৬০ %",
+       "৫০ %",
+       "৭০ %",
+       "৮০ %"
       ],
       "correct": 0,
-      "explanation": "হাউসের ৪৩৫ আসন; সদস্যরা দুই বছরের মেয়াদে নির্বাচিত হন, সব আসন প্রতিবার ভোটে আসে।"
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
      },
      {
-      "question": "মার্কিন সিনেটে কতজন সিনেটর ও তাদের মেয়াদ কত?",
+      "question": "While Tuesday is election day, early voting has already seen a record ______ million people cast ballots around the country. — Which number goes in the blank?",
       "options": [
-       "৫০ জন, দুই বছর",
-       "৪৩৫ জন, ছয় বছর",
-       "১০০ জন, ছয় বছর",
-       "১০০ জন, দুই বছর"
+       "৪০ মিলিয়ন",
+       "৬০ মিলিয়ন",
+       "৫৪ মিলিয়ন",
+       "৭০ মিলিয়ন"
       ],
       "correct": 2,
-      "explanation": "সিনেটে ১০০ জন সিনেটর, প্রতিটি অঙ্গরাজ্য থেকে ২ জন; মেয়াদ ছয় বছর, স্তরে স্তরে নির্বাচন হয়।"
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+     },
+     {
+      "question": "The midterms have seen about USD ______ billion spent on advertising, with large chunks coming from individual mega-donors. — Which number goes in the blank?",
+      "options": [
+       "২০ বিলিয়ন",
+       "৩০ বিলিয়ন",
+       "৪০ বিলিয়ন",
+       "১১ বিলিয়ন"
+      ],
+      "correct": 3,
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+     },
+     {
+      "question": "An NBC News poll released on Sunday showed ______ per cent disapprove of his performance, particularly over high prices exacerbated by his now eight-month-long war against Iran. — শূন্যস্থানে কত বসবে?",
+      "options": [
+       "৫৪",
+       "৬০",
+       "৬৬",
+       "৭২"
+      ],
+      "correct": 1,
+      "explanation": "সঠিক উত্তর: ৬০। উৎসের উদ্ধৃতি: An NBC News poll released on Sunday showed 60 per cent disapprove of his performance, particularly over high prices exacerbated by his now eight-month-long war against Iran."
      }
     ],
     "written_prep": {
@@ -3899,63 +3244,7 @@
       ]
      }
     },
-    "vocabulary": [
-     {
-      "word": "rally",
-      "meaning_bn": "সমাবেশ; প্রচার সমাবেশ",
-      "example": "Trump and the Democrats held their final rallies before the midterm elections.",
-      "synonyms": [
-       "gathering"
-      ],
-      "antonyms": [
-       "dispersal"
-      ]
-     },
-     {
-      "word": "midterm",
-      "meaning_bn": "মধ্যবর্তী নির্বাচন",
-      "example": "The midterm elections are on 3 November 2026.",
-      "synonyms": [
-       "mid-term election"
-      ],
-      "antonyms": [
-       "presidential election"
-      ]
-     },
-     {
-      "word": "incumbent",
-      "meaning_bn": "ক্ষমতাসীন; বর্তমান পদাধিকারী",
-      "example": "Midterms often test the incumbent president's party.",
-      "synonyms": [
-       "sitting office-holder"
-      ],
-      "antonyms": [
-       "challenger"
-      ]
-     },
-     {
-      "word": "endorsement",
-      "meaning_bn": "সমর্থন; অনুমোদন",
-      "example": "Haley Stevens endorsed Republican Mike Rogers.",
-      "synonyms": [
-       "backing"
-      ],
-      "antonyms": [
-       "opposition"
-      ]
-     },
-     {
-      "word": "poll",
-      "meaning_bn": "জরিপ; ভোট",
-      "example": "Polls suggested Democrats are near certain to win the House.",
-      "synonyms": [
-       "survey"
-      ],
-      "antonyms": [
-       "boycott"
-      ]
-     }
-    ],
+    "vocabulary": [],
     "revision": {
      "flashcards": [
       {
@@ -3976,8 +3265,8 @@
       }
      ],
      "next_revision": [
-      "মধ্যবর্তী নির্বাচন বলতে কী বোঝায়?",
-      "সিনেটে প্রতি চক্রে কত অংশের আসনে ভোট হয়?"
+      "Donald Trump and his Republican Party will make last-gasp pitches to US midterm voters কী (2026-11-02 অনুযায়ী)?",
+      "এই খবরের মূল তথ্যগুলো সংক্ষেপে লেখো।"
      ]
     },
     "deep_prep": [
@@ -3987,7 +3276,8 @@
      "লিংকন মেমোরিয়াল ও মার্কিন প্রতীক",
      "মধ্যবর্তী নির্বাচনের ফল ও বিশ্ব রাজনীতি"
     ]
-   }
+   },
+   "image_url": ""
   },
   {
    "id": "CA14",
@@ -4009,27 +3299,12 @@
      "url": "https://en.prothomalo.com/environment/8wau3gbra8"
     }
    ],
-   "one_liner": "Severe Cyclonic Storm Murasu over the Bay of Bengal is likely to cross the south Andhra Pradesh coast between Nellore…",
+   "one_liner": "Severe Cyclonic Storm Murasu over the Bay of Bengal is likely to cross the south Andhra Pradesh coast between Nellore and Narsapur, near Ongole, late on 2 November or in the early hours of 3 November, the India Meteorological Department said.",
    "key_facts": [
     {
-     "label": "Winds kmph, gusts 120kmph",
-     "value": "100-110",
-     "original": "Winds 100-110kmph, gusts 120kmph"
-    },
-    {
-     "label": "moving at kmph",
-     "value": "20",
-     "original": "moving at 20kmph"
-    },
-    {
-     "label": "Storm",
-     "value": "Severe Cyclonic Storm Murasu",
-     "original": "Storm: Severe Cyclonic Storm Murasu"
-    },
-    {
-     "label": "landfall between Nellore and Narsapur, near…",
-     "value": "2",
-     "original": "landfall between Nellore and Narsapur, near Ongole, late 2 November-early 3 November"
+     "label": "When was this published?",
+     "value": "02 November 2026",
+     "original": "Published on 02 November 2026."
     }
    ],
    "what_happened": [
@@ -4047,12 +3322,12 @@
    ],
    "recall_cards": [
     {
-     "cloze": "Severe Cyclonic Storm Murasu over the Bay of Bengal is likely to cross the south Andhra Pradesh coast between Nellore and Narsapur, near Ongole, late on ______ or in the early hours of 3 November, the India Meteorological Department said.",
-     "answer": "2 November"
+     "cloze": "Cyclonic Storm Murasu intensified into a severe cyclonic storm over the west-central and adjoining southwest Bay of Bengal and is likely to cross the south Andhra Pradesh coast between midnight on 2 November and the early hours of ______ November.",
+     "answer": "3"
     },
     {
-     "cloze": "The storm, centred about ______km east-northeast of Chennai, is expected to make landfall with sustained winds of 100-110kmph and gusts reaching 120kmph.",
-     "answer": "260"
+     "cloze": "In its latest bulletin, the IMD said the system moved nearly northwestwards at a speed of ______ kmph during the past six hours and lay centred over the same region at 2:30 am IST on 2 November.",
+     "answer": "20"
     }
    ],
    "keywords": [
@@ -4070,8 +3345,8 @@
    "detail": "Severe Cyclonic Storm Murasu over the Bay of Bengal is likely to cross the south Andhra Pradesh coast between Nellore and Narsapur, near Ongole, late on 2 November or in the early hours of 3 November, the India Meteorological Department said. The storm, centred about 260km east-northeast of Chennai, is expected to make landfall with sustained winds of 100-110kmph and gusts reaching 120kmph.",
    "learning_module": {
     "hero": {
-     "figure": "১০০–১১০ কিমি/ঘণ্টা",
-     "label": "মুরাসুর স্থায়ী বাতাসের গতি (ঝোড়ো ১২০ কিমি/ঘণ্টা)"
+     "figure": "২০২৬-১১-০২",
+     "label": "ঘূর্ণিঝড় মুরাসু ৩ নভেম্বর ভোরে অন্ধ্র উপকূল পার হওয়ার সম্ভাবনা"
     },
     "news_summary": {
      "text": "বঙ্গোপসাগরের সিভিয়ার সাইক্লোনিক স্টর্ম মুরাসু দক্ষিণ অন্ধ্রপ্রদেশ উপকূল—নেল্লোর ও নরসাপুরের মাঝে, অঙ্গোলের কাছে—২ নভেম্বর রাতে বা ৩ নভেম্বর ভোরে অতিক্রম করতে পারে বলে জানিয়েছে ভারতের আবহাওয়া বিভাগ (আইএমডি)। চেন্নাই থেকে প্রায় ২৬০ কিলোমিটার পূর্ব-উত্তরপূর্বে কেন্দ্রস্থল থাকা ঝড়টি স্থায়ী বাতাসের গতি ১০০–১১০ কিমি/ঘণ্টা ও ঝোড়ো হাওয়া ১২০ কিমি/ঘণ্টা নিয়ে উপকূলে উঠবে বলে আশা করা হচ্ছে। সূত্র: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬।",
@@ -4083,30 +3358,20 @@
     },
     "verified_facts": [
      {
-      "fact": "ঝড়ের নাম: সিভিয়ার সাইক্লোনিক স্টর্ম মুরাসু",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "উপকূল অতিক্রম: নেল্লোর ও নরসাপুরের মাঝে, অঙ্গোলের কাছে; ২ নভেম্বর রাতে বা ৩ নভেম্বর ভোরে",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "স্থায়ী বাতাস ১০০–১১০ কিমি/ঘণ্টা, ঝোড়ো হাওয়া ১২০ কিমি/ঘণ্টা পর্যন্ত",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "কেন্দ্র চেন্নাই থেকে প্রায় ২৬০ কিলোমিটার পূর্ব-উত্তরপূর্বে; উত্তরপশ্চিমে ঘণ্টায় ২০ কিলোমিটার বেগে এগোচ্ছে",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "তথ্যের উৎস: ভারতের আবহাওয়া বিভাগ (আইএমডি)",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
+      "label": "এটি কবে প্রকাশিত হয়েছে?",
+      "value": "২ নভেম্বর ২০২৬",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "Prothom Alo English"
      }
     ],
     "topic_gk": {
      "distinctions": [
-      "স্থায়ী বাতাস বনাম ঝোড়ো হাওয়া (gust): শ্রেণি নির্ধারণ হয় তিন মিনিটের গড় স্থায়ী বাতাসে; ঝোড়ো হাওয়া তার চেয়ে ৩০–৫০ শতাংশ বেশি হতে পারে।",
-      "ঘূর্ণিঝড় বনাম জলোচ্ছ্বাস: ঘূর্ণিঝড় বাতাসের ঘূর্ণন; জলোচ্ছ্বাস সমুদ্রের পানি উপকূলে উঠে আসা—বাংলাদেশে প্রাণহানির মূল কারণ প্রায়ই জলোচ্ছ্বাস।"
+      {
+       "text": "স্থায়ী বাতাস বনাম ঝোড়ো হাওয়া (gust): শ্রেণি নির্ধারণ হয় তিন মিনিটের গড় স্থায়ী বাতাসে; ঝোড়ো হাওয়া তার চেয়ে ৩০–৫০ শতাংশ বেশি হতে পারে।"
+      },
+      {
+       "text": "ঘূর্ণিঝড় বনাম জলোচ্ছ্বাস: ঘূর্ণিঝড় বাতাসের ঘূর্ণন; জলোচ্ছ্বাস সমুদ্রের পানি উপকূলে উঠে আসা—বাংলাদেশে প্রাণহানির মূল কারণ প্রায়ই জলোচ্ছ্বাস।"
+      }
      ],
      "facts": [
       "আইএমডি ঘূর্ণিঝড়কে সর্বোচ্চ স্থায়ী বাতাসের গতির ভিত্তিতে শ্রেণিবিন্যাস করে (তিন মিনিটের গড়): সাইক্লোনিক স্টর্ম ৬২–৮৮ কিমি/ঘণ্টা, সিভিয়ার সাইক্লোনিক স্টর্ম ৮৯–১১৭, ভেরি সিভিয়ার ১১৮–১৬৬, এক্সট্রিমলি সিভিয়ার ১৬৭–২২১, সুপার সাইক্লোনিক স্টর্ম ২২২ কিমি/ঘণ্টা বা বেশি।",
@@ -4153,48 +3418,48 @@
     ],
     "mcq_practice": [
      {
-      "question": "ঘূর্ণিঝড় মুরাসুর স্থায়ী বাতাসের গতি কত?",
+      "question": "Cyclonic Storm Murasu intensified into a severe cyclonic storm over the west-central and adjoining southwest Bay of Bengal and is likely to cross the south Andhra Pradesh coast between midnight on 2 November and the early hours of ______ November, the India Meteorological Department (IMD) said. — Which number goes in the blank?",
       "options": [
-       "১০০–১১০ কিমি/ঘণ্টা",
-       "৬২–৮৮ কিমি/ঘণ্টা",
-       "১১৮–১৬৬ কিমি/ঘণ্টা",
-       "২২২ কিমি/ঘণ্টা বা বেশি"
-      ],
-      "correct": 0,
-      "explanation": "মুরাসুর স্থায়ী বাতাস ১০০–১১০ কিমি/ঘণ্টা, ঝোড়ো হাওয়া ১২০ কিমি/ঘণ্টা পর্যন্ত।"
-     },
-     {
-      "question": "মুরাসু কোথায় উপকূল অতিক্রম করবে বলে আশা করা হচ্ছে?",
-      "options": [
-       "চেন্নাই",
-       "কলকাতা",
-       "নেল্লোর ও নরসাপুরের মাঝে, অঙ্গোলের কাছে",
-       "চট্টগ্রাম"
-      ],
-      "correct": 2,
-      "explanation": "মুরাসু নেল্লোর ও নরসাপুরের মাঝে, অঙ্গোলের কাছে উপকূল অতিক্রম করবে বলে আশা করা হচ্ছে।"
-     },
-     {
-      "question": "আইএমডির শ্রেণিবিন্যাসে 'সিভিয়ার সাইক্লোনিক স্টর্ম'-এর বাতাসের গতি কত?",
-      "options": [
-       "৬২–৮৮ কিমি/ঘণ্টা",
-       "৮৯–১১৭ কিমি/ঘণ্টা",
-       "১১৮–১৬৬ কিমি/ঘণ্টা",
-       "১৬৭–২২১ কিমি/ঘণ্টা"
-      ],
-      "correct": 1,
-      "explanation": "সিভিয়ার সাইক্লোনিক স্টর্মের বাতাসের গতি ৮৯–১১৭ কিমি/ঘণ্টা; মুরাসু এই শ্রেণিতে পড়ে।"
-     },
-     {
-      "question": "কত বাতাসের গতিতে পৌঁছালে একটি ঝড়ের আনুষ্ঠানিক নাম দেওয়া হয়?",
-      "options": [
-       "৩১ কিমি/ঘণ্টা",
-       "৫০ কিমি/ঘণ্টা",
-       "৮৯ কিমি/ঘণ্টা",
-       "৬২ কিমি/ঘণ্টা"
+       "৪",
+       "৫",
+       "২",
+       "৩"
       ],
       "correct": 3,
-      "explanation": "ঝড়ের নাম দেওয়া হয় যখন তা সাইক্লোনিক স্টর্ম পর্যায়ে পৌঁছায়—বাতাসের গতি ৬২ কিমি/ঘণ্টা বা বেশি।"
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+     },
+     {
+      "question": "In its latest bulletin, the IMD said the system moved nearly northwestwards at a speed of ______ kmph during the past six hours and lay centred over the same region at 2:30 am IST on 2 November. — Which number goes in the blank?",
+      "options": [
+       "২০",
+       "১০",
+       "৩০",
+       "৪০"
+      ],
+      "correct": 0,
+      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+     },
+     {
+      "question": "severe cyclonic storm was centred near latitude °N and longitude 82.5°E, about 260 km কত (২ নভেম্বর ২০২৬ অনুযায়ী)?",
+      "options": [
+       "৩",
+       "২০",
+       "১৩.৬",
+       "১২.২৪"
+      ],
+      "correct": 2,
+      "explanation": "সঠিক উত্তর: ১৩.৬। উৎসের উদ্ধৃতি: The severe cyclonic storm was centred near latitude 13.6°N and longitude 82.5°E, about 260 km east-northeast of Chennai, 290 km east-southeast of Nellore, 320 km south-southeast of Machilipatnam, 310"
+     },
+     {
+      "question": "Cyclonic Storm Murasu intensified into a severe cyclonic storm over the west-central and adjoining southwest Bay of Bengal and is likely to cross the south Andhra Pradesh coast between midnight on ______ November and the early hours of 3 November, the India Meteorological Department (IMD) said. — শূন্যস্থানে কত বসবে?",
+      "options": [
+       "৩",
+       "২",
+       "২০",
+       "১৩.৬"
+      ],
+      "correct": 1,
+      "explanation": "সঠিক উত্তর: ২। উৎসের উদ্ধৃতি: Cyclonic Storm Murasu intensified into a severe cyclonic storm over the west-central and adjoining southwest Bay of Bengal and is likely to cross the south Andhra Pradesh coast between midnight on 2 N"
      }
     ],
     "written_prep": {
@@ -4215,63 +3480,7 @@
       ]
      }
     },
-    "vocabulary": [
-     {
-      "word": "landfall",
-      "meaning_bn": "উপকূলে আঘাত হানা; স্থলভাগে ওঠা",
-      "example": "Murasu is likely to cross the south Andhra Pradesh coast by early 3 November.",
-      "synonyms": [
-       "coastal crossing"
-      ],
-      "antonyms": [
-       "dissipation at sea"
-      ]
-     },
-     {
-      "word": "gust",
-      "meaning_bn": "ঝোড়ো বাতাসের ঝাপটা",
-      "example": "The storm is expected to make landfall with gusts reaching 120kmph.",
-      "synonyms": [
-       "sudden blast"
-      ],
-      "antonyms": [
-       "calm"
-      ]
-     },
-     {
-      "word": "surge",
-      "meaning_bn": "জলোচ্ছ্বাস; সমুদ্রের পানি উপকূলে ওঠা",
-      "example": "Cyclones push a wall of seawater onto the coast, causing a storm surge.",
-      "synonyms": [
-       "tidal surge"
-      ],
-      "antonyms": [
-       "recession"
-      ]
-     },
-     {
-      "word": "trajectory",
-      "meaning_bn": "গতিপথ; চলার পথ",
-      "example": "The storm is moving northwest at 20kmph.",
-      "synonyms": [
-       "path"
-      ],
-      "antonyms": [
-       "standstill"
-      ]
-     },
-     {
-      "word": "intensity",
-      "meaning_bn": "তীব্রতা; শক্তি",
-      "example": "Murasu is a Severe Cyclonic Storm.",
-      "synonyms": [
-       "strength"
-      ],
-      "antonyms": [
-       "weakness"
-      ]
-     }
-    ],
+    "vocabulary": [],
     "revision": {
      "flashcards": [
       {
@@ -4292,8 +3501,8 @@
       }
      ],
      "next_revision": [
-      "সুপার সাইক্লোনিক স্টর্মের গতিসীমা কত?",
-      "সিডর কবে আঘাত হানে?"
+      "এই খবরের মূল তথ্যগুলো সংক্ষেপে লেখো।",
+      "এই খবরের প্রভাব ও তাৎপর্য বিশ্লেষণ করো।"
      ]
     },
     "deep_prep": [
@@ -4303,7 +3512,8 @@
      "জলোচ্ছ্বাস ও উপকূল সুরক্ষা",
      "বাংলাদেশ আবহাওয়া অধিদপ্তরের কাজ"
     ]
-   }
+   },
+   "image_url": ""
   },
   {
    "id": "CA15",
@@ -4325,27 +3535,12 @@
      "url": "https://en.prothomalo.com/business/local/rqcmcyv709"
     }
    ],
-   "one_liner": "Former BASIC Bank chairman Sheikh Abdul Hye, accused of turning one of Bangladesh's best state-owned banks into one of its…",
+   "one_liner": "Former BASIC Bank chairman Sheikh Abdul Hye, accused of turning one of Bangladesh's best state-owned banks into one of its worst, has been found living in Canada with his family after leaving the country in 2023, a Prothom Alo investigation found.",
    "key_facts": [
     {
-     "label": "in irregularities",
-     "value": "Tk 45 billion",
-     "original": "Tk 45 billion in irregularities"
-    },
-    {
-     "label": "bailout",
-     "value": "Tk 35 billion",
-     "original": "Tk 35 billion bailout"
-    },
-    {
-     "label": "chairman",
-     "value": "2009-2014",
-     "original": "chairman 2009-2014"
-    },
-    {
-     "label": "Bank",
-     "value": "BASIC Bank (Bangladesh Small Industries and Commerce Bank), established 1989",
-     "original": "Bank: BASIC Bank (Bangladesh Small Industries and Commerce Bank), established 1989"
+     "label": "When was this published?",
+     "value": "02 November 2026",
+     "original": "Published on 02 November 2026."
     }
    ],
    "what_happened": [
@@ -4365,12 +3560,12 @@
    ],
    "recall_cards": [
     {
-     "cloze": "Former BASIC Bank chairman Sheikh Abdul Hye, accused of turning one of Bangladesh's best state-owned banks into one of its worst, has been found living in Canada with his family after leaving the country in ______ a Prothom Alo investigation found.",
-     "answer": "2023,"
+     "cloze": "On ______ September that year, Sheikh Abdul Hye was appointed chairman of the BASIC Bank board.",
+     "answer": "10"
     },
     {
-     "cloze": "Loan irregularities and corruption worth Tk ______ billion took place during his chairmanship from 2009 to 2014, and the government later injected Tk 35 billion to bail the bank out.",
-     "answer": "45"
+     "cloze": "Abul Maal Abdul Muhith died on ______ April 2022.",
+     "answer": "30"
     }
    ],
    "keywords": [
@@ -4385,8 +3580,8 @@
    "detail": "Former BASIC Bank chairman Sheikh Abdul Hye, accused of turning one of Bangladesh's best state-owned banks into one of its worst, has been found living in Canada with his family after leaving the country in 2023, a Prothom Alo investigation found. Loan irregularities and corruption worth Tk 45 billion took place during his chairmanship from 2009 to 2014, and the government later injected Tk 35 billion to bail the bank out. He faces at least 66 ACC cases.",
    "learning_module": {
     "hero": {
-     "figure": "৪৫ বিলিয়ন টাকা",
-     "label": "আবদুল হাইয়ের চেয়ারম্যান আমলে ঋণ অনিয়ম"
+     "figure": "২০২৬-১১-০২",
+     "label": "বেসিক ব্যাংকের আবদুল হাই কানাডায়, ব্যাংক 'লুট' করে পালিয়েছেন"
     },
     "news_summary": {
      "text": "বেসিক ব্যাংকের সাবেক চেয়ারম্যান শেখ আবদুল হাইকে—যাঁর বিরুদ্ধে দেশের অন্যতম সেরা রাষ্ট্রায়ত্ত ব্যাংককে সবচেয়ে খারাপ ব্যাংকে পরিণত করার অভিযোগ—২০২৩ সালে দেশ ছাড়ার পর কানাডায় পরিবারসহ থাকতে দেখা গেছে, জানিয়েছে প্রথম আলোর অনুসন্ধান। তাঁর চেয়ারম্যান আমলে (২০০৯–২০১৪) ৪৫ বিলিয়ন টাকার ঋণ অনিয়ম ও দুর্নীতি হয়; সরকার পরে ব্যাংক বাঁচাতে ৩৫ বিলিয়ন টাকা দেয়। তাঁর বিরুদ্ধে অন্তত ৬৬টি দুদক মামলা রয়েছে। সূত্র: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬।",
@@ -4398,30 +3593,20 @@
     },
     "verified_facts": [
      {
-      "fact": "ব্যাংক: বেসিক ব্যাংক (বাংলাদেশ স্মল ইন্ডাস্ট্রিজ অ্যান্ড কমার্স ব্যাংক), প্রতিষ্ঠিত ১৯৮৯",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "চেয়ারম্যান শেখ আবদুল হাই (বাচ্চু), ২০০৯ সালের সেপ্টেম্বর–২০১৪ সালের জুলাই",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "২০০৯ সালের আগে খেলাপি ঋণের হার কখনো ৩–৪ শতাংশের বেশি ছিল না",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "অনিয়মের পরিমাণ ৪৫ বিলিয়ন টাকা; সরকারি বেইলআউট ৩৫ বিলিয়ন টাকা",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
-     },
-     {
-      "fact": "অন্তত ৬৬টি দুদক মামলা; ২০২৩ সালে দেশ ছেড়ে এখন কানাডায়",
-      "source": "সংবাদ: প্রথম আলো (ইংরেজি), ২ নভেম্বর ২০২৬"
+      "label": "এটি কবে প্রকাশিত হয়েছে?",
+      "value": "২ নভেম্বর ২০২৬",
+      "date": "২ নভেম্বর ২০২৬",
+      "source": "Prothom Alo English"
      }
     ],
     "topic_gk": {
      "distinctions": [
-      "রাষ্ট্রায়ত্ত বনাম জাতীয়কৃত ব্যাংক: বেসিক ব্যাংক সরকারের শতভাগ মালিকানাধীন হলেও জাতীয়কৃত নয়—এটি বেসরকারি ব্যাংকের মতোই পরিচালিত হয়।",
-      "উন্নয়ন ব্যাংক বনাম বাণিজ্যিক ব্যাংক: বেসিক ব্যাংক দুয়ের মিশ্রণ—ক্ষুদ্র শিল্পে অর্থায়নের উন্নয়ন লক্ষ্য ও বাণিজ্যিক ব্যাংকিং দুটোই করে।"
+      {
+       "text": "রাষ্ট্রায়ত্ত বনাম জাতীয়কৃত ব্যাংক: বেসিক ব্যাংক সরকারের শতভাগ মালিকানাধীন হলেও জাতীয়কৃত নয়—এটি বেসরকারি ব্যাংকের মতোই পরিচালিত হয়।"
+      },
+      {
+       "text": "উন্নয়ন ব্যাংক বনাম বাণিজ্যিক ব্যাংক: বেসিক ব্যাংক দুয়ের মিশ্রণ—ক্ষুদ্র শিল্পে অর্থায়নের উন্নয়ন লক্ষ্য ও বাণিজ্যিক ব্যাংকিং দুটোই করে।"
+      }
      ],
      "facts": [
       "বেসিক ব্যাংক (বাংলাদেশ স্মল ইন্ডাস্ট্রিজ অ্যান্ড কমার্স ব্যাংক) ১৯৮৮ সালের ২ আগস্ট কোম্পানি আইন, ১৯১৩-এর অধীনে নিবন্ধিত হয়; কার্যক্রম শুরু ১৯৮৯ সালের ২১ জানুয়ারি।",
@@ -4468,48 +3653,48 @@
     ],
     "mcq_practice": [
      {
-      "question": "বেসিক ব্যাংকে শেখ আবদুল হাইয়ের চেয়ারম্যান আমলে কত টাকার ঋণ অনিয়ম হয়?",
+      "question": "On ______ September that year, Sheikh Abdul Hye was appointed chairman of the BASIC Bank board. — শূন্যস্থানে কত বসবে?",
       "options": [
-       "৪.৫ বিলিয়ন টাকা",
-       "১,১২১ কোটি টাকা",
-       "৩৫ বিলিয়ন টাকা",
-       "৪৫ বিলিয়ন টাকা"
-      ],
-      "correct": 3,
-      "explanation": "আবদুল হাইয়ের চেয়ারম্যান আমলে (২০০৯–২০১৪) ৪৫ বিলিয়ন টাকার অনিয়ম হয়; ৩৫ বিলিয়ন ছিল সরকারের বেইলআউট।"
-     },
-     {
-      "question": "আবদুল হাইয়ের বিরুদ্ধে কতটি দুদক মামলা রয়েছে?",
-      "options": [
-       "৩৫টি",
-       "অন্তত ৬৬টি",
-       "১৩১টি",
-       "৩টি"
-      ],
-      "correct": 1,
-      "explanation": "আবদুল হাইয়ের বিরুদ্ধে অন্তত ৬৬টি দুদক মামলা রয়েছে।"
-     },
-     {
-      "question": "বেসিক ব্যাংক কবে নিবন্ধিত হয়?",
-      "options": [
-       "১৯৮৮ সালের ২ আগস্ট",
-       "১৯৮৯ সালের ২১ জানুয়ারি",
-       "১৯৯২ সালের ৪ জুন",
-       "২০০৯ সালের সেপ্টেম্বর"
-      ],
-      "correct": 0,
-      "explanation": "বেসিক ব্যাংক ১৯৮৮ সালের ২ আগস্ট নিবন্ধিত হয়; কার্যক্রম শুরু ১৯৮৯ সালের ২১ জানুয়ারি।"
-     },
-     {
-      "question": "সরকার কবে থেকে বেসিক ব্যাংকের শতভাগ মালিক হয়?",
-      "options": [
-       "১৯৮৮ সালের ২ আগস্ট",
-       "১৯৮৯ সালের ২১ জানুয়ারি",
-       "১৯৯২ সালের ৪ জুন",
-       "২০০৯ সালের সেপ্টেম্বর"
+       "৯",
+       "১১",
+       "১০",
+       "১২"
       ],
       "correct": 2,
-      "explanation": "১৯৯২ সালের ৪ জুন থেকে সরকার ব্যাংকের ১০০ শতাংশ মালিকানা নেয়।"
+      "explanation": "সঠিক উত্তর: ১০। উৎসের উদ্ধৃতি: On 10 September that year, Sheikh Abdul Hye was appointed chairman of the BASIC Bank board."
+     },
+     {
+      "question": "Abul Maal Abdul Muhith died on ______ April 2022. — শূন্যস্থানে কত বসবে?",
+      "options": [
+       "২৭",
+       "৩০",
+       "৩৩",
+       "৩৬"
+      ],
+      "correct": 1,
+      "explanation": "সঠিক উত্তর: ৩০। উৎসের উদ্ধৃতি: Abul Maal Abdul Muhith died on 30 April 2022."
+     },
+     {
+      "question": "A Prothom Alo report published on its front page on ______ September 2010 carried the headline: “Boards of four banks reconstituted by rewarding party leaders and supporters.” .BASIC Bank scam: Where’s Abdul Hye. — শূন্যস্থানে কত বসবে?",
+      "options": [
+       "১১",
+       "৯.৯",
+       "১২.১",
+       "১৩.২"
+      ],
+      "correct": 0,
+      "explanation": "সঠিক উত্তর: ১১। উৎসের উদ্ধৃতি: A Prothom Alo report published on its front page on 11 September 2010 carried the headline: “Boards of four banks reconstituted by rewarding party leaders and supporters.” .BASIC Bank scam: Where’s Ab"
+     },
+     {
+      "question": "On ______ October, Sajedur Rahman spoke to Prothom Alo for about an hour at the office of an organisation in Dhaka, recalling the events of that period. — শূন্যস্থানে কত বসবে?",
+      "options": [
+       "২৪.৩",
+       "২৯.৭",
+       "৩২.৪",
+       "২৭"
+      ],
+      "correct": 3,
+      "explanation": "সঠিক উত্তর: ২৭। উৎসের উদ্ধৃতি: On 27 October, Sajedur Rahman spoke to Prothom Alo for about an hour at the office of an organisation in Dhaka, recalling the events of that period."
      }
     ],
     "written_prep": {
@@ -4563,28 +3748,6 @@
       "antonyms": [
        "refute"
       ]
-     },
-     {
-      "word": "bailout",
-      "meaning_bn": "আর্থিক উদ্ধার; জামিনতহবিল",
-      "example": "The government injected Tk 35 billion to bail the bank out.",
-      "synonyms": [
-       "rescue package"
-      ],
-      "antonyms": [
-       "bankruptcy"
-      ]
-     },
-     {
-      "word": "default",
-      "meaning_bn": "খেলাপি (ঋণ); ঋণ পরিশোধে ব্যর্থতা",
-      "example": "The default loan ratio never exceeded 3-4 percent before 2009.",
-      "synonyms": [
-       "non-payment"
-      ],
-      "antonyms": [
-       "repayment"
-      ]
      }
     ],
     "revision": {
@@ -4607,8 +3770,8 @@
       }
      ],
      "next_revision": [
-      "আবদুল হাই কবে দেশ ছাড়েন?",
-      "বেসিক ব্যাংকের পুরো নাম কী?"
+      "On, Sajedur Rahman spoke to Prothom Alo for about an hour at the office কী (2026-10-27 অনুযায়ী)?",
+      "এই খবরের মূল তথ্যগুলো সংক্ষেপে লেখো।"
      ]
     },
     "deep_prep": [
@@ -4618,7 +3781,8 @@
      "দুদকের ব্যাংক-জালিয়াতি মামলাসমূহ",
      "ব্যাংকিং কোম্পানি আইন, ১৯৯১"
     ]
-   }
+   },
+   "image_url": ""
   }
  ],
  "words": [

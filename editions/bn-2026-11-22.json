@@ -6,40 +6,35 @@
   "note": "Bengali overlay rendered from the v2 engine's Bangla fact lines (fact_lines) and sanitised v2 questions. Figures, dates, names and money are rendered in authentic Bengali: Bangla digits, Bangla month names, Taka as টাকা/কোটি/লাখ, and Bengali transliterations of proper nouns. Source publication names stay as in English. English fallback is disabled for this overlay (english_fallback_allowed is false).",
   "stories": {
     "CA01": {
-      "headline": "Tax, energy reforms could lift Bangladesh’s GDP growth to ৫.৭% by FY৩৫: World Bank",
+      "headline": "কর ও জ্বালানি সংস্কার হলে ২০৩৫ অর্থবছরের মধ্যে জিডিপি প্রবৃদ্ধি ৫.৭% হতে পারে: বিশ্বব্যাংক",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2025/12/24/wb.jpg",
-      "summary": "বিশ্বব্যাংক ও পলিসি রিসার্চ ইনস্টিটিউটের (পিআরআই) যৌথভাবে প্রকাশিত ‘বাংলাদেশ পাবলিক ফাইন্যান্স রিভিউ’ শীর্ষক প্রতিবেদনে এসব সুপারিশ করা হয়েছে (১৯ নভেম্বর)। কর ও জ্বালানি সংস্কার হলে ২০৩৫ অর্থবছরের মধ্যে বাংলাদেশের জিডিপি প্রবৃদ্ধি ৫.৭%-এ উঠতে পারে বলে বিশ্বব্যাংক জানিয়েছে।",
+      "summary": "কর ও জ্বালানি সংস্কার হলে ২০৩৫ অর্থবছরের মধ্যে জিডিপি প্রবৃদ্ধি ৫.৭% হতে পারে: বিশ্বব্যাংক। সংস্কার হলে ২০২৭-২০৩৫ অর্থবছরে বাংলাদেশের জিডিপি প্রবৃদ্ধি গড়ে ৫.৭% হতে পারে। মোট রাজস্ব-জিডিপি অনুপাত ১৪.৪% করার প্রস্তাব করা হয়েছে।",
       "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "recommendations made report titled \"বাংলাদেশ সরকারি Finance পর্যালোচনা: অর্থবছর সংস্কার (১৯ নভেম্বর ২০২৬)। Tax, জ্বালানি সংস্কার lift বাংলাদেশ’s জিডিপি (GDP) প্রবৃদ্ধি FY৩৫: বিশ্বব্যাংক (World Bank): ৫.৭ % (২০ নভেম্বর ২০২৬)। বাংলাদেশ raise average annual অর্থনৈতিক প্রবৃদ্ধি during FY২৭-FY৩৫ মাধ্যমে sweeping tax: ৫.৭ % (২০ নভেম্বর ২০২৬)।",
+      "exam_facts": "কর ও জ্বালানি সংস্কার হলে ২০৩৫ অর্থবছরের মধ্যে জিডিপি প্রবৃদ্ধি ৫.৭% হতে পারে: বিশ্বব্যাংক। সংস্কার হলে ২০২৭-২০৩৫ অর্থবছরে বাংলাদেশের জিডিপি প্রবৃদ্ধি গড়ে ৫.৭% হতে পারে। মোট রাজস্ব-জিডিপি অনুপাত ১৪.৪% করার প্রস্তাব করা হয়েছে।",
       "key_people": "",
-      "figures": "১৯; ৫.৭ % (২০ নভেম্বর ২০২৬); ৭২ billion (২০ নভেম্বর ২০২৬); ১৪.৪ % (২০ নভেম্বর ২০২৬)",
-      "one_liner": "বিশ্বব্যাংক ও পলিসি রিসার্চ ইনস্টিটিউটের (পিআরআই) যৌথ প্রতিবেদনে বলা হয়েছে।",
+      "figures": "৫.৭%; ৭২ বিলিয়ন টাকা; ১৪.৪%",
+      "one_liner": "কর ও জ্বালানি সংস্কার হলে ২০৩৫ অর্থবছরের মধ্যে জিডিপি প্রবৃদ্ধি ৫.৭% হতে পারে: বিশ্বব্যাংক। সংস্কার হলে ২০২৭-২০৩৫ অর্থবছরে বাংলাদেশের জিডিপি প্রবৃদ্ধি গড়ে ৫.৭% হতে পারে।",
       "key_facts": [
         {
-          "label": "recommendations were made in a report titled \"Bangladesh Public Finance Review: Fiscal…",
-          "value": "১৯",
-          "original": "recommendations made report titled \"বাংলাদেশ সরকারি Finance পর্যালোচনা: অর্থবছর সংস্কার (১৯ নভেম্বর ২০২৬)।"
+          "label": "জিডিপি প্রবৃদ্ধি কত হতে পারে?",
+          "value": "৫.৭%",
+          "original": "কর ও জ্বালানি সংস্কার হলে ২০৩৫ অর্থবছরের মধ্যে জিডিপি প্রবৃদ্ধি ৫.৭% হতে পারে: বিশ্বব্যাংক।"
         },
         {
-          "label": "Tax, energy reforms could lift Bangladesh’s GDP growth to by FY৩৫: World…",
-          "value": "৫.৭ %",
-          "original": "Tax, জ্বালানি সংস্কার lift বাংলাদেশ’s জিডিপি (GDP) প্রবৃদ্ধি FY৩৫: বিশ্বব্যাংক (World Bank): ৫.৭ % (২০ নভেম্বর ২০২৬)।"
+          "label": "বাংলাদেশের গড় বার্ষিক প্রবৃদ্ধি কত হতে পারে?",
+          "value": "৫.৭%",
+          "original": "সংস্কার হলে ২০২৭-২০৩৫ অর্থবছরে বাংলাদেশের জিডিপি প্রবৃদ্ধি গড়ে ৫.৭% হতে পারে।"
         },
         {
-          "label": "Bangladesh could raise its average annual economic growth to during FY২৭-FY৩৫ through…",
-          "value": "৫.৭ %",
-          "original": "বাংলাদেশ raise average annual অর্থনৈতিক প্রবৃদ্ধি during FY২৭-FY৩৫ মাধ্যমে sweeping tax: ৫.৭ % (২০ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "World Bank identified electricity and gas subsidies as a major burden on…",
-          "value": "৭২ billion",
-          "original": "recommendations made report titled \"বাংলাদেশ সরকারি Finance পর্যালোচনা: অর্থবছর সংস্কার (১৯ নভেম্বর ২০২৬)। Tax, জ্বালানি সংস্কার lift বাংলাদেশ’s জিডিপি (GDP) প্রবৃদ্ধি FY৩৫: বিশ্বব্যাংক (World Bank): ৫.৭ % (২০ নভেম্বর ২০২৬)। বাংলাদেশ raise average annual অর্থনৈতিক প্রবৃদ্ধি during FY২৭-FY৩৫ মাধ্যমে sweeping tax: ৫.৭ % (২০ নভেম্বর ২০২৬)।"
+          "label": "মোট রাজস্ব-জিডিপি অনুপাত কত?",
+          "value": "১৪.৪%",
+          "original": "মোট রাজস্ব-জিডিপি অনুপাত ১৪.৪% করার প্রস্তাব করা হয়েছে।"
         }
       ],
       "what_happened": [
-        "recommendations made report titled \"বাংলাদেশ সরকারি Finance পর্যালোচনা: অর্থবছর সংস্কার (১৯ নভেম্বর ২০২৬)।",
-        "Tax, জ্বালানি সংস্কার lift বাংলাদেশ’s জিডিপি (GDP) প্রবৃদ্ধি FY৩৫: বিশ্বব্যাংক (World Bank): ৫.৭ % (২০ নভেম্বর ২০২৬)।",
-        "বাংলাদেশ raise average annual অর্থনৈতিক প্রবৃদ্ধি during FY২৭-FY৩৫ মাধ্যমে sweeping tax: ৫.৭ % (২০ নভেম্বর ২০২৬)।"
+        "কর ও জ্বালানি সংস্কার হলে ২০৩৫ অর্থবছরের মধ্যে জিডিপি প্রবৃদ্ধি ৫.৭% হতে পারে: বিশ্বব্যাংক।",
+        "সংস্কার হলে ২০২৭-২০৩৫ অর্থবছরে বাংলাদেশের জিডিপি প্রবৃদ্ধি গড়ে ৫.৭% হতে পারে।",
+        "মোট রাজস্ব-জিডিপি অনুপাত ১৪.৪% করার প্রস্তাব করা হয়েছে।"
       ],
       "exam_qa": [
         {
@@ -53,12 +48,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "recommendations made report titled \"বাংলাদেশ সরকারি Finance পর্যালোচনা: অর্থবছর সংস্কার (______ নভেম্বর ২০২৬)।",
-          "answer": "১৯"
+          "cloze": "কর ও জ্বালানি সংস্কার হলে ২০৩৫ অর্থবছরের মধ্যে জিডিপি প্রবৃদ্ধি ______ হতে পারে: বিশ্বব্যাংক।",
+          "answer": "৫.৭%"
         },
         {
-          "cloze": "Tax, জ্বালানি সংস্কার lift বাংলাদেশ’s জিডিপি (GDP) প্রবৃদ্ধি FY______: বিশ্বব্যাংক (World Bank): ৫.৭ % (২০ নভেম্বর ২০২৬)।",
-          "answer": "৩৫"
+          "cloze": "সংস্কার হলে ২০২৭-২০৩৫ অর্থবছরে বাংলাদেশের জিডিপি প্রবৃদ্ধি গড়ে ______ হতে পারে।",
+          "answer": "৫.৭%"
         }
       ],
       "keywords": [
@@ -68,42 +63,26 @@
         "bangladesh",
         "growth"
       ],
-      "detail": "Tax, energy reforms could lift Bangladesh’s GDP growth to ৫.৭% by FY৩৫: World Bank (২০ নভেম্বর ২০২৬)। recommendations made report titled \"বাংলাদেশ সরকারি Finance পর্যালোচনা: অর্থবছর সংস্কার (১৯ নভেম্বর ২০২৬)। [পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি। মনে রাখুন: Tax, জ্বালানি সংস্কার lift বাংলাদেশ’s জিডিপি (GDP) প্রবৃদ্ধি FY৩৫: বিশ্বব্যাংক (World Bank): ৫.৭ % (২০ নভেম্বর ২০২৬)।"
+      "detail": "কর ও জ্বালানি সংস্কার হলে ২০৩৫ অর্থবছরের মধ্যে জিডিপি প্রবৃদ্ধি ৫.৭% হতে পারে: বিশ্বব্যাংক। সংস্কার হলে ২০২৭-২০৩৫ অর্থবছরে বাংলাদেশের জিডিপি প্রবৃদ্ধি গড়ে ৫.৭% হতে পারে। মোট রাজস্ব-জিডিপি অনুপাত ১৪.৪% করার প্রস্তাব করা হয়েছে।"
     },
     "CA02": {
-      "headline": "Riemann hypothesis 'solved with AI'",
+      "headline": "অ্যানথ্রপিকের গণিতবিদ এআই দিয়ে রিম্যান হাইপোথিসিস 'সমাধান' করেছেন বলে দাবি করেছেন",
       "image_url": "",
-      "summary": "২০২৬ সালের ১৯ নভেম্বর যুক্তরাষ্ট্রের নিউইয়র্ক সিটিতে নাসডাক মার্কেট সাইটে অ্যানথ্রপিকের প্রাথমিক পাবলিক অফার (আইপিও) উপলক্ষে টাইমস স্কয়ারে কোম্পানির সাইনবোর্ড দেখা যাচ্ছে। এটি সাতটি মিলেনিয়াম প্রাইজ সমস্যার একটি, যার প্রতিটির সমাধানের জন্য ১ মিলিয়ন ডলার পুরস্কার রয়েছে।",
-      "why_it_matters": "মনে রাখার তথ্য: Anthropic, PBC (ANT) sign Times Square day Anthropic holds initial (১৯ নভেম্বর ২০২৬)।",
-      "exam_facts": "Anthropic, PBC (ANT) sign Times Square day Anthropic holds initial (১৯ নভেম্বর ২০২৬)। one seven Millennium Prize problems, each carrying reward: ১ মিলিয়ন (২১ নভেম্বর ২০২৬)।",
+      "summary": "অ্যানথ্রপিকের গণিতবিদ এআই দিয়ে রিম্যান হাইপোথিসিস 'সমাধান' করেছেন বলে দাবি করেছেন।",
+      "why_it_matters": "বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।",
+      "exam_facts": "অ্যানথ্রপিকের গণিতবিদ এআই দিয়ে রিম্যান হাইপোথিসিস 'সমাধান' করেছেন বলে দাবি করেছেন।",
       "key_people": "",
-      "figures": "১৯; ১ million (২১ নভেম্বর ২০২৬); ১১ (২১ নভেম্বর ২০২৬)",
-      "one_liner": "কৃত্রিম বুদ্ধিমত্তা কোম্পানি অ্যানথ্রপিকের গণিতবিদ লেভেন্ট আলপোগে দাবি করেছেন, তিনি ক্লড এআই সিস্টেমের সাহায্যে শতাব্দী প্রাচীন রিম্যান হাইপোথিসিস প্রমাণ করেছেন।",
+      "figures": "৯৮; ১ মিলিয়ন ডলার",
+      "one_liner": "অ্যানথ্রপিকের গণিতবিদ এআই দিয়ে রিম্যান হাইপোথিসিস 'সমাধান' করেছেন বলে দাবি করেছেন।",
       "key_facts": [
         {
-          "label": "Anthropic, PBC (ANT) sign in Times Square on the day Anthropic holds…",
-          "value": "১৯",
-          "original": "Anthropic, PBC (ANT) sign Times Square day Anthropic holds initial (১৯ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "It is one of seven Millennium Prize problems, each carrying a reward…",
-          "value": "১ million",
-          "original": "one seven Millennium Prize problems, each carrying reward: ১ মিলিয়ন (২১ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "die after drinking bootleg liquor in India",
-          "value": "১১",
-          "original": "Anthropic, PBC (ANT) sign Times Square day Anthropic holds initial (১৯ নভেম্বর ২০২৬)। one seven Millennium Prize problems, each carrying reward: ১ মিলিয়ন (২১ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Century-old maths riddle on prime numbers 'solved' with AI, claims Anthropic mathematician",
+          "label": "এটি কবে প্রকাশিত হয়েছে?",
           "value": "২১ নভেম্বর ২০২৬",
-          "original": "Anthropic, PBC (ANT) sign Times Square day Anthropic holds initial (১৯ নভেম্বর ২০২৬)। one seven Millennium Prize problems, each carrying reward: ১ মিলিয়ন (২১ নভেম্বর ২০২৬)।"
+          "original": "অ্যানথ্রপিকের গণিতবিদ এআই দিয়ে রিম্যান হাইপোথিসিস 'সমাধান' করেছেন বলে দাবি করেছেন।"
         }
       ],
       "what_happened": [
-        "Anthropic, PBC (ANT) sign Times Square day Anthropic holds initial (১৯ নভেম্বর ২০২৬)।",
-        "one seven Millennium Prize problems, each carrying reward: ১ মিলিয়ন (২১ নভেম্বর ২০২৬)।"
+        "অ্যানথ্রপিকের গণিতবিদ এআই দিয়ে রিম্যান হাইপোথিসিস 'সমাধান' করেছেন বলে দাবি করেছেন।"
       ],
       "exam_qa": [
         {
@@ -111,61 +90,37 @@
           "a": "[পটভূমি] বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।"
         },
         {
-          "q": "Anthropic, PBC (ANT) sign in Times Square on the day Anthropic holds its initial কী (১৯ নভেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "An Anthropic, PBC (ANT) sign in Times Square on the day Anthropic holds its initial public offering (IPO) at the NASDAQ Market site in New York City, US, নভেম্বর ১৯, ২০২৬."
+          "q": "It is one of seven Millennium Prize problems, each carrying a ______ reward for a solution. — Which number goes in the blank?",
+          "a": "১ মিলিয়ন ডলার"
         }
       ],
-      "recall_cards": [
-        {
-          "cloze": "Anthropic, PBC (ANT) sign Times Square day Anthropic holds initial (______ নভেম্বর ২০২৬)।",
-          "answer": "১৯"
-        },
-        {
-          "cloze": "one seven Millennium Prize problems, each carrying reward: ______ মিলিয়ন (২১ নভেম্বর ২০২৬)।",
-          "answer": "১"
-        }
-      ],
+      "recall_cards": [],
       "keywords": [
         "riemann",
         "hypothesis",
         "solved"
       ],
-      "detail": "Anthropic, PBC (ANT) sign Times Square day Anthropic holds initial (১৯ নভেম্বর ২০২৬)। one seven Millennium Prize problems, each carrying reward: ১ মিলিয়ন (২১ নভেম্বর ২০২৬)।"
+      "detail": "অ্যানথ্রপিকের গণিতবিদ এআই দিয়ে রিম্যান হাইপোথিসিস 'সমাধান' করেছেন বলে দাবি করেছেন।"
     },
     "CA03": {
-      "headline": "NCC BANK INKS PAYROLL BANKING DEAL WITH TEXPRO ECO APPAREL",
+      "headline": "টেক্সপ্রো ইকো অ্যাপারেলের সঙ্গে পেরোল ব্যাংকিং চুক্তি করেছে এনসিসি ব্যাংক",
       "image_url": "",
-      "summary": "এনসিসি ব্যাংক পিএলসি টেক্সপ্রো ইকো অ্যাপারেল লিমিটেডের সঙ্গে বেতনভিত্তিক ব্যাংকিং চুক্তি স্বাক্ষর করেছে; কোম্পানিটি ১০০ শতাংশ রপ্তানিমুখী ওভেন ও টেকনিক্যাল পোশাক প্রস্তুতকারক।",
-      "why_it_matters": "মনে রাখার তথ্য: NCC ব্যাংক PLC payroll banking চুক্তি Texpro Eco Apparel Ltd: ১০০ শতাংশ।",
-      "exam_facts": "NCC ব্যাংক PLC payroll banking চুক্তি Texpro Eco Apparel Ltd: ১০০ শতাংশ। © ২০২৬ - All Rights Financial Express।",
+      "summary": "টেক্সপ্রো ইকো অ্যাপারেলের সঙ্গে পেরোল ব্যাংকিং চুক্তি করেছে এনসিসি ব্যাংক। চুক্তির আওতায় টেক্সপ্রোর কর্মী ও কর্মকর্তারা এনসিসি ব্যাংকের পেরোল ব্যাংকিং হিসাবসহ খুচরা ঋণ, প্রিমিয়াম কার্ড ও অগ্রাধিকার গ্রাহকসেবা পাবেন।",
+      "why_it_matters": "বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ।",
+      "exam_facts": "টেক্সপ্রো ইকো অ্যাপারেলের সঙ্গে পেরোল ব্যাংকিং চুক্তি করেছে এনসিসি ব্যাংক। চুক্তির আওতায় টেক্সপ্রোর কর্মী ও কর্মকর্তারা এনসিসি ব্যাংকের পেরোল ব্যাংকিং হিসাবসহ খুচরা ঋণ, প্রিমিয়াম কার্ড ও অগ্রাধিকার গ্রাহকসেবা পাবেন।",
       "key_people": "",
-      "figures": "১০০ percent; ২০২৬",
-      "one_liner": "এনসিসি ব্যাংক পিএলসি টেক্সপ্রো ইকো অ্যাপারেল লিমিটেডের সঙ্গে একটি পে-রোল ব্যাংকিং চুক্তি করেছে।",
+      "figures": "১০০ শতাংশ",
+      "one_liner": "টেক্সপ্রো ইকো অ্যাপারেলের সঙ্গে পেরোল ব্যাংকিং চুক্তি করেছে এনসিসি ব্যাংক। চুক্তির আওতায় টেক্সপ্রোর কর্মী ও কর্মকর্তারা এনসিসি ব্যাংকের পেরোল ব্যাংকিং হিসাবসহ খুচরা ঋণ, প্রিমিয়াম কার্ড ও অগ্রাধিকার গ্রাহকসেবা পাবেন।",
       "key_facts": [
         {
-          "label": "NCC Bank PLC has signed a payroll banking agreement with Texpro Eco…",
-          "value": "১০০ percent",
-          "original": "NCC ব্যাংক PLC payroll banking চুক্তি Texpro Eco Apparel Ltd: ১০০ শতাংশ।"
-        },
-        {
-          "label": "© ২০২৬ - All Rights with The Financial Express",
-          "value": "২০২৬",
-          "original": "© ২০২৬ - All Rights Financial Express।"
-        },
-        {
-          "label": "Under the terms of the deal, employees and executives of Texpro will…",
-          "value": "",
-          "original": "NCC ব্যাংক PLC payroll banking চুক্তি Texpro Eco Apparel Ltd: ১০০ শতাংশ। © ২০২৬ - All Rights Financial Express।"
-        },
-        {
-          "label": "Md Habibur Rahman, Deputy Managing Director of NCC Bank, and Mohammed Tareq…",
-          "value": "",
-          "original": "NCC ব্যাংক PLC payroll banking চুক্তি Texpro Eco Apparel Ltd: ১০০ শতাংশ। © ২০২৬ - All Rights Financial Express।"
+          "label": "এটি কবে প্রকাশিত হয়েছে?",
+          "value": "২১ নভেম্বর ২০২৬",
+          "original": "টেক্সপ্রো ইকো অ্যাপারেলের সঙ্গে পেরোল ব্যাংকিং চুক্তি করেছে এনসিসি ব্যাংক।"
         }
       ],
       "what_happened": [
-        "NCC ব্যাংক PLC payroll banking চুক্তি Texpro Eco Apparel Ltd: ১০০ শতাংশ।",
-        "© ২০২৬ - All Rights Financial Express।"
+        "টেক্সপ্রো ইকো অ্যাপারেলের সঙ্গে পেরোল ব্যাংকিং চুক্তি করেছে এনসিসি ব্যাংক।",
+        "চুক্তির আওতায় টেক্সপ্রোর কর্মী ও কর্মকর্তারা এনসিসি ব্যাংকের পেরোল ব্যাংকিং হিসাবসহ খুচরা ঋণ, প্রিমিয়াম কার্ড ও অগ্রাধিকার গ্রাহকসেবা পাবেন।"
       ],
       "exam_qa": [
         {
@@ -173,18 +128,14 @@
           "a": "[পটভূমি] বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ।"
         },
         {
-          "q": "NCC Bank PLC has signed a payroll banking agreement with Texpro Eco Apparel Ltd কত?",
+          "q": "NCC Bank PLC has signed a payroll banking agreement with Texpro Eco Apparel Ltd, a premier ______ per cent export-oriented woven and technical apparel manufacturer. — Which number goes in the blank?",
           "a": "১০০ percent"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "NCC ব্যাংক PLC payroll banking চুক্তি Texpro Eco Apparel Ltd: ______ শতাংশ।",
+          "cloze": "টেক্সপ্রো ইকো অ্যাপারেল একটি প্রধান ______ শতাংশ রপ্তানিমুখী বোনা ও কারিগরি পোশাক প্রস্তুতকারক প্রতিষ্ঠান।",
           "answer": "১০০"
-        },
-        {
-          "cloze": "© ______ - All Rights Financial Express।",
-          "answer": "২০২৬"
         }
       ],
       "keywords": [
@@ -194,42 +145,32 @@
         "banking",
         "deal"
       ],
-      "detail": "NCC ব্যাংক PLC payroll banking চুক্তি Texpro Eco Apparel Ltd: ১০০ শতাংশ। © ২০২৬ - All Rights Financial Express।"
+      "detail": "টেক্সপ্রো ইকো অ্যাপারেলের সঙ্গে পেরোল ব্যাংকিং চুক্তি করেছে এনসিসি ব্যাংক। চুক্তির আওতায় টেক্সপ্রোর কর্মী ও কর্মকর্তারা এনসিসি ব্যাংকের পেরোল ব্যাংকিং হিসাবসহ খুচরা ঋণ, প্রিমিয়াম কার্ড ও অগ্রাধিকার গ্রাহকসেবা পাবেন।"
     },
     "CA04": {
-      "headline": "COP৩১ talks risk collapse as climate summit runs overtime",
+      "headline": "কপ৩১ আলোচনা ভেঙে পড়ার ঝুঁকিতে রয়েছে, নির্ধারিত সময় পেরিয়ে গেছে জলবায়ু সম্মেলন",
       "image_url": "",
-      "summary": "কপ৩১ সভাপতি মুরাত কুরুম ২০ নভেম্বর ২০২৬ তুরস্কের আন্তালিয়ায় জাতিসংঘ জলবায়ু পরিবর্তন সম্মেলনে (কপ৩১) সমাপনী পূর্ণাঙ্গ অধিবেশনে বক্তব্য রাখছেন। জাতিসংঘের জলবায়ু আলোচনায় শেষ বড় ভাঙন এসেছিল ২০০৯ সালে কোপেনহেগেনে, যখন দেশগুলো বহুপক্ষীয় জলবায়ু কূটনীতির জন্য ধাক্কা খেয়ে ঐকমত্যের ভিত্তিতে কোপেনহেগেন চুক্তি গ্রহণে ব্যর্থ হয়।",
-      "why_it_matters": "মনে রাখার তথ্য: COP৩১ রাষ্ট্রপতি Murat Kurum speaks during closing plenary বৈঠক UN Climate (২০ নভেম্বর ২০২৬)।",
-      "exam_facts": "COP৩১ রাষ্ট্রপতি Murat Kurum speaks during closing plenary বৈঠক UN Climate (২০ নভেম্বর ২০২৬)। last বড় breakdown UN climate talks came Copenhagen ২০০৯, when দেশগুলো (২১ নভেম্বর ২০২৬)।",
+      "summary": "গত মাসে প্রকাশিত জাতিসংঘের এক প্রতিবেদনে বলা হয়েছে, বিশ্ব প্রাক-শিল্প যুগের তুলনায় ১.৫ ডিগ্রি সেলসিয়াস তাপমাত্রা বৃদ্ধির পথে রয়েছে। প্রায় ২০০টি দেশের আলোচকরা জীবাশ্ম জ্বালানি ও জলবায়ু অর্থায়ন নিয়ে বিভক্তি দূর করতে হিমশিম খাচ্ছেন, ফলে দুই সপ্তাহের সম্মেলনে চুক্তি বিলম্বিত হচ্ছে।",
+      "why_it_matters": "আন্তর্জাতিক সংস্থার সিদ্ধান্ত বাংলাদেশের অর্থনীতি ও কূটনীতির সঙ্গে যুক্ত বলে পরীক্ষায় আসে।",
+      "exam_facts": "গত মাসে প্রকাশিত জাতিসংঘের এক প্রতিবেদনে বলা হয়েছে, বিশ্ব প্রাক-শিল্প যুগের তুলনায় ১.৫ ডিগ্রি সেলসিয়াস তাপমাত্রা বৃদ্ধির পথে রয়েছে। প্রায় ২০০টি দেশের আলোচকরা জীবাশ্ম জ্বালানি ও জলবায়ু অর্থায়ন নিয়ে বিভক্তি দূর করতে হিমশিম খাচ্ছেন, ফলে দুই সপ্তাহের সম্মেলনে চুক্তি বিলম্বিত হচ্ছে।",
       "key_people": "",
-      "figures": "৩১; ২০০৯; ১.৫ (২১ নভেম্বর ২০২৬); ২০০ (২১ নভেম্বর ২০২৬)",
-      "one_liner": "তুরস্কের আন্তালিয়ায় অনুষ্ঠিত জাতিসংঘ জলবায়ু সম্মেলন কপ৩১-এর আলোচনা ভেঙে পড়ার ঝুঁকিতে পড়েছে।",
+      "figures": "১.৫ ডিগ্রি সেলসিয়াস; ২০০",
+      "one_liner": "কপ৩১ আলোচনা ভেঙে পড়ার ঝুঁকিতে রয়েছে, নির্ধারিত সময় পেরিয়ে গেছে জলবায়ু সম্মেলন। গত মাসে প্রকাশিত জাতিসংঘের এক প্রতিবেদনে বলা হয়েছে, বিশ্ব প্রাক-শিল্প যুগের তুলনায় ১.৫ ডিগ্রি সেলসিয়াস তাপমাত্রা বৃদ্ধির পথে রয়েছে।",
       "key_facts": [
         {
-          "label": "COP৩১ President Murat Kurum speaks during a closing plenary meeting at the…",
-          "value": "৩১",
-          "original": "COP৩১ রাষ্ট্রপতি Murat Kurum speaks during closing plenary বৈঠক UN Climate (২০ নভেম্বর ২০২৬)।"
+          "label": "কতটি দেশ চুক্তি ছাড়া আলোচনা করছে?",
+          "value": "প্রায় ২০০",
+          "original": "গত মাসে প্রকাশিত জাতিসংঘের এক প্রতিবেদনে বলা হয়েছে, বিশ্ব প্রাক-শিল্প যুগের তুলনায় ১.৫ ডিগ্রি সেলসিয়াস তাপমাত্রা বৃদ্ধির পথে রয়েছে।"
         },
         {
-          "label": "last major breakdown in UN climate talks came in Copenhagen in ২০০৯,…",
-          "value": "২০০৯",
-          "original": "last বড় breakdown UN climate talks came Copenhagen ২০০৯, when দেশগুলো (২১ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "UN report last month found the world is on track to exceed…",
-          "value": "১.৫",
-          "original": "COP৩১ রাষ্ট্রপতি Murat Kurum speaks during closing plenary বৈঠক UN Climate (২০ নভেম্বর ২০২৬)। last বড় breakdown UN climate talks came Copenhagen ২০০৯, when দেশগুলো (২১ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Disputes over fossil fuels and climate finance threaten to leave nearly countries…",
-          "value": "২০০",
-          "original": "COP৩১ রাষ্ট্রপতি Murat Kurum speaks during closing plenary বৈঠক UN Climate (২০ নভেম্বর ২০২৬)। last বড় breakdown UN climate talks came Copenhagen ২০০৯, when দেশগুলো (২১ নভেম্বর ২০২৬)।"
+          "label": "কপ৩১-এ কতটি দেশ আলোচনা করছে?",
+          "value": "প্রায় ২০০",
+          "original": "প্রায় ২০০টি দেশের আলোচকরা জীবাশ্ম জ্বালানি ও জলবায়ু অর্থায়ন নিয়ে বিভক্তি দূর করতে হিমশিম খাচ্ছেন, ফলে দুই সপ্তাহের সম্মেলনে চুক্তি বিলম্বিত হচ্ছে।"
         }
       ],
       "what_happened": [
-        "COP৩১ রাষ্ট্রপতি Murat Kurum speaks during closing plenary বৈঠক UN Climate (২০ নভেম্বর ২০২৬)।",
-        "last বড় breakdown UN climate talks came Copenhagen ২০০৯, when দেশগুলো (২১ নভেম্বর ২০২৬)।"
+        "গত মাসে প্রকাশিত জাতিসংঘের এক প্রতিবেদনে বলা হয়েছে, বিশ্ব প্রাক-শিল্প যুগের তুলনায় ১.৫ ডিগ্রি সেলসিয়াস তাপমাত্রা বৃদ্ধির পথে রয়েছে।",
+        "প্রায় ২০০টি দেশের আলোচকরা জীবাশ্ম জ্বালানি ও জলবায়ু অর্থায়ন নিয়ে বিভক্তি দূর করতে হিমশিম খাচ্ছেন, ফলে দুই সপ্তাহের সম্মেলনে চুক্তি বিলম্বিত হচ্ছে।"
       ],
       "exam_qa": [
         {
@@ -237,18 +178,18 @@
           "a": "[পটভূমি] আন্তর্জাতিক সংস্থার সিদ্ধান্ত বাংলাদেশের অর্থনীতি ও কূটনীতির সঙ্গে যুক্ত বলে পরীক্ষায় আসে।"
         },
         {
-          "q": "COP৩১ President Murat Kurum speaks during a closing plenary meeting at the UN Climate কী (২০ নভেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "COP৩১ President Murat Kurum speaks during a closing plenary meeting at the UN Climate Change Conference (COP৩১) in Antalya, Turkiye, নভেম্বর ২০, ২০২৬."
+          "q": "A UN report last month found the world is on track to exceed ______ (২.৭ degrees Fahrenheit) of warming above pre-industrial levels, a threshold governments agreed under the ২০১৫ Paris Agreement to try to avoid breaching. — Which number goes in the blank?",
+          "a": "১.৫ ডিগ্রি সেলসিয়াস"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "COP______ রাষ্ট্রপতি Murat Kurum speaks during closing plenary বৈঠক UN Climate (২০ নভেম্বর ২০২৬)।",
-          "answer": "৩১"
+          "cloze": "গত মাসে প্রকাশিত জাতিসংঘের এক প্রতিবেদনে বলা হয়েছে, বিশ্ব প্রাক-শিল্প যুগের তুলনায় ______ তাপমাত্রা বৃদ্ধির পথে রয়েছে।",
+          "answer": "১.৫ ডিগ্রি সেলসিয়াস"
         },
         {
-          "cloze": "last বড় breakdown UN climate talks came Copenhagen ______ when দেশগুলো (২১ নভেম্বর ২০২৬)।",
-          "answer": "২০০৯,"
+          "cloze": "প্রায় ______টি দেশের আলোচকরা জীবাশ্ম জ্বালানি ও জলবায়ু অর্থায়ন নিয়ে বিভক্তি দূর করতে হিমশিম খাচ্ছেন, ফলে দুই সপ্তাহের সম্মেলনে চুক্তি বিলম্বিত হচ্ছে।",
+          "answer": "২০০"
         }
       ],
       "keywords": [
@@ -258,42 +199,26 @@
         "collapse",
         "climate"
       ],
-      "detail": "COP৩১ রাষ্ট্রপতি Murat Kurum speaks during closing plenary বৈঠক UN Climate (২০ নভেম্বর ২০২৬)। last বড় breakdown UN climate talks came Copenhagen ২০০৯, when দেশগুলো (২১ নভেম্বর ২০২৬)।"
+      "detail": "গত মাসে প্রকাশিত জাতিসংঘের এক প্রতিবেদনে বলা হয়েছে, বিশ্ব প্রাক-শিল্প যুগের তুলনায় ১.৫ ডিগ্রি সেলসিয়াস তাপমাত্রা বৃদ্ধির পথে রয়েছে। প্রায় ২০০টি দেশের আলোচকরা জীবাশ্ম জ্বালানি ও জলবায়ু অর্থায়ন নিয়ে বিভক্তি দূর করতে হিমশিম খাচ্ছেন, ফলে দুই সপ্তাহের সম্মেলনে চুক্তি বিলম্বিত হচ্ছে।"
     },
     "CA05": {
-      "headline": "Kate, Britain's Princess of Wales, to feature in documentary about cancer recovery",
+      "headline": "ব্রিটেনের প্রিন্সেস অব ওয়েলস কেটের ক্যানসার থেকে সেরে ওঠার গল্প নিয়ে তথ্যচিত্র তৈরি হয়েছে",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/21/vwlcajkcijm7xao7whbslp6vdy.jpg",
-      "summary": "ব্রিটেনের প্রিন্সেস অব ওয়েলস কেট এ মাসে আন্তর্জাতিকভাবে সম্প্রচারিত একটি তথ্যচিত্রে ক্যানসার ও সুস্থতার অভিজ্ঞতার কথা বলবেন বলে শনিবার (২১ নভেম্বর) কেনসিংটন প্যালেস জানিয়েছে। হিল নামের চলচ্চিত্রটি ২৯ নভেম্বর বিবিসিতে প্রথম দেখানো হবে, এরপর যুক্তরাষ্ট্র, অস্ট্রেলিয়া ও কানাডায় সম্প্রচারিত হবে।",
-      "why_it_matters": "মনে রাখার তথ্য: Kate, Britain's Princess Wales, will reflect her experience cancer recovery (২১ নভেম্বর ২০২৬)।",
-      "exam_facts": "Kate, Britain's Princess Wales, will reflect her experience cancer recovery (২১ নভেম্বর ২০২৬)। film, Heal, will premiere BBC আগে airing United States (২৯ নভেম্বর ২০২৬)।",
+      "summary": "ব্রিটেনের প্রিন্সেস অব ওয়েলস কেটের ক্যানসার থেকে সেরে ওঠার গল্প নিয়ে তথ্যচিত্র তৈরি হয়েছে।",
+      "why_it_matters": "বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।",
+      "exam_facts": "ব্রিটেনের প্রিন্সেস অব ওয়েলস কেটের ক্যানসার থেকে সেরে ওঠার গল্প নিয়ে তথ্যচিত্র তৈরি হয়েছে।",
       "key_people": "",
-      "figures": "২১; ২৯; ৯ (২৯ নভেম্বর ২০২৬); ২০২৪; ২৪ (২১ নভেম্বর ২০২৬)",
-      "one_liner": "ব্রিটেনের প্রিন্সেস অব ওয়েলস কেট ক্যানসার থেকে সেরে ওঠার অভিজ্ঞতা নিয়ে ‘হিল’ নামের একটি তথ্যচিত্রে কথা বলবেন।",
+      "figures": "৯; ২৪",
+      "one_liner": "ব্রিটেনের প্রিন্সেস অব ওয়েলস কেটের ক্যানসার থেকে সেরে ওঠার গল্প নিয়ে তথ্যচিত্র তৈরি হয়েছে।",
       "key_facts": [
         {
-          "label": "Kate, Britain's Princess of Wales, will reflect on her experience with cancer…",
-          "value": "২১",
-          "original": "Kate, Britain's Princess Wales, will reflect her experience cancer recovery (২১ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "film, Heal, will premiere on the BBC on before airing in the…",
-          "value": "২৯",
-          "original": "film, Heal, will premiere BBC আগে airing United States (২৯ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "documentary will air on BBC One and BBC iPlayer in Britain on,…",
-          "value": "৯",
-          "original": "Kate, Britain's Princess Wales, will reflect her experience cancer recovery (২১ নভেম্বর ২০২৬)। film, Heal, will premiere BBC আগে airing United States (২৯ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Kate, wife of heir-to-the-throne Prince William, announced in মার্চ ২০২৪ that she…",
-          "value": "২০২৪",
-          "original": "Kate, Britain's Princess Wales, will reflect her experience cancer recovery (২১ নভেম্বর ২০২৬)। film, Heal, will premiere BBC আগে airing United States (২৯ নভেম্বর ২০২৬)।"
+          "label": "এটি কবে প্রকাশিত হয়েছে?",
+          "value": "২১ নভেম্বর ২০২৬",
+          "original": "ব্রিটেনের প্রিন্সেস অব ওয়েলস কেটের ক্যানসার থেকে সেরে ওঠার গল্প নিয়ে তথ্যচিত্র তৈরি হয়েছে।"
         }
       ],
       "what_happened": [
-        "Kate, Britain's Princess Wales, will reflect her experience cancer recovery (২১ নভেম্বর ২০২৬)।",
-        "film, Heal, will premiere BBC আগে airing United States (২৯ নভেম্বর ২০২৬)।"
+        "ব্রিটেনের প্রিন্সেস অব ওয়েলস কেটের ক্যানসার থেকে সেরে ওঠার গল্প নিয়ে তথ্যচিত্র তৈরি হয়েছে।"
       ],
       "exam_qa": [
         {
@@ -305,16 +230,7 @@
           "a": "Kate, Britain's Princess of Wales, will reflect on her experience with cancer and recovery in a documentary to be broadcast internationally this month, Kensington Palace said on Saturday (২১ নভেম্বর)."
         }
       ],
-      "recall_cards": [
-        {
-          "cloze": "Kate, Britain's Princess Wales, will reflect her experience cancer recovery (______ নভেম্বর ২০২৬)।",
-          "answer": "২১"
-        },
-        {
-          "cloze": "film, Heal, will premiere BBC আগে airing United States (______ নভেম্বর ২০২৬)।",
-          "answer": "২৯"
-        }
-      ],
+      "recall_cards": [],
       "keywords": [
         "kate",
         "britain's",
@@ -322,42 +238,26 @@
         "wales",
         "feature"
       ],
-      "detail": "Kate, Britain's Princess Wales, will reflect her experience cancer recovery (২১ নভেম্বর ২০২৬)। film, Heal, will premiere BBC আগে airing United States (২৯ নভেম্বর ২০২৬)।"
+      "detail": "ব্রিটেনের প্রিন্সেস অব ওয়েলস কেটের ক্যানসার থেকে সেরে ওঠার গল্প নিয়ে তথ্যচিত্র তৈরি হয়েছে।"
     },
     "CA06": {
-      "headline": "Iran engaged in 'silent' economic war with US: President Pezeshkian",
+      "headline": "যুক্তরাষ্ট্রের সঙ্গে 'নীরব' অর্থনৈতিক যুদ্ধে রয়েছে ইরান, জানিয়েছেন প্রেসিডেন্ট পেজেশকিয়ান",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2024/09/30/iran_masoud_pezeshkian.jpg",
-      "summary": "২০২৪ সালের ২৪ সেপ্টেম্বর যুক্তরাষ্ট্রের নিউইয়র্কে জাতিসংঘ সদর দপ্তরে ৭৯তম জাতিসংঘ সাধারণ পরিষদের ফাঁকে ইরানের প্রেসিডেন্ট মাসুদ পেজেশকিয়ান। ২৮ ফেব্রুয়ারি ইরানের শহরগুলোতে যুক্তরাষ্ট্র-ইসরায়েলের যৌথ হামলার পর তেহরান ইসরায়েল ও যুক্তরাষ্ট্রের আঞ্চলিক ঘাঁটিগুলো লক্ষ্য করে ক্ষেপণাস্ত্র ও ড্রোন হামলা চালিয়ে জবাব দেয়, আর হরমুজ প্রণালির ওপর নিয়ন্ত্রণ কঠোর করে—এ সময় যুক্তরাষ্ট্রের নৌ অবরোধ ও অর্থনৈতিক চাপ তীব্র ছিল।",
-      "why_it_matters": "মনে রাখার তথ্য: Iran's রাষ্ট্রপতি Masoud Pezeshkian looks , sidelines th জাতিসংঘ (United Nations): ৭৯ (২৪ সেপ্টেম্বর ২০২৪)।",
-      "exam_facts": "Iran's রাষ্ট্রপতি Masoud Pezeshkian looks , sidelines th জাতিসংঘ (United Nations): ৭৯ (২৪ সেপ্টেম্বর ২০২৪)। statements follow joint US-Israel attacks Iranian cities , which Tehran responded (২৮ ফেব্রুয়ারি ২০২৬)।",
+      "summary": "যুক্তরাষ্ট্রের সঙ্গে 'নীরব' অর্থনৈতিক যুদ্ধে রয়েছে ইরান, জানিয়েছেন প্রেসিডেন্ট পেজেশকিয়ান।",
+      "why_it_matters": "প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।",
+      "exam_facts": "যুক্তরাষ্ট্রের সঙ্গে 'নীরব' অর্থনৈতিক যুদ্ধে রয়েছে ইরান, জানিয়েছেন প্রেসিডেন্ট পেজেশকিয়ান।",
       "key_people": "",
-      "figures": "৭৯ (২৪ সেপ্টেম্বর ২০২৪); ২৮",
-      "one_liner": "ইরানের প্রেসিডেন্ট মাসুদ পেজেশকিয়ান বলেছেন, তাঁর দেশ যুক্তরাষ্ট্রের চালানো একটি ‘নীরব’ অর্থনৈতিক যুদ্ধের মধ্যে রয়েছে, যা ক্ষেপণাস্ত্রের যুদ্ধের চেয়েও কঠিন।",
+      "figures": "প্রকাশিত ২১ নভেম্বর ২০২৬.",
+      "one_liner": "যুক্তরাষ্ট্রের সঙ্গে 'নীরব' অর্থনৈতিক যুদ্ধে রয়েছে ইরান, জানিয়েছেন প্রেসিডেন্ট পেজেশকিয়ান।",
       "key_facts": [
         {
-          "label": "Iran's President Masoud Pezeshkian looks on, on the sidelines of the th…",
-          "value": "৭৯",
-          "original": "Iran's রাষ্ট্রপতি Masoud Pezeshkian looks , sidelines th জাতিসংঘ (United Nations): ৭৯ (২৪ সেপ্টেম্বর ২০২৪)।"
-        },
-        {
-          "label": "statements follow joint US-Israel attacks on Iranian cities on, to which Tehran…",
-          "value": "২৮",
-          "original": "statements follow joint US-Israel attacks Iranian cities , which Tehran responded (২৮ ফেব্রুয়ারি ২০২৬)।"
-        },
-        {
-          "label": "Iran engaged in 'silent' economic war with US: President Pezeshkian",
+          "label": "এটি কবে প্রকাশিত হয়েছে?",
           "value": "২১ নভেম্বর ২০২৬",
-          "original": "Iran's রাষ্ট্রপতি Masoud Pezeshkian looks , sidelines th জাতিসংঘ (United Nations): ৭৯ (২৪ সেপ্টেম্বর ২০২৪)। statements follow joint US-Israel attacks Iranian cities , which Tehran responded (২৮ ফেব্রুয়ারি ২০২৬)।"
-        },
-        {
-          "label": "Iran's President Masoud Pezeshkian said Saturday the country is engaged in a…",
-          "value": "২১ নভেম্বর ২০২৬",
-          "original": "Iran's রাষ্ট্রপতি Masoud Pezeshkian looks , sidelines th জাতিসংঘ (United Nations): ৭৯ (২৪ সেপ্টেম্বর ২০২৪)। statements follow joint US-Israel attacks Iranian cities , which Tehran responded (২৮ ফেব্রুয়ারি ২০২৬)।"
+          "original": "যুক্তরাষ্ট্রের সঙ্গে 'নীরব' অর্থনৈতিক যুদ্ধে রয়েছে ইরান, জানিয়েছেন প্রেসিডেন্ট পেজেশকিয়ান।"
         }
       ],
       "what_happened": [
-        "Iran's রাষ্ট্রপতি Masoud Pezeshkian looks , sidelines th জাতিসংঘ (United Nations): ৭৯ (২৪ সেপ্টেম্বর ২০২৪)।",
-        "statements follow joint US-Israel attacks Iranian cities , which Tehran responded (২৮ ফেব্রুয়ারি ২০২৬)।"
+        "যুক্তরাষ্ট্রের সঙ্গে 'নীরব' অর্থনৈতিক যুদ্ধে রয়েছে ইরান, জানিয়েছেন প্রেসিডেন্ট পেজেশকিয়ান।"
       ],
       "exam_qa": [
         {
@@ -365,20 +265,11 @@
           "a": "[পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।"
         },
         {
-          "q": "Iran's President Masoud Pezeshkian looks on, on the sidelines of the th United Nations কত (২৪ সেপ্টেম্বর ২০২৪ অনুযায়ী)?",
-          "a": "৭৯"
+          "q": "Iran's President Masoud Pezeshkian said Saturday the country is engaged in a 'silent' economic war waged by the United States কী (২১ নভেম্বর ২০২৬ অনুযায়ী)?",
+          "a": "Iran's President Masoud Pezeshkian said Saturday the country is engaged in a \"silent\" economic war waged by the United States, which is \"far more difficult than a conflict involving missiles.\""
         }
       ],
-      "recall_cards": [
-        {
-          "cloze": "Iran's রাষ্ট্রপতি Masoud Pezeshkian looks , sidelines th জাতিসংঘ (United Nations): ______ (২৪ সেপ্টেম্বর ২০২৪)।",
-          "answer": "৭৯"
-        },
-        {
-          "cloze": "statements follow joint US-Israel attacks Iranian cities , which Tehran responded (______ ফেব্রুয়ারি ২০২৬)।",
-          "answer": "২৮"
-        }
-      ],
+      "recall_cards": [],
       "keywords": [
         "iran",
         "engaged",
@@ -386,42 +277,26 @@
         "economic",
         "president"
       ],
-      "detail": "Iran's রাষ্ট্রপতি Masoud Pezeshkian looks , sidelines th জাতিসংঘ (United Nations): ৭৯ (২৪ সেপ্টেম্বর ২০২৪)। statements follow joint US-Israel attacks Iranian cities , which Tehran responded (২৮ ফেব্রুয়ারি ২০২৬)।"
+      "detail": "যুক্তরাষ্ট্রের সঙ্গে 'নীরব' অর্থনৈতিক যুদ্ধে রয়েছে ইরান, জানিয়েছেন প্রেসিডেন্ট পেজেশকিয়ান।"
     },
     "CA07": {
-      "headline": "Repeated cyclones, rain leave Dublar Char fishermen facing mounting losses during peak dried-fish season",
+      "headline": "বারবার ঘূর্ণিঝড় ও বৃষ্টিতে ক্ষতির মুখে দুবলার চরের জেলেরা, শুঁটকির মৌসুমে লোকসান বেড়েছে",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/21/921225266_1147513838025746_581859525152834429_n.jpg",
-      "summary": "বন বিভাগের তথ্য অনুযায়ী, এ বছরের শুকনো মাছের মৌসুম দুবলার চরে শুরু হয়েছে ৩০ অক্টোবর। ঘূর্ণিঝড় আর্নব প্রায় সঙ্গে সঙ্গেই আঘাত হানে, আর ৩ নম্বর সতর্ক সংকেত জারি থাকায় জেলেরা মৌসুমের প্রথম পাঁচ দিন সমুদ্রে যেতে পারেননি।",
-      "why_it_matters": "মনে রাখার তথ্য: According Forest Department sources, বছরের dried fish season began Dublar Char (৩০ অক্টোবর ২০২৬)।",
-      "exam_facts": "According Forest Department sources, বছরের dried fish season began Dublar Char (৩০ অক্টোবর ২০২৬)। Cyclone Arnab struck almost immediately, warning signal no force, fishermen: ৩ (২১ নভেম্বর ২০২৬)।",
+      "summary": "বারবার ঘূর্ণিঝড় ও বৃষ্টিতে ক্ষতির মুখে দুবলার চরের জেলেরা, শুঁটকির মৌসুমে লোকসান বেড়েছে।",
+      "why_it_matters": "জলবায়ু ও দুর্যোগ সংক্রান্ত তথ্য পরিবেশ ও ভূগোল অংশে জিজ্ঞাসা করা হয়।",
+      "exam_facts": "বারবার ঘূর্ণিঝড় ও বৃষ্টিতে ক্ষতির মুখে দুবলার চরের জেলেরা, শুঁটকির মৌসুমে লোকসান বেড়েছে।",
       "key_people": "",
-      "figures": "৩০; ৩ (২১ নভেম্বর ২০২৬); ১ lakh (২১ নভেম্বর ২০২৬); ৩০,০০০ (২১ নভেম্বর ২০২৬); ১০,০০০ (২১ নভেম্বর ২০২৬)",
-      "one_liner": "সুন্দরবনের পাশে বঙ্গোপসাগরের তীরে দুবলার চরে এবারের শুঁটকির মৌসুম শুরু হয় ৩০ অক্টোবর।",
+      "figures": "৩০,০০০; ১ লাখ টাকা; ১০,০০০",
+      "one_liner": "বারবার ঘূর্ণিঝড় ও বৃষ্টিতে ক্ষতির মুখে দুবলার চরের জেলেরা, শুঁটকির মৌসুমে লোকসান বেড়েছে।",
       "key_facts": [
         {
-          "label": "According to Forest Department sources, this year's dried fish season began at…",
-          "value": "৩০",
-          "original": "According Forest Department sources, বছরের dried fish season began Dublar Char (৩০ অক্টোবর ২০২৬)।"
-        },
-        {
-          "label": "Cyclone Arnab struck almost immediately, and with warning signal no in force,…",
-          "value": "৩",
-          "original": "Cyclone Arnab struck almost immediately, warning signal no force, fishermen: ৩ (২১ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Abu Taher, a fisherman from Alorkol, said he had borrowed in advance…",
-          "value": "১ lakh",
-          "original": "According Forest Department sources, বছরের dried fish season began Dublar Char (৩০ অক্টোবর ২০২৬)। Cyclone Arnab struck almost immediately, warning signal no force, fishermen: ৩ (২১ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Dublar Char, on the Bay of Bengal shore next to the Sundarbans,…",
-          "value": "৩০,০০০",
-          "original": "According Forest Department sources, বছরের dried fish season began Dublar Char (৩০ অক্টোবর ২০২৬)। Cyclone Arnab struck almost immediately, warning signal no force, fishermen: ৩ (২১ নভেম্বর ২০২৬)।"
+          "label": "এটি কবে প্রকাশিত হয়েছে?",
+          "value": "২১ নভেম্বর ২০২৬",
+          "original": "বারবার ঘূর্ণিঝড় ও বৃষ্টিতে ক্ষতির মুখে দুবলার চরের জেলেরা, শুঁটকির মৌসুমে লোকসান বেড়েছে।"
         }
       ],
       "what_happened": [
-        "According Forest Department sources, বছরের dried fish season began Dublar Char (৩০ অক্টোবর ২০২৬)।",
-        "Cyclone Arnab struck almost immediately, warning signal no force, fishermen: ৩ (২১ নভেম্বর ২০২৬)।"
+        "বারবার ঘূর্ণিঝড় ও বৃষ্টিতে ক্ষতির মুখে দুবলার চরের জেলেরা, শুঁটকির মৌসুমে লোকসান বেড়েছে।"
       ],
       "exam_qa": [
         {
@@ -433,16 +308,7 @@
           "a": "According to Forest Department sources, this year's dried fish season began at Dublar Char on ৩০ অক্টোবর."
         }
       ],
-      "recall_cards": [
-        {
-          "cloze": "According Forest Department sources, বছরের dried fish season began Dublar Char (______ অক্টোবর ২০২৬)।",
-          "answer": "৩০"
-        },
-        {
-          "cloze": "Cyclone Arnab struck almost immediately, warning signal no force, fishermen: ______ (২১ নভেম্বর ২০২৬)।",
-          "answer": "৩"
-        }
-      ],
+      "recall_cards": [],
       "keywords": [
         "repeated",
         "cyclones",
@@ -450,42 +316,44 @@
         "leave",
         "dublar"
       ],
-      "detail": "According Forest Department sources, বছরের dried fish season began Dublar Char (৩০ অক্টোবর ২০২৬)। Cyclone Arnab struck almost immediately, warning signal no force, fishermen: ৩ (২১ নভেম্বর ২০২৬)।"
+      "detail": "বারবার ঘূর্ণিঝড় ও বৃষ্টিতে ক্ষতির মুখে দুবলার চরের জেলেরা, শুঁটকির মৌসুমে লোকসান বেড়েছে।"
     },
     "CA08": {
-      "headline": "Dengue: ৩ more die, toll reaches ৫১৬",
+      "headline": "ডেঙ্গুতে আরও ৩ জনের মৃত্যু হয়েছে, মোট মৃত্যু ৫১৬ জনে দাঁড়িয়েছে",
       "image_url": "",
-      "summary": "স্বাস্থ্য অধিদপ্তর শনিবার জানিয়েছে, শুক্রবার সকাল ৮টা থেকে শনিবার সকাল ৮টার মধ্যে ঢাকা বিভাগে দুজন ও খুলনা বিভাগে একজনসহ আরও তিনজনের মৃত্যু হয়েছে। গত ২৪ ঘণ্টায় হাসপাতালে আরও ১,৬৭৪ জন ডেঙ্গু রোগী ভর্তি হয়েছেন।",
-      "why_it_matters": "মনে রাখার তথ্য: Another তিন people died ডেঙ্গু (dengue) বাংলাদেশ, patients admitted: ১,৬৭৪ (২১ নভেম্বর ২০২৬)।",
-      "exam_facts": "Another তিন people died ডেঙ্গু (dengue) বাংলাদেশ, patients admitted: ১,৬৭৪ (২১ নভেম্বর ২০২৬)। deaths occurred between am Friday ৮am Saturday, two Dhaka: ৮ (২১ নভেম্বর ২০২৬)।",
+      "summary": "এ বছর দেশে ডেঙ্গুতে মোট মৃত্যু ৫১৬ জনে দাঁড়িয়েছে। গত ২৪ ঘণ্টায় ১,৬৭৪ জন ডেঙ্গু রোগী হাসপাতালে ভর্তি হয়েছেন। নতুন ভর্তি রোগীদের মধ্যে ৭৪৪ জন ঢাকা বিভাগের। এ বছর হাসপাতালে চিকিৎসা নেওয়া ডেঙ্গু রোগীর সংখ্যা প্রায় ১৭২,০০০-এ পৌঁছেছে।",
+      "why_it_matters": "বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।",
+      "exam_facts": "এ বছর দেশে ডেঙ্গুতে মোট মৃত্যু ৫১৬ জনে দাঁড়িয়েছে। গত ২৪ ঘণ্টায় ১,৬৭৪ জন ডেঙ্গু রোগী হাসপাতালে ভর্তি হয়েছেন। নতুন ভর্তি রোগীদের মধ্যে ৭৪৪ জন ঢাকা বিভাগের। এ বছর হাসপাতালে চিকিৎসা নেওয়া ডেঙ্গু রোগীর সংখ্যা প্রায় ১৭২,০০০-এ পৌঁছেছে।",
       "key_people": "",
-      "figures": "১,৬৭৪ (২১ নভেম্বর ২০২৬); ৮ (২১ নভেম্বর ২০২৬); ১৭২,০০০ (২১ নভেম্বর ২০২৬); ২০০০",
-      "one_liner": "ডেঙ্গুতে আরও তিনজনের মৃত্যু হয়েছে, আর গত ২৪ ঘণ্টায় ১,৬৭৪ জন রোগী হাসপাতালে ভর্তি হয়েছেন।",
+      "figures": "৫১৬; ১,৬৭৪; ৭৪৪; ১৭২,০০০",
+      "one_liner": "এ বছর দেশে ডেঙ্গুতে মোট মৃত্যু ৫১৬ জনে দাঁড়িয়েছে। গত ২৪ ঘণ্টায় ১,৬৭৪ জন ডেঙ্গু রোগী হাসপাতালে ভর্তি হয়েছেন।",
       "key_facts": [
         {
-          "label": "Another three people have died from dengue in Bangladesh, while patients have…",
+          "label": "এ বছর ডেঙ্গুতে মোট মৃত্যু কত?",
+          "value": "৫১৬",
+          "original": "এ বছর দেশে ডেঙ্গুতে মোট মৃত্যু ৫১৬ জনে দাঁড়িয়েছে।"
+        },
+        {
+          "label": "গত ২৪ ঘণ্টায় কতজন রোগী ভর্তি হয়েছেন?",
           "value": "১,৬৭৪",
-          "original": "Another তিন people died ডেঙ্গু (dengue) বাংলাদেশ, patients admitted: ১,৬৭৪ (২১ নভেম্বর ২০২৬)।"
+          "original": "গত ২৪ ঘণ্টায় ১,৬৭৪ জন ডেঙ্গু রোগী হাসপাতালে ভর্তি হয়েছেন।"
         },
         {
-          "label": "deaths occurred between am on Friday and ৮am on Saturday, with two…",
-          "value": "৮",
-          "original": "deaths occurred between am Friday ৮am Saturday, two Dhaka: ৮ (২১ নভেম্বর ২০২৬)।"
+          "label": "ঢাকা বিভাগে নতুন ভর্তি রোগী কতজন?",
+          "value": "৭৪৪",
+          "original": "নতুন ভর্তি রোগীদের মধ্যে ৭৪৪ জন ঢাকা বিভাগের।"
         },
         {
-          "label": "Bangladesh records three more dengue deaths, new hospital admissions",
-          "value": "১,৬৭৪",
-          "original": "Another তিন people died ডেঙ্গু (dengue) বাংলাদেশ, patients admitted: ১,৬৭৪ (২১ নভেম্বর ২০২৬)। deaths occurred between am Friday ৮am Saturday, two Dhaka: ৮ (২১ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "latest figures bring the number of dengue cases requiring hospital treatment this…",
-          "value": "১৭২,০০০",
-          "original": "Another তিন people died ডেঙ্গু (dengue) বাংলাদেশ, patients admitted: ১,৬৭৪ (২১ নভেম্বর ২০২৬)। deaths occurred between am Friday ৮am Saturday, two Dhaka: ৮ (২১ নভেম্বর ২০২৬)।"
+          "label": "এ বছর হাসপাতালে চিকিৎসা নেওয়া ডেঙ্গু রোগী কত?",
+          "value": "প্রায় ১৭২,০০০",
+          "original": "এ বছর হাসপাতালে চিকিৎসা নেওয়া ডেঙ্গু রোগীর সংখ্যা প্রায় ১৭২,০০০-এ পৌঁছেছে।"
         }
       ],
       "what_happened": [
-        "Another তিন people died ডেঙ্গু (dengue) বাংলাদেশ, patients admitted: ১,৬৭৪ (২১ নভেম্বর ২০২৬)।",
-        "deaths occurred between am Friday ৮am Saturday, two Dhaka: ৮ (২১ নভেম্বর ২০২৬)।"
+        "এ বছর দেশে ডেঙ্গুতে মোট মৃত্যু ৫১৬ জনে দাঁড়িয়েছে।",
+        "গত ২৪ ঘণ্টায় ১,৬৭৪ জন ডেঙ্গু রোগী হাসপাতালে ভর্তি হয়েছেন।",
+        "নতুন ভর্তি রোগীদের মধ্যে ৭৪৪ জন ঢাকা বিভাগের।",
+        "এ বছর হাসপাতালে চিকিৎসা নেওয়া ডেঙ্গু রোগীর সংখ্যা প্রায় ১৭২,০০০-এ পৌঁছেছে।"
       ],
       "exam_qa": [
         {
@@ -493,18 +361,18 @@
           "a": "[পটভূমি] বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।"
         },
         {
-          "q": "Another three people have died from dengue in Bangladesh, while patients have been admitted কত (২১ নভেম্বর ২০২৬ অনুযায়ী)?",
+          "q": "Another three people have died from dengue in Bangladesh, while ______ patients have been admitted to hospitals over the past ২৪ hours. — Which number goes in the blank?",
           "a": "১,৬৭৪"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Another তিন people died ডেঙ্গু (dengue) বাংলাদেশ, patients admitted: ______ (২১ নভেম্বর ২০২৬)।",
-          "answer": "১,৬৭৪"
+          "cloze": "এ বছর দেশে ডেঙ্গুতে মোট মৃত্যু ______ জনে দাঁড়িয়েছে।",
+          "answer": "৫১৬"
         },
         {
-          "cloze": "deaths occurred between am Friday ______am Saturday, two Dhaka: ৮ (২১ নভেম্বর ২০২৬)।",
-          "answer": "৮"
+          "cloze": "গত ২৪ ঘণ্টায় ______ জন ডেঙ্গু রোগী হাসপাতালে ভর্তি হয়েছেন।",
+          "answer": "১,৬৭৪"
         }
       ],
       "keywords": [
@@ -512,42 +380,27 @@
         "toll",
         "reaches"
       ],
-      "detail": "Another তিন people died ডেঙ্গু (dengue) বাংলাদেশ, patients admitted: ১,৬৭৪ (২১ নভেম্বর ২০২৬)। deaths occurred between am Friday ৮am Saturday, two Dhaka: ৮ (২১ নভেম্বর ২০২৬)।"
+      "detail": "এ বছর দেশে ডেঙ্গুতে মোট মৃত্যু ৫১৬ জনে দাঁড়িয়েছে। গত ২৪ ঘণ্টায় ১,৬৭৪ জন ডেঙ্গু রোগী হাসপাতালে ভর্তি হয়েছেন। নতুন ভর্তি রোগীদের মধ্যে ৭৪৪ জন ঢাকা বিভাগের। এ বছর হাসপাতালে চিকিৎসা নেওয়া ডেঙ্গু রোগীর সংখ্যা প্রায় ১৭২,০০০-এ পৌঁছেছে।"
     },
     "CA09": {
-      "headline": "Cenbank orders StanChart to retain employees’ ৫% profit share as retained earnings",
+      "headline": "কর্মীদের ৫% মুনাফার অংশ ধরে রাখতে স্ট্যানচার্টকে নির্দেশ দিয়েছে কেন্দ্রীয় ব্যাংক",
       "image_url": "",
-      "summary": "কেন্দ্রীয় ব্যাংকের ব্যাংকিং প্রবিধি ও নীতি বিভাগ-২ গত ১৫ জুন ২০২৬ অনুরোধটি নবায়ন করেছিল, কিন্তু মন্ত্রণালয় এখনো কোনো ব্যবস্থা নেয়নি। বাংলাদেশ ব্যাংক স্ট্যান্ডার্ড চার্টার্ড বাংলাদেশকে (এসসিবি) নির্দেশ দিয়েছে, শ্রমিক মুনাফা অংশগ্রহণ তহবিলের (ডব্লিউপিপিএফ) আওতায় কর্মীদের মধ্যে বণ্টনের জন্য নির্ধারিত বার্ষিক মুনাফার ৫% আইনি জটিলতা মিটে না যাওয়া পর্যন্ত ধরে রাখা মুনাফা হিসেবে সংরক্ষণ করতে।",
-      "why_it_matters": "মনে রাখার তথ্য: কেন্দ্রীয় ব্যাংকের Banking Regulation Policy Department renewed request , but মন্ত্রণালয়: ২ (১৫ জুন ২০২৬)।",
-      "exam_facts": "কেন্দ্রীয় ব্যাংকের Banking Regulation Policy Department renewed request , but মন্ত্রণালয়: ২ (১৫ জুন ২০২৬)। বাংলাদেশ ব্যাংক (Bangladesh Bank) instructed Standard Chartered বাংলাদেশ (SCB) retain annual profits: ৫ %।",
+      "summary": "কর্মীদের মধ্যে বণ্টনের জন্য নির্ধারিত বার্ষিক মুনাফার ৫% ধরে রাখতে স্ট্যান্ডার্ড চার্টার্ড বাংলাদেশকে নির্দেশ দিয়েছে বাংলাদেশ ব্যাংক। কর্মীদের ৫% মুনাফার অংশ ধরে রাখতে স্ট্যানচার্টকে নির্দেশ দিয়েছে কেন্দ্রীয় ব্যাংক।",
+      "why_it_matters": "বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ।",
+      "exam_facts": "কর্মীদের মধ্যে বণ্টনের জন্য নির্ধারিত বার্ষিক মুনাফার ৫% ধরে রাখতে স্ট্যান্ডার্ড চার্টার্ড বাংলাদেশকে নির্দেশ দিয়েছে বাংলাদেশ ব্যাংক। কর্মীদের ৫% মুনাফার অংশ ধরে রাখতে স্ট্যানচার্টকে নির্দেশ দিয়েছে কেন্দ্রীয় ব্যাংক।",
       "key_people": "",
-      "figures": "২ (১৫ জুন ২০২৬); ৫ %; ১৫; ২০০৬",
-      "one_liner": "বাংলাদেশ ব্যাংক স্ট্যান্ডার্ড চার্টার্ডকে কর্মীদের মুনাফার ৫ শতাংশ সংরক্ষিত আয় হিসেবে রাখতে নির্দেশ দিয়েছে।",
+      "figures": "৫%",
+      "one_liner": "কর্মীদের মধ্যে বণ্টনের জন্য নির্ধারিত বার্ষিক মুনাফার ৫% ধরে রাখতে স্ট্যান্ডার্ড চার্টার্ড বাংলাদেশকে নির্দেশ দিয়েছে বাংলাদেশ ব্যাংক। কর্মীদের ৫% মুনাফার অংশ ধরে রাখতে স্ট্যানচার্টকে নির্দেশ দিয়েছে কেন্দ্রীয় ব্যাংক।",
       "key_facts": [
         {
-          "label": "central bank's Banking Regulation and Policy Department renewed the request on, but…",
-          "value": "২",
-          "original": "কেন্দ্রীয় ব্যাংকের Banking Regulation Policy Department renewed request , but মন্ত্রণালয়: ২ (১৫ জুন ২০২৬)।"
-        },
-        {
-          "label": "Bangladesh Bank has instructed Standard Chartered Bangladesh (SCB) to retain of its…",
-          "value": "৫ %",
-          "original": "বাংলাদেশ ব্যাংক (Bangladesh Bank) instructed Standard Chartered বাংলাদেশ (SCB) retain annual profits: ৫ %।"
-        },
-        {
-          "label": "Cenbank orders StanChart to retain employees’ profit share as retained earnings",
-          "value": "৫ %",
-          "original": "কেন্দ্রীয় ব্যাংকের Banking Regulation Policy Department renewed request , but মন্ত্রণালয়: ২ (১৫ জুন ২০২৬)। বাংলাদেশ ব্যাংক (Bangladesh Bank) instructed Standard Chartered বাংলাদেশ (SCB) retain annual profits: ৫ %।"
-        },
-        {
-          "label": "instruction follows a directive from the Department of Inspection for Factories and…",
-          "value": "১৫",
-          "original": "কেন্দ্রীয় ব্যাংকের Banking Regulation Policy Department renewed request , but মন্ত্রণালয়: ২ (১৫ জুন ২০২৬)। বাংলাদেশ ব্যাংক (Bangladesh Bank) instructed Standard Chartered বাংলাদেশ (SCB) retain annual profits: ৫ %।"
+          "label": "বার্ষিক মুনাফার কত শতাংশ ধরে রাখতে হবে?",
+          "value": "৫%",
+          "original": "কর্মীদের মধ্যে বণ্টনের জন্য নির্ধারিত বার্ষিক মুনাফার ৫% ধরে রাখতে স্ট্যান্ডার্ড চার্টার্ড বাংলাদেশকে নির্দেশ দিয়েছে বাংলাদেশ ব্যাংক।"
         }
       ],
       "what_happened": [
-        "কেন্দ্রীয় ব্যাংকের Banking Regulation Policy Department renewed request , but মন্ত্রণালয়: ২ (১৫ জুন ২০২৬)।",
-        "বাংলাদেশ ব্যাংক (Bangladesh Bank) instructed Standard Chartered বাংলাদেশ (SCB) retain annual profits: ৫ %।"
+        "কর্মীদের মধ্যে বণ্টনের জন্য নির্ধারিত বার্ষিক মুনাফার ৫% ধরে রাখতে স্ট্যান্ডার্ড চার্টার্ড বাংলাদেশকে নির্দেশ দিয়েছে বাংলাদেশ ব্যাংক।",
+        "কর্মীদের ৫% মুনাফার অংশ ধরে রাখতে স্ট্যানচার্টকে নির্দেশ দিয়েছে কেন্দ্রীয় ব্যাংক।"
       ],
       "exam_qa": [
         {
@@ -555,18 +408,18 @@
           "a": "[পটভূমি] বাংলাদেশ ব্যাংকের নীতি ও ব্যাংক খাতের সিদ্ধান্ত ব্যাংক নিয়োগ পরীক্ষায় গুরুত্বপূর্ণ।"
         },
         {
-          "q": "central bank's Banking Regulation and Policy Department renewed the request on, but the ministry কত (১৫ জুন ২০২৬ অনুযায়ী)?",
-          "a": "২"
+          "q": "central bank's Banking Regulation and Policy Department-২ renewed the request on, but the ministry কী (১৫ জুন ২০২৬ অনুযায়ী)?",
+          "a": "The central bank's Banking Regulation and Policy Department-২ renewed the request on ১৫ জুন ২০২৬, but the ministry has yet to take action."
         }
       ],
       "recall_cards": [
         {
-          "cloze": "কেন্দ্রীয় ব্যাংকের Banking Regulation Policy Department renewed request , but মন্ত্রণালয়: ______ (১৫ জুন ২০২৬)।",
-          "answer": "২"
+          "cloze": "কর্মীদের মধ্যে বণ্টনের জন্য নির্ধারিত বার্ষিক মুনাফার ______ ধরে রাখতে স্ট্যান্ডার্ড চার্টার্ড বাংলাদেশকে নির্দেশ দিয়েছে বাংলাদেশ ব্যাংক।",
+          "answer": "৫%"
         },
         {
-          "cloze": "বাংলাদেশ ব্যাংক (Bangladesh Bank) instructed Standard Chartered বাংলাদেশ (SCB) retain annual profits: ______ %।",
-          "answer": "৫"
+          "cloze": "কর্মীদের ______ মুনাফার অংশ ধরে রাখতে স্ট্যানচার্টকে নির্দেশ দিয়েছে কেন্দ্রীয় ব্যাংক।",
+          "answer": "৫%"
         }
       ],
       "keywords": [
@@ -576,42 +429,33 @@
         "retain",
         "employees"
       ],
-      "detail": "কেন্দ্রীয় ব্যাংকের Banking Regulation Policy Department renewed request , but মন্ত্রণালয়: ২ (১৫ জুন ২০২৬)। বাংলাদেশ ব্যাংক (Bangladesh Bank) instructed Standard Chartered বাংলাদেশ (SCB) retain annual profits: ৫ %।"
+      "detail": "কর্মীদের মধ্যে বণ্টনের জন্য নির্ধারিত বার্ষিক মুনাফার ৫% ধরে রাখতে স্ট্যান্ডার্ড চার্টার্ড বাংলাদেশকে নির্দেশ দিয়েছে বাংলাদেশ ব্যাংক। কর্মীদের ৫% মুনাফার অংশ ধরে রাখতে স্ট্যানচার্টকে নির্দেশ দিয়েছে কেন্দ্রীয় ব্যাংক।"
     },
     "CA10": {
-      "headline": "Visible satellites surpass stars over most towns: study",
+      "headline": "বেশিরভাগ শহরে তারার চেয়ে বেশি দৃশ্যমান কৃত্রিম উপগ্রহ, জানিয়েছে গবেষণা",
       "image_url": "",
-      "summary": "প্রকৌশল সরবরাহকারী প্রতিষ্ঠান অ্যাকু কম্পোনেন্টসের এক বিশ্লেষণে দেখা গেছে, অক্টোবরে সাত রাতে ২,০০০ কিলোমিটারের নিচে কক্ষপথে থাকা ১৫,০০০-এর বেশি সক্রিয় উপগ্রহ পর্যবেক্ষণ করা হয়েছে। বর্তমানে ২০,০০০-এর বেশি সক্রিয় উপগ্রহ পৃথিবীকে প্রদক্ষিণ করছে—এক দশক আগের মাত্র ১,০০০-এর বেশি থেকে বেড়ে—আর নিম্ন-পৃথিবী কক্ষপথের উপগ্রহগুলোর দুই-তৃতীয়াংশের বেশি স্পেসএক্সের স্টারলিংক নেটওয়ার্কের।",
-      "why_it_matters": "মনে রাখার তথ্য: analysis engineering supplier Accu Components tracked more than active satellites orbiting below ২,০০০km: ১৫,০০০ (২১ নভেম্বর ২০২৬)।",
-      "exam_facts": "analysis engineering supplier Accu Components tracked more than active satellites orbiting below ২,০০০km: ১৫,০০০ (২১ নভেম্বর ২০২৬)। More than active satellites now circle Earth -- up just over ১,০০০: ২০,০০০ (২১ নভেম্বর ২০২৬)।",
+      "summary": "অ্যাকু কম্পোনেন্টসের বিশ্লেষণে ২,০০০ কিলোমিটারের নিচে কক্ষপথে ১৫,০০০-এর বেশি সক্রিয় উপগ্রহের সন্ধান মিলেছে। বর্তমানে পৃথিবীর চারপাশে ২০,০০০-এর বেশি সক্রিয় উপগ্রহ ঘুরছে। জ্যোতির্বিজ্ঞান রক্ষায় কক্ষপথে থাকা উপগ্রহের মোট সংখ্যা প্রায় ১০০,০০০-এ সীমাবদ্ধ রাখা উচিত বলে মনে করছে ইউরোপিয়ান সাউদার্ন অবজারভেটরি।",
+      "why_it_matters": "বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।",
+      "exam_facts": "অ্যাকু কম্পোনেন্টসের বিশ্লেষণে ২,০০০ কিলোমিটারের নিচে কক্ষপথে ১৫,০০০-এর বেশি সক্রিয় উপগ্রহের সন্ধান মিলেছে। বর্তমানে পৃথিবীর চারপাশে ২০,০০০-এর বেশি সক্রিয় উপগ্রহ ঘুরছে। জ্যোতির্বিজ্ঞান রক্ষায় কক্ষপথে থাকা উপগ্রহের মোট সংখ্যা প্রায় ১০০,০০০-এ সীমাবদ্ধ রাখা উচিত বলে মনে করছে ইউরোপিয়ান সাউদার্ন অবজারভেটরি।",
       "key_people": "",
-      "figures": "১৫,০০০ (২১ নভেম্বর ২০২৬); ২০,০০০ (২১ নভেম্বর ২০২৬); ১০০,০০০ (২১ নভেম্বর ২০২৬); ৭০০ (২১ নভেম্বর ২০২৬)",
-      "one_liner": "এক বিশ্লেষণে দেখা গেছে, যেকোনো মুহূর্তে ৭০০-এর বেশি উপগ্রহ আকাশ পেরিয়ে যায়।",
+      "figures": "১৫,০০০; ২০,০০০; ১০০,০০০; ৭০০",
+      "one_liner": "বেশিরভাগ শহরে তারার চেয়ে বেশি দৃশ্যমান কৃত্রিম উপগ্রহ, জানিয়েছে গবেষণা। অ্যাকু কম্পোনেন্টসের বিশ্লেষণে ২,০০০ কিলোমিটারের নিচে কক্ষপথে ১৫,০০০-এর বেশি সক্রিয় উপগ্রহের সন্ধান মিলেছে।",
       "key_facts": [
         {
-          "label": "analysis by engineering supplier Accu Components tracked more than active satellites orbiting…",
-          "value": "১৫,০০০",
-          "original": "analysis engineering supplier Accu Components tracked more than active satellites orbiting below ২,০০০km: ১৫,০০০ (২১ নভেম্বর ২০২৬)।"
+          "label": "কতটি সক্রিয় উপগ্রহ কক্ষপথে রয়েছে?",
+          "value": "১৫,০০০-এর বেশি",
+          "original": "অ্যাকু কম্পোনেন্টসের বিশ্লেষণে ২,০০০ কিলোমিটারের নিচে কক্ষপথে ১৫,০০০-এর বেশি সক্রিয় উপগ্রহের সন্ধান মিলেছে।"
         },
         {
-          "label": "More than active satellites now circle the Earth -- up from just…",
-          "value": "২০,০০০",
-          "original": "More than active satellites now circle Earth -- up just over ১,০০০: ২০,০০০ (২১ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "separate study by the European Southern Observatory concluded that total orbiting satellites…",
-          "value": "১০০,০০০",
-          "original": "analysis engineering supplier Accu Components tracked more than active satellites orbiting below ২,০০০km: ১৫,০০০ (২১ নভেম্বর ২০২৬)। More than active satellites now circle Earth -- up just over ১,০০০: ২০,০০০ (২১ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "More than satellites cross the night sky at any moment, surpassing the…",
-          "value": "৭০০",
-          "original": "analysis engineering supplier Accu Components tracked more than active satellites orbiting below ২,০০০km: ১৫,০০০ (২১ নভেম্বর ২০২৬)। More than active satellites now circle Earth -- up just over ১,০০০: ২০,০০০ (২১ নভেম্বর ২০২৬)।"
+          "label": "মোট উপগ্রহ কতটিতে সীমাবদ্ধ রাখা উচিত?",
+          "value": "প্রায় ১০০,০০০",
+          "original": "জ্যোতির্বিজ্ঞান রক্ষায় কক্ষপথে থাকা উপগ্রহের মোট সংখ্যা প্রায় ১০০,০০০-এ সীমাবদ্ধ রাখা উচিত বলে মনে করছে ইউরোপিয়ান সাউদার্ন অবজারভেটরি।"
         }
       ],
       "what_happened": [
-        "analysis engineering supplier Accu Components tracked more than active satellites orbiting below ২,০০০km: ১৫,০০০ (২১ নভেম্বর ২০২৬)।",
-        "More than active satellites now circle Earth -- up just over ১,০০০: ২০,০০০ (২১ নভেম্বর ২০২৬)।"
+        "অ্যাকু কম্পোনেন্টসের বিশ্লেষণে ২,০০০ কিলোমিটারের নিচে কক্ষপথে ১৫,০০০-এর বেশি সক্রিয় উপগ্রহের সন্ধান মিলেছে।",
+        "বর্তমানে পৃথিবীর চারপাশে ২০,০০০-এর বেশি সক্রিয় উপগ্রহ ঘুরছে।",
+        "জ্যোতির্বিজ্ঞান রক্ষায় কক্ষপথে থাকা উপগ্রহের মোট সংখ্যা প্রায় ১০০,০০০-এ সীমাবদ্ধ রাখা উচিত বলে মনে করছে ইউরোপিয়ান সাউদার্ন অবজারভেটরি।"
       ],
       "exam_qa": [
         {
@@ -619,18 +463,18 @@
           "a": "[পটভূমি] বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।"
         },
         {
-          "q": "analysis by engineering supplier Accu Components tracked more than active satellites orbiting below ২,০০০km কত (২১ নভেম্বর ২০২৬ অনুযায়ী)?",
+          "q": "An analysis by engineering supplier Accu Components tracked more than ______ active satellites orbiting below ২,০০০km over seven nights in অক্টোবর. — Which number goes in the blank?",
           "a": "১৫,০০০"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "analysis engineering supplier Accu Components tracked more than active satellites orbiting below ______km: ১৫,০০০ (২১ নভেম্বর ২০২৬)।",
-          "answer": "২,০০০"
+          "cloze": "অ্যাকু কম্পোনেন্টসের বিশ্লেষণে ২,০০০ কিলোমিটারের নিচে কক্ষপথে ______-এর বেশি সক্রিয় উপগ্রহের সন্ধান মিলেছে।",
+          "answer": "১৫,০০০"
         },
         {
-          "cloze": "More than active satellites now circle Earth -- up just over ______: ২০,০০০ (২১ নভেম্বর ২০২৬)।",
-          "answer": "১,০০০"
+          "cloze": "বর্তমানে পৃথিবীর চারপাশে ______-এর বেশি সক্রিয় উপগ্রহ ঘুরছে।",
+          "answer": "২০,০০০"
         }
       ],
       "keywords": [
@@ -640,42 +484,26 @@
         "stars",
         "towns"
       ],
-      "detail": "analysis engineering supplier Accu Components tracked more than active satellites orbiting below ২,০০০km: ১৫,০০০ (২১ নভেম্বর ২০২৬)। More than active satellites now circle Earth -- up just over ১,০০০: ২০,০০০ (২১ নভেম্বর ২০২৬)।"
+      "detail": "অ্যাকু কম্পোনেন্টসের বিশ্লেষণে ২,০০০ কিলোমিটারের নিচে কক্ষপথে ১৫,০০০-এর বেশি সক্রিয় উপগ্রহের সন্ধান মিলেছে। বর্তমানে পৃথিবীর চারপাশে ২০,০০০-এর বেশি সক্রিয় উপগ্রহ ঘুরছে। জ্যোতির্বিজ্ঞান রক্ষায় কক্ষপথে থাকা উপগ্রহের মোট সংখ্যা প্রায় ১০০,০০০-এ সীমাবদ্ধ রাখা উচিত বলে মনে করছে ইউরোপিয়ান সাউদার্ন অবজারভেটরি।"
     },
     "CA11": {
-      "headline": "Constitution to be amended if necessary to permanently ban Awami League",
+      "headline": "প্রয়োজনে আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে সংবিধান সংশোধন করা হবে বলে জানিয়েছেন শাহে আলম",
       "image_url": "",
-      "summary": "প্রয়োজনে সংবিধান সংশোধন করে আওয়ামী লীগকে চিরতরে নিষিদ্ধ করা হবে। রংপুরে শহীদ আবু সাঈদ স্টেডিয়ামের উদ্বোধনের পর সাংবাদিকদের প্রশ্নের জবাবে স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম এ কথা বলেন।",
-      "why_it_matters": "মনে রাখার তথ্য: সংবিধান be amended if necessary permanently ban Awami League (২১ নভেম্বর ২০২৬)।",
-      "exam_facts": "সংবিধান be amended if necessary permanently ban Awami League (২১ নভেম্বর ২০২৬)। State মন্ত্রী Local সরকার, Mir Shahe Alam, answering journalists' questions পরে inauguration (২১ নভেম্বর ২০২৬)।",
+      "summary": "প্রয়োজনে আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে সংবিধান সংশোধন করা হবে বলে জানিয়েছেন শাহে আলম।",
+      "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
+      "exam_facts": "প্রয়োজনে আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে সংবিধান সংশোধন করা হবে বলে জানিয়েছেন শাহে আলম।",
       "key_people": "",
-      "figures": "Published ২১ নভেম্বর ২০২৬.",
-      "one_liner": "প্রতিমন্ত্রী মীর শাহে আলম বলেছেন, প্রয়োজনে সরকার ও বিরোধী দল ঐকমত্যের মাধ্যমে সংবিধান সংশোধন করে আওয়ামী লীগকে চিরতরে নিষিদ্ধ করবে।",
+      "figures": "প্রকাশিত ২১ নভেম্বর ২০২৬.",
+      "one_liner": "প্রয়োজনে আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে সংবিধান সংশোধন করা হবে বলে জানিয়েছেন শাহে আলম।",
       "key_facts": [
         {
-          "label": "Constitution to be amended if necessary to permanently ban Awami League",
+          "label": "এটি কবে প্রকাশিত হয়েছে?",
           "value": "২১ নভেম্বর ২০২৬",
-          "original": "সংবিধান be amended if necessary permanently ban Awami League (২১ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "State Minister for Local Government, Mir Shahe Alam, answering journalists' questions after…",
-          "value": "২১ নভেম্বর ২০২৬",
-          "original": "State মন্ত্রী Local সরকার, Mir Shahe Alam, answering journalists' questions পরে inauguration (২১ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "State Minister for Local Government, Mir Shahe Alam, has stated that if…",
-          "value": "২১ নভেম্বর ২০২৬",
-          "original": "সংবিধান be amended if necessary permanently ban Awami League (২১ নভেম্বর ২০২৬)। State মন্ত্রী Local সরকার, Mir Shahe Alam, answering journalists' questions পরে inauguration (২১ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "Describing the current government as humane, patient, and trusting in democracy, Mir…",
-          "value": "২১ নভেম্বর ২০২৬",
-          "original": "সংবিধান be amended if necessary permanently ban Awami League (২১ নভেম্বর ২০২৬)। State মন্ত্রী Local সরকার, Mir Shahe Alam, answering journalists' questions পরে inauguration (২১ নভেম্বর ২০২৬)।"
+          "original": "প্রয়োজনে আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে সংবিধান সংশোধন করা হবে বলে জানিয়েছেন শাহে আলম।"
         }
       ],
       "what_happened": [
-        "সংবিধান be amended if necessary permanently ban Awami League (২১ নভেম্বর ২০২৬)।",
-        "State মন্ত্রী Local সরকার, Mir Shahe Alam, answering journalists' questions পরে inauguration (২১ নভেম্বর ২০২৬)।"
+        "প্রয়োজনে আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে সংবিধান সংশোধন করা হবে বলে জানিয়েছেন শাহে আলম।"
       ],
       "exam_qa": [
         {
@@ -687,16 +515,7 @@
           "a": "Constitution to be amended if necessary to permanently ban Awami League"
         }
       ],
-      "recall_cards": [
-        {
-          "cloze": "সংবিধান be amended if necessary permanently ban Awami League (______ নভেম্বর ২০২৬)।",
-          "answer": "২১"
-        },
-        {
-          "cloze": "State মন্ত্রী Local সরকার, Mir Shahe Alam, answering journalists' questions পরে inauguration (______ নভেম্বর ২০২৬)।",
-          "answer": "২১"
-        }
-      ],
+      "recall_cards": [],
       "keywords": [
         "constitution",
         "amended",
@@ -704,42 +523,26 @@
         "permanently",
         "awami"
       ],
-      "detail": "সংবিধান be amended if necessary permanently ban Awami League (২১ নভেম্বর ২০২৬)। State মন্ত্রী Local সরকার, Mir Shahe Alam, answering journalists' questions পরে inauguration (২১ নভেম্বর ২০২৬)।"
+      "detail": "প্রয়োজনে আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে সংবিধান সংশোধন করা হবে বলে জানিয়েছেন শাহে আলম।"
     },
     "CA12": {
-      "headline": "Hefazat demands ban on Awami League as political party",
+      "headline": "আওয়ামী লীগকে রাজনৈতিক দল হিসেবে নিষিদ্ধ করার দাবি জানিয়েছে হেফাজত",
       "image_url": "",
-      "summary": "বিবৃতিতে তাঁরা বলেন, ১৫ বছর ক্ষমতায় থাকাকালে গুম, হত্যা ও ধারাবাহিক গণহত্যায় জড়িত থাকার অভিযোগে আওয়ামী লীগ বাংলাদেশে সব রাজনৈতিক বৈধতা হারিয়েছে। সংগঠনটি বলেছে, ১৫ বছরের শাসনামলে হত্যা ও গণ-নৃশংসতার কারণে দলটি রাজনৈতিক বৈধতা হারিয়েছে এবং এটিকে নিষিদ্ধ করতে ট্রাইব্যুনাল-নেতৃত্বাধীন প্রক্রিয়ার আহ্বান জানিয়েছে।",
-      "why_it_matters": "মনে রাখার তথ্য: statement, Awami League lost all political legitimacy: ১৫।",
-      "exam_facts": "statement, Awami League lost all political legitimacy: ১৫। leaders Awami League previously given opportunities return politics।",
+      "summary": "আওয়ামী লীগকে রাজনৈতিক দল হিসেবে নিষিদ্ধ করার দাবি জানিয়েছে হেফাজত।",
+      "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
+      "exam_facts": "আওয়ামী লীগকে রাজনৈতিক দল হিসেবে নিষিদ্ধ করার দাবি জানিয়েছে হেফাজত।",
       "key_people": "",
-      "figures": "১৫; ১৯৯৬; ২১",
-      "one_liner": "হেফাজতে ইসলামের আমির ও মহাসচিব এক বিবৃতিতে আওয়ামী লীগকে রাজনৈতিক দল হিসেবে নিষিদ্ধ করার দাবি জানিয়েছেন।",
+      "figures": "১৫; ১৫",
+      "one_liner": "আওয়ামী লীগকে রাজনৈতিক দল হিসেবে নিষিদ্ধ করার দাবি জানিয়েছে হেফাজত।",
       "key_facts": [
         {
-          "label": "In the statement, they said the Awami League had lost all political…",
-          "value": "১৫",
-          "original": "statement, Awami League lost all political legitimacy: ১৫।"
-        },
-        {
-          "label": "leaders said the Awami League had previously been given opportunities to return…",
-          "value": "১৯৯৬",
-          "original": "leaders Awami League previously given opportunities return politics।"
-        },
-        {
-          "label": "organisation says the party has lost its political legitimacy over killings and…",
-          "value": "১৫",
-          "original": "statement, Awami League lost all political legitimacy: ১৫। leaders Awami League previously given opportunities return politics।"
-        },
-        {
-          "label": "Hefazat Ameer Allama Muhibbullah Babunagari and Secretary General Allama Sajedur Rahman made…",
-          "value": "২১",
-          "original": "statement, Awami League lost all political legitimacy: ১৫। leaders Awami League previously given opportunities return politics।"
+          "label": "এটি কবে প্রকাশিত হয়েছে?",
+          "value": "২১ নভেম্বর ২০২৬",
+          "original": "আওয়ামী লীগকে রাজনৈতিক দল হিসেবে নিষিদ্ধ করার দাবি জানিয়েছে হেফাজত।"
         }
       ],
       "what_happened": [
-        "statement, Awami League lost all political legitimacy: ১৫।",
-        "leaders Awami League previously given opportunities return politics।"
+        "আওয়ামী লীগকে রাজনৈতিক দল হিসেবে নিষিদ্ধ করার দাবি জানিয়েছে হেফাজত।"
       ],
       "exam_qa": [
         {
@@ -747,16 +550,11 @@
           "a": "[পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।"
         },
         {
-          "q": "In the statement, they said the Awami League had lost all political legitimacy in কত?",
-          "a": "১৫"
+          "q": "Hefazat Ameer Allama Muhibbullah Babunagari and Secretary General Allama Sajedur Rahman made the demand in a statement sent to the media today (______ নভেম্বর). — Which number goes in the blank?",
+          "a": "২১"
         }
       ],
-      "recall_cards": [
-        {
-          "cloze": "statement, Awami League lost all political legitimacy: ______।",
-          "answer": "১৫"
-        }
-      ],
+      "recall_cards": [],
       "keywords": [
         "hefazat",
         "demands",
@@ -764,42 +562,28 @@
         "league",
         "political"
       ],
-      "detail": "statement, Awami League lost all political legitimacy: ১৫। leaders Awami League previously given opportunities return politics।"
+      "detail": "আওয়ামী লীগকে রাজনৈতিক দল হিসেবে নিষিদ্ধ করার দাবি জানিয়েছে হেফাজত।"
     },
     "CA13": {
       "headline": "আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে প্রয়োজনে বিরোধী দলকে নিয়ে সংবিধান সংশোধন",
       "image_url": "",
-      "summary": "স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম জানিয়েছেন, কার্যক্রম নিষিদ্ধ আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে প্রয়োজনে সরকার ও বিরোধী দল ঐকমত্যের মাধ্যমে সংবিধান সংশোধন করবে। শহীদ আবু সাঈদের নামে রংপুর স্টেডিয়ামের নামকরণের উদ্বোধনের পর সাংবাদিকদের প্রশ্নের জবাবে তিনি এ কথা বলেন।",
-      "why_it_matters": "মনে রাখার তথ্য: উদ্বোধনের পর সাংবাদিকদের প্রশ্নের উত্তর দিচ্ছেন স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম (২১ নভেম্বর ২০২৬)।",
-      "exam_facts": "উদ্বোধনের পর সাংবাদিকদের প্রশ্নের উত্তর দিচ্ছেন স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম (২১ নভেম্বর ২০২৬)। কার্যক্রম নিষিদ্ধ আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে প্রয়োজনে সরকার ও বিরোধী দল ঐকমত্যের মাধ্যমে (২১ নভেম্বর ২০২৬)।",
+      "summary": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে প্রয়োজনে সরকার ও বিরোধী দল ঐকমত্যের মাধ্যমে সংবিধান সংশোধন করবে বলে জানিয়েছেন স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম। প্রতিমন্ত্রী বলেন, পতিত, পরাজিত, নিষিদ্ধ ঘোষিত সংগঠন যারা বাংলাদেশের দুই-এক জায়গায় দু-একটি পেট্রোল বোমা মেরে, দু-একটি থানা পুড়িয়ে দিয়ে মনে করেছে অরাজকতা তৈরি করে দেশের স্বাধীনতা-সার্বভৌমত্ব এবং শহীদ আবু সাঈদের মতো যাঁরা শহীদ হয়েছেন, তাদের আত্মাকে বিসর্জন দিয়ে নতুন করে একটা কিছু করবে। স্থানীয় সরকার নির্বাচন নিয়ে প্রতিমন্ত্রী মীর শাহে আলম বলেন, স্থানীয় সরকার নির্বাচন নিয়ে ইতিমধ্যে আইন সংশোধন করা হয়েছে।",
+      "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
+      "exam_facts": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে প্রয়োজনে সরকার ও বিরোধী দল ঐকমত্যের মাধ্যমে সংবিধান সংশোধন করবে বলে জানিয়েছেন স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম। প্রতিমন্ত্রী বলেন, পতিত, পরাজিত, নিষিদ্ধ ঘোষিত সংগঠন যারা বাংলাদেশের দুই-এক জায়গায় দু-একটি পেট্রোল বোমা মেরে, দু-একটি থানা পুড়িয়ে দিয়ে মনে করেছে অরাজকতা তৈরি করে দেশের স্বাধীনতা-সার্বভৌমত্ব এবং শহীদ আবু সাঈদের মতো যাঁরা শহীদ হয়েছেন, তাদের আত্মাকে বিসর্জন দিয়ে নতুন করে একটা কিছু করবে। স্থানীয় সরকার নির্বাচন নিয়ে প্রতিমন্ত্রী মীর শাহে আলম বলেন, স্থানীয় সরকার নির্বাচন নিয়ে ইতিমধ্যে আইন সংশোধন করা হয়েছে।",
       "key_people": "",
-      "figures": "Published ২১ নভেম্বর ২০২৬.",
-      "one_liner": "উদ্বোধনের পর সাংবাদিকদের প্রশ্নের উত্তর দিচ্ছেন স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম (২১ নভেম্বর ২০২৬)।",
+      "figures": "প্রকাশিত ২১ নভেম্বর ২০২৬.",
+      "one_liner": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে প্রয়োজনে সরকার ও বিরোধী দল ঐকমত্যের মাধ্যমে সংবিধান সংশোধন করবে বলে জানিয়েছেন স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম।",
       "key_facts": [
         {
-          "label": "উদ্বোধনের পর সাংবাদিকদের প্রশ্নের উত্তর দিচ্ছেন স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম",
+          "label": "এটি কবে প্রকাশিত হয়েছে?",
           "value": "২১ নভেম্বর ২০২৬",
-          "original": "উদ্বোধনের পর সাংবাদিকদের প্রশ্নের উত্তর দিচ্ছেন স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম (২১ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে প্রয়োজনে সরকার ও বিরোধী দল…",
-          "value": "২১ নভেম্বর ২০২৬",
-          "original": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে প্রয়োজনে সরকার ও বিরোধী দল ঐকমত্যের মাধ্যমে (২১ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "মীর শাহে আলম, স্থানীয় সরকার প্রতিমন্ত্রী",
-          "value": "২১ নভেম্বর ২০২৬",
-          "original": "উদ্বোধনের পর সাংবাদিকদের প্রশ্নের উত্তর দিচ্ছেন স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম (২১ নভেম্বর ২০২৬)। কার্যক্রম নিষিদ্ধ আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে প্রয়োজনে সরকার ও বিরোধী দল ঐকমত্যের মাধ্যমে (২১ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "স্থানীয় সরকার নির্বাচন নিয়ে প্রতিমন্ত্রী মীর শাহে আলম বলেন, স্থানীয় সরকার নির্বাচন…",
-          "value": "২১ নভেম্বর ২০২৬",
-          "original": "উদ্বোধনের পর সাংবাদিকদের প্রশ্নের উত্তর দিচ্ছেন স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম (২১ নভেম্বর ২০২৬)। কার্যক্রম নিষিদ্ধ আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে প্রয়োজনে সরকার ও বিরোধী দল ঐকমত্যের মাধ্যমে (২১ নভেম্বর ২০২৬)।"
+          "original": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে প্রয়োজনে সরকার ও বিরোধী দল ঐকমত্যের মাধ্যমে সংবিধান সংশোধন করবে বলে জানিয়েছেন স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম।"
         }
       ],
       "what_happened": [
-        "উদ্বোধনের পর সাংবাদিকদের প্রশ্নের উত্তর দিচ্ছেন স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম (২১ নভেম্বর ২০২৬)।",
-        "কার্যক্রম নিষিদ্ধ আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে প্রয়োজনে সরকার ও বিরোধী দল ঐকমত্যের মাধ্যমে (২১ নভেম্বর ২০২৬)।"
+        "কার্যক্রম নিষিদ্ধ আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে প্রয়োজনে সরকার ও বিরোধী দল ঐকমত্যের মাধ্যমে সংবিধান সংশোধন করবে বলে জানিয়েছেন স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম।",
+        "প্রতিমন্ত্রী বলেন, পতিত, পরাজিত, নিষিদ্ধ ঘোষিত সংগঠন যারা বাংলাদেশের দুই-এক জায়গায় দু-একটি পেট্রোল বোমা মেরে, দু-একটি থানা পুড়িয়ে দিয়ে মনে করেছে অরাজকতা তৈরি করে দেশের স্বাধীনতা-সার্বভৌমত্ব এবং শহীদ আবু সাঈদের মতো যাঁরা শহীদ হয়েছেন, তাদের আত্মাকে বিসর্জন দিয়ে নতুন করে একটা কিছু করবে।",
+        "স্থানীয় সরকার নির্বাচন নিয়ে প্রতিমন্ত্রী মীর শাহে আলম বলেন, স্থানীয় সরকার নির্বাচন নিয়ে ইতিমধ্যে আইন সংশোধন করা হয়েছে।"
       ],
       "exam_qa": [
         {
@@ -811,16 +595,7 @@
           "a": "উদ্বোধনের পর সাংবাদিকদের প্রশ্নের উত্তর দিচ্ছেন স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম।"
         }
       ],
-      "recall_cards": [
-        {
-          "cloze": "উদ্বোধনের পর সাংবাদিকদের প্রশ্নের উত্তর দিচ্ছেন স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম (______ নভেম্বর ২০২৬)।",
-          "answer": "২১"
-        },
-        {
-          "cloze": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে প্রয়োজনে সরকার ও বিরোধী দল ঐকমত্যের মাধ্যমে (______ নভেম্বর ২০২৬)।",
-          "answer": "২১"
-        }
-      ],
+      "recall_cards": [],
       "keywords": [
         "আওয়ামী",
         "লীগকে",
@@ -828,42 +603,27 @@
         "নিষিদ্ধ",
         "করতে"
       ],
-      "detail": "উদ্বোধনের পর সাংবাদিকদের প্রশ্নের উত্তর দিচ্ছেন স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম (২১ নভেম্বর ২০২৬)। কার্যক্রম নিষিদ্ধ আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে প্রয়োজনে সরকার ও বিরোধী দল ঐকমত্যের মাধ্যমে (২১ নভেম্বর ২০২৬)।"
+      "detail": "কার্যক্রম নিষিদ্ধ আওয়ামী লীগকে চিরতরে নিষিদ্ধ করতে প্রয়োজনে সরকার ও বিরোধী দল ঐকমত্যের মাধ্যমে সংবিধান সংশোধন করবে বলে জানিয়েছেন স্থানীয় সরকার প্রতিমন্ত্রী মীর শাহে আলম। প্রতিমন্ত্রী বলেন, পতিত, পরাজিত, নিষিদ্ধ ঘোষিত সংগঠন যারা বাংলাদেশের দুই-এক জায়গায় দু-একটি পেট্রোল বোমা মেরে, দু-একটি থানা পুড়িয়ে দিয়ে মনে করেছে অরাজকতা তৈরি করে দেশের স্বাধীনতা-সার্বভৌমত্ব এবং শহীদ আবু সাঈদের মতো যাঁরা শহীদ হয়েছেন, তাদের আত্মাকে বিসর্জন দিয়ে নতুন করে একটা কিছু করবে। স্থানীয় সরকার নির্বাচন নিয়ে প্রতিমন্ত্রী মীর শাহে আলম বলেন, স্থানীয় সরকার নির্বাচন নিয়ে ইতিমধ্যে আইন সংশোধন করা হয়েছে।"
     },
     "CA14": {
-      "headline": "Cyclone Akvan weakens into low-pressure area, winter chill likely to increase from Tuesday",
+      "headline": "নিম্নচাপে পরিণত হয়েছে ঘূর্ণিঝড় আকভান, মঙ্গলবার থেকে বাড়তে পারে শীতের তীব্রতা",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/11/20/screenshot_2026-11-20_at_10-06-10_india_begins_evacuations_ahead_of_third_cyclone_within_a_month_reuters.png",
-      "summary": "বাংলাদেশ আবহাওয়া অধিদপ্তরের (বিএমডি) তথ্য অনুযায়ী, ঘূর্ণিঝড় আকভানের প্রভাব বাংলাদেশে কমতে শুরু করেছে; মঙ্গলবার (২৪ নভেম্বর) থেকে বৃষ্টি কমবে বলে আশা করা হচ্ছে এবং সারাদেশে বেশির ভাগ সময় শুষ্ক আবহাওয়া থাকবে। বিএমডির পাঁচ দিনের পূর্বাভাসে এই চিত্র তুলে ধরা হয়েছে, যা ২১ নভেম্বর প্রকাশিত হয় এবং আবহাওয়াবিদ মো. শাহীনুল ইসলাম এতে স্বাক্ষর করেছেন।",
-      "why_it_matters": "মনে রাখার তথ্য: impact Cyclone Akvan বাংলাদেশ beginning ease, rainfall (২৪ নভেম্বর ২০২৬)।",
-      "exam_facts": "impact Cyclone Akvan বাংলাদেশ beginning ease, rainfall (২৪ নভেম্বর ২০২৬)। চিত্র detailed BMD's five-day forecast issued ( ) (২১ নভেম্বর ২০২৬)।",
+      "summary": "নিম্নচাপে পরিণত হয়েছে ঘূর্ণিঝড় আকভান, মঙ্গলবার থেকে বাড়তে পারে শীতের তীব্রতা। মঙ্গলবার (২৪ নভেম্বর) থেকে পরবর্তী ৪৮ ঘণ্টা দেশের আবহাওয়া মূলত শুষ্ক থাকার সম্ভাবনা রয়েছে, মাঝে মাঝে আংশিক মেঘলা আকাশ থাকতে পারে।",
+      "why_it_matters": "জলবায়ু ও দুর্যোগ সংক্রান্ত তথ্য পরিবেশ ও ভূগোল অংশে জিজ্ঞাসা করা হয়।",
+      "exam_facts": "নিম্নচাপে পরিণত হয়েছে ঘূর্ণিঝড় আকভান, মঙ্গলবার থেকে বাড়তে পারে শীতের তীব্রতা। মঙ্গলবার (২৪ নভেম্বর) থেকে পরবর্তী ৪৮ ঘণ্টা দেশের আবহাওয়া মূলত শুষ্ক থাকার সম্ভাবনা রয়েছে, মাঝে মাঝে আংশিক মেঘলা আকাশ থাকতে পারে।",
       "key_people": "",
-      "figures": "২৪; ২১; ৪৮ (২৪ নভেম্বর ২০২৬); ৯ (২১ নভেম্বর ২০২৬); ১ (২১ নভেম্বর ২০২৬)",
-      "one_liner": "ঘূর্ণিঝড় আকভানের প্রভাব কমতে শুরু করেছে, বাংলাদেশ আবহাওয়া অধিদপ্তরের (বিএমডি) পাঁচ দিনের পূর্বাভাসে বলা হয়েছে।",
+      "figures": "৪৮; ২৪; ১",
+      "one_liner": "নিম্নচাপে পরিণত হয়েছে ঘূর্ণিঝড় আকভান, মঙ্গলবার থেকে বাড়তে পারে শীতের তীব্রতা। মঙ্গলবার (২৪ নভেম্বর) থেকে পরবর্তী ৪৮ ঘণ্টা দেশের আবহাওয়া মূলত শুষ্ক থাকার সম্ভাবনা রয়েছে, মাঝে মাঝে আংশিক মেঘলা আকাশ থাকতে পারে।",
       "key_facts": [
         {
-          "label": "impact of Cyclone Akvan on Bangladesh is beginning to ease, with rainfall…",
-          "value": "২৪",
-          "original": "impact Cyclone Akvan বাংলাদেশ beginning ease, rainfall (২৪ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "outlook was detailed in the BMD's five-day forecast issued ( ) and…",
-          "value": "২১",
-          "original": "চিত্র detailed BMD's five-day forecast issued ( ) (২১ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "From Tuesday ( ), the weather is likely to remain mostly dry…",
-          "value": "৪৮",
-          "original": "impact Cyclone Akvan বাংলাদেশ beginning ease, rainfall (২৪ নভেম্বর ২০২৬)। চিত্র detailed BMD's five-day forecast issued ( ) (২১ নভেম্বর ২০২৬)।"
-        },
-        {
-          "label": "From am, light to moderate rain or thundershowers, accompanied by temporary gusty…",
-          "value": "৯",
-          "original": "impact Cyclone Akvan বাংলাদেশ beginning ease, rainfall (২৪ নভেম্বর ২০২৬)। চিত্র detailed BMD's five-day forecast issued ( ) (২১ নভেম্বর ২০২৬)।"
+          "label": "এটি কবে প্রকাশিত হয়েছে?",
+          "value": "২১ নভেম্বর ২০২৬",
+          "original": "নিম্নচাপে পরিণত হয়েছে ঘূর্ণিঝড় আকভান, মঙ্গলবার থেকে বাড়তে পারে শীতের তীব্রতা।"
         }
       ],
       "what_happened": [
-        "impact Cyclone Akvan বাংলাদেশ beginning ease, rainfall (২৪ নভেম্বর ২০২৬)।",
-        "চিত্র detailed BMD's five-day forecast issued ( ) (২১ নভেম্বর ২০২৬)।"
+        "নিম্নচাপে পরিণত হয়েছে ঘূর্ণিঝড় আকভান, মঙ্গলবার থেকে বাড়তে পারে শীতের তীব্রতা।",
+        "মঙ্গলবার (২৪ নভেম্বর) থেকে পরবর্তী ৪৮ ঘণ্টা দেশের আবহাওয়া মূলত শুষ্ক থাকার সম্ভাবনা রয়েছে, মাঝে মাঝে আংশিক মেঘলা আকাশ থাকতে পারে।"
       ],
       "exam_qa": [
         {
@@ -877,12 +637,8 @@
       ],
       "recall_cards": [
         {
-          "cloze": "impact Cyclone Akvan বাংলাদেশ beginning ease, rainfall (______ নভেম্বর ২০২৬)।",
-          "answer": "২৪"
-        },
-        {
-          "cloze": "চিত্র detailed BMD's five-day forecast issued ( ) (______ নভেম্বর ২০২৬)।",
-          "answer": "২১"
+          "cloze": "মঙ্গলবার (২৪ নভেম্বর) থেকে পরবর্তী ______ ঘণ্টা দেশের আবহাওয়া মূলত শুষ্ক থাকার সম্ভাবনা রয়েছে, মাঝে মাঝে আংশিক মেঘলা আকাশ থাকতে পারে।",
+          "answer": "৪৮"
         }
       ],
       "keywords": [
@@ -892,38 +648,47 @@
         "pressure",
         "area"
       ],
-      "detail": "impact Cyclone Akvan বাংলাদেশ beginning ease, rainfall (২৪ নভেম্বর ২০২৬)। চিত্র detailed BMD's five-day forecast issued ( ) (২১ নভেম্বর ২০২৬)।"
+      "detail": "নিম্নচাপে পরিণত হয়েছে ঘূর্ণিঝড় আকভান, মঙ্গলবার থেকে বাড়তে পারে শীতের তীব্রতা। মঙ্গলবার (২৪ নভেম্বর) থেকে পরবর্তী ৪৮ ঘণ্টা দেশের আবহাওয়া মূলত শুষ্ক থাকার সম্ভাবনা রয়েছে, মাঝে মাঝে আংশিক মেঘলা আকাশ থাকতে পারে।"
     },
     "CA15": {
-      "headline": "The ICJ verdict against Myanmar is more than a ruling on genocide",
+      "headline": "মতামত",
       "image_url": "",
-      "summary": "মতামত: উত্তর রাখাইন রাজ্যে রোহিঙ্গা সংখ্যালঘুদের বিরুদ্ধে গণহত্যা চালানোর জন্য মিয়ানমারকে দায়ী করে আন্তর্জাতিক বিচার আদালতের (আইসিজে) যুগান্তকারী রায় অনেক দিক থেকেই শুধু একটি রায়ের চেয়ে বেশি কিছু...",
-      "why_it_matters": "মতামত: The landmark ruling by the International Court of Justice (ICJ) holding Myanmar accountable for committing genocide against the Rohingya minority in northern Rakhine state is, in many respects, a ...",
-      "exam_facts": "The landmark ruling by the International Court of Justice (ICJ) holding Myanmar accountable for committing genocide against the Rohingya minority in northern Rakhine state is, in many respects, a ...",
+      "summary": "এই সম্পাদকীয়টি মতামত নিয়ে লেখা হয়েছে।",
+      "why_it_matters": "মতামত: এই সম্পাদকীয়টি মতামত নিয়ে লেখা হয়েছে।",
+      "exam_facts": "এই সম্পাদকীয়টি মতামত নিয়ে লেখা হয়েছে।",
       "key_people": "",
       "figures": "প্রকাশিত ২১ নভেম্বর ২০২৬.",
-      "one_liner": "আন্তর্জাতিক আদালত (আইসিজে) মিয়ানমারকে উত্তর রাখাইনে রোহিঙ্গা সংখ্যালঘুদের বিরুদ্ধে গণহত্যার দায়ে দোষী সাব্যস্ত করে যুগান্তকারী রায় দিয়েছে।",
+      "one_liner": "এই সম্পাদকীয়টি মতামত নিয়ে লেখা হয়েছে।",
       "key_facts": [
         {
-          "label": "মতামত",
-          "value": "The Daily Star",
-          "original": "The landmark ruling by the International Court of Justice (ICJ) holding Myanmar accountable for committing genocide against the Rohingya minority in northern Rakhine state is, in many respects, a ..."
+          "label": "মতামতটি কোথায় প্রকাশিত হয়েছে?",
+          "value": "দ্য ডেইলি স্টার",
+          "original": "এই সম্পাদকীয়টি মতামত নিয়ে লেখা হয়েছে।"
         }
       ],
       "what_happened": [
-        "The landmark ruling by the International Court of Justice (ICJ) holding Myanmar accountable for committing genocide against the Rohingya minority in northern Rakhine state is, in many respects, a ..."
+        "এই সম্পাদকীয়টি মতামত নিয়ে লেখা হয়েছে।"
       ],
       "exam_qa": [
         {
-          "q": "এই সম্পাদকীয়ের মূল বক্তব্য কী?",
-          "a": "The landmark ruling by the International Court of Justice (ICJ) holding Myanmar accountable for committing genocide against the Rohingya minority in northern Rakhine state is, in many respects, a ..."
+          "q": "এই সম্পাদকীয়টি কোন বিষয়ে?",
+          "a": "মতামত"
         },
         {
           "q": "কোন প্রকাশনা এই সম্পাদকীয়টি প্রকাশ করেছে?",
           "a": "The Daily Star"
         }
       ],
-      "recall_cards": [],
+      "recall_cards": [
+        {
+          "cloze": "এই সম্পাদকীয়ের মূল বক্তব্য ______।",
+          "answer": "The landmark ruling by the International Court of Justice (ICJ) holding Myanmar accountable for committing genocide against the Rohingya minority in northern Rakhine state is, in many respects, a."
+        },
+        {
+          "cloze": "এই সম্পাদকীয়টি প্রকাশ করেছে ______।",
+          "answer": "The Daily Star"
+        }
+      ],
       "keywords": [
         "verdict",
         "against",
@@ -931,7 +696,7 @@
         "ruling",
         "genocide"
       ],
-      "detail": "The landmark ruling by the International Court of Justice (ICJ) holding Myanmar accountable for committing genocide against the Rohingya minority in northern Rakhine state is, in many respects, a ..."
+      "detail": "এই সম্পাদকীয়টি মতামত নিয়ে লেখা হয়েছে।"
     }
   },
   "mcqs": {
@@ -1056,7 +821,7 @@
       "explanation": "‘fossil fuel’ বলতে জীবাশ্ম জ্বালানি বোঝায়।"
     },
     "13": {
-      "question": "Tax, energy reforms could lift Bangladesh’s GDP growth to by FY৩৫: World Bank কত (২০ নভেম্বর ২০২৬ অনুযায়ী)?",
+      "question": "Tax, energy reforms could lift Bangladesh’s GDP growth to ______% by FY৩৫: World Bank — Which number goes in the blank?",
       "options": {
         "A": "৫.১ %",
         "B": "৬.৩ %",
@@ -1066,57 +831,57 @@
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },
     "14": {
-      "question": "It is one of seven Millennium Prize problems, each carrying a reward for a কত (২১ নভেম্বর ২০২৬ অনুযায়ী)?",
+      "question": "Oxford University mathematician James Maynard put the likelihood of its correctness at ______ to ৯৯ percent, while cautioning that the verification must establish the result actually proves the intended hypothesis. — Which number goes in the blank?",
       "options": {
-        "A": "২ million",
-        "B": "১ million",
-        "C": "৩ million",
-        "D": "৪ million"
+        "A": "৯০",
+        "B": "৯৮",
+        "C": "১১০",
+        "D": "১২০"
       },
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },
     "15": {
-      "question": "UN report last month found the world is on track to exceed degrees Celsius কত (২১ নভেম্বর ২০২৬ অনুযায়ী)?",
+      "question": "NCC Bank PLC has signed a payroll banking agreement with Texpro Eco Apparel Ltd, a premier ______ per cent export-oriented woven and technical apparel manufacturer. — Which number goes in the blank?",
       "options": {
-        "A": "১.৫",
-        "B": "১.৪",
-        "C": "১.৭",
-        "D": "১.৯"
+        "A": "১০০ percent",
+        "B": "৯০ percent",
+        "C": "১১০ percent",
+        "D": "১২০ percent"
       },
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },
     "16": {
-      "question": "documentary will air on BBC One and BBC iPlayer in Britain on, before broadcasts কত (২৯ নভেম্বর ২০২৬ অনুযায়ী)?",
+      "question": "A UN report last month found the world is on track to exceed ______ degrees Celsius (২.৭ degrees Fahrenheit) of warming above pre-industrial levels, a threshold governments agreed under the ২০১৫ Paris Agreement to try to avoid breaching. — Which number goes in the blank?",
       "options": {
-        "A": "৯",
-        "B": "১০",
-        "C": "১১",
-        "D": "৮"
+        "A": "১.৫ degrees Celsius",
+        "B": "১.৪ degrees Celsius",
+        "C": "১.৭ degrees Celsius",
+        "D": "১.৯ degrees Celsius"
       },
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },
     "17": {
-      "question": "Iran's President Masoud Pezeshkian looks on, on the sidelines of the th United Nations কত (২৪ সেপ্টেম্বর ২০২৪ অনুযায়ী)?",
+      "question": "The documentary will air on BBC One and BBC iPlayer in Britain on ২৯ নভেম্বর, before broadcasts on NBC in the United States, Channel ______ in Australia and CTV and Noovo in Canada. — Which number goes in the blank?",
       "options": {
-        "A": "৭০",
-        "B": "৯০",
-        "C": "১০০",
-        "D": "৭৯"
+        "A": "১০",
+        "B": "১১",
+        "C": "৮",
+        "D": "৯"
       },
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },
     "18": {
-      "question": "Cyclone Arnab struck almost immediately, and with warning signal no in force, the fishermen কত (২১ নভেম্বর ২০২৬ অনুযায়ী)?",
+      "question": "Dublar Char, on the Bay of Bengal shore next to the Sundarbans, produces ______ to ৩৫,০০০ tonnes of dried fish a year, worth টাকা৩০০ crore to টাকা৩৫০ crore or more, according to traders. — Which number goes in the blank?",
       "options": {
-        "A": "৪",
-        "B": "৫",
-        "C": "২",
-        "D": "৩"
+        "A": "২৯,০০০",
+        "B": "৩১,০০০",
+        "C": "৩২,০০০",
+        "D": "৩০,০০০"
       },
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },
     "19": {
-      "question": "Another three people have died from dengue in Bangladesh, while patients have been admitted কত (২১ নভেম্বর ২০২৬ অনুযায়ী)?",
+      "question": "Another three people have died from dengue in Bangladesh, while ______ patients have been admitted to hospitals over the past ২৪ hours. — Which number goes in the blank?",
       "options": {
         "A": "১,৬৭৪",
         "B": "১,৬০০",
@@ -1126,17 +891,17 @@
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },
     "20": {
-      "question": "central bank's Banking Regulation and Policy Department renewed the request on, but the ministry কত (১৫ জুন ২০২৬ অনুযায়ী)?",
+      "question": "Bangladesh Bank has instructed Standard Chartered Bangladesh (SCB) to retain ______% of its annual profits, earmarked for distribution among employees under the Workers' Profit Participation Fund (WPPF), as retained earnings until legal complications over the payment are resolved. — Which number goes in the blank?",
       "options": {
-        "A": "৩",
-        "B": "৪",
-        "C": "১",
-        "D": "২"
+        "A": "৬ %",
+        "B": "৭ %",
+        "C": "৪ %",
+        "D": "৫ %"
       },
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },
     "21": {
-      "question": "analysis by engineering supplier Accu Components tracked more than active satellites orbiting below ২,০০০km কত (২১ নভেম্বর ২০২৬ অনুযায়ী)?",
+      "question": "An analysis by engineering supplier Accu Components tracked more than ______ active satellites orbiting below ২,০০০km over seven nights in অক্টোবর. — Which number goes in the blank?",
       "options": {
         "A": "১৪,০০০",
         "B": "১৬,০০০",
@@ -1146,7 +911,7 @@
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },
     "22": {
-      "question": "Hefazat Ameer Allama Muhibbullah Babunagari and Secretary General Allama Sajedur Rahman made the demand কত?",
+      "question": "Hefazat Ameer Allama Muhibbullah Babunagari and Secretary General Allama Sajedur Rahman made the demand in a statement sent to the media today (______ নভেম্বর). — Which number goes in the blank?",
       "options": {
         "A": "১০",
         "B": "৩০",
@@ -1156,7 +921,7 @@
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },
     "23": {
-      "question": "From Tuesday ( ), the weather is likely to remain mostly dry across the কত (২৪ নভেম্বর ২০২৬ অনুযায়ী)?",
+      "question": "From Tuesday (২৪ নভেম্বর), the weather is likely to remain mostly dry across the country for the following ______ hours, with partly cloudy skies at times. — Which number goes in the blank?",
       "options": {
         "A": "৪০",
         "B": "৪৮",
@@ -1166,7 +931,7 @@
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },
     "24": {
-      "question": "World Bank identified electricity and gas subsidies as a major burden on public finances কত (২০ নভেম্বর ২০২৬ অনুযায়ী)?",
+      "question": "The World Bank identified electricity and gas subsidies as a major burden on public finances, with their combined cost rising from টাকা______ billion in FY১৮ to টাকা৮৩৬ billion in FY২৫. — Which number goes in the blank?",
       "options": {
         "A": "৬০ billion",
         "B": "৮০ billion",
@@ -1176,12 +941,12 @@
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     },
     "25": {
-      "question": "Disputes over fossil fuels and climate finance threaten to leave nearly countries without an কত (২১ নভেম্বর ২০২৬ অনুযায়ী)?",
+      "question": "It is one of seven Millennium Prize problems, each carrying a $______ million reward for a solution. — Which number goes in the blank?",
       "options": {
-        "A": "১৯০",
-        "B": "২১০",
-        "C": "২২০",
-        "D": "২০০"
+        "A": "২ million",
+        "B": "৩ million",
+        "C": "৪ million",
+        "D": "১ million"
       },
       "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
     }

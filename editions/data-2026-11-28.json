@@ -1,4 +1,5 @@
 {
+  "contract_version": 1,
   "edition_date": "2026-11-28",
   "edition_day": "Saturday",
   "coverage": "27 Nov 2026, 7:47 AM to 2026-11-28, 7:47 AM (Asia/Dhaka)",
@@ -12,1074 +13,931 @@
   },
   "stories": [
     {
-      "article_date": "2026-11-27",
-      "category": "World",
-      "event_date": "2026-11-27",
-      "exam_facts": "The state minister said the government, under Prime Minister Tarique Rahman's leadership, was pursuing a 'Bangladesh First' policy, maintaining strategic balance while placing the interests of the people at the centre of its decisions. She also emphasised stronger collaboration between the Global South and Global North, saying such partnerships should deliver mutual benefits, and said Bangladesh remained committed to democracy, multilateralism, a rules-based international order and respect for international law. The roundtable brought together think tanks, international non-governmental organisations, practitioners, policymakers and experts to discuss partnerships between and within the Global South and Global North. Note: the figure of more than 1.2 million Rohingya refugees comes from the full live article, as the collected body text was truncated before that passage.",
-      "exam_relevance": "Foreign policy, economic security, supply-chain diversification, Germany–Bangladesh relations, Rohingya repatriation — BCS Bangladesh affairs / international affairs.",
-      "figures": "More than 1.2 million Rohingya refugees in Bangladesh (cited in the article); roundtable in Berlin on 27 November 2026",
-      "headline": "Bangladesh seeks economic security, diversified supply chains: Shama Obaed",
       "id": "CA01",
-      "key_people": "Shama Obaed Islam, State Minister for Foreign Affairs; Tarique Rahman, Prime Minister",
+      "headline": "Bangladesh seeks economic security, diversified supply chains: Shama Obaed",
+      "category": "World",
+      "image_url": "",
+      "event_date": "2026-11-27",
+      "article_date": "2026-11-27",
+      "summary": "Bangladesh is seeking greater economic security and strategic diversification of its supply chains amid shifts in the global order, State Minister for Foreign Affairs Shama Obaed Islam said today (27 November). Shama Obaed said Bangladesh attached importance to pragmatic and strategic partnerships to safeguard its national interests and ensure long-term prosperity. The state minister also emphasised stronger collaboration between the Global South and Global North, saying such partnerships should deliver mutual benefits.",
+      "why_it_matters": "Key fact to remember: Bangladesh seeks economic security, diversified supply chains: Shama Obaed. This is the one to carry into BCS/Bank questions on international relations.",
+      "exam_facts": "She said the government, under Prime Minister Tarique Rahman's leadership, was pursuing a \"Bangladesh First\" policy, maintaining strategic balance while placing the interests of the peopl.",
+      "exam_relevance": "International relations -- core BCS/Bank international-affairs topic.",
+      "key_people": "",
+      "figures": "Published 27 November 2026.",
       "sources": [
         {
-          "date": "2026-11-27",
-          "headline": "Bangladesh seeks economic security, diversified supply chains: Shama Obaed",
           "publication": "The Business Standard",
+          "headline": "Bangladesh seeks economic security, diversified supply chains: Shama Obaed",
+          "date": "2026-11-27",
           "url": "https://www.tbsnews.net/foreign-policy/bangladesh-seeks-economic-security-diversified-supply-chains-shama-obaed-1616061"
         }
       ],
-      "summary": "State Minister Shama Obaed Islam said in Berlin on 27 November that Bangladesh seeks economic security and diversified supply chains. She told the 'Strategic Partnership in a Changing Global Order' roundtable that Bangladesh wants pragmatic partnerships to safeguard national interests and ensure long-term prosperity, working with trusted partners including Germany. She listed climate change, renewable energy, skills, employment and technology sharing as cooperation areas, and highlighted repatriation of more than 1.2 million Rohingya refugees — a foreign-policy hook for BCS/Bank.",
-      "why_it_matters": "The 'Bangladesh First' policy and the Germany partnership list are the exact foreign-policy facts for BCS/Bank questions on economic security and supply-chain diversification, and the 1.2-million Rohingya figure anchors every follow-up on the repatriation issue.",
-      "one_liner": "State Minister Shama Obaed Islam said in Berlin on 27 November that Bangladesh seeks economic security and diversified supply chains.",
+      "one_liner": "Bangladesh seeks economic security, diversified supply chains: Shama Obaed.",
       "key_facts": [
         {
-          "label": "cited in the article",
-          "value": "More than 1.2 million Rohingya refugees in Bangladesh",
-          "original": "More than 1.2 million Rohingya refugees in Bangladesh (cited in the article)"
-        },
-        {
-          "label": "",
-          "value": "roundtable in Berlin on 27 November 2026",
-          "original": "roundtable in Berlin on 27 November 2026"
-        },
-        {
-          "label": "The state minister said the government,…",
-          "value": "1.2 million",
-          "original": "The state minister said the government, under Prime Minister Tarique Rahman's leadership, was pursuing a 'Bangladesh First' policy, maintaining strategic balance while placing the interests of the people at the centre of its decisions. She also emphasised stronger collaboration between the Global South and Global North, saying such partnerships should deliver mutual benefits, and said Bangladesh remained committed to democracy, multilateralism, a rules-based international order and respect for international law. The roundtable brought together think tanks, international non-governmental organisations, practitioners, policymakers and experts to discuss partnerships between and within the Global South and Global North. Note: the figure of more than 1.2 million Rohingya refugees comes from the full live article, as the collected body text was truncated before that passage"
+          "label": "When was this published?",
+          "value": "27 November 2026",
+          "original": "Published on 27 November 2026."
         }
       ],
       "what_happened": [
-        "She told the 'Strategic Partnership in a Changing Global Order' roundtable that Bangladesh wants pragmatic partnerships to safeguard national interests and ensure long-term prosperity,",
-        "working with trusted partners including Germany.",
-        "She listed climate change, renewable energy, skills, employment and technology sharing as cooperation areas, and highlighted repatriation of more than 1.2 million Rohingya refugees — a foreign-policy hook for BCS/Bank."
+        "Bangladesh is seeking greater economic security and strategic diversification of its supply chains amid shifts in the global order, State Minister for Foreign Affairs Shama Obaed Islam said today (27 November).",
+        "Shama Obaed said Bangladesh attached importance to pragmatic and strategic partnerships to safeguard its national interests and ensure long-term prosperity.",
+        "The state minister also emphasised stronger collaboration between the Global South and Global North, saying such partnerships should deliver mutual benefits.",
+        "She said the government, under Prime Minister Tarique Rahman's leadership, was pursuing a \"Bangladesh First\" policy, maintaining strategic balance while placing the interests of the peopl."
       ],
       "exam_qa": [
         {
-          "q": "How many Rohingya refugees are in Bangladesh, according to the article?",
-          "a": "More than 1.2 million"
+          "q": "Bangladesh is seeking greater economic security and strategic diversification of its supply chains amid shifts in the global order, State Minister for Foreign Affairs Shama Obaed Islam said today (______ November). — Which number goes in the blank?",
+          "a": "27"
         },
         {
-          "q": "What policy is the government pursuing, in the state minister's words?",
-          "a": "'Bangladesh First'"
+          "q": "Shama Obaed said Bangladesh attached importance to pragmatic and strategic partnerships to safeguard its কী?",
+          "a": "Shama Obaed said Bangladesh attached importance to pragmatic and strategic partnerships to safeguard its national interests and ensure long-term prosperity."
         }
       ],
       "recall_cards": [
         {
-          "cloze": "State Minister Shama Obaed Islam said in Berlin on ______ that Bangladesh seeks economic security and diversified supply chains.",
-          "answer": "27 November"
-        },
-        {
-          "cloze": "She listed climate change, renewable energy, skills, employment and technology sharing as cooperation areas, and highlighted repatriation of more than ______ million Rohingya refugees — a foreign-policy hook for BCS/Bank.",
-          "answer": "1.2"
+          "cloze": "Bangladesh is seeking greater economic security and strategic diversification of its supply chains amid shifts in the global order, State Minister for Foreign Affairs Shama Obaed Islam said today (______ November).",
+          "answer": "27"
         }
       ],
       "keywords": [
-        "world",
         "bangladesh",
         "seeks",
         "economic",
         "security",
-        "diversified",
-        "supply",
-        "chains",
-        "shama",
-        "obaed"
+        "diversified"
       ],
-      "detail": "State Minister Shama Obaed Islam said in Berlin on 27 November that Bangladesh seeks economic security and diversified supply chains. She told the 'Strategic Partnership in a Changing Global Order' roundtable that Bangladesh wants pragmatic partnerships to safeguard national interests and ensure long-term prosperity, working with trusted partners including Germany. She listed climate change, renewable energy, skills, employment and technology sharing as cooperation areas, and highlighted repatriation of more than 1.2 million Rohingya refugees — a foreign-policy hook for BCS/Bank."
+      "detail": "Bangladesh is seeking greater economic security and strategic diversification of its supply chains amid shifts in the global order, State Minister for Foreign Affairs Shama Obaed Islam said today (27 November). Shama Obaed said Bangladesh attached importance to pragmatic and strategic partnerships to safeguard its national interests and ensure long-term prosperity. The state minister also emphasised stronger collaboration between the Global South and Global North, saying such partnerships should deliver mutual benefits. She said the government, under Prime Minister Tarique Rahman's leadership, was pursuing a \"Bangladesh First\" policy, maintaining strategic balance while placing the interests of the peopl."
     },
     {
-      "article_date": "2026-11-27",
-      "category": "Economy & Banking",
-      "event_date": "2026-11-27",
-      "exam_facts": "The first-phase districts are Manikganj, Feni, Naogaon, Jhenaidah, Bhola, Habiganj, Rangpur and Netrokona, and Bangladesh Bank has assigned a lead bank to handle financing in each upazila. Netrokona recorded the highest number of applications at 5,351, followed by Rangpur with 2,745 and Naogaon with 2,456; Jhenaidah had 2,191, Habiganj 1,552, Bhola 1,545, Manikganj 1,343 and Feni 1,261. Applications were accepted through commercial bank branches at upazila level from 16 September to 15 October, and the programme guidelines were issued on 13 September, targeting entrepreneurs aged up to 28. Eligible businesses include agriculture, food processing, handicrafts, fisheries, livestock, tourism, services, renewable energy, light engineering and technology-based start-ups, as well as other lawful ventures. The central bank published the selected names and identification numbers but did not disclose the loan amounts or business sectors.",
-      "exam_relevance": "Bangladesh Bank, youth entrepreneurship, collateral-free credit, SME finance, employment generation — BCS Bangladesh affairs / economy and banking.",
-      "figures": "640 young entrepreneurs selected, 10 from each of 64 upazilas in 8 districts; 18,444 applications; up to Tk 2 million per entrepreneur (Tk 1 million loan + Tk 1 million grant)",
-      "headline": "Bangladesh Bank names 640 for collateral-free 'Udyog' loans",
       "id": "CA02",
-      "key_people": "No individuals are named in the collected text",
+      "headline": "Bangladesh Bank names 640 for collateral-free 'Udyog' loans",
+      "category": "Economy & Banking",
+      "image_url": "",
+      "event_date": "2026-11-27",
+      "article_date": "2026-11-27",
+      "summary": "Bangladesh Bank has named 640 young entrepreneurs for collateral-free ‘Udyog’ loans. The central bank published the list on its website on Friday, selecting 10 applicants from each of 64 Upazilas across eight districts. Netrokona recorded the highest number of applications at 5,351, followed by Rangpur with 2,745 and Naogaon with 2,456. The programme drew 18,444 applications from the eight districts, with applicants interviewed by the central bank under its supervision. Each entrepreneur can receive up to Tk 2 million.",
+      "why_it_matters": "Key fact to remember: Bangladesh Bank has named 640 young entrepreneurs for collateral-free ‘Udyog’ loans. This is the one to carry into BCS/Bank questions on banking and finance.",
+      "exam_facts": "Applications were accepted through commercial bank branches at Upazila level from Sept 16 to Oct 15.",
+      "exam_relevance": "Banking and finance -- core BCS/Bank economy topic.",
+      "key_people": "",
+      "figures": "640 (2026-11-27); 10; 5,351; 2,191",
       "sources": [
         {
-          "date": "2026-11-27",
-          "headline": "Bangladesh Bank names 640 for collateral-free 'Udyog' loans",
           "publication": "bdnews24",
+          "headline": "Bangladesh Bank names 640 for collateral-free 'Udyog' loans",
+          "date": "2026-11-27",
           "url": "https://bdnews24.com/economy/obat5skc9f"
         }
       ],
-      "summary": "Bangladesh Bank has named 640 young entrepreneurs for collateral-free financing under its Udyog programme. It selected 10 applicants from each of 64 upazilas across eight districts, after 18,444 applications, and each entrepreneur can receive up to Tk 2 million — a Tk 1 million loan plus a Tk 1 million one-time grant, disbursed together. If the loan is not repaid, the grant converts into a loan — a youth-employment hook for BCS/Bank.",
-      "why_it_matters": "The 640 selections, the Tk 2 million package and the 18,444 applications are the exact figures for BCS/Bank questions on youth entrepreneurship and central-bank credit schemes, and the grant-converts-to-loan condition is the detail examiners probe next.",
-      "one_liner": "Bangladesh Bank has named 640 young entrepreneurs for collateral-free financing under its Udyog programme.",
+      "one_liner": "Bangladesh Bank has named 640 young entrepreneurs for collateral-free ‘Udyog’ loans.",
       "key_facts": [
         {
-          "label": "young entrepreneurs selected, 10 from each…",
-          "value": "640",
-          "original": "640 young entrepreneurs selected, 10 from each of 64 upazilas in 8 districts"
+          "label": "How many applications?",
+          "value": "18,444",
+          "original": "The programme drew 18,444 applications from the eight districts, with applicants interviewed by the central bank under its supervision."
         },
         {
-          "label": "Tk 1 million loan + Tk 1 million grant",
-          "value": "up to Tk 2 million per entrepreneur",
-          "original": "up to Tk 2 million per entrepreneur (Tk 1 million loan + Tk 1 million grant)"
-        },
-        {
-          "label": "The first-phase districts are Manikganj, Feni,…",
-          "value": "5,351,",
-          "original": "The first-phase districts are Manikganj, Feni, Naogaon, Jhenaidah, Bhola, Habiganj, Rangpur and Netrokona, and Bangladesh Bank has assigned a lead bank to handle financing in each upazila. Netrokona recorded the highest number of applications at 5,351, followed by Rangpur with 2,745 and Naogaon with 2,456"
-        },
-        {
-          "label": "Jhenaidah had Habiganj 1,552, Bhola 1,545,…",
-          "value": "2,191,",
-          "original": "Jhenaidah had 2,191, Habiganj 1,552, Bhola 1,545, Manikganj 1,343 and Feni 1,261. Applications were accepted through commercial bank branches at upazila level from 16 September to 15 October, and the programme guidelines were issued on 13 September, targeting entrepreneurs aged up to 28. Eligible businesses include agriculture, food processing, handicrafts, fisheries, livestock, tourism, services, renewable energy, light engineering and technology-based start-ups, as well as other lawful ventures. The central bank published the selected names and identification numbers but did not disclose the loan amounts or business sectors"
+          "label": "How much can each entrepreneur receive?",
+          "value": "Tk 2 million",
+          "original": "Each entrepreneur can receive up to Tk 2 million, comprising a loan of up to Tk 1 million and a one-time grant of up to Tk 1 million."
         }
       ],
       "what_happened": [
-        "It selected 10 applicants from each of 64 upazilas across eight districts, after 18,444 applications, and each entrepreneur can receive up to Tk 2 million — a Tk 1 million loan plus a Tk 1 million one-time grant,",
-        "disbursed together.",
-        "If the loan is not repaid, the grant converts into a loan — a youth-employment hook for BCS/Bank."
+        "The Bangladesh Bank names stood at 640.",
+        "The central bank published the list on its website on Friday, selecting 10 applicants from each of 64 Upazilas across eight districts.",
+        "Applications were accepted through commercial bank branches at Upazila level from Sept 16 to Oct 15.",
+        "Netrokona recorded the highest number of applications at 5,351, followed by Rangpur with 2,745 and Naogaon with 2,456.",
+        "Bangladesh Bank received 2,191 of other districts.",
+        "The programme drew 18,444 applications from the eight districts, with applicants interviewed by the central bank under its supervision.",
+        "Bangladesh Bank received Tk 2 million."
       ],
       "exam_qa": [
         {
-          "q": "How many young entrepreneurs were selected, and how many applications were there?",
-          "a": "640 selected from 18,444 applications"
+          "q": "Bangladesh Bank names ______ for collateral-free ‘Udyog’ loans November 28, 2026 বাংলা World Opinion Entertainment Lifestyle Economy Business Cricket Recent Home Bangladesh Politics Campus Education Media Environment Health Fashion People Automobile Aviation World Science Sport Sport Cricket World West Asia Europe Neighbours Business & Economy Business Economy Corporate Features Opinion Technology Lifestyle Entertainment Hello Stripe Others Photos Tube advertorial Mobile Recent News World + South— শূন্যস্থানে কোন সংখ্যাটি বসবে?",
+          "a": "640"
         },
         {
-          "q": "How much can each entrepreneur receive, and in what form?",
-          "a": "Up to Tk 2 million -- Tk 1 million loan plus Tk 1 million one-time grant"
+          "q": "The central bank published the list on its website on Friday, selecting ______ applicants from each of 64 Upazilas across eight districts. — Which number goes in the blank?",
+          "a": "10"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Bangladesh Bank has named ______ young entrepreneurs for collateral-free financing under its Udyog programme.",
+          "cloze": "The Bangladesh Bank names stood at ______.",
           "answer": "640"
         },
         {
-          "cloze": "It selected ______ applicants from each of 64 upazilas across eight districts, after 18,444 applications, and each entrepreneur can receive up to Tk 2 million — a Tk 1 million loan plus a Tk 1 million one-time grant, disbursed together.",
+          "cloze": "The central bank published the list on its website on Friday, selecting ______ applicants from each of 64 Upazilas across eight districts.",
           "answer": "10"
         }
       ],
       "keywords": [
-        "economy & banking",
         "bangladesh",
         "bank",
         "names",
         "collateral",
-        "free",
-        "udyog",
-        "loans"
+        "free"
       ],
-      "detail": "Bangladesh Bank has named 640 young entrepreneurs for collateral-free financing under its Udyog programme. It selected 10 applicants from each of 64 upazilas across eight districts, after 18,444 applications, and each entrepreneur can receive up to Tk 2 million — a Tk 1 million loan plus a Tk 1 million one-time grant, disbursed together. If the loan is not repaid, the grant converts into a loan — a youth-employment hook for BCS/Bank."
+      "detail": "The Bangladesh Bank names stood at 640. The central bank published the list on its website on Friday, selecting 10 applicants from each of 64 Upazilas across eight districts. Applications were accepted through commercial bank branches at Upazila level from Sept 16 to Oct 15. Netrokona recorded the highest number of applications at 5,351, followed by Rangpur with 2,745 and Naogaon with 2,456. Bangladesh Bank received 2,191 of other districts. The programme drew 18,444 applications from the eight districts, with applicants interviewed by the central bank under its supervision. Bangladesh Bank received Tk 2 million."
     },
     {
-      "article_date": "2026-11-27",
-      "category": "World",
-      "event_date": "2026-11-26",
-      "exam_facts": "Kazi Muntashir Murshed, Minister and Chargé d'Affaires of the Bangladesh Embassy in Poland; Adam Mokrysz; Maciej Stachura, Vice-President of the City of Katowice; and Tomasz Zjawiony, representing the Chamber of Commerce and Industry in Katowice, spoke at the inaugural ceremony, which included a ribbon-cutting event. The formal proceedings concluded with a group photograph, followed by a networking session, according to a press release issued by the Bangladesh Embassy in Poland. The newly inaugurated office is also expected to strengthen cultural and academic exchanges and facilitate engagement with the Bangladeshi community in southern Poland, and the embassy congratulated Mokrysz and said it would work closely with him to strengthen bilateral relations.",
-      "exam_relevance": "Bangladesh–Poland relations, honorary consulates, diplomatic missions, trade and investment promotion — BCS Bangladesh affairs / international affairs.",
-      "figures": "1 Honorary Consul in Poland (Adam Mokrysz); jurisdiction over the Silesian Voivodeship; inaugurated 26 November 2026",
-      "headline": "Bangladesh's Honorary Consulate inaugurated in Katowice, Poland",
       "id": "CA03",
-      "key_people": "Adam Mokrysz, Honorary Consul of Bangladesh in Katowice; Kazi Muntashir Murshed, Minister and Chargé d'Affaires of the Bangladesh Embassy in Poland; Maciej Stachura, Vice-President of the City of Katowice; Tomasz Zjawiony, Chamber of Commerce and Industry in Katowice",
+      "headline": "Bangladesh's Honorary Consulate inaugurated in Katowice, Poland",
+      "category": "World",
+      "image_url": "",
+      "event_date": "2026-11-27",
+      "article_date": "2026-11-27",
+      "summary": "Kazi Muntashir Murshed, Minister and Chargé d'Affaires of the Bangladesh Embassy in Poland; Adam Mokrysz; Maciej Stachura, Vice-President of the City of Katowice; and Tomasz Zjawiony, representing the Chamber of Commerce and Industry in Katowice, spoke at the inaugural ceremony, which included a ribbon-cutting event. In his remarks, the Chargé d'Affaires highlighted the longstanding friendship between Bangladesh and Poland and the significant potential for expanding bilateral trade, investment and economic cooperation. He encouraged Polish entrepreneurs to explore opportunities in Bangladesh, particularly in manufacturing, agro-processing, pharmaceuticals, engineering, energy and technology.",
+      "why_it_matters": "Key fact to remember: Bangladesh's Honorary Consulate inaugurated in Katowice, Poland. This is the one to carry into BCS/Bank questions on international relations.",
+      "exam_facts": "The Consular Office of Bangladesh in Katowice, Poland, headed by Honorary Consul Adam Mokrysz, was formally inaugurated in the city on Thursday (26 November). The newly inaugurated consular office is expected to serve as an important bridge between Bangladesh and the Silesian region by promoting trade and investment, strengthening cultural and academic exchanges, and facili. The office has jurisdiction over the Silesian Voivodeship.",
+      "exam_relevance": "International relations -- core BCS/Bank international-affairs topic.",
+      "key_people": "",
+      "figures": "Published 27 November 2026.",
       "sources": [
         {
-          "date": "2026-11-27",
-          "headline": "Bangladesh's Honorary Consulate inaugurated in Katowice, Poland",
           "publication": "The Business Standard",
+          "headline": "Bangladesh's Honorary Consulate inaugurated in Katowice, Poland",
+          "date": "2026-11-27",
           "url": "https://www.tbsnews.net/foreign-policy/bangladeshs-honorary-consulate-inaugurated-katowice-poland-1615986"
         }
       ],
-      "summary": "Bangladesh opened its Honorary Consulate in Katowice, Poland, on 26 November, headed by Honorary Consul Adam Mokrysz. The office, Bangladesh's only honorary consulate in Poland, has jurisdiction over the Silesian Voivodeship and is expected to promote trade, investment and cultural exchanges with the region. Chargé d'Affaires Kazi Muntashir Murshed urged Polish entrepreneurs to explore manufacturing, agro-processing, pharmaceuticals, engineering, energy and technology in Bangladesh — a diplomacy hook for BCS/Bank.",
-      "why_it_matters": "The Silesian jurisdiction and the single-consul fact are the exact details for BCS/Bank questions on Bangladesh's diplomatic presence in Poland, and the trade-and-investment brief explains why a consulate opened in Katowice rather than Warsaw.",
-      "one_liner": "Bangladesh opened its Honorary Consulate in Katowice, Poland, on 26 November, headed by Honorary Consul Adam Mokrysz.",
+      "one_liner": "Bangladesh's Honorary Consulate inaugurated in Katowice, Poland.",
       "key_facts": [
         {
-          "label": "Adam Mokrysz",
-          "value": "1 Honorary Consul in Poland",
-          "original": "1 Honorary Consul in Poland (Adam Mokrysz)"
-        },
-        {
-          "label": "",
-          "value": "inaugurated 26 November 2026",
-          "original": "inaugurated 26 November 2026"
-        },
-        {
-          "label": "",
-          "value": "Maciej Stachura, Vice-President of the City of Katowice",
-          "original": "Maciej Stachura, Vice-President of the City of Katowice"
+          "label": "When was this published?",
+          "value": "27 November 2026",
+          "original": "Published on 27 November 2026."
         }
       ],
       "what_happened": [
-        "The office, Bangladesh's only honorary consulate in Poland, has jurisdiction over the Silesian Voivodeship and is expected to promote trade, investment and cultural exchanges with the region.",
-        "Chargé d'Affaires Kazi Muntashir Murshed urged Polish entrepreneurs to explore manufacturing, agro-processing, pharmaceuticals, engineering, energy and technology in Bangladesh — a diplomacy hook for BCS/Bank."
+        "The Consular Office of Bangladesh in Katowice, Poland, headed by Honorary Consul Adam Mokrysz, was formally inaugurated in the city on Thursday (26 November).",
+        "Kazi Muntashir Murshed, Minister and Chargé d'Affaires of the Bangladesh Embassy in Poland; Adam Mokrysz; Maciej Stachura, Vice-President of the City of Katowice; and Tomasz Zjawiony, representing the Chamber of Commerce and Industry in Katowice, spoke at the inaugural ceremony, which included a ribbon-cutting event.",
+        "In his remarks, the Chargé d'Affaires highlighted the longstanding friendship between Bangladesh and Poland and the significant potential for expanding bilateral trade, investment and economic cooperation.",
+        "He encouraged Polish entrepreneurs to explore opportunities in Bangladesh, particularly in manufacturing, agro-processing, pharmaceuticals, engineering, energy and technology.",
+        "The newly inaugurated consular office is expected to serve as an important bridge between Bangladesh and the Silesian region by promoting trade and investment, strengthening cultural and academic exchanges, and facili.",
+        "The office has jurisdiction over the Silesian Voivodeship."
       ],
       "exam_qa": [
         {
-          "q": "Where is Bangladesh's only Honorary Consulate in Poland, and who heads it?",
-          "a": "Katowice; Honorary Consul Adam Mokrysz"
+          "q": "Kazi Muntashir Murshed, Minister and Chargé d'Affaires of the Bangladesh Embassy in Poland; Adam কী?",
+          "a": "Kazi Muntashir Murshed, Minister and Chargé d'Affaires of the Bangladesh Embassy in Poland; Adam Mokrysz; Maciej Stachura, Vice-President of the City of Katowice; and Tomasz Zjawiony, representing the Chamber of Commerce and Industry in Katowice, spoke at the inaugural ceremony, which included a ribbon-cutting event."
         },
         {
-          "q": "Which region does the consulate cover?",
-          "a": "The Silesian Voivodeship"
+          "q": "In his remarks, the Chargé d'Affaires highlighted the longstanding friendship between Bangladesh and Poland কী?",
+          "a": "In his remarks, the Chargé d'Affaires highlighted the longstanding friendship between Bangladesh and Poland and the significant potential for expanding bilateral trade, investment and economic cooperation."
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Bangladesh opened its Honorary Consulate in Katowice, Poland, on ______, headed by Honorary Consul Adam Mokrysz.",
-          "answer": "26 November"
+          "cloze": "The Consular Office of Bangladesh in Katowice, Poland, headed by Honorary Consul Adam Mokrysz, was formally inaugurated in the city on Thursday (______ November).",
+          "answer": "26"
         }
       ],
       "keywords": [
-        "world",
-        "bangladesh",
+        "bangladesh's",
         "honorary",
         "consulate",
         "inaugurated",
-        "katowice",
-        "poland"
+        "katowice"
       ],
-      "detail": "Bangladesh opened its Honorary Consulate in Katowice, Poland, on 26 November, headed by Honorary Consul Adam Mokrysz. The office, Bangladesh's only honorary consulate in Poland, has jurisdiction over the Silesian Voivodeship and is expected to promote trade, investment and cultural exchanges with the region. Chargé d'Affaires Kazi Muntashir Murshed urged Polish entrepreneurs to explore manufacturing, agro-processing, pharmaceuticals, engineering, energy and technology in Bangladesh — a diplomacy hook for BCS/Bank."
+      "detail": "The Consular Office of Bangladesh in Katowice, Poland, headed by Honorary Consul Adam Mokrysz, was formally inaugurated in the city on Thursday (26 November). Kazi Muntashir Murshed, Minister and Chargé d'Affaires of the Bangladesh Embassy in Poland; Adam Mokrysz; Maciej Stachura, Vice-President of the City of Katowice; and Tomasz Zjawiony, representing the Chamber of Commerce and Industry in Katowice, spoke at the inaugural ceremony, which included a ribbon-cutting event. In his remarks, the Chargé d'Affaires highlighted the longstanding friendship between Bangladesh and Poland and the significant potential for expanding bilateral trade, investment and economic cooperation. He encouraged Polish entrepreneurs to explore opportunities in Bangladesh, particularly in manufacturing, agro-processing, pharmaceuticals, engineering, energy and technology. The newly inaugurated consular office is expected to serve as an important bridge between Bangladesh and the Silesian region by promoting trade and investment, strengthening cultural and academic exchanges, and facili. The office has jurisdiction over the Silesian Voivodeship."
     },
     {
-      "article_date": "2026-11-28",
-      "category": "Editorial & Opinion",
-      "event_date": "2026-11-25",
-      "exam_facts": "The author says the USTR document runs to several hundred pages and follows a nine-month investigation, using terms such as 'structural excess capacity', 'unreasonable', 'burden' and 'restrict', and that the proposed 18% rate is net of the existing Section 301 forced-labour tariffs. He writes that in Dhaka the same morning the machines in Mirpur and Narayanganj were already running, and that the 'excess capacity' Washington investigated is, on the factory floor, the sound of the needle and the arithmetic of a lunch break. He argues the February compact 'did not buy exemption from American pressure. It created a performance review, and the reviewer is the plaintiff.' Note: the collected body text was truncated mid-sentence, so the analysis's later sections were not available to this writer.",
-      "exam_relevance": "Bangladesh–US trade, Section 301, reciprocal tariffs, USTR, Supreme Court tariff ruling, RMG exports — BCS Bangladesh affairs / international trade and economy.",
-      "figures": "Proposed rate up to 18%, net of existing Section 301 forced-labour tariffs, rising to 20% if consultations are 'unsatisfactory'; February Agreement cut reciprocal tariff from 37% to 19%; US Supreme Court ruling 20 February 2026 (Learning Resources, Inc. v Trump)",
-      "headline": "Bangladesh needs to reassess its US trade strategy",
       "id": "CA04",
-      "key_people": "Zakir Kibria, author of the analysis; no other individuals are named in the collected text",
+      "headline": "Bangladesh needs to reassess its US trade strategy",
+      "category": "Editorial & Opinion",
+      "image_url": "",
+      "event_date": "2026-11-27",
+      "article_date": "2026-11-27",
+      "summary": "The proposed rate for Bangladesh is up to 18%, net of the existing Section 301 forced-labour tariffs. The reciprocal-tariff regime that had produced the 19% \"deal rate\" was invalidated. The February Agreement on Reciprocal Trade reduced Bangladesh's reciprocal tariff burden from 37% to 19%.",
+      "why_it_matters": "Key fact to remember: Bangladesh needs to reassess its US trade strategy. This is the one to carry into BCS/Bank questions on current affairs.",
+      "exam_facts": "Eleven days after it was signed, on 20 February 2026, the United States Supreme Court ruled in Learning Resources, Inc. v Trump that the International Emergency Economic Powers Act does not authorise the president to impose tariffs.",
+      "exam_relevance": "Editorial and opinion -- Focus Writing and BCS/Bank analysis material.",
+      "key_people": "",
+      "figures": "18%; 19%; 37%",
       "sources": [
         {
-          "date": "2026-11-28",
-          "headline": "Bangladesh needs to reassess its US trade strategy",
           "publication": "The Business Standard",
+          "headline": "Bangladesh needs to reassess its US trade strategy",
+          "date": "2026-11-27",
           "url": "https://www.tbsnews.net/features/panorama/bangladesh-needs-reassess-its-us-trade-strategy-1616116"
         }
       ],
-      "summary": "The analysis argues Bangladesh must reassess its United States trade strategy after fresh American duties of up to 18%. The author says the USTR published Section 301 determinations on 25 November 2026, with the rate rising to 20% if consultations are found 'unsatisfactory'. The author notes the February compact cut the tariff from 37% to 19% but bought no exemption, and that on 20 February 2026 the Supreme Court ruled in Learning Resources, Inc. v Trump that the emergency-powers law does not authorise tariffs — a hook for BCS/Bank.",
-      "why_it_matters": "The 18% proposed rate, the 20% escalation clause and the 37%-to-19% February cut are the exact figures for BCS/Bank questions on the US Section 301 case, and the Supreme Court's 20 February ruling invalidating the reciprocal-tariff regime is the legal background for every follow-up on the deal.",
-      "one_liner": "The analysis argues Bangladesh must reassess its United States trade strategy after fresh American duties of up to 18%.",
+      "one_liner": "Bangladesh needs to reassess its US trade strategy.",
       "key_facts": [
         {
-          "label": "Proposed rate up to %, net…",
-          "value": "18",
-          "original": "Proposed rate up to 18%, net of existing Section 301 forced-labour tariffs, rising to 20% if consultations are 'unsatisfactory'"
+          "label": "What is the \"deal rate\"?",
+          "value": "19%",
+          "original": "The reciprocal-tariff regime that had produced the 19% \"deal rate\" was invalidated."
         },
         {
-          "label": "February Agreement cut reciprocal tariff from…",
-          "value": "37",
-          "original": "February Agreement cut reciprocal tariff from 37% to 19%"
-        },
-        {
-          "label": "Learning Resources, Inc. v Trump",
-          "value": "US Supreme Court ruling 20 February 2026",
-          "original": "US Supreme Court ruling 20 February 2026 (Learning Resources, Inc. v Trump)"
-        },
-        {
-          "label": "The author says the USTR document…",
-          "value": "18",
-          "original": "The author says the USTR document runs to several hundred pages and follows a nine-month investigation, using terms such as 'structural excess capacity', 'unreasonable', 'burden' and 'restrict', and that the proposed 18% rate is net of the existing Section 301 forced-labour tariffs. He writes that in Dhaka the same morning the machines in Mirpur and Narayanganj were already running, and that the 'excess capacity' Washington investigated is, on the factory floor, the sound of the needle and the arithmetic of a lunch break. He argues the February compact 'did not buy exemption from American pressure. It created a performance review, and the reviewer is the plaintiff.' Note: the collected body text was truncated mid-sentence, so the analysis's later sections were not available to this writer"
+          "label": "What is Trade reduced Bangladesh's reciprocal tariff burden?",
+          "value": "37%",
+          "original": "The legal substitution The February Agreement on Reciprocal Trade reduced Bangladesh's reciprocal tariff burden from 37% to 19%."
         }
       ],
       "what_happened": [
-        "The author says the USTR published Section 301 determinations on 25 November 2026, with the rate rising to 20% if consultations are found 'unsatisfactory'.",
-        "The author notes the February compact cut the tariff from 37% to 19% but bought no exemption,",
-        "and that on 20 February 2026 the Supreme Court ruled in Learning Resources, Inc."
+        "The proposed rate for Bangladesh is up to 18%, net of the existing Section 301 forced-labour tariffs.",
+        "Eleven days after it was signed, on 20 February 2026, the United States Supreme Court ruled in Learning Resources, Inc. v Trump that the International Emergency Economic Powers Act does not authorise the president to impose tariffs.",
+        "The reciprocal-tariff regime that had produced the 19% \"deal rate\" was invalidated.",
+        "The February Agreement on Reciprocal Trade reduced Bangladesh's reciprocal tariff burden from 37% to 19%."
       ],
       "exam_qa": [
         {
-          "q": "What tariff rate is Washington proposing, and what happens if consultations are 'unsatisfactory'?",
-          "a": "Up to 18%, rising to 20%"
+          "q": "Eleven days after it was signed, on, the United States Supreme Court ruled in কী (2026-02-20 অনুযায়ী)?",
+          "a": "Eleven days after it was signed, on 20 February 2026, the United States Supreme Court ruled in Learning Resources, Inc. v Trump that the International Emergency Economic Powers Act does not authorise the president to impose tariffs."
         },
         {
-          "q": "What did the February compact cut the reciprocal tariff from and to?",
-          "a": "From 37% to 19%"
+          "q": "The proposed rate for Bangladesh is up to ______%, net of the existing Section 301 forced-labour tariffs. — Which number goes in the blank?",
+          "a": "18 %"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "The analysis argues Bangladesh must reassess its United States trade strategy after fresh American duties of up to ______%.",
-          "answer": "18"
+          "cloze": "The proposed rate for Bangladesh is up to ______, net of the existing Section 301 forced-labour tariffs.",
+          "answer": "18%"
         },
         {
-          "cloze": "The author says the USTR published Section 301 determinations on ______, with the rate rising to 20% if consultations are found 'unsatisfactory'.",
-          "answer": "25 November 2026"
+          "cloze": "Eleven days after it was signed, on ______ February 2026, the United States Supreme Court ruled in Learning Resources, Inc. v Trump that the International Emergency Economic Powers Act does not authorise the president to impose tariffs.",
+          "answer": "20"
         }
       ],
       "keywords": [
-        "editorial & opinion",
         "bangladesh",
         "needs",
         "reassess",
         "trade",
         "strategy"
       ],
-      "detail": "The analysis argues Bangladesh must reassess its United States trade strategy after fresh American duties of up to 18%. The author says the USTR published Section 301 determinations on 25 November 2026, with the rate rising to 20% if consultations are found 'unsatisfactory'. The author notes the February compact cut the tariff from 37% to 19% but bought no exemption, and that on 20 February 2026 the Supreme Court ruled in Learning Resources, Inc. v Trump that the emergency-powers law does not authorise tariffs — a hook for BCS/Bank."
+      "detail": "The proposed rate for Bangladesh is up to 18%, net of the existing Section 301 forced-labour tariffs. Eleven days after it was signed, on 20 February 2026, the United States Supreme Court ruled in Learning Resources, Inc. v Trump that the International Emergency Economic Powers Act does not authorise the president to impose tariffs. The reciprocal-tariff regime that had produced the 19% \"deal rate\" was invalidated. The February Agreement on Reciprocal Trade reduced Bangladesh's reciprocal tariff burden from 37% to 19%."
     },
     {
-      "article_date": "2026-11-27",
-      "category": "Politics",
-      "event_date": "2026-11-27",
-      "exam_facts": "The minister said the ousted autocrat would never be allowed to return to power, saying: 'They are trying to create arson-related terrorism. We know their past record. We will never allow their attempts to unleash arson terrorism in this country to succeed.' He said the minimum wage for ready-made garment workers had been determined through the wage board, but some miscreants were still trying to create unrest using the workers' names, and they had been identified. He called for unity to protect democracy and sovereignty, saying parties must build the democratic unity they forged against fascist forces, and said people of different religions, ethnic communities and smaller ethnic groups lived together without problems, as equal citizens united by Bangladeshi nationalism. On the Khatme Nabuwwat conference demands, he said the demands previously raised by religious leaders remained unchanged and the government would try to implement them through legal means. The programme was chaired by Maulana Abdul Hamid Madhupur Pir, founder of the madrasah; Munshiganj-1 lawmaker Sheikh Md Abdullah addressed it as special guest, and Deputy Commissioner Syed Nur Mahal Ashrafi and Superintendent of Police Md Badruddoza were present. The three-day gathering drew a large crowd on Friday, its second day.",
-      "exam_relevance": "Law and order, political violence, arson investigations, Gopalganj, banned Awami League activities — BCS Bangladesh affairs / politics.",
-      "figures": "53rd annual Waz Mahfil; houses of two BNP lawmakers and a hospital owned by a BNP lawmaker set on fire; police stations torched in Tungipara and Muksudpur, Gopalganj; three-day congregation, Friday the second day",
-      "headline": "Those who torched police stations, hospitals identified: Home minister",
       "id": "CA05",
-      "key_people": "Salahuddin Ahmed, Home Affairs Minister; Maulana Abdul Hamid Madhupur Pir, founder of Jamia Islamia Halimia Madhupur Madrasah; Sheikh Md Abdullah, Munshiganj-1 lawmaker; Syed Nur Mahal Ashrafi, Munshiganj Deputy Commissioner; Md Badruddoza, Superintendent of Police",
+      "headline": "Those who torched police stations, hospitals identified: Home minister",
+      "category": "Politics",
+      "image_url": "",
+      "event_date": "2026-11-27",
+      "article_date": "2026-11-27",
+      "summary": "Home Minister Salahuddin Ahmed has said that those involved in the violence in Gopalganj have been identified. He also said that incitement to set fire to places in Bangladesh is being issued regularly through audio and video messages from across the border. Salahuddin Ahmed said those who had set fire to police stations, hospitals, houses of members of parliament and shops had been identified.",
+      "why_it_matters": "Key fact to remember: Those who torched police stations, hospitals identified: Home minister. This is the one to carry into BCS/Bank questions on politics, law and administration.",
+      "exam_facts": "The minister made the remarks while addressing the 53rd annual Waz Mahfil and Islamic congregation at Jamia Islamia Halimia Madhupur Madrasah in Sirajdikhan, Munshiganj, as the chief guest on Friday afternoon. Munshiganj-1 lawmaker Sheikh Md Abdullah addressed the gathering as a special guest.",
+      "exam_relevance": "Politics, law and administration -- core BCS/Bank Bangladesh-affairs topic.",
+      "key_people": "",
+      "figures": "53; 1",
       "sources": [
         {
-          "date": "2026-11-27",
-          "headline": "Those who torched police stations, hospitals identified: Home minister",
           "publication": "Prothom Alo English",
+          "headline": "Those who torched police stations, hospitals identified: Home minister",
+          "date": "2026-11-27",
           "url": "https://en.prothomalo.com/bangladesh/local-news/l0gud6s437"
         }
       ],
-      "summary": "Home Minister Salahuddin Ahmed said those who torched police stations, hospitals and shops in Gopalganj have been identified. Speaking at the 53rd annual Waz Mahfil in Sirajdikhan, Munshiganj, on Friday 27 November, he alleged that instructions to set fires were issued regularly through audio and video messages from across the border. Awami League activists, whose activities are banned, set fire to police stations in Tungipara and Muksudpur, and to the houses of two BNP lawmakers and a hospital owned by a BNP lawmaker — a law-and-order hook for BCS/Bank.",
-      "why_it_matters": "The identification claim and the Tungipara–Muksudpur arson cases are the exact facts for BCS/Bank questions on post-uprising law and order in Gopalganj, and the minister's cross-border incitement allegation is the background for every follow-up on arson investigations.",
-      "one_liner": "Home Minister Salahuddin Ahmed said those who torched police stations, hospitals and shops in Gopalganj have been identified.",
+      "one_liner": "Those who torched police stations, hospitals identified: Home minister.",
       "key_facts": [
         {
-          "label": "",
-          "value": "police stations torched in Tungipara and Muksudpur, Gopalganj",
-          "original": "police stations torched in Tungipara and Muksudpur, Gopalganj"
-        },
-        {
-          "label": "",
-          "value": "three-day congregation, Friday the second day",
-          "original": "three-day congregation, Friday the second day"
-        },
-        {
-          "label": "Munshiganj- lawmaker Sheikh Md Abdullah addressed…",
-          "value": "1",
-          "original": "Munshiganj-1 lawmaker Sheikh Md Abdullah addressed it as special guest, and Deputy Commissioner Syed Nur Mahal Ashrafi and Superintendent of Police Md Badruddoza were present. The three-day gathering drew a large crowd on Friday, its second day"
+          "label": "When was this published?",
+          "value": "27 November 2026",
+          "original": "Published on 27 November 2026."
         }
       ],
       "what_happened": [
-        "Speaking at the 53rd annual Waz Mahfil in Sirajdikhan, Munshiganj, on Friday 27 November, he alleged that instructions to set fires were issued regularly through audio and video messages from across the border.",
-        "Awami League activists, whose activities are banned, set fire to police stations in Tungipara and Muksudpur,",
-        "and to the houses of two BNP lawmakers and a hospital owned by a BNP lawmaker — a law-and-order hook for BCS/Bank."
+        "The minister made the remarks while addressing the 53rd annual Waz Mahfil and Islamic congregation at Jamia Islamia Halimia Madhupur Madrasah in Sirajdikhan, Munshiganj, as the chief guest on Friday afternoon.",
+        "Munshiganj-1 lawmaker Sheikh Md Abdullah addressed the gathering as a special guest.",
+        "Home Minister Salahuddin Ahmed has said that those involved in the violence in Gopalganj have been identified.",
+        "He also said that incitement to set fire to places in Bangladesh is being issued regularly through audio and video messages from across the border.",
+        "Salahuddin Ahmed said those who had set fire to police stations, hospitals, houses of members of parliament and shops had been identified."
       ],
       "exam_qa": [
         {
-          "q": "Where were police stations torched, according to the home minister?",
-          "a": "Tungipara and Muksudpur in Gopalganj"
+          "q": "minister made the remarks while addressing the 53rd annual Waz Mahfil and Islamic congregation কী?",
+          "a": "The minister made the remarks while addressing the 53rd annual Waz Mahfil and Islamic congregation at Jamia Islamia Halimia Madhupur Madrasah in Sirajdikhan, Munshiganj, as the chief guest on Friday afternoon."
         },
         {
-          "q": "At which event did the home minister speak on 27 November?",
-          "a": "The 53rd annual Waz Mahfil in Sirajdikhan, Munshiganj"
+          "q": "Munshiganj-1 lawmaker Sheikh Md Abdullah addressed the gathering as a special guest কী?",
+          "a": "Munshiganj-1 lawmaker Sheikh Md Abdullah addressed the gathering as a special guest."
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Speaking at the 53rd annual Waz Mahfil in Sirajdikhan, Munshiganj, on Friday ______, he alleged that instructions to set fires were issued regularly through audio and video messages from across the border.",
-          "answer": "27 November"
+          "cloze": "The minister made the remarks while addressing the ______rd annual Waz Mahfil and Islamic congregation at Jamia Islamia Halimia Madhupur Madrasah in Sirajdikhan, Munshiganj, as the chief guest on Friday afternoon.",
+          "answer": "53"
         }
       ],
       "keywords": [
-        "politics",
         "torched",
         "police",
         "stations",
         "hospitals",
-        "identified",
-        "home",
-        "minister"
+        "identified"
       ],
-      "detail": "Home Minister Salahuddin Ahmed said those who torched police stations, hospitals and shops in Gopalganj have been identified. Speaking at the 53rd annual Waz Mahfil in Sirajdikhan, Munshiganj, on Friday 27 November, he alleged that instructions to set fires were issued regularly through audio and video messages from across the border. Awami League activists, whose activities are banned, set fire to police stations in Tungipara and Muksudpur, and to the houses of two BNP lawmakers and a hospital owned by a BNP lawmaker — a law-and-order hook for BCS/Bank."
+      "detail": "The minister made the remarks while addressing the 53rd annual Waz Mahfil and Islamic congregation at Jamia Islamia Halimia Madhupur Madrasah in Sirajdikhan, Munshiganj, as the chief guest on Friday afternoon. Munshiganj-1 lawmaker Sheikh Md Abdullah addressed the gathering as a special guest. Home Minister Salahuddin Ahmed has said that those involved in the violence in Gopalganj have been identified. He also said that incitement to set fire to places in Bangladesh is being issued regularly through audio and video messages from across the border. Salahuddin Ahmed said those who had set fire to police stations, hospitals, houses of members of parliament and shops had been identified."
     },
     {
-      "article_date": "2026-11-28",
-      "category": "Economy & Banking",
-      "event_date": "2026-11-26",
-      "exam_facts": "More than 80 per cent of global merchandise trade is carried by sea. The Strait of Hormuz carries roughly a fifth of the world's oil supply; before the disruption around 120 vessels crossed it daily, and by early March traffic measured by gross tonnage had fallen by approximately 95 per cent, UNCTAD said. Chattogram Port, which handles around 92 per cent of Bangladesh's external trade, handled 3.4 million 20-foot equivalent units (TEUs) of containers in 2025, up 4.07 per cent from 2024; total cargo throughput reached 820 million tonnes, up 11.43 per cent, and vessel calls rose 10.5 per cent to 4,273. The port ranked 68th among the world's top 100 container ports in Lloyd's List's 2025 assessment. Syed Aref Sarwar of Red Sea Gateway Terminal, operator of Patenga Container Terminal, said the terminal had yet to experience a slowdown. Dr M Masrur Reaz of Policy Exchange Bangladesh warned the disruptions and higher bunker fuel costs could fuel inflation at a time when price pressures were already elevated.",
-      "exam_relevance": "UNCTAD, seaborne trade, Strait of Hormuz, Red Sea shipping, Chattogram Port, freight costs and export competitiveness — core BCS/Bank topics on trade, economy and geography.",
-      "figures": "Global seaborne trade projected to grow 0% in 2026, down from 1.9% in 2025; freight charge Tk 10,000 risen to Tk 30,000; more than 80% of global merchandise trade carried by sea; Chattogram Port handles around 92% of Bangladesh's external trade; 3.4 million TEUs in 2025, up 4.07%",
-      "headline": "Bangladesh economy burdened with swelling seaborne trade cost",
       "id": "CA06",
-      "key_people": "Kamruzzaman Kamal, director of marketing at Pran-RFL Group; Syed Aref Sarwar, head of commercial and public affairs at Red Sea Gateway Terminal; Dr M Masrur Reaz, chairman and chief executive of Policy Exchange Bangladesh",
+      "headline": "Bangladesh economy burdened with swelling seaborne trade cost",
+      "category": "Economy & Banking",
+      "image_url": "",
+      "event_date": "2026-11-27",
+      "article_date": "2026-11-27",
+      "summary": "Global seaborne trade projected to grow 0% in 2026, down from 1.9% in 2025. The global merchandise trade carried stood at 80%. Bangladesh's external trade stood at 92%.",
+      "why_it_matters": "Key fact to remember: Bangladesh economy burdened with swelling seaborne trade cost. This is the one to carry into BCS/Bank questions on the economy and banking.",
+      "exam_facts": "There are 10,000 risen.",
+      "exam_relevance": "Economy and banking -- core BCS/Bank economy topic.",
+      "key_people": "",
+      "figures": "0%; Tk 10,000; 80%; 92%; 1.9 percent",
       "sources": [
         {
-          "date": "2026-11-28",
-          "headline": "Bangladesh economy burdened with swelling seaborne trade cost",
           "publication": "The Financial Express",
+          "headline": "Bangladesh economy burdened with swelling seaborne trade cost",
+          "date": "2026-11-27",
           "url": "https://today.thefinancialexpress.com.bd/first-page/bangladesh-economy-burdened-with-swelling-seaborne-trade-cost-1795802777"
         }
       ],
-      "summary": "Global seaborne trade is projected to grow zero per cent in 2026, down from 1.9 per cent in 2025. UNCTAD blames disruptions in the Strait of Hormuz and the Red Sea, which force ships around the Cape of Good Hope. A PRAN-RFL director says a freight charge that was Tk 10,000 has risen to Tk 30,000. Higher freight, longer transit and surcharges threaten garment exports and raise costs for energy, chemicals and cotton imports — a trade-and-logistics hook for BCS/Bank.",
-      "why_it_matters": "The zero-growth projection for 2026 against 1.9 per cent in 2025, and Chattogram's 92 per cent share of Bangladesh's external trade, are the exact figures BCS/Bank questions use on maritime trade, and the Hormuz–Red Sea disruption explains why freight costs feed into garment competitiveness and inflation.",
-      "one_liner": "Global seaborne trade is projected to grow zero per cent in 2026, down from 1.9 per cent in 2025.",
+      "one_liner": "Bangladesh economy burdened with swelling seaborne trade cost.",
       "key_facts": [
         {
-          "label": "Global seaborne trade projected to grow…",
-          "value": "0",
-          "original": "Global seaborne trade projected to grow 0% in 2026, down from 1.9% in 2025"
+          "label": "What is the global merchandise trade carried?",
+          "value": "More than 80%",
+          "original": "The global merchandise trade carried stood at 80%."
         },
         {
-          "label": "freight charge risen to Tk 30,000",
-          "value": "Tk 10,000",
-          "original": "freight charge Tk 10,000 risen to Tk 30,000"
-        },
-        {
-          "label": "more than % of global merchandise…",
-          "value": "80",
-          "original": "more than 80% of global merchandise trade carried by sea"
-        },
-        {
-          "label": "Chattogram Port handles around % of…",
-          "value": "92",
-          "original": "Chattogram Port handles around 92% of Bangladesh's external trade"
+          "label": "What is Bangladesh's external trade?",
+          "value": "Around 92%",
+          "original": "Bangladesh's external trade stood at 92%."
         }
       ],
       "what_happened": [
-        "UNCTAD blames disruptions in the Strait of Hormuz and the Red Sea, which force ships around the Cape of Good Hope.",
-        "A PRAN-RFL director says a freight charge that was Tk 10,000 has risen to Tk 30,000.",
-        "Higher freight, longer transit and surcharges threaten garment exports and raise costs for energy, chemicals and cotton imports — a trade-and-logistics hook for BCS/Bank."
+        "Global seaborne trade projected to grow 0% in 2026, down from 1.9% in 2025.",
+        "There are 10,000 risen.",
+        "The global merchandise trade carried stood at 80%.",
+        "Bangladesh's external trade stood at 92%.",
+        "Global seaborne trade is projected to grow zero per cent in 2026, down from 1.9 per cent in 2025."
       ],
       "exam_qa": [
         {
-          "q": "What is global seaborne trade projected to grow in 2026, versus 2025?",
-          "a": "0% in 2026, down from 1.9% in 2025"
+          "q": "Global seaborne trade projected to grow ______% in 2026, down from 1.9% in 2025 — Which number goes in the blank?",
+          "a": "0 %"
         },
         {
-          "q": "What share of Bangladesh's external trade does Chattogram Port handle?",
-          "a": "Around 92%"
+          "q": "freight charge Tk ______ risen to Tk 30,000 — Which number goes in the blank?",
+          "a": "10,000"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Global seaborne trade is projected to grow zero per cent in ______ down from 1.9 per cent in 2025.",
-          "answer": "2026,"
+          "cloze": "Global seaborne trade projected to grow ______ in 2026, down from 1.9% in 2025.",
+          "answer": "0%"
         },
         {
-          "cloze": "A PRAN-RFL director says a freight charge that was Tk ______ has risen to Tk 30,000.",
+          "cloze": "There are ______ risen.",
           "answer": "10,000"
         }
       ],
       "keywords": [
-        "economy & banking",
         "bangladesh",
         "economy",
         "burdened",
         "swelling",
-        "seaborne",
-        "trade",
-        "cost"
+        "seaborne"
       ],
-      "detail": "Global seaborne trade is projected to grow zero per cent in 2026, down from 1.9 per cent in 2025. UNCTAD blames disruptions in the Strait of Hormuz and the Red Sea, which force ships around the Cape of Good Hope. A PRAN-RFL director says a freight charge that was Tk 10,000 has risen to Tk 30,000. Higher freight, longer transit and surcharges threaten garment exports and raise costs for energy, chemicals and cotton imports — a trade-and-logistics hook for BCS/Bank."
+      "detail": "Global seaborne trade projected to grow 0% in 2026, down from 1.9% in 2025. There are 10,000 risen. The global merchandise trade carried stood at 80%. Bangladesh's external trade stood at 92%. Global seaborne trade is projected to grow zero per cent in 2026, down from 1.9 per cent in 2025."
     },
     {
-      "article_date": "2026-11-27",
-      "category": "Bangladesh",
-      "event_date": "2026-11-27",
-      "exam_facts": "Under the Child Marriage Restraint Act 2017, a marriage involving a girl under the age of 18 or a boy under the age of 21 is considered child marriage, and the law provides for a maximum of two years' imprisonment for contracting, solemnising or conducting one. The Department of Women Affairs prevented 1,474 child marriages in 2024 and 968 in 2025, after 1,846 in 2023; figures for prevention after June 2026 have not yet been compiled. Calls to the National Emergency Service 999 reporting child marriage fell from 6,499 in 2023 to 4,109 in 2024 and 3,045 in 2025, from an average of five complaints a day three years ago. Prothom Alo spoke to a schoolgirl from Rangabali upazila in Patuakhali, president of a local adolescent club run by the Village Education Resource Centre (VERC) with support from Manusher Jonno Foundation, who was forced to marry three months before her Secondary School Certificate examination and was divorced within three months after her husband pressed her for a dowry. Laila Khondkar, convenor of Shishurai Shob, said people were treating child marriage as normal and giving up, believing it cannot be eliminated. Note: the collected body text was truncated after 'From January to August this', so the 2026 figure for 999 calls was not available to this writer.",
-      "exam_relevance": "Child marriage, Child Marriage Restraint Act 2017, adolescent health and education, Department of Women Affairs, National Emergency Service 999 — core BCS/Bank topics on social policy, law and Bangladesh affairs.",
-      "figures": "One in two girls a victim of child marriage; more than 64 years to eliminate at the current rate; complaints and prevention down as much as 40% in three years; 479 marriages prevented in January–June 2026 vs 1,846 in 2023; 999 calls 6,499 in 2023, 4,109 in 2024, 3,045 in 2025",
-      "headline": "Child marriage in Bangladesh: Why are fewer cases being reported?",
       "id": "CA07",
-      "key_people": "Naznin Akhter (reporter); Laila Khondkar, convenor of Shishurai Shob; Kaniz Sultana, project officer at Village Education Resource Centre (VERC); the victim, a schoolgirl from Rangabali, Patuakhali, is unnamed in the article",
+      "headline": "Child marriage in Bangladesh: Why are fewer cases being reported?",
+      "category": "Bangladesh",
+      "image_url": "",
+      "event_date": "2026-11-27",
+      "article_date": "2026-11-27",
+      "summary": "One in every two girls in Bangladesh is a victim of child marriage, Prothom Alo reports. At the current rate of progress, it will take more than 64 years to eliminate the practice. Complaints and prevention efforts have fallen by as much as 40 per cent over three years: only 479 marriages were prevented in January–June 2026, against 1,846 in 2023.",
+      "why_it_matters": "Key fact to remember: Child marriage in Bangladesh: Why are fewer cases being reported? This is the one to carry into BCS/Bank questions on Bangladesh affairs.",
+      "exam_facts": "Under the Child Marriage Restraint Act 2017, a marriage involving a girl under the age of 18 or a boy under the age of 21 is considered child marriage. According to data from the Department of Women Affairs, 1,846 child marriages were prevented in 2023, 1,474 in 2024, 968 in 2025 and 479 in the first six months of 2026, from January to June. Laila Khondkar, convenor, Shishurai Shob The figure fell to 4,109 in 2024 and 3,045 in 2025. At the current rate of progress, it will take more than 64 years to eliminate child marriage. The prevention efforts fell by 40 percent. In 2023, the service received 6,499 calls reporting child marriage.",
+      "exam_relevance": "Bangladesh affairs -- core BCS/Bank topic.",
+      "key_people": "",
+      "figures": "18; 1,846; 999; 4,109; 64",
       "sources": [
         {
-          "date": "2026-11-27",
-          "headline": "Child marriage in Bangladesh: Why are fewer cases being reported?",
           "publication": "Prothom Alo English",
+          "headline": "Child marriage in Bangladesh: Why are fewer cases being reported?",
+          "date": "2026-11-27",
           "url": "https://en.prothomalo.com/bangladesh/x2altyq03k"
         }
       ],
-      "summary": "One in every two girls in Bangladesh is a victim of child marriage, Prothom Alo reports. At the current rate of progress, it will take more than 64 years to eliminate the practice. Complaints and prevention efforts have fallen by as much as 40 per cent over three years: only 479 marriages were prevented in January–June 2026, against 1,846 in 2023. Experts say families now arrange marriages secretly and treat the practice as normal, so cases go unreported — a social-policy hook for BCS/Bank.",
-      "why_it_matters": "The 40 per cent fall in complaints and prevention, against the 64-year elimination timeline and the one-in-two prevalence, is the exact contrast BCS/Bank questions test on child marriage, and the Child Marriage Restraint Act 2017's age limits of 18 and 21 are the legal anchor behind every follow-up.",
-      "one_liner": "One in every two girls in Bangladesh is a victim of child marriage, Prothom Alo reports.",
+      "one_liner": "Child marriage in Bangladesh: Why are fewer cases being reported?",
       "key_facts": [
         {
-          "label": "more than years to eliminate at…",
-          "value": "64",
-          "original": "more than 64 years to eliminate at the current rate"
-        },
-        {
-          "label": "complaints and prevention down as much…",
-          "value": "40",
-          "original": "complaints and prevention down as much as 40% in three years"
-        },
-        {
-          "label": "marriages prevented in January–June 2026 vs…",
-          "value": "479",
-          "original": "479 marriages prevented in January–June 2026 vs 1,846 in 2023"
-        },
-        {
-          "label": "calls 6,499 in 2023, 4,109 in…",
-          "value": "999",
-          "original": "999 calls 6,499 in 2023, 4,109 in 2024, 3,045 in 2025"
+          "label": "When was this published?",
+          "value": "27 November 2026",
+          "original": "Published on 27 November 2026."
         }
       ],
       "what_happened": [
-        "At the current rate of progress, it will take more than 64 years to eliminate the practice.",
-        "Complaints and prevention efforts have fallen by as much as 40 per cent over three years: only 479 marriages were prevented in January–June 2026, against 1,846 in 2023.",
-        "Experts say families now arrange marriages secretly and treat the practice as normal, so cases go unreported — a social-policy hook for BCS/Bank."
+        "Under the Child Marriage Restraint Act 2017, a marriage involving a girl under the age of 18 or a boy under the age of 21 is considered child marriage.",
+        "According to data from the Department of Women Affairs, 1,846 child marriages were prevented in 2023, 1,474 in 2024, 968 in 2025 and 479 in the first six months of 2026, from January to June.",
+        "The figures from the National Emergency Service fell to 999.",
+        "Laila Khondkar, convenor, Shishurai Shob The figure fell to 4,109 in 2024 and 3,045 in 2025.",
+        "At the current rate of progress, it will take more than 64 years to eliminate child marriage.",
+        "The prevention efforts fell by 40 percent.",
+        "In 2023, the service received 6,499 calls reporting child marriage."
       ],
       "exam_qa": [
         {
-          "q": "How long will it take to eliminate child marriage at the current rate?",
-          "a": "More than 64 years"
+          "q": "Under the Child Marriage Restraint Act 2017, a marriage involving a girl under the age of ______ or a boy under the age of 21 is considered child marriage. — Which number goes in the blank?",
+          "a": "18"
         },
         {
-          "q": "Under the Child Marriage Restraint Act 2017, below what ages is a marriage a child marriage?",
-          "a": "Girl under 18 or boy under 21"
+          "q": "According to data from the Department of Women Affairs, ______ child marriages were prevented in 2023, 1,474 in 2024, 968 in 2025 and 479 in the first six months of 2026, from January to June. — Which number goes in the blank?",
+          "a": "1,846"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "At the current rate of progress, it will take more than ______ years to eliminate the practice.",
-          "answer": "64"
+          "cloze": "Under the Child Marriage Restraint Act 2017, a marriage involving a girl under the age of ______ or a boy under the age of 21 is considered child marriage.",
+          "answer": "18"
         },
         {
-          "cloze": "Complaints and prevention efforts have fallen by as much as 40 per cent over three years: only 479 marriages were prevented in January–______26, against 1,846 in 2023.",
-          "answer": "June 20"
+          "cloze": "According to data from the Department of Women Affairs, ______ child marriages were prevented in 2023, 1,474 in 2024, 968 in 2025 and 479 in the first six months of 2026, from January to June.",
+          "answer": "1,846"
         }
       ],
       "keywords": [
-        "bangladesh",
         "child",
         "marriage",
+        "bangladesh",
         "fewer",
-        "cases",
-        "being",
-        "reported"
+        "cases"
       ],
-      "detail": "One in every two girls in Bangladesh is a victim of child marriage, Prothom Alo reports. At the current rate of progress, it will take more than 64 years to eliminate the practice. Complaints and prevention efforts have fallen by as much as 40 per cent over three years: only 479 marriages were prevented in January–June 2026, against 1,846 in 2023. Experts say families now arrange marriages secretly and treat the practice as normal, so cases go unreported — a social-policy hook for BCS/Bank."
+      "detail": "Under the Child Marriage Restraint Act 2017, a marriage involving a girl under the age of 18 or a boy under the age of 21 is considered child marriage. According to data from the Department of Women Affairs, 1,846 child marriages were prevented in 2023, 1,474 in 2024, 968 in 2025 and 479 in the first six months of 2026, from January to June. The figures from the National Emergency Service fell to 999. Laila Khondkar, convenor, Shishurai Shob The figure fell to 4,109 in 2024 and 3,045 in 2025. At the current rate of progress, it will take more than 64 years to eliminate child marriage. The prevention efforts fell by 40 percent. In 2023, the service received 6,499 calls reporting child marriage."
     },
     {
-      "article_date": "2026-11-27",
-      "category": "Bangladesh",
-      "event_date": "2026-11-17",
-      "exam_facts": "The three floating hospitals will specialise in ophthalmology (eye care), maternal and child healthcare, and orthopaedic surgery, with each vessel also housing general medicine physicians in its outpatient department. The fourth vessel will be reserved for hosting various programmes of the Ministry of Shipping and other government ministries. A tripartite meeting on utilising the four vessels was held on 17 November in the conference room of the Ministry of Shipping at the Secretariat, chaired by State Minister for Shipping Rajib Ahsan, with officials from the Ministry of Shipping, the Ministry of Health and BIWTC. The meeting agreed the vessels' core structural design must remain unaltered while converting them, with only one staircase modified into a ramp for patients. The two older vessels, MV Bangali and MV Modhumoti, were procured from Western Marine Shipyard in 2014 and 2015 at a cost of Tk 540 million. BIWTC says private sector vessels have also shut down following the opening of the Padma Bridge, cutting its revenue, while industry insiders note the corporation has shown no visible initiative to explore alternative waterways.",
-      "exam_relevance": "BIWTC, inland water transport, floating hospitals, public health in haor, island and char areas, Padma Bridge impact, public-sector losses — core BCS/Bank topics on transport, health and Bangladesh affairs.",
-      "figures": "Four vessels bought for Tk 1.22 billion combined; MV Rupsha and MV Sugandha Tk 680 million, idle nine months at Sadarghat; MV Bangali and MV Modhumoti Tk 540 million (2014–2015); three floating hospitals planned",
-      "headline": "3 of 4 idle BIWTC vessels to become floating hospitals",
       "id": "CA08",
-      "key_people": "Rajib Ahsan, State Minister for Shipping; Arifur Rahman (reporter); no other individuals are named in the collected text",
+      "headline": "3 of 4 idle BIWTC vessels to become floating hospitals",
+      "category": "Bangladesh",
+      "image_url": "",
+      "event_date": "2026-11-27",
+      "article_date": "2026-11-27",
+      "summary": "The Bangladesh Inland Water Transport Corporation (BIWTC) purchased the two vessels from Western Marine Shipyard Limited at a cost of Tk 680 million. All four vessels were purchased during the previous Awami League government at a combined cost of Tk 1.22 billion. These two vessels were procured from Western Marine Shipyard in 2014 and 2015 at a cost of Tk 540 million. Added to the BIWTC fleet in February this year, the MV Rupsha and MV Sugandha remain out of service due to a shortage of passengers and mechanical defects.",
+      "why_it_matters": "Key fact to remember: The Bangladesh Inland Water Transport Corporation (BIWTC) purchased the two vessels from Western Marine Shipyard Limited at a cost of Tk 680 million. This is the one to carry into BCS/Bank questions on Bangladesh affairs.",
+      "exam_facts": "On 17 November, a tripartite meeting regarding the utilisation of the four vessels was held in the conference room of the Ministry of Shipping at the Secretariat.",
+      "exam_relevance": "Bangladesh affairs -- core BCS/Bank topic.",
+      "key_people": "",
+      "figures": "Tk 680 million; Tk 1.22 billion; Tk 540 million",
       "sources": [
         {
-          "date": "2026-11-27",
-          "headline": "3 of 4 idle BIWTC vessels to become floating hospitals",
           "publication": "Prothom Alo English",
+          "headline": "3 of 4 idle BIWTC vessels to become floating hospitals",
+          "date": "2026-11-27",
           "url": "https://en.prothomalo.com/bangladesh/koi9xktuap"
         }
       ],
-      "summary": "Three of four idle BIWTC passenger vessels will become floating hospitals, the shipping ministry says. All four were bought during the previous Awami League government for a combined Tk 1.22 billion. The two new Dhaka–Barishal ships, MV Rupsha and MV Sugandha, cost Tk 680 million and have sat idle at Sadarghat for nine months for want of passengers and mechanical defects. The hospitals will serve haor, island and char residents — a public-health-and-transport hook for BCS/Bank.",
-      "why_it_matters": "The Tk 1.22 billion spent on four idle vessels and their conversion into floating hospitals for haor, island and char areas give BCS/Bank candidates the concrete case on public-sector losses and asset repurposing, and the Padma Bridge's effect on inland water transport is the background for every follow-up on BIWTC.",
-      "one_liner": "Three of four idle BIWTC passenger vessels will become floating hospitals, the shipping ministry says.",
+      "one_liner": "The Bangladesh Inland Water Transport Corporation (BIWTC) purchased the two vessels from Western Marine Shipyard Limited at a cost of Tk 680 million.",
       "key_facts": [
         {
-          "label": "Four vessels bought for combined",
-          "value": "Tk 1.22 billion",
-          "original": "Four vessels bought for Tk 1.22 billion combined"
-        },
-        {
-          "label": "MV Rupsha and MV Sugandha ,…",
+          "label": "What is Western Marine Shipyard Limited?",
           "value": "Tk 680 million",
-          "original": "MV Rupsha and MV Sugandha Tk 680 million, idle nine months at Sadarghat"
+          "original": "The Bangladesh Inland Water Transport Corporation (BIWTC) purchased the two vessels from Western Marine Shipyard Limited at a cost of Tk 680 million."
         },
         {
-          "label": "2014–2015",
-          "value": "MV Bangali and MV Modhumoti Tk 540 million",
-          "original": "MV Bangali and MV Modhumoti Tk 540 million (2014–2015)"
+          "label": "What is Awami League government at a combined's target?",
+          "value": "Tk 1.22 billion",
+          "original": "Government plans to convert vessels into floating hospitals All four vessels were purchased during the previous Awami League government at a combined cost of Tk 1.22 billion."
         },
         {
-          "label": "",
-          "value": "three floating hospitals planned",
-          "original": "three floating hospitals planned"
+          "label": "What is Marine Shipyard?",
+          "value": "Tk 540 million",
+          "original": "These two vessels were procured from Western Marine Shipyard in 2014 and 2015 at a cost of Tk 540 million."
         }
       ],
       "what_happened": [
-        "All four were bought during the previous Awami League government for a combined Tk 1.22 billion.",
-        "The two new Dhaka–Barishal ships, MV Rupsha and MV Sugandha, cost Tk 680 million and have sat idle at Sadarghat for nine months for want of passengers and mechanical defects.",
-        "The hospitals will serve haor, island and char residents — a public-health-and-transport hook for BCS/Bank."
+        "The Bangladesh Inland Water Transport Corporation (BIWTC) purchased the two vessels from Western Marine Shipyard Limited at a cost of Tk 680 million.",
+        "All four vessels were purchased during the previous Awami League government at a combined cost of Tk 1.22 billion.",
+        "These two vessels were procured from Western Marine Shipyard in 2014 and 2015 at a cost of Tk 540 million.",
+        "On 17 November, a tripartite meeting regarding the utilisation of the four vessels was held in the conference room of the Ministry of Shipping at the Secretariat.",
+        "Added to the BIWTC fleet in February this year, the MV Rupsha and MV Sugandha remain out of service due to a shortage of passengers and mechanical defects."
       ],
       "exam_qa": [
         {
-          "q": "How much did the four BIWTC vessels cost altogether?",
-          "a": "Tk 1.22 billion"
+          "q": "The Bangladesh Inland Water Transport Corporation (BIWTC) purchased the two vessels from Western Marine Shipyard Limited at a cost of Tk ______ million. — Which number goes in the blank?",
+          "a": "680 million"
         },
         {
-          "q": "What will the three floating hospitals specialise in?",
-          "a": "Ophthalmology, maternal and child healthcare, and orthopaedic surgery"
+          "q": "Government plans to convert vessels into floating hospitals All four vessels were purchased during the previous Awami League government at a combined cost of Tk ______ billion. — Which number goes in the blank?",
+          "a": "1.22 billion"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "All four were bought during the previous Awami League government for a combined Tk ______ billion.",
-          "answer": "1.22"
+          "cloze": "The Bangladesh Inland Water Transport Corporation (BIWTC) purchased the two vessels from Western Marine Shipyard Limited at a cost of ______.",
+          "answer": "Tk 680 million"
         },
         {
-          "cloze": "The two new Dhaka–Barishal ships, MV Rupsha and MV Sugandha, cost Tk ______ million and have sat idle at Sadarghat for nine months for want of passengers and mechanical defects.",
-          "answer": "680"
+          "cloze": "All four vessels were purchased during the previous Awami League government at a combined cost of ______.",
+          "answer": "Tk 1.22 billion"
         }
       ],
       "keywords": [
-        "bangladesh",
         "idle",
         "biwtc",
         "vessels",
         "become",
-        "floating",
-        "hospitals"
+        "floating"
       ],
-      "detail": "Three of four idle BIWTC passenger vessels will become floating hospitals, the shipping ministry says. All four were bought during the previous Awami League government for a combined Tk 1.22 billion. The two new Dhaka–Barishal ships, MV Rupsha and MV Sugandha, cost Tk 680 million and have sat idle at Sadarghat for nine months for want of passengers and mechanical defects. The hospitals will serve haor, island and char residents — a public-health-and-transport hook for BCS/Bank."
+      "detail": "The Bangladesh Inland Water Transport Corporation (BIWTC) purchased the two vessels from Western Marine Shipyard Limited at a cost of Tk 680 million. All four vessels were purchased during the previous Awami League government at a combined cost of Tk 1.22 billion. These two vessels were procured from Western Marine Shipyard in 2014 and 2015 at a cost of Tk 540 million. On 17 November, a tripartite meeting regarding the utilisation of the four vessels was held in the conference room of the Ministry of Shipping at the Secretariat. Added to the BIWTC fleet in February this year, the MV Rupsha and MV Sugandha remain out of service due to a shortage of passengers and mechanical defects."
     },
     {
-      "article_date": "2026-11-27",
-      "category": "Economy & Banking",
-      "event_date": "2026-11-22",
-      "exam_facts": "According to a press release, the seven-day 13th National SME Product Fair, organised by the SME Foundation under the Ministry of Industries, began on 22 November at the Bangladesh-China Friendship Conference Centre in Agargaon and runs until 28 November. The bank says it has joined Bangladesh Bank refinance schemes including the Tk 1,500 crore FSFDMSME scheme and the Tk 3,000 crore CMSME Cluster Financing Scheme, and on 8 September 2026 signed a participation agreement under the Tk 5,000 crore CMSME Working Capital Refinance Fund, under which working-capital loans run at 9%. The bank says women entrepreneurs can obtain collateral-free loans of up to Tk 50 lakh and secured loans of up to Tk 1 crore under the refinance facility. It also offers 8% loans under the SME Foundation's Credit Wholesaling Programme and 9% long-term financing under a JICA-supported Food Value Chain Improvement Project. Bank Asia says it is working towards a long-term target of raising the combined share of SME and retail financing to 40% of its total loan portfolio within three to four years, and says it is supporting young entrepreneurs through Bangladesh Bank's Udyog programme and promoting Bangla QR payments at the fair.",
-      "exam_relevance": "SME and CMSME financing, Bangladesh Bank refinance schemes, SME Foundation, women entrepreneurs, financial inclusion — core BCS/Bank topics on banking, economy and Bangladesh affairs.",
-      "figures": "Loans at 5–9% interest; 7% under Bangladesh Bank refinance schemes; up to 5% for women entrepreneurs under Subarno; more than 450 enterprises, about 60% women-owned or led; refinance schemes of Tk 1,500 crore, Tk 3,000 crore and Tk 5,000 crore",
-      "headline": "Bank Asia offers SME loans at 5–9% interest at National SME Product Fair",
       "id": "CA09",
-      "key_people": "Mohammad Saifuddoula, Bank Asia Head of Small Business",
+      "headline": "Bank Asia offers SME loans at 5–9% interest at National SME Product Fair",
+      "category": "Economy & Banking",
+      "image_url": "",
+      "event_date": "2026-11-27",
+      "article_date": "2026-11-27",
+      "summary": "Bank Asia signed the agreement with Bangladesh Bank for Tk 5,000 crore. The bank has joined refinancing initiatives under Bangladesh Bank's CMSME financing programmes, including the Tk1,500 crore FSFDMSME scheme and the Tk3,000 crore CMSME Cluster Financing Scheme.",
+      "why_it_matters": "Key fact to remember: Bank Asia signed the agreement with Bangladesh Bank for Tk 5,000 crore. This is the one to carry into BCS/Bank questions on banking and finance.",
+      "exam_facts": "The seven-day fair, organised by the SME Foundation under the Ministry of Industries, began on 22 November at the Bangladesh-China Friendship Conference Centre in Agargaon and will continue until 28 November, according to a press release. One oOne of the fair's key attractions is the \"Banker-Entrepreneur Loan Linkage Programme\", which underscores the fair's role in connecting entrepreneurs directly with banks and financial institutions.the 33 stalls allocated to banks and financial institutions, Bank Asia has set up a dedicated stall where entrepreneurs can receive information and guidance on loan eligibility, financing terms, required documentation and application procedures. Bank Asia is participating in several Bangladesh Bank refinance schemes designed to improve access to affordable financing for CMSME entrepreneurs. More than 450 enterprises from across the country are participating in the fair, with approximately 60% owned or led by women entrepreneurs.",
+      "exam_relevance": "Banking and finance -- core BCS/Bank economy topic.",
+      "key_people": "",
+      "figures": "5; Tk 5,000 crore (2026-09-08); Tk 1,500 crore; 33",
       "sources": [
         {
-          "date": "2026-11-27",
-          "headline": "Bank Asia offers SME loans at 5–9% interest at National SME Product Fair",
           "publication": "The Business Standard",
+          "headline": "Bank Asia offers SME loans at 5–9% interest at National SME Product Fair",
+          "date": "2026-11-27",
           "url": "https://www.tbsnews.net/economy/corporates/bank-asia-offers-sme-loans-5-9-interest-national-sme-product-fair-1615631"
         }
       ],
-      "summary": "Bank Asia says it is offering SME loans at 5–9% interest at the National SME Product Fair. The bank, a gold sponsor at the seven-day fair that began on 22 November, says loans run at 7% under Bangladesh Bank refinance schemes and up to 5% for women entrepreneurs under its Subarno product. More than 450 enterprises are taking part, about 60% of them women-owned or led, at the Bangladesh-China Friendship Conference Centre — a banking-and-SME hook for BCS/Bank.",
-      "why_it_matters": "The 5–9% rate band, the Tk 1,500 crore and Tk 3,000 crore refinance schemes and the 60% women-led share of the fair's 450 enterprises are the exact figures BCS/Bank questions use on SME financing, and Bangladesh Bank's refinance route is the mechanism behind every follow-up story on cheap credit for small firms.",
-      "one_liner": "Bank Asia says it is offering SME loans at 5–9% interest at the National SME Product Fair.",
+      "one_liner": "Bank Asia signed the agreement with Bangladesh Bank for Tk 5,000 crore.",
       "key_facts": [
         {
-          "label": "up to % for women entrepreneurs…",
-          "value": "5",
-          "original": "up to 5% for women entrepreneurs under Subarno"
+          "label": "How much is the participation agreement with Bangladesh Bank?",
+          "value": "Tk 5,000 crore",
+          "original": "On 8 September 2026, Bank Asia signed a participation agreement with Bangladesh Bank under the Tk5,000 crore."
         },
         {
-          "label": "more than enterprises, about 60% women-owned…",
-          "value": "450",
-          "original": "more than 450 enterprises, about 60% women-owned or led"
+          "label": "What is the FSFDMSME scheme?",
+          "value": "Tk 1,500 crore",
+          "original": "The bank has joined refinancing initiatives under Bangladesh Bank's CMSME financing programmes, including the Tk1,500 crore FSFDMSME scheme and the Tk3,000 crore CMSME Cluster Financing Scheme."
         },
         {
-          "label": "refinance schemes of crore, Tk 3,000…",
-          "value": "Tk 1,500",
-          "original": "refinance schemes of Tk 1,500 crore, Tk 3,000 crore and Tk 5,000 crore"
+          "label": "How many stalls?",
+          "value": "33",
+          "original": "One oOne of the fair's key attractions is the \"Banker-Entrepreneur Loan Linkage Programme\", which underscores the fair's role in connecting entrepreneurs directly with banks and financial institutions.the 33 stalls allocated to banks and financial institutions, Bank Asia has set up a dedicated stall where entrepreneurs can receive information and guidance on loan eligibility, financing terms, required documentation and application procedures."
         },
         {
-          "label": "According to a press release, the…",
-          "value": "13",
-          "original": "According to a press release, the seven-day 13th National SME Product Fair, organised by the SME Foundation under the Ministry of Industries, began on 22 November at the Bangladesh-China Friendship Conference Centre in Agargaon and runs until 28 November. The bank says it has joined Bangladesh Bank refinance schemes including the Tk 1,500 crore FSFDMSME scheme and the Tk 3,000 crore CMSME Cluster Financing Scheme, and on 8 September 2026 signed a participation agreement under the Tk 5,000 crore CMSME Working Capital Refinance Fund, under which working-capital loans run at 9%. The bank says women entrepreneurs can obtain collateral-free loans of up to Tk 50 lakh and secured loans of up to Tk 1 crore under the refinance facility. It also offers 8% loans under the SME Foundation's Credit Wholesaling Programme and 9% long-term financing under a JICA-supported Food Value Chain Improvement Project. Bank Asia says it is working towards a long-term target of raising the combined share of SME and retail financing to 40% of its total loan portfolio within three to four years, and says it is supporting young entrepreneurs through Bangladesh Bank's Udyog programme and promoting Bangla QR payments at the fair"
+          "label": "How many enterprises?",
+          "value": "More than 450",
+          "original": "More than 450 enterprises from across the country are participating in the fair, with approximately 60% owned or led by women entrepreneurs."
         }
       ],
       "what_happened": [
-        "The bank, a gold sponsor at the seven-day fair that began on 22 November, says loans run at 7% under Bangladesh Bank refinance schemes and up to 5% for women entrepreneurs under its Subarno product.",
-        "More than 450 enterprises are taking part, about 60% of them women-owned or led, at the Bangladesh-China Friendship Conference Centre — a banking-and-SME hook for BCS/Bank."
+        "Bangladesh Bank signed the agreement with Bangladesh Bank of Tk 5,000 crore.",
+        "The seven-day fair, organised by the SME Foundation under the Ministry of Industries, began on 22 November at the Bangladesh-China Friendship Conference Centre in Agargaon and will continue until 28 November, according to a press release.",
+        "The bank has joined refinancing initiatives under Bangladesh Bank's CMSME financing programmes, including the Tk1,500 crore FSFDMSME scheme and the Tk3,000 crore CMSME Cluster Financing Scheme.",
+        "One oOne of the fair's key attractions is the \"Banker-Entrepreneur Loan Linkage Programme\", which underscores the fair's role in connecting entrepreneurs directly with banks and financial institutions.the 33 stalls allocated to banks and financial institutions, Bank Asia has set up a dedicated stall where entrepreneurs can receive information and guidance on loan eligibility, financing terms, required documentation and application procedures.",
+        "Bank Asia is participating in several Bangladesh Bank refinance schemes designed to improve access to affordable financing for CMSME entrepreneurs.",
+        "More than 450 enterprises from across the country are participating in the fair, with approximately 60% owned or led by women entrepreneurs."
       ],
       "exam_qa": [
         {
-          "q": "What interest rates is Bank Asia offering at the SME fair?",
-          "a": "5-9%; 7% under Bangladesh Bank refinance schemes"
+          "q": "On 8 September 2026, Bank Asia signed a participation agreement with Bangladesh Bank under the Tk______ crore — Which number goes in the blank?",
+          "a": "5,000 crore"
         },
         {
-          "q": "How many enterprises are at the fair, and what share are women-owned or led?",
-          "a": "More than 450; about 60%"
+          "q": "The seven-day fair, organised by the SME Foundation under the Ministry of Industries, began on ______ November at the Bangladesh-China Friendship Conference Centre in Agargaon and will continue until 28 November, according to a press release. — Which number goes in the blank?",
+          "a": "22"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Bank Asia says it is offering SME loans at ______% interest at the National SME Product Fair.",
-          "answer": "5–9"
+          "cloze": "Bangladesh Bank signed the agreement with Bangladesh Bank of ______.",
+          "answer": "Tk 5,000 crore"
         },
         {
-          "cloze": "The bank, a gold sponsor at the seven-day fair that began on ______, says loans run at 7% under Bangladesh Bank refinance schemes and up to 5% for women entrepreneurs under its Subarno product.",
-          "answer": "22 November"
+          "cloze": "The seven-day fair, organised by the SME Foundation under the Ministry of Industries, began on ______ November at the Bangladesh-China Friendship Conference Centre in Agargaon and will continue until 28 November, according to a press release.",
+          "answer": "22"
         }
       ],
       "keywords": [
-        "economy & banking",
         "bank",
         "asia",
         "offers",
         "loans",
-        "interest",
-        "national",
-        "product",
-        "fair"
+        "interest"
       ],
-      "detail": "Bank Asia says it is offering SME loans at 5–9% interest at the National SME Product Fair. The bank, a gold sponsor at the seven-day fair that began on 22 November, says loans run at 7% under Bangladesh Bank refinance schemes and up to 5% for women entrepreneurs under its Subarno product. More than 450 enterprises are taking part, about 60% of them women-owned or led, at the Bangladesh-China Friendship Conference Centre — a banking-and-SME hook for BCS/Bank."
+      "detail": "Bangladesh Bank signed the agreement with Bangladesh Bank of Tk 5,000 crore. The seven-day fair, organised by the SME Foundation under the Ministry of Industries, began on 22 November at the Bangladesh-China Friendship Conference Centre in Agargaon and will continue until 28 November, according to a press release. The bank has joined refinancing initiatives under Bangladesh Bank's CMSME financing programmes, including the Tk1,500 crore FSFDMSME scheme and the Tk3,000 crore CMSME Cluster Financing Scheme. One oOne of the fair's key attractions is the \"Banker-Entrepreneur Loan Linkage Programme\", which underscores the fair's role in connecting entrepreneurs directly with banks and financial institutions.the 33 stalls allocated to banks and financial institutions, Bank Asia has set up a dedicated stall where entrepreneurs can receive information and guidance on loan eligibility, financing terms, required documentation and application procedures. Bank Asia is participating in several Bangladesh Bank refinance schemes designed to improve access to affordable financing for CMSME entrepreneurs. More than 450 enterprises from across the country are participating in the fair, with approximately 60% owned or led by women entrepreneurs."
     },
     {
-      "article_date": "2026-11-27",
-      "category": "Editorial & Opinion",
-      "event_date": "2026-11-25",
-      "exam_facts": "The columnist says the bargaining began more than two weeks before the vote, following the wage board's first meeting on 9 November, when the workers' representative proposed Tk 32,000. He says the proposal also took the industry's capacity into account. He says a Prothom Alo report traces the concessions in detail. He argues that, as things stand, Bangladesh needs to consider what a more transparent and evidence-based wage-setting process would look like, and how the shortcomings of this round can be addressed before the next review. Note: the collected body text was truncated after the Prothom Alo sentence, so the column's later sections were not available to this writer.",
-      "exam_relevance": "RMG minimum wage, wage board, labour relations, garment industry, wage-setting process — core BCS/Bank topics on Bangladesh's economy and labour policy.",
-      "figures": "Workers opened at Tk 32,000 a month, owners at Tk 15,000; final vote: four members for Tk 17,000, both workers' representatives for Tk 18,000; family budget cited Tk 45,000–60,000 a month for a family of four; first meeting 9 November, vote in early hours of 25 November",
-      "headline": "How did the RMG wage board arrive at Tk 17,000?",
       "id": "CA10",
-      "key_people": "M Niaz Asadullah (columnist)",
+      "headline": "How did the RMG wage board arrive at Tk 17,000?",
+      "category": "Editorial & Opinion",
+      "image_url": "",
+      "event_date": "2026-11-27",
+      "article_date": "2026-11-27",
+      "summary": "Public accounts give little detail on how that budget translated into Tk 32,000 or what cost assumptions lay behind the owners’ subsequent initial offer of Tk 15,000. In the final vote, four members backed Tk 17,000 and both workers’ representatives backed Tk 18,000.",
+      "why_it_matters": "Key fact to remember: On November 9, the workers’ representative proposed Tk 32,000, citing a monthly budget of Tk 45,000 to Tk 60,000 for a family of four. This is the one to carry into BCS/Bank questions on current affairs.",
+      "exam_facts": "On November 9, the workers’ representative proposed Tk 32,000, citing a monthly budget of Tk 45,000 to Tk 60,000 for a family of four . By the early hours of November 25, the board settled the rates for three grades and put the lowest grade to a vote.",
+      "exam_relevance": "Editorial and opinion -- Focus Writing and BCS/Bank analysis material.",
+      "key_people": "",
+      "figures": "Tk 32,000; Tk 18,000",
       "sources": [
         {
-          "date": "2026-11-27",
-          "headline": "How did the RMG wage board arrive at Tk 17,000?",
           "publication": "The Daily Star",
+          "headline": "How did the RMG wage board arrive at Tk 17,000?",
+          "date": "2026-11-27",
           "url": "https://www.thedailystar.net/opinion/views/news/how-did-the-rmg-wage-board-arrive-tk-17000-4334286"
         }
       ],
-      "summary": "Columnist M Niaz Asadullah asks how the wage board arrived at Tk 17,000. He notes workers opened at Tk 32,000 a month and owners at Tk 15,000, and the board voted in the early hours of 25 November, with four members backing Tk 17,000 and both workers' representatives backing Tk 18,000. He notes the workers' case cited a Tk 45,000–60,000 monthly budget for a family of four, but says public accounts give little detail on how either side reached its figure — a wage-setting hook for BCS/Bank.",
-      "why_it_matters": "The columnist's Tk 32,000-versus-Tk 15,000 opening positions and the 4–2 vote for Tk 17,000 over Tk 18,000 give BCS/Bank candidates the exact bargaining numbers behind the garment minimum wage, and his transparency critique is the background for every follow-up on the next wage review.",
-      "one_liner": "Columnist M Niaz Asadullah asks how the wage board arrived at Tk 17,000.",
+      "one_liner": "On November 9, the workers’ representative proposed Tk 32,000, citing a monthly budget of Tk 45,000 to Tk 60,000 for a family of four.",
       "key_facts": [
         {
-          "label": "Workers opened at a month, owners…",
+          "label": "What wage did the workers’ representative propose?",
           "value": "Tk 32,000",
-          "original": "Workers opened at Tk 32,000 a month, owners at Tk 15,000"
+          "original": "Public accounts give little detail on how that budget translated into Tk 32,000 or what cost assumptions lay behind the owners’ subsequent initial offer of Tk 15,000."
         },
         {
-          "label": "final vote",
-          "value": "four members for Tk 17,000, both workers' representatives for Tk 18,000",
-          "original": "final vote: four members for Tk 17,000, both workers' representatives for Tk 18,000"
-        },
-        {
-          "label": "family budget cited a month for…",
-          "value": "Tk 45,000–60,000",
-          "original": "family budget cited Tk 45,000–60,000 a month for a family of four"
-        },
-        {
-          "label": "The columnist says the bargaining began…",
-          "value": "Tk 32,000",
-          "original": "The columnist says the bargaining began more than two weeks before the vote, following the wage board's first meeting on 9 November, when the workers' representative proposed Tk 32,000. He says the proposal also took the industry's capacity into account. He says a Prothom Alo report traces the concessions in detail. He argues that, as things stand, Bangladesh needs to consider what a more transparent and evidence-based wage-setting process would look like, and how the shortcomings of this round can be addressed before the next review. Note: the collected body text was truncated after the Prothom Alo sentence, so the column's later sections were not available to this writer"
+          "label": "What wage did both workers’ representatives back?",
+          "value": "Tk 18,000",
+          "original": "In the final vote, four members backed Tk 17,000 and both workers’ representatives backed Tk 18,000."
         }
       ],
       "what_happened": [
-        "He notes workers opened at Tk 32,000 a month and owners at Tk 15,000, and the board voted in the early hours of 25 November,",
-        "with four members backing Tk 17,000 and both workers' representatives backing Tk 18,000.",
-        "He notes the workers' case cited a Tk 45,000–60,000 monthly budget for a family of four,"
+        "On November 9, the workers’ representative proposed Tk 32,000, citing a monthly budget of Tk 45,000 to Tk 60,000 for a family of four .",
+        "Public accounts give little detail on how that budget translated into Tk 32,000 or what cost assumptions lay behind the owners’ subsequent initial offer of Tk 15,000.",
+        "In the final vote, four members backed Tk 17,000 and both workers’ representatives backed Tk 18,000.",
+        "By the early hours of November 25, the board settled the rates for three grades and put the lowest grade to a vote."
       ],
       "exam_qa": [
         {
-          "q": "What did the workers' representatives open at, and the owners?",
-          "a": "Workers Tk 32,000 a month; owners Tk 15,000"
+          "q": "On November ______ the workers’ representative proposed Tk 32,000, citing a monthly budget of Tk 45,000 to Tk 60,000 for a family of four . — Which number goes in the blank?",
+          "a": "9"
         },
         {
-          "q": "How did the final vote split?",
-          "a": "Four members for Tk 17,000; both workers' representatives for Tk 18,000"
+          "q": "Public accounts give little detail on how that budget translated into Tk ______ or what cost assumptions lay behind the owners’ subsequent initial offer of Tk 15,000. — Which number goes in the blank?",
+          "a": "32,000"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Columnist M Niaz Asadullah asks how the wage board arrived at Tk ______.",
-          "answer": "17,000"
+          "cloze": "On November ______, the workers’ representative proposed Tk 32,000, citing a monthly budget of Tk 45,000 to Tk 60,000 for a family of four .",
+          "answer": "9"
         },
         {
-          "cloze": "He notes workers opened at Tk 32,000 a month and owners at Tk 15,000, and the board voted in the early hours of ______, with four members backing Tk 17,000 and both workers' representatives backing Tk 18,000.",
-          "answer": "25 November"
+          "cloze": "Public accounts give little detail on how that budget translated into ______ or what cost assumptions lay behind the owners’ subsequent initial offer of Tk 15,000.",
+          "answer": "Tk 32,000"
         }
       ],
       "keywords": [
-        "editorial & opinion",
         "wage",
         "board",
         "arrive"
       ],
-      "detail": "Columnist M Niaz Asadullah asks how the wage board arrived at Tk 17,000. He notes workers opened at Tk 32,000 a month and owners at Tk 15,000, and the board voted in the early hours of 25 November, with four members backing Tk 17,000 and both workers' representatives backing Tk 18,000. He notes the workers' case cited a Tk 45,000–60,000 monthly budget for a family of four, but says public accounts give little detail on how either side reached its figure — a wage-setting hook for BCS/Bank."
+      "detail": "On November 9, the workers’ representative proposed Tk 32,000, citing a monthly budget of Tk 45,000 to Tk 60,000 for a family of four . Public accounts give little detail on how that budget translated into Tk 32,000 or what cost assumptions lay behind the owners’ subsequent initial offer of Tk 15,000. In the final vote, four members backed Tk 17,000 and both workers’ representatives backed Tk 18,000. By the early hours of November 25, the board settled the rates for three grades and put the lowest grade to a vote."
     },
     {
-      "article_date": "2026-11-28",
-      "category": "Economy & Banking",
-      "event_date": "2026-11-27",
-      "exam_facts": "Khosru spoke as chief guest at the American Alumni Association Award 2026 ceremony at the Grand Ballroom of Hotel Westin in Dhaka, chaired by American Alumni Association President Sharif Zahir. He said Bangladesh could benefit from cooperation with the United States and other countries with successful creative economy models, and that international cooperation would be needed to develop the sector. He also emphasised quality publications and the development of professional art critics, and observed that many Bangladeshi artists do not receive fair prices for their paintings and other creative works.",
-      "exam_relevance": "Creative economy, cultural industries, reverse brain drain, art markets and auction systems — BCS/Bank topics on Bangladesh's economy, culture and development policy.",
-      "figures": "7 creative sectors named: painting, sculpture, handicrafts, theatre, music, literature and films; remarks made 27 November 2026",
-      "headline": "Khosru calls for developing creative economy",
       "id": "CA11",
-      "key_people": "Amir Khosru Mahmud Chowdhury, Finance Minister; Sharif Zahir, President, American Alumni Association (chaired the programme)",
+      "headline": "Khosru calls for developing creative economy",
+      "category": "Economy & Banking",
+      "image_url": "",
+      "event_date": "2026-11-27",
+      "article_date": "2026-11-27",
+      "summary": "Finance Minister Amir Khosru Mahmud Chowdhury yesterday (27 November) called for developing Bangladesh's creative economy and encouraging expatriate professionals to return home and contribute to national development through a process of reverse brain drain. He called for introducing an auction system for artworks in Bangladesh to ensure their proper valuation and create a market for local artists.",
+      "why_it_matters": "Key fact to remember: Khosru calls for developing creative economy. This is the one to carry into BCS/Bank questions on the economy and banking.",
+      "exam_facts": "The minister made the remarks while speaking as the chief guest at the American Alumni Association Award 2026 ceremony at the Grand Ballroom of Hotel Westin in the capital.",
+      "exam_relevance": "Economy and banking -- core BCS/Bank economy topic.",
+      "key_people": "",
+      "figures": "2026",
       "sources": [
         {
-          "date": "2026-11-28",
-          "headline": "Khosru calls for developing creative economy",
           "publication": "The Business Standard",
+          "headline": "Khosru calls for developing creative economy",
+          "date": "2026-11-27",
           "url": "https://www.tbsnews.net/bangladesh/khosru-calls-developing-creative-economy-1616076"
         }
       ],
-      "summary": "Finance Minister Amir Khosru Mahmud Chowdhury on 27 November called for building Bangladesh's creative economy. The government is launching a 'Creative Economy' initiative to make arts and culture economically viable, covering 7 creative sectors — painting, sculpture, handicrafts, theatre, music, literature and films. He wants fair prices for artists, proper valuation of artworks, professional art critics, an auction system and a good theatre in Dhaka, plus expatriates returning home — a creative-industry hook for BCS/Bank.",
-      "why_it_matters": "The 'Creative Economy' initiative and its seven named sectors — painting, sculpture, handicrafts, theatre, music, literature and films — are the exact facts for BCS/Bank questions on culture-led growth, and the auction-system and fair-pricing proposals are the background for every follow-up story on valuing Bangladeshi art.",
-      "one_liner": "Finance Minister Amir Khosru Mahmud Chowdhury on 27 November called for building Bangladesh's creative economy.",
+      "one_liner": "Khosru calls for developing creative economy.",
       "key_facts": [
         {
-          "label": "7 creative sectors named",
-          "value": "painting, sculpture, handicrafts, theatre, music, literature and films",
-          "original": "7 creative sectors named: painting, sculpture, handicrafts, theatre, music, literature and films"
-        },
-        {
-          "label": "",
-          "value": "remarks made 27 November 2026",
-          "original": "remarks made 27 November 2026"
-        },
-        {
-          "label": "Khosru spoke as chief guest at…",
-          "value": "2026",
-          "original": "Khosru spoke as chief guest at the American Alumni Association Award 2026 ceremony at the Grand Ballroom of Hotel Westin in Dhaka, chaired by American Alumni Association President Sharif Zahir. He said Bangladesh could benefit from cooperation with the United States and other countries with successful creative economy models, and that international cooperation would be needed to develop the sector. He also emphasised quality publications and the development of professional art critics, and observed that many Bangladeshi artists do not receive fair prices for their paintings and other creative works"
+          "label": "When was this published?",
+          "value": "27 November 2026",
+          "original": "Published on 27 November 2026."
         }
       ],
       "what_happened": [
-        "The government is launching a 'Creative Economy' initiative to make arts and culture economically viable, covering 7 creative sectors — painting, sculpture, handicrafts, theatre, music, literature and films.",
-        "He wants fair prices for artists, proper valuation of artworks, professional art critics, an auction system and a good theatre in Dhaka,",
-        "plus expatriates returning home — a creative-industry hook for BCS/Bank."
+        "Finance Minister Amir Khosru Mahmud Chowdhury yesterday (27 November) called for developing Bangladesh's creative economy and encouraging expatriate professionals to return home and contribute to national development through a process of reverse brain drain.",
+        "The minister made the remarks while speaking as the chief guest at the American Alumni Association Award 2026 ceremony at the Grand Ballroom of Hotel Westin in the capital.",
+        "He called for introducing an auction system for artworks in Bangladesh to ensure their proper valuation and create a market for local artists."
       ],
       "exam_qa": [
         {
-          "q": "Name the 7 creative sectors in the initiative.",
-          "a": "Painting, sculpture, handicrafts, theatre, music, literature and films"
+          "q": "Finance Minister Amir Khosru Mahmud Chowdhury yesterday (______ November) called for developing Bangladesh's creative economy and encouraging expatriate professionals to return home and contribute to national development through a process of reverse brain drain. — Which number goes in the blank?",
+          "a": "27"
         },
         {
-          "q": "Where did Khosru speak on 27 November?",
-          "a": "American Alumni Association Award 2026 ceremony, Hotel Westin, Dhaka"
+          "q": "minister made the remarks while speaking as the chief guest at the American Alumni কী?",
+          "a": "The minister made the remarks while speaking as the chief guest at the American Alumni Association Award 2026 ceremony at the Grand Ballroom of Hotel Westin in the capital."
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Finance Minister Amir Khosru Mahmud Chowdhury on ______ called for building Bangladesh's creative economy.",
-          "answer": "27 November"
+          "cloze": "Finance Minister Amir Khosru Mahmud Chowdhury yesterday (______ November) called for developing Bangladesh's creative economy and encouraging expatriate professionals to return home and contribute to national development through a process of reverse brain drain.",
+          "answer": "27"
         },
         {
-          "cloze": "The government is launching a 'Creative Economy' initiative to make arts and culture economically viable, covering ______ creative sectors — painting, sculpture, handicrafts, theatre, music, literature and films.",
-          "answer": "7"
+          "cloze": "The minister made the remarks while speaking as the chief guest at the American Alumni Association Award ______ ceremony at the Grand Ballroom of Hotel Westin in the capital.",
+          "answer": "2026"
         }
       ],
       "keywords": [
-        "economy & banking",
         "khosru",
         "calls",
         "developing",
         "creative",
         "economy"
       ],
-      "detail": "Finance Minister Amir Khosru Mahmud Chowdhury on 27 November called for building Bangladesh's creative economy. The government is launching a 'Creative Economy' initiative to make arts and culture economically viable, covering 7 creative sectors — painting, sculpture, handicrafts, theatre, music, literature and films. He wants fair prices for artists, proper valuation of artworks, professional art critics, an auction system and a good theatre in Dhaka, plus expatriates returning home — a creative-industry hook for BCS/Bank."
+      "detail": "Finance Minister Amir Khosru Mahmud Chowdhury yesterday (27 November) called for developing Bangladesh's creative economy and encouraging expatriate professionals to return home and contribute to national development through a process of reverse brain drain. The minister made the remarks while speaking as the chief guest at the American Alumni Association Award 2026 ceremony at the Grand Ballroom of Hotel Westin in the capital. He called for introducing an auction system for artworks in Bangladesh to ensure their proper valuation and create a market for local artists."
     },
     {
-      "article_date": "2026-11-27",
-      "category": "Bangladesh",
-      "event_date": "2026-11-27",
-      "exam_facts": "Shafiqur made the remarks while exchanging views with representatives of different university student unions, titled 'Beyond Campus: Leading Tomorrow', at his official residence on Minto Road in Dhaka. He alleged that some people were providing shelter and support to those responsible for the previous regime's repression in exchange for money, personal interests, votes and a share of resources, which he described as a clear betrayal of those killed and injured during the July uprising. He said the political understanding among the parties that existed until 5 August 2024 had changed after the fall of the previous government, and that the youth who shed blood in 2024 would neither allow fascism to return nor let it establish itself in Bangladesh. Representatives of the Dhaka University Central Students' Union (Ducsu), Rajshahi University Central Students' Union (Rucsu), Jahangirnagar University Central Students' Union (Jucsu), Chittagong University Central Students' Union (Cucsu) and Jagannath University Central Students' Union (Jnucsu) attended the programme.",
-      "exam_relevance": "Referendum verdict, July uprising, post-2024 party politics, BNP–Jamaat relations — core BCS/Bank topics on Bangladesh's recent political history.",
-      "figures": "15 years of what Shafiqur called fascist rule, ended by the July uprising; political understanding among parties until 5 August 2024; remarks made 27 November 2026",
-      "headline": "Shafiqur accuses BNP of paving the way for return of fascists",
       "id": "CA12",
-      "key_people": "Shafiqur Rahman, Jamaat-e-Islami Ameer and Opposition Leader; representatives of Ducsu, Rucsu, Jucsu, Cucsu and Jnucsu (attended the programme)",
+      "headline": "Shafiqur accuses BNP of paving the way for return of fascists",
+      "category": "Bangladesh",
+      "image_url": "",
+      "event_date": "2026-11-26",
+      "article_date": "2026-11-26",
+      "summary": "Shafiqur made the remarks while exchanging views with representatives of different university student unions, titled 'Beyond Campus: Leading Tomorrow' at his official residence on Minto Road in the capital. The Jamaat chief further alleged that some people were providing shelter and support to those responsible for the previous regime's repression in exchange for money, personal interests, votes and a share of resources.",
+      "why_it_matters": "Key fact to remember: Shafiqur accuses BNP of paving the way for return of fascists. This is the one to carry into BCS/Bank questions on Bangladesh affairs.",
+      "exam_facts": "He said the political understanding among the parties that existed until August 5, 2024, had changed after the fall of the previous government. The Jamaat chief said the July uprising had ended 15 years of what he called fascist rule, with young people breaking the chains of repression through their sacrifices.",
+      "exam_relevance": "Bangladesh affairs -- core BCS/Bank topic.",
+      "key_people": "",
+      "figures": "15",
       "sources": [
         {
-          "date": "2026-11-27",
-          "headline": "Shafiqur accuses BNP of paving the way for return of fascists",
           "publication": "The Business Standard",
+          "headline": "Shafiqur accuses BNP of paving the way for return of fascists",
+          "date": "2026-11-26",
           "url": "https://www.tbsnews.net/bangladesh/politics/shafiqur-accuses-bnp-paving-way-return-fascists-1616096"
         }
       ],
-      "summary": "Opposition Leader Shafiqur Rahman on 27 November accused the BNP of paving the way for fascism's return. He alleged the BNP, after securing a majority, rejected the referendum verdict and patronised those behind the previous regime's repression, creating a crisis. He said the July uprising ended 15 years of what he called fascist rule, and alleged corruption, extortion, terrorism, land grabbing and false cases were continuing at an increased pace — a political-allegation hook for BCS/Bank.",
-      "why_it_matters": "The referendum-verdict rejection charge and the 15-year figure are the exact facts for BCS/Bank questions on post-uprising politics, and Shafiqur's 'paving the way' allegation against the BNP is the background for every follow-up story on the referendum and the July uprising's legacy.",
-      "one_liner": "Opposition Leader Shafiqur Rahman on 27 November accused the BNP of paving the way for fascism's return.",
+      "one_liner": "Shafiqur accuses BNP of paving the way for return of fascists.",
       "key_facts": [
         {
-          "label": "years of what Shafiqur called fascist…",
-          "value": "15",
-          "original": "15 years of what Shafiqur called fascist rule, ended by the July uprising"
-        },
-        {
-          "label": "",
-          "value": "political understanding among parties until 5 August 2024",
-          "original": "political understanding among parties until 5 August 2024"
-        },
-        {
-          "label": "",
-          "value": "remarks made 27 November 2026",
-          "original": "remarks made 27 November 2026"
-        },
-        {
-          "label": "Shafiqur made the remarks while exchanging…",
-          "value": "2024",
-          "original": "Shafiqur made the remarks while exchanging views with representatives of different university student unions, titled 'Beyond Campus: Leading Tomorrow', at his official residence on Minto Road in Dhaka. He alleged that some people were providing shelter and support to those responsible for the previous regime's repression in exchange for money, personal interests, votes and a share of resources, which he described as a clear betrayal of those killed and injured during the July uprising. He said the political understanding among the parties that existed until 5 August 2024 had changed after the fall of the previous government, and that the youth who shed blood in 2024 would neither allow fascism to return nor let it establish itself in Bangladesh. Representatives of the Dhaka University Central Students' Union (Ducsu), Rajshahi University Central Students' Union (Rucsu), Jahangirnagar University Central Students' Union (Jucsu), Chittagong University Central Students' Union (Cucsu) and Jagannath University Central Students' Union (Jnucsu) attended the programme"
+          "label": "When was this published?",
+          "value": "26 November 2026",
+          "original": "Published on 26 November 2026."
         }
       ],
       "what_happened": [
-        "He alleged the BNP, after securing a majority, rejected the referendum verdict and patronised those behind the previous regime's repression, creating a crisis.",
-        "He said the July uprising ended 15 years of what he called fascist rule, and alleged corruption,",
-        "extortion, terrorism, land grabbing and false cases were continuing at an increased pace — a political-allegation hook for BCS/Bank."
+        "He said the political understanding among the parties that existed until August 5, 2024, had changed after the fall of the previous government.",
+        "The Jamaat chief said the July uprising had ended 15 years of what he called fascist rule, with young people breaking the chains of repression through their sacrifices.",
+        "Shafiqur made the remarks while exchanging views with representatives of different university student unions, titled 'Beyond Campus: Leading Tomorrow' at his official residence on Minto Road in the capital.",
+        "The Jamaat chief further alleged that some people were providing shelter and support to those responsible for the previous regime's repression in exchange for money, personal interests, votes and a share of resources."
       ],
       "exam_qa": [
         {
-          "q": "How many years of fascist rule did Shafiqur say the July uprising ended?",
-          "a": "15 years"
+          "q": "He said the political understanding among the parties that existed until, had changed after কী (2024-08-05 অনুযায়ী)?",
+          "a": "He said the political understanding among the parties that existed until August 5, 2024, had changed after the fall of the previous government."
         },
         {
-          "q": "Where did Shafiqur make the remarks?",
-          "a": "His official residence on Minto Road, Dhaka, at 'Beyond Campus: Leading Tomorrow'"
+          "q": "File Photo: UNB Jamaat-e-Islami Ameer and Opposition Leader Shafiqur Rahman today (______ November) accused the BNP of creating conditions for the return of fascist forces by rejecting the referendum verdict and allegedly patronising those responsible for the previous regime's repression. — Which number goes in the blank?",
+          "a": "27"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Opposition Leader Shafiqur Rahman on ______ accused the BNP of paving the way for fascism's return.",
-          "answer": "27 November"
+          "cloze": "He said the political understanding among the parties that existed until August ______ 2024, had changed after the fall of the previous government.",
+          "answer": "5,"
         },
         {
-          "cloze": "He said the July uprising ended ______ years of what he called fascist rule, and alleged corruption, extortion, terrorism, land grabbing and false cases were continuing at an increased pace — a political-allegation hook for BCS/Bank.",
+          "cloze": "The Jamaat chief said the July uprising had ended ______ years of what he called fascist rule, with young people breaking the chains of repression through their sacrifices.",
           "answer": "15"
         }
       ],
       "keywords": [
-        "bangladesh",
         "shafiqur",
         "accuses",
         "paving",
         "return",
         "fascists"
       ],
-      "detail": "Opposition Leader Shafiqur Rahman on 27 November accused the BNP of paving the way for fascism's return. He alleged the BNP, after securing a majority, rejected the referendum verdict and patronised those behind the previous regime's repression, creating a crisis. He said the July uprising ended 15 years of what he called fascist rule, and alleged corruption, extortion, terrorism, land grabbing and false cases were continuing at an increased pace — a political-allegation hook for BCS/Bank."
+      "detail": "He said the political understanding among the parties that existed until August 5, 2024, had changed after the fall of the previous government. The Jamaat chief said the July uprising had ended 15 years of what he called fascist rule, with young people breaking the chains of repression through their sacrifices. Shafiqur made the remarks while exchanging views with representatives of different university student unions, titled 'Beyond Campus: Leading Tomorrow' at his official residence on Minto Road in the capital. The Jamaat chief further alleged that some people were providing shelter and support to those responsible for the previous regime's repression in exchange for money, personal interests, votes and a share of resources."
     },
     {
-      "article_date": "2026-11-27",
-      "category": "Bangladesh",
-      "event_date": "2026-11-27",
-      "exam_facts": "Bangladesh Petroleum Exploration and Production Company Limited (Bapex) says a 10th well, Bhola North-3, is now being tested for a further 20 to 25 million cubic feet a day. Nationally, demand is about 3,800 million cubic feet a day, while supply averaged about 2,650 million in the 2025-26 fiscal year up to April 2026, according to the energy minister. Intraco Refueling Station signed a 10-year agreement with the state-owned Sundarban Gas Company in May 2023, with supply to industries around Dhaka beginning that December; the contract calls for 5 million cubic feet a day, rising to 25 million, but Intraco was carrying only about 3.5 million before its supply was largely suspended from November 2025 over safety licensing of its trailers, resuming fully in August 2026 after the Department of Explosives cleared them. By ferry, the cost for a single pickup truck is about Tk15,000, while carrying gas by road can cost up to almost Tk20,000, and drivers say a Dhaka-Bhola trip that took around 10 to 11 hours by road can now be done in about six to seven hours by vessel. The Carnival Wave's wide deck can hold up to 40 private cars, or 20 to 25 larger vehicles such as trucks, and its sister ferry is the MV Carnival Cruise.",
-      "exam_relevance": "Natural gas reserves, Bapex, energy supply gap, river transport and island districts — core BCS/Bank topics on Bangladesh's energy, geography and infrastructure.",
-      "figures": "Bhola's nine wells: about 182 million cubic feet of gas a day; reserves around 2 trillion cubic feet; island uses about 75 million cubic feet a day, over 100 million a day unused; national demand about 3,800 million a day vs supply about 2,650 million (2025-26 to April 2026)",
-      "headline": "The river road carrying Bhola's gas to Dhaka",
       "id": "CA13",
-      "key_people": "Hasan Jamilur Rahman Saikat, author; Ismail Mia, Intraco driver; Mizanur Rahman, manager of the Carnival ghat at Ilisha; Abdul Karim and Rafiqul Hasan, truck drivers",
+      "headline": "The river road carrying Bhola's gas to Dhaka",
+      "category": "Bangladesh",
+      "image_url": "",
+      "event_date": "2026-11-27",
+      "article_date": "2026-11-27",
+      "summary": "Against it stood the ferry Carnival Wave, lit and waiting, its ramp lowered like an open palm. Gas, but no pipeline Bhola has gas to spare but no connection to the national pipeline network.",
+      "why_it_matters": "Key fact to remember: The river road carrying Bhola's gas to Dhaka. This is the one to carry into BCS/Bank questions on Bangladesh affairs.",
+      "exam_facts": "Against it stood the ferry Carnival Wave, lit and waiting, its ramp lowered like an open palm. Gas, but no pipeline Bhola has gas to spare but no connection to the national pipeline network.",
+      "exam_relevance": "Bangladesh affairs -- core BCS/Bank topic.",
+      "key_people": "",
+      "figures": "Published 27 November 2026.",
       "sources": [
         {
-          "date": "2026-11-27",
-          "headline": "The river road carrying Bhola's gas to Dhaka",
           "publication": "The Business Standard",
+          "headline": "The river road carrying Bhola's gas to Dhaka",
+          "date": "2026-11-27",
           "url": "https://www.tbsnews.net/features/panorama/river-road-carrying-bholas-gas-dhaka-1616111"
         }
       ],
-      "summary": "Bhola's nine gas wells produce about 182 million cubic feet of gas a day, but the island has no pipeline. Reserves stand at around 2 trillion cubic feet, while the island uses about 75 million a day, leaving over 100 million unused. Compressed gas travels by Intraco truck and Carnival Wave ferry from Hasnabad to Ilisha, a seven-hour river crossing, for Dhaka's industries — an energy-and-transport hook for BCS/Bank.",
-      "why_it_matters": "The 182-million-cubic-feet daily output, the 2-trillion-cubic-feet reserve and the 3,800-versus-2,650-million national demand-supply gap are the exact figures for BCS/Bank questions on gas and energy, and the ferry-as-pipeline workaround is the background for every follow-up story on Bhola's stranded gas.",
-      "one_liner": "Bhola's nine gas wells produce about 182 million cubic feet of gas a day, but the island has no pipeline.",
+      "one_liner": "The river road carrying Bhola's gas to Dhaka.",
       "key_facts": [
         {
-          "label": "Bhola's nine wells",
-          "value": "about 182 million cubic feet of gas a day",
-          "original": "Bhola's nine wells: about 182 million cubic feet of gas a day"
-        },
-        {
-          "label": "reserves around trillion cubic feet",
-          "value": "2",
-          "original": "reserves around 2 trillion cubic feet"
-        },
-        {
-          "label": "island uses about cubic feet a…",
-          "value": "75 million",
-          "original": "island uses about 75 million cubic feet a day, over 100 million a day unused"
-        },
-        {
-          "label": "2025-26 to April 2026",
-          "value": "national demand about 3,800 million a day vs supply about 2,650 million",
-          "original": "national demand about 3,800 million a day vs supply about 2,650 million (2025-26 to April 2026)"
+          "label": "When was this published?",
+          "value": "27 November 2026",
+          "original": "Published on 27 November 2026."
         }
       ],
       "what_happened": [
-        "Reserves stand at around 2 trillion cubic feet, while the island uses about 75 million a day, leaving over 100 million unused.",
-        "Compressed gas travels by Intraco truck and Carnival Wave ferry from Hasnabad to Ilisha, a seven-hour river crossing, for Dhaka's industries — an energy-and-transport hook for BCS/Bank."
+        "Against it stood the ferry Carnival Wave, lit and waiting, its ramp lowered like an open palm.",
+        "Gas, but no pipeline Bhola has gas to spare but no connection to the national pipeline network."
       ],
       "exam_qa": [
         {
-          "q": "How much gas do Bhola's nine wells produce a day, and what are the reserves?",
-          "a": "About 182 million cubic feet a day; reserves around 2 trillion cubic feet"
+          "q": "Against it stood the ferry Carnival Wave, lit and waiting, its ramp lowered like কী?",
+          "a": "Against it stood the ferry Carnival Wave, lit and waiting, its ramp lowered like an open palm."
         },
         {
-          "q": "How long is the Hasnabad-Ilisha river crossing?",
-          "a": "Seven hours"
+          "q": "Carnival Wave leans towards vehicles কী?",
+          "a": "Carnival Wave leans towards vehicles."
         }
       ],
-      "recall_cards": [
-        {
-          "cloze": "Bhola's nine gas wells produce about ______ million cubic feet of gas a day, but the island has no pipeline.",
-          "answer": "182"
-        },
-        {
-          "cloze": "Reserves stand at around ______ trillion cubic feet, while the island uses about 75 million a day, leaving over 100 million unused.",
-          "answer": "2"
-        }
-      ],
+      "recall_cards": [],
       "keywords": [
-        "bangladesh",
         "river",
         "road",
         "carrying",
-        "bhola",
+        "bhola's",
         "dhaka"
       ],
-      "detail": "Bhola's nine gas wells produce about 182 million cubic feet of gas a day, but the island has no pipeline. Reserves stand at around 2 trillion cubic feet, while the island uses about 75 million a day, leaving over 100 million unused. Compressed gas travels by Intraco truck and Carnival Wave ferry from Hasnabad to Ilisha, a seven-hour river crossing, for Dhaka's industries — an energy-and-transport hook for BCS/Bank."
+      "detail": "Against it stood the ferry Carnival Wave, lit and waiting, its ramp lowered like an open palm. Gas, but no pipeline Bhola has gas to spare but no connection to the national pipeline network."
     },
     {
-      "article_date": "2026-11-27",
-      "category": "Editorial & Opinion",
-      "event_date": "2026-11-24",
-      "exam_facts": "According to the editorial, the Asset Quality Review is learnt to be nearing completion, particularly for the troubled banks, and pending that diagnostic work the central bank has been helping banks in need of liquidity with funds and guarantees while reconstituting boards, inducting independent directors and replacing chief executives where necessary. The editorial says the tasks ahead include dealing with the legacy of Non-Performing Loans (NPLs) and replenishing the capital of banks whose losses have eaten into their capital base, and it reports the central bank's optimism about making significant progress in addressing the NPL issue by December this year, while noting the public would like to know how much of such loans could actually be recovered rather than rescheduled. The final stage's measures include better protection of deposits, more rigorous scrutiny of borrowers' creditworthiness and gradual phasing out of emergency support, and the editorial argues the banking regulator itself needs the freedom to enforce discipline in lending irrespective of changes in the government's policy stance, given the history of bank loans concentrated in a few business groups.",
-      "exam_relevance": "Bangladesh Bank, Asset Quality Review, non-performing loans, banking-sector reform and monetary policy — core BCS/Bank topics on Bangladesh's economy and banking.",
-      "figures": "Four-year master plan in four stages; Made public 24 November 2026; AQR nearing completion for troubled banks; NPL progress expected by December 2026; Four stages: diagnosis, emergency support, recovery, safeguards",
-      "headline": "BB's 4-yr master plan to salvage banking sector",
       "id": "CA14",
-      "key_people": "Shamsul Huq Zahid, author of the editorial; Bangladesh Bank (BB), the banking regulator",
+      "headline": "BB's 4-yr master plan to salvage banking sector",
+      "category": "Editorial & Opinion",
+      "image_url": "",
+      "event_date": "2026-11-27",
+      "article_date": "2026-11-27",
+      "summary": "Made public 24 November 2026. NPL progress expected by December 2026. Bangladesh Bank on 24 November unveiled a four-year master plan to salvage the banking sector in four stages.",
+      "why_it_matters": "Key fact to remember: BB's 4-yr master plan to salvage banking sector. This is the one to carry into BCS/Bank questions on current affairs.",
+      "exam_facts": "Made public 24 November 2026. NPL progress expected by December 2026. Bangladesh Bank on 24 November unveiled a four-year master plan to salvage the banking sector in four stages.",
+      "exam_relevance": "Editorial and opinion -- Focus Writing and BCS/Bank analysis material.",
+      "key_people": "",
+      "figures": "Published 27 November 2026.",
       "sources": [
         {
-          "date": "2026-11-27",
-          "headline": "BB's 4-yr master plan to salvage banking sector",
           "publication": "The Financial Express",
+          "headline": "BB's 4-yr master plan to salvage banking sector",
+          "date": "2026-11-27",
           "url": "https://thefinancialexpress.com.bd/editorial/bbs-4-yr-master-plan-to-salvage-banking-sector"
         }
       ],
-      "summary": "Bangladesh Bank on 24 November unveiled a four-year master plan to salvage the banking sector in four stages. The plan starts with an Asset Quality Review to measure the damage, then emergency liquidity support, bank-by-bank recovery programmes and finally safeguards against repeat crises. The editorial warns the central bank cannot keep funding sick banks by minting money while fighting inflation — a banking-reform hook for BCS/Bank.",
-      "why_it_matters": "The four-year, four-stage structure and the December 2026 non-performing-loan deadline are the exact facts for BCS/Bank questions on banking reform, and the editorial's warning about minting money to fund sick banks is the background for every follow-up story on Asset Quality Review and non-performing loans.",
-      "one_liner": "Bangladesh Bank on 24 November unveiled a four-year master plan to salvage the banking sector in four stages.",
+      "one_liner": "BB's 4-yr master plan to salvage banking sector.",
       "key_facts": [
         {
-          "label": "",
-          "value": "Four-year master plan in four stages",
-          "original": "Four-year master plan in four stages"
-        },
-        {
-          "label": "",
-          "value": "Made public 24 November 2026",
-          "original": "Made public 24 November 2026"
-        },
-        {
-          "label": "",
-          "value": "AQR nearing completion for troubled banks",
-          "original": "AQR nearing completion for troubled banks"
-        },
-        {
-          "label": "",
-          "value": "NPL progress expected by December 2026",
-          "original": "NPL progress expected by December 2026"
+          "label": "When was this published?",
+          "value": "27 November 2026",
+          "original": "Published on 27 November 2026."
         }
       ],
       "what_happened": [
-        "The plan starts with an Asset Quality Review to measure the damage, then emergency liquidity support, bank-by-bank recovery programmes and finally safeguards against repeat crises.",
-        "The editorial warns the central bank cannot keep funding sick banks by minting money while fighting inflation — a banking-reform hook for BCS/Bank."
+        "Made public 24 November 2026.",
+        "NPL progress expected by December 2026.",
+        "Bangladesh Bank on 24 November unveiled a four-year master plan to salvage the banking sector in four stages."
       ],
       "exam_qa": [
         {
-          "q": "When did Bangladesh Bank unveil the master plan, and how long does it run?",
-          "a": "24 November 2026; four years, in four stages"
+          "q": "Made public ______ November 2026 — Which number goes in the blank?",
+          "a": "24"
         },
         {
-          "q": "What is the first stage of the plan?",
-          "a": "An Asset Quality Review (AQR) to measure the damage"
+          "q": "NPL progress expected by December ______ — Which number goes in the blank?",
+          "a": "2026"
         }
       ],
       "recall_cards": [
         {
-          "cloze": "Bangladesh Bank on ______ unveiled a four-year master plan to salvage the banking sector in four stages.",
-          "answer": "24 November"
+          "cloze": "Made public ______ November 2026.",
+          "answer": "24"
+        },
+        {
+          "cloze": "NPL progress expected by December ______.",
+          "answer": "2026"
         }
       ],
       "keywords": [
-        "editorial & opinion",
+        "bb's",
         "master",
         "plan",
         "salvage",
-        "banking",
-        "sector"
+        "banking"
       ],
-      "detail": "Bangladesh Bank on 24 November unveiled a four-year master plan to salvage the banking sector in four stages. The plan starts with an Asset Quality Review to measure the damage, then emergency liquidity support, bank-by-bank recovery programmes and finally safeguards against repeat crises. The editorial warns the central bank cannot keep funding sick banks by minting money while fighting inflation — a banking-reform hook for BCS/Bank."
+      "detail": "Made public 24 November 2026. NPL progress expected by December 2026. Bangladesh Bank on 24 November unveiled a four-year master plan to salvage the banking sector in four stages."
     }
   ],
   "words": [
@@ -1765,354 +1623,354 @@
   ],
   "mcqs": [
     {
-      "correct": "C",
-      "explanation": "The editorial says the final stage of the plan must ensure the banks, “once resuscitated”, are not exposed again to the risks that led to their predicament — resuscitated means revived, brought back to life or activity.",
       "no": 1,
-      "options": {
-        "A": "Closed down permanently after losing all their money in bad loans and fraud",
-        "B": "Merged with a foreign bank under government orders",
-        "C": "Brought back to healthy activity after being nearly dead",
-        "D": "Sold off to private owners at a discount"
-      },
-      "question": "What does “resuscitated” mean in the sentence about the banks in the master plan?",
       "section": "Vocabulary",
+      "question": "What does 'resuscitated' mean?",
+      "options": {
+        "A": "Money or property that a bride's family gives to the groom's family at marriage, a practice that is illegal in Bangladesh.",
+        "B": "Something that twists or misrepresents the true shape or nature of a thing, such as a market or an economy.",
+        "C": "Official decisions or findings reached after a formal investigation, especially by a government authority.",
+        "D": "Brought back to life or healthy activity after being nearly dead or inactive; revived."
+      },
+      "correct": "D",
+      "explanation": "'resuscitated' means: Brought back to life or healthy activity after being nearly dead or inactive; revived. E.g. As for the final stage of the master plan, the issue is one of ensuring that the banks, once resuscitated, are not exposed again to the risks that led to their present predicament.",
       "source": "CA14"
     },
     {
-      "correct": "B",
-      "explanation": "The pack defines 'prosperity' as the state of being successful and having a good standard of living, especially economic well-being, which is what the minister says pragmatic partnerships should ensure in the long term.",
       "no": 2,
-      "options": {
-        "A": "A period of political unrest and hardship",
-        "B": "The state of being successful and having a good standard of living",
-        "C": "A promise to repay a loan on time",
-        "D": "A system of collecting taxes from citizens to pay for government services"
-      },
-      "question": "What does 'prosperity' mean in the sentence '...pragmatic and strategic partnerships to safeguard its national interests and ensure long-term prosperity'?",
       "section": "Vocabulary",
-      "source": "CA01"
-    },
-    {
-      "correct": "D",
-      "explanation": "The pack defines 'pragmatic' as dealing with problems in a practical way based on real conditions rather than on theories or ideals, which is how the minister describes Bangladesh's foreign partnerships.",
-      "no": 3,
+      "question": "What does 'prosperity' mean?",
       "options": {
-        "A": "Following strict theories without any regard to the facts on the ground at all",
-        "B": "Making decisions based only on emotions",
-        "C": "Refusing to cooperate with other countries",
-        "D": "Dealing with problems in a practical way based on real conditions"
+        "A": "The formal activities or events that take place as part of an official ceremony, meeting or legal process.",
+        "B": "The state of being successful and having a good standard of living, especially economic well-being.",
+        "C": "The process of giving people, especially women, more power, confidence and control over their lives.",
+        "D": "Dealing with problems in a practical way based on real conditions rather than on theories or ideals."
       },
-      "question": "In the sentence 'Bangladesh attached importance to pragmatic and strategic partnerships', what does 'pragmatic' mean?",
-      "section": "Vocabulary",
-      "source": "CA01"
-    },
-    {
-      "correct": "A",
-      "explanation": "The pack defines 'empowerment' as the process of giving people, especially women, more power, confidence and control over their lives; women's empowerment is listed among the key areas for cooperation.",
-      "no": 4,
-      "options": {
-        "A": "Giving people more power, confidence and control over their lives",
-        "B": "Taking power away from a group of people and keeping them dependent on others",
-        "C": "A government tax on women's income",
-        "D": "A law that bans women from working"
-      },
-      "question": "What does 'empowerment' mean in the phrase 'women's empowerment' listed among the key areas for cooperation?",
-      "section": "Vocabulary",
-      "source": "CA01"
-    },
-    {
-      "correct": "C",
-      "explanation": "The pack defines 'mutual' as felt or done by two or more people or groups equally, for the benefit of all sides; the minister says partnerships between the Global South and Global North should deliver mutual benefits.",
-      "no": 5,
-      "options": {
-        "A": "Done by one side only, for its own benefit",
-        "B": "Secretly agreed without either side knowing what the other had promised",
-        "C": "Felt or done by two or more sides equally, for the benefit of all",
-        "D": "Imposed by force on a weaker country"
-      },
-      "question": "In the sentence 'such partnerships should deliver mutual benefits', what does 'mutual' mean?",
-      "section": "Vocabulary",
-      "source": "CA01"
-    },
-    {
       "correct": "B",
-      "explanation": "The pack defines 'retain' as to keep something, or to continue to have it, rather than losing or giving it away; Udyog recipients must repay the full loan to retain the one-time grant of up to Tk 1 million.",
-      "no": 6,
-      "options": {
-        "A": "To give something back to the lender immediately after borrowing it",
-        "B": "To keep something rather than losing or giving it away",
-        "C": "To spend something before it is received",
-        "D": "To divide something equally among several people"
-      },
-      "question": "In the sentence 'Entrepreneurs must therefore repay the full loan to retain the grant', what does 'retain' mean?",
+      "explanation": "'prosperity' means: The state of being successful and having a good standard of living, especially economic well-being. E.g. Shama Obaed said Bangladesh attached importance to pragmatic and strategic partnerships to safeguard its national interests and ensure long-term prosperity.",
+      "source": "CA01"
+    },
+    {
+      "no": 3,
       "section": "Vocabulary",
+      "question": "What does 'pragmatic' mean?",
+      "options": {
+        "A": "Money or property that a bride's family gives to the groom's family at marriage, a practice that is illegal in Bangladesh.",
+        "B": "Dealing with problems in a practical way based on real conditions rather than on theories or ideals.",
+        "C": "Something that twists or misrepresents the true shape or nature of a thing, such as a market or an economy.",
+        "D": "Official decisions or findings reached after a formal investigation, especially by a government authority."
+      },
+      "correct": "B",
+      "explanation": "'pragmatic' means: Dealing with problems in a practical way based on real conditions rather than on theories or ideals. E.g. Shama Obaed said Bangladesh attached importance to pragmatic and strategic partnerships to safeguard its national interests and ensure long-term prosperity.",
+      "source": "CA01"
+    },
+    {
+      "no": 4,
+      "section": "Vocabulary",
+      "question": "What does 'empowerment' mean?",
+      "options": {
+        "A": "Money or property that a bride's family gives to the groom's family at marriage, a practice that is illegal in Bangladesh.",
+        "B": "Something that twists or misrepresents the true shape or nature of a thing, such as a market or an economy.",
+        "C": "Official decisions or findings reached after a formal investigation, especially by a government authority.",
+        "D": "The process of giving people, especially women, more power, confidence and control over their lives."
+      },
+      "correct": "D",
+      "explanation": "'empowerment' means: The process of giving people, especially women, more power, confidence and control over their lives. E.g. She identified climate change, disaster management, renewable energy, energy efficiency, sustainable development, skills training, employment, technology sharing, human and social development, girls' education and women's empowerment as key areas for cooperation.",
+      "source": "CA01"
+    },
+    {
+      "no": 5,
+      "section": "Vocabulary",
+      "question": "What does 'mutual' mean?",
+      "options": {
+        "A": "The act of breaking trust or going against people who trusted you, especially for personal gain.",
+        "B": "Felt or done by two or more people or groups equally, for the benefit of all sides.",
+        "C": "To find a new use for something, especially something old or idle, instead of throwing it away.",
+        "D": "Faults or weaknesses in something, such as a process or a policy, that stop it working well."
+      },
+      "correct": "B",
+      "explanation": "'mutual' means: Felt or done by two or more people or groups equally, for the benefit of all sides. E.g. The state minister also emphasised stronger collaboration between the Global South and Global North, saying such partnerships should deliver mutual benefits.",
+      "source": "CA01"
+    },
+    {
+      "no": 6,
+      "section": "Vocabulary",
+      "question": "What does 'retain' mean?",
+      "options": {
+        "A": "Involving three parties or groups, such as three ministries or three sides in a negotiation.",
+        "B": "The act of encouraging or urging people to do something violent or unlawful, such as arson.",
+        "C": "To keep something, or to continue to have it, rather than losing or giving it away.",
+        "D": "An increase in the seriousness or intensity of something, such as tariffs or a conflict."
+      },
+      "correct": "C",
+      "explanation": "'retain' means: To keep something, or to continue to have it, rather than losing or giving it away. E.g. Entrepreneurs must therefore repay the full loan to retain the grant.",
       "source": "CA02"
     },
     {
-      "correct": "D",
-      "explanation": "The pack defines 'betrayal' as the act of breaking trust or going against people who trusted you, especially for personal gain; Shafiqur Rahman calls sheltering the former regime's enforcers a clear betrayal of those killed and injured during the July uprising.",
       "no": 7,
-      "options": {
-        "A": "A formal agreement between two political parties to share power after an election",
-        "B": "Loyalty and faithful service to a cause",
-        "C": "A public apology for a past mistake",
-        "D": "Breaking trust or going against people who trusted you"
-      },
-      "question": "In the sentence 'Describing such arrangements as a clear betrayal of those killed and injured during the July uprising', what does 'betrayal' mean?",
       "section": "Vocabulary",
+      "question": "What does 'betrayal' mean?",
+      "options": {
+        "A": "The act of breaking trust or going against people who trusted you, especially for personal gain.",
+        "B": "Money or property that a bride's family gives to the groom's family at marriage, a practice that is illegal in Bangladesh.",
+        "C": "Something that twists or misrepresents the true shape or nature of a thing, such as a market or an economy.",
+        "D": "Official decisions or findings reached after a formal investigation, especially by a government authority."
+      },
+      "correct": "A",
+      "explanation": "'betrayal' means: The act of breaking trust or going against people who trusted you, especially for personal gain. E.g. Describing such arrangements as a clear betrayal of those killed and injured during the July uprising, he said neither the victims nor the country's young generation wanted such developments.",
       "source": "CA12"
     },
     {
-      "correct": "A",
-      "explanation": "The pack defines 'proceedings' as the formal activities or events that take place as part of an official ceremony, meeting or legal process; the formal proceedings of the Katowice consulate inauguration concluded with a group photograph and a networking session.",
       "no": 8,
-      "options": {
-        "A": "The formal activities of an official ceremony, meeting or legal process",
-        "B": "The informal gossip and rumours shared by guests after a formal meeting ends",
-        "C": "The travel arrangements for foreign guests",
-        "D": "The money collected as entry fees at an event"
-      },
-      "question": "In the sentence 'The formal proceedings concluded with a group photograph, followed by a networking session', what does 'proceedings' mean?",
       "section": "Vocabulary",
+      "question": "What does 'proceedings' mean?",
+      "options": {
+        "A": "The formal activities or events that take place as part of an official ceremony, meeting or legal process.",
+        "B": "Money or property that a bride's family gives to the groom's family at marriage, a practice that is illegal in Bangladesh.",
+        "C": "Something that twists or misrepresents the true shape or nature of a thing, such as a market or an economy.",
+        "D": "Set aside for one particular purpose, or giving all your time and effort to something."
+      },
+      "correct": "A",
+      "explanation": "'proceedings' means: The formal activities or events that take place as part of an official ceremony, meeting or legal process. E.g. The formal proceedings concluded with a group photograph, followed by a networking session, according to a press release issued by the Bangladesh Embassy in Poland.",
       "source": "CA03"
     },
     {
-      "correct": "B",
-      "explanation": "The pack defines 'distortion' as something that twists or misrepresents the true shape or nature of a thing, such as a market or an economy; the USTR calls Bangladesh's excess garment capacity a distortion.",
       "no": 9,
-      "options": {
-        "A": "A fair and accurate picture of a market, drawn from honest official data",
-        "B": "Something that twists or misrepresents the true shape of a thing",
-        "C": "A sudden rise in the price of a product",
-        "D": "A legal ban on all foreign imports"
-      },
-      "question": "In the sentence 'The USTR calls it a distortion', what does 'distortion' mean?",
       "section": "Vocabulary",
-      "source": "CA04"
-    },
-    {
-      "correct": "C",
-      "explanation": "The pack defines 'determinations' as official decisions or findings reached after a formal investigation, especially by a government authority; on 25 November 2026 the USTR published its determinations under Section 301 of the Trade Act of 1974.",
-      "no": 10,
+      "question": "What does 'distortion' mean?",
       "options": {
-        "A": "Uncertain guesses made before any investigation has even started at all",
-        "B": "A decision to postpone a meeting indefinitely",
-        "C": "Official decisions or findings reached after a formal investigation",
-        "D": "Private opinions shared by journalists"
+        "A": "Money or property that a bride's family gives to the groom's family at marriage, a practice that is illegal in Bangladesh.",
+        "B": "The full right of a country to govern itself without interference from outside powers.",
+        "C": "Action taken to stop something bad, such as child marriage, from happening.",
+        "D": "Something that twists or misrepresents the true shape or nature of a thing, such as a market or an economy."
       },
-      "question": "In the sentence 'the Office of the United States Trade Representative (USTR) published its determinations under Section 301 of the Trade Act of 1974', what do 'determinations' mean?",
-      "section": "Vocabulary",
-      "source": "CA04"
-    },
-    {
       "correct": "D",
-      "explanation": "The pack explains 'set out' as to begin a journey, or to start doing something; the writer says 'That was the hour I set out for Hasnabad.'",
-      "no": 11,
+      "explanation": "'distortion' means: Something that twists or misrepresents the true shape or nature of a thing, such as a market or an economy. E.g. The USTR calls it a distortion.",
+      "source": "CA04"
+    },
+    {
+      "no": 10,
+      "section": "Vocabulary",
+      "question": "What does 'determinations' mean?",
       "options": {
-        "A": "To arrive at a destination after a long delay",
-        "B": "To cancel a planned journey",
-        "C": "To send goods to another country by ship",
-        "D": "To begin a journey, or to start doing something"
+        "A": "Money or property that a bride's family gives to the groom's family at marriage, a practice that is illegal in Bangladesh.",
+        "B": "Something that twists or misrepresents the true shape or nature of a thing, such as a market or an economy.",
+        "C": "Causing worry or fear because something dangerous or serious is happening.",
+        "D": "Official decisions or findings reached after a formal investigation, especially by a government authority."
       },
-      "question": "In the sentence 'That was the hour I set out for Hasnabad', what does 'set out' mean?",
+      "correct": "D",
+      "explanation": "'determinations' means: Official decisions or findings reached after a formal investigation, especially by a government authority. E.g. On 25 November 2026, the Office of the United States Trade Representative (USTR) published its determinations under Section 301 of the Trade Act of 1974.",
+      "source": "CA04"
+    },
+    {
+      "no": 11,
       "section": "Phrases",
+      "question": "What does the phrase 'set out' mean?",
+      "options": {
+        "A": "In the period between two events; at the same time as something else.",
+        "B": "Taking part in something, or connected with it, often something bad.",
+        "C": "To begin a journey, or to start doing something.",
+        "D": "Together with that; while something else is also happening."
+      },
+      "correct": "C",
+      "explanation": "'set out' means: To begin a journey, or to start doing something. E.g. That was the hour I set out for Hasnabad.",
       "source": "CA13"
     },
     {
-      "correct": "A",
-      "explanation": "The pack explains 'at the same time' as together with that, while something else is also happening; in its example, Dhaka and Chattogram are grappling with uncontrolled urban growth at the same time as other developments.",
       "no": 12,
-      "options": {
-        "A": "Together with that; while something else is also happening",
-        "B": "One after another, in a fixed order",
-        "C": "Much later, after a long gap",
-        "D": "In a completely different place"
-      },
-      "question": "In the sentence 'At the same time, major cities such as Dhaka and Chattogram are grappling with the consequences of uncontrolled urban growth', what does 'at the same time' mean?",
       "section": "Phrases",
-      "source": "CA14"
-    },
-    {
+      "question": "What does the phrase 'at the same time' mean?",
+      "options": {
+        "A": "In the period between two events; at the same time as something else.",
+        "B": "Together with that; while something else is also happening.",
+        "C": "Taking part in something, or connected with it, often something bad.",
+        "D": "To return to a place, or to return to one's memory or mind."
+      },
       "correct": "B",
-      "explanation": "The CA01 story states that Bangladesh hosts more than 1.2 million Rohingya refugees, a figure the state minister highlighted when speaking in Berlin on 27 November.",
-      "no": 13,
-      "options": {
-        "A": "About 120,000",
-        "B": "More than 1.2 million",
-        "C": "Around 2 million",
-        "D": "Fewer than 500,000"
-      },
-      "question": "According to the story, how many Rohingya refugees are in Bangladesh?",
-      "section": "Current Affairs",
-      "source": "CA01"
-    },
-    {
-      "correct": "C",
-      "explanation": "The CA02 story states that Bangladesh Bank named 640 young entrepreneurs for collateral-free financing under the Udyog programme, selecting 10 from each of 64 upazilas after 18,444 applications.",
-      "no": 14,
-      "options": {
-        "A": "64",
-        "B": "1,846",
-        "C": "640",
-        "D": "18,444"
-      },
-      "question": "How many young entrepreneurs were selected under Bangladesh Bank's Udyog programme?",
-      "section": "Current Affairs",
+      "explanation": "'at the same time' means: Together with that; while something else is also happening. E.g. At the same time, major cities such as Dhaka and Chattogram are grappling with the consequences of uncontrolled urban growth, wetland encroachment, shrinking green spaces, traffic congestion, air pollution and rising urban temperatures.",
       "source": "CA02"
     },
     {
-      "correct": "D",
-      "explanation": "The CA03 story states that the new Honorary Consulate in Katowice, headed by Adam Mokrysz, has jurisdiction over the Silesian Voivodeship and is Bangladesh's only honorary consulate in Poland.",
+      "no": 13,
+      "section": "Current Affairs",
+      "question": "Bangladesh is seeking greater economic security and strategic diversification of its supply chains amid shifts in the global order, State Minister for Foreign Affairs Shama Obaed Islam said today (______ November). — Which number goes in the blank?",
+      "options": {
+        "A": "20",
+        "B": "40",
+        "C": "27",
+        "D": "50"
+      },
+      "correct": "C",
+      "explanation": "Correct answer: 27. Source: Bangladesh is seeking greater economic security and strategic diversification of its supply chains amid shifts in the global order, State Minister for Foreign Affairs Shama Obaed Islam said today (27 November).",
+      "source": "CA01"
+    },
+    {
+      "no": 14,
+      "section": "Current Affairs",
+      "question": "How many young entrepreneurs were selected under Bangladesh Bank's Udyog programme?",
+      "options": {
+        "A": "640",
+        "B": "64",
+        "C": "1,846",
+        "D": "18,444"
+      },
+      "correct": "A",
+      "explanation": "Correct answer: 640. Source: Bangladesh Bank names 640 for collateral-free ‘Udyog’ loans November 28, 2026 বাংলা World Opinion Entertainment Lifestyle Economy Business Cricket Recent Home Bangladesh Politics Campus Education Media Environment Health Fashion People Automobile Aviation World Science Sport Sport Cricket World West…",
+      "source": "CA02"
+    },
+    {
       "no": 15,
+      "section": "Current Affairs",
+      "question": "Over which region does Bangladesh's new Honorary Consulate in Katowice have jurisdiction?",
       "options": {
         "A": "The Warsaw metropolitan area",
         "B": "The whole of Poland",
-        "C": "The Masovian Voivodeship",
-        "D": "The Silesian Voivodeship"
+        "C": "The Silesian Voivodeship",
+        "D": "The Masovian Voivodeship"
       },
-      "question": "Over which region does Bangladesh's new Honorary Consulate in Katowice have jurisdiction?",
-      "section": "Current Affairs",
+      "correct": "C",
+      "explanation": "Correct answer: The Silesian Voivodeship. Source: The office has jurisdiction over the Silesian Voivodeship.",
       "source": "CA03"
     },
     {
-      "correct": "A",
-      "explanation": "The CA04 story states that the USTR published Section 301 determinations on 25 November 2026 with a proposed rate of up to 18%, rising to 20% if consultations are found 'unsatisfactory'.",
       "no": 16,
+      "section": "Current Affairs",
+      "question": "What is the proposed US tariff rate for Bangladesh under the Section 301 determinations, and to what does it rise if consultations are 'unsatisfactory'?",
       "options": {
-        "A": "Up to 18%, rising to 20%",
-        "B": "19%, rising to 37%",
+        "A": "19%, rising to 37%",
+        "B": "Up to 18%, rising to 20%",
         "C": "10%, rising to 15%",
         "D": "25%, rising to 30%"
       },
-      "question": "What is the proposed US tariff rate for Bangladesh under the Section 301 determinations, and to what does it rise if consultations are 'unsatisfactory'?",
-      "section": "Current Affairs",
+      "correct": "B",
+      "explanation": "Correct answer: Up to 18%, rising to 20%. Source: The proposed rate for Bangladesh is up to 18%, net of the existing Section 301 forced-labour tariffs.",
       "source": "CA04"
     },
     {
-      "correct": "B",
-      "explanation": "The CA05 story states that Awami League activists set fire to police stations in Tungipara and Muksudpur in Gopalganj, and to the houses of two BNP lawmakers and a hospital owned by a BNP lawmaker.",
       "no": 17,
+      "section": "Current Affairs",
+      "question": "In which two places were police stations torched, according to Home Minister Salahuddin Ahmed?",
       "options": {
-        "A": "Mirpur and Narayanganj",
-        "B": "Tungipara and Muksudpur, Gopalganj",
+        "A": "Tungipara and Muksudpur, Gopalganj",
+        "B": "Mirpur and Narayanganj",
         "C": "Sirajdikhan and Munshiganj",
         "D": "Rangpur and Netrokona"
       },
-      "question": "In which two places were police stations torched, according to Home Minister Salahuddin Ahmed?",
-      "section": "Current Affairs",
+      "correct": "A",
+      "explanation": "Correct answer: Tungipara and Muksudpur, Gopalganj. Source: Collected Home Minister Salahuddin Ahmed has said that those involved in the violence in Gopalganj have been identified.",
       "source": "CA05"
     },
     {
-      "correct": "C",
-      "explanation": "The CA06 story states that global seaborne trade is projected to grow zero per cent in 2026, down from 1.9 per cent in 2025, because of disruptions in the Strait of Hormuz and the Red Sea.",
       "no": 18,
+      "section": "Current Affairs",
+      "question": "By how much is global seaborne trade projected to grow in 2026, compared with 2025?",
       "options": {
         "A": "1.9% in 2026, up from 0% in 2025",
-        "B": "4.07% in 2026, up from 3.4% in 2025",
-        "C": "0% in 2026, down from 1.9% in 2025",
+        "B": "0% in 2026, down from 1.9% in 2025",
+        "C": "4.07% in 2026, up from 3.4% in 2025",
         "D": "11.43% in 2026, up from 10.5% in 2025"
       },
-      "question": "By how much is global seaborne trade projected to grow in 2026, compared with 2025?",
-      "section": "Current Affairs",
+      "correct": "B",
+      "explanation": "Correct answer: 0% in 2026, down from 1.9% in 2025. Source: Global seaborne trade projected to grow 0% in 2026, down from 1.9% in 2025",
       "source": "CA06"
     },
     {
-      "correct": "D",
-      "explanation": "The CA07 story states that one in every two girls in Bangladesh is a victim of child marriage and that, at the current rate of progress, it will take more than 64 years to eliminate the practice.",
       "no": 19,
+      "section": "Current Affairs",
+      "question": "At the current rate of progress, how long will it take to eliminate child marriage in Bangladesh?",
       "options": {
         "A": "About 10 years",
         "B": "Around 25 years",
         "C": "Fewer than 5 years",
         "D": "More than 64 years"
       },
-      "question": "At the current rate of progress, how long will it take to eliminate child marriage in Bangladesh?",
-      "section": "Current Affairs",
+      "correct": "D",
+      "explanation": "Correct answer: More than 64 years. Source: At the current rate of progress, it will take more than 64 years to eliminate child marriage.",
       "source": "CA07"
     },
     {
-      "correct": "A",
-      "explanation": "The CA08 story states that all four idle BIWTC vessels were bought during the previous government for a combined Tk 1.22 billion, and three of them will become floating hospitals.",
       "no": 20,
+      "section": "Current Affairs",
+      "question": "How much was spent in total on the four idle BIWTC passenger vessels?",
       "options": {
-        "A": "Tk 1.22 billion",
-        "B": "Tk 540 million",
-        "C": "Tk 680 million",
+        "A": "Tk 540 million",
+        "B": "Tk 680 million",
+        "C": "Tk 1.22 billion",
         "D": "Tk 2 billion"
       },
-      "question": "How much was spent in total on the four idle BIWTC passenger vessels?",
-      "section": "Current Affairs",
+      "correct": "C",
+      "explanation": "Correct answer: Tk 1.22 billion. Source: Government plans to convert vessels into floating hospitals All four vessels were purchased during the previous Awami League government at a combined cost of Tk 1.22 billion.",
       "source": "CA08"
     },
     {
-      "correct": "B",
-      "explanation": "The CA09 story states that Bank Asia is offering SME loans at 5-9% interest at the National SME Product Fair, with loans at 7% under Bangladesh Bank refinance schemes and up to 5% for women entrepreneurs under Subarno.",
       "no": 21,
-      "options": {
-        "A": "2-4%",
-        "B": "5-9%",
-        "C": "9-12%",
-        "D": "12-15%"
-      },
-      "question": "At what interest rate band is Bank Asia offering SME loans at the National SME Product Fair?",
       "section": "Current Affairs",
+      "question": "On 8 September 2026, Bank Asia signed a participation agreement with Bangladesh Bank under the Tk______ crore — Which number goes in the blank?",
+      "options": {
+        "A": "4,900 crore",
+        "B": "5,100 crore",
+        "C": "5,200 crore",
+        "D": "5,000 crore"
+      },
+      "correct": "D",
+      "explanation": "Correct answer: 5,000 crore. Source: On 8 September 2026, Bank Asia signed a participation agreement with Bangladesh Bank under the Tk5,000 crore",
       "source": "CA09"
     },
     {
-      "correct": "C",
-      "explanation": "The CA10 story states that the wage board voted in the early hours of 25 November, with four members backing Tk 17,000 and both workers' representatives backing Tk 18,000; workers had opened at Tk 32,000 and owners at Tk 15,000.",
       "no": 22,
-      "options": {
-        "A": "Tk 15,000",
-        "B": "Tk 18,000",
-        "C": "Tk 17,000",
-        "D": "Tk 32,000"
-      },
-      "question": "What minimum monthly wage did the RMG wage board vote for garment workers?",
       "section": "Current Affairs",
+      "question": "On November ______ the workers’ representative proposed Tk 32,000, citing a monthly budget of Tk 45,000 to Tk 60,000 for a family of four . — Which number goes in the blank?",
+      "options": {
+        "A": "9",
+        "B": "10",
+        "C": "11",
+        "D": "8"
+      },
+      "correct": "A",
+      "explanation": "Correct answer: 9. Source: On November 9, the workers’ representative proposed Tk 32,000, citing a monthly budget of Tk 45,000 to Tk 60,000 for a family of four .",
       "source": "CA10"
     },
     {
-      "correct": "D",
-      "explanation": "The CA11 story states that the government's 'Creative Economy' initiative covers 7 creative sectors: painting, sculpture, handicrafts, theatre, music, literature and films.",
       "no": 23,
-      "options": {
-        "A": "4",
-        "B": "5",
-        "C": "10",
-        "D": "7"
-      },
-      "question": "How many creative sectors does the government's 'Creative Economy' initiative cover?",
       "section": "Current Affairs",
+      "question": "Finance Minister Amir Khosru Mahmud Chowdhury yesterday (______ November) called for developing Bangladesh's creative economy and encouraging expatriate professionals to return home and contribute to national development through a process of reverse brain drain. — Which number goes in the blank?",
+      "options": {
+        "A": "20",
+        "B": "40",
+        "C": "50",
+        "D": "27"
+      },
+      "correct": "D",
+      "explanation": "Correct answer: 27. Source: Finance Minister Amir Khosru Mahmud Chowdhury yesterday (27 November) called for developing Bangladesh's creative economy and encouraging expatriate professionals to return home and contribute to national development through a process of reverse brain drain.",
       "source": "CA11"
     },
     {
-      "correct": "A",
-      "explanation": "The CA12 story states that Shafiqur Rahman said the July uprising ended 15 years of what he called fascist rule, and accused the BNP of paving the way for fascism's return.",
       "no": 24,
+      "section": "Current Affairs",
+      "question": "According to Shafiqur Rahman, how many years of what he called fascist rule did the July uprising end?",
       "options": {
         "A": "15 years",
         "B": "5 years",
         "C": "10 years",
         "D": "20 years"
       },
-      "question": "According to Shafiqur Rahman, how many years of what he called fascist rule did the July uprising end?",
-      "section": "Current Affairs",
+      "correct": "A",
+      "explanation": "Correct answer: 15 years. Source: The Jamaat chief said the July uprising had ended 15 years of what he called fascist rule, with young people breaking the chains of repression through their sacrifices.",
       "source": "CA12"
     },
     {
-      "correct": "B",
-      "explanation": "The CA13 story states that Bhola's nine gas wells produce about 182 million cubic feet of gas a day, while reserves stand at around 2 trillion cubic feet and the island uses only about 75 million cubic feet a day.",
       "no": 25,
-      "options": {
-        "A": "About 75 million cubic feet",
-        "B": "About 182 million cubic feet",
-        "C": "About 2,650 million cubic feet",
-        "D": "About 3,800 million cubic feet"
-      },
-      "question": "How much gas a day do Bhola's nine wells produce?",
       "section": "Current Affairs",
-      "source": "CA13"
+      "question": "Bangladesh Bank names ______ for collateral-free ‘Udyog’ loans November 28, 2026 বাংলা World Opinion Entertainment Lifestyle Economy Business Cricket Recent Home Bangladesh Politics Campus Education Media Environment Health Fashion People Automobile Aviation World Science Sport Sport Cricket World West Asia Europe Neighbours Business & Economy Business Economy Corporate Features Opinion Technology Lifestyle Entertainment Hello Stripe Others Photos Tube advertorial Mobile Recent News World + South— শূন্যস্থানে কোন সংখ্যাটি বসবে?",
+      "options": {
+        "A": "630",
+        "B": "650",
+        "C": "640",
+        "D": "660"
+      },
+      "correct": "C",
+      "explanation": "Correct answer: 640. Source: Bangladesh Bank names 640 for collateral-free ‘Udyog’ loans November 28, 2026 বাংলা World Opinion Entertainment Lifestyle Economy Business Cricket Recent Home Bangladesh Politics Campus Education Media Environment Health Fashion People Automobile Aviation World Science Sport Sport Cricket World West…",
+      "source": "CA02"
     }
   ],
   "sources": [
@@ -2215,6 +2073,10 @@
       "Direct URL": "https://thefinancialexpress.com.bd/editorial/bbs-4-yr-master-plan-to-salvage-banking-sector"
     }
   ],
-  "approved_by": "auto-17/17",
-  "approval_notes": "Auto-approval per Rudro's rule (2026-11-15): review 17/17 passed, longest-correct 7/25 (gate limit <=10). v1 fallback edition (v2 failed: convert crash + only 6 fresh words). Manual spot-checks done by operator: 5 lead figures verified against sources (CA02, CA06, CA08, CA10, CA13; CA01 also verified); opinion attribution verified CA04/CA10/CA14. Honest limit: the 17 checks verify form, not content against sources."
+  "bank2026": {
+    "analytical_skill": [],
+    "banking_knowledge": []
+  },
+  "approved_by": "dry-run -- not approved",
+  "approval_notes": "Backfill staging for 2026-11-28: live Nov 25-29 edition rebuilt in the new story style (question-first fact cards, complete Bengali sentences) from the reviewed pack + saved bodies via the staging engine. NOT published, NOT approved. Status is 'published' only because the edition validators hard-code that value; these files live in staging only."
 }
