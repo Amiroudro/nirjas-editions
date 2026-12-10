@@ -6,7 +6,7 @@
   "status": "published",
   "counts": {
     "stories": 15,
-    "words": 20,
+    "words": 12,
     "phrases": 10,
     "mcqs": 25,
     "revision_words": 5
@@ -837,20 +837,7 @@
             ]
           }
         },
-        "vocabulary": [
-          {
-            "word": "direct",
-            "meaning_bn": "সরাসরি; প্রত্যক্ষ",
-            "example": "Net foreign direct investment (FDI) stood at $513 million, compared with $455 million a year earlier.",
-            "synonyms": [
-              "explicit",
-              "immediate"
-            ],
-            "antonyms": [
-              "indirect"
-            ]
-          }
-        ],
+        "vocabulary": [],
         "revision": {
           "flashcards": [
             {
@@ -1130,7 +1117,21 @@
             ]
           }
         },
-        "vocabulary": [],
+        "vocabulary": [
+          {
+            "word": "apathy",
+            "meaning_bn": "উদাসীনতা",
+            "example": "\"Everyone who truly loves this country... must now throw off their apathy.",
+            "synonyms": [
+              "indifference",
+              "neutrality",
+              "spiritlessness"
+            ],
+            "antonyms": [
+              "initiative"
+            ]
+          }
+        ],
         "revision": {
           "flashcards": [
             {
@@ -1324,22 +1325,7 @@
             ]
           }
         },
-        "vocabulary": [
-          {
-            "word": "close",
-            "meaning_bn": "বন্ধ করা; ঘনিষ্ঠ",
-            "example": "Around 500 million of the people affected live in Africa, in the continent’s northeast and in countries close to the equator.",
-            "synonyms": [
-              "shut",
-              "close off",
-              "close up"
-            ],
-            "antonyms": [
-              "open",
-              "open up"
-            ]
-          }
-        ],
+        "vocabulary": [],
         "revision": {
           "flashcards": [
             {
@@ -2128,36 +2114,11 @@
           {
             "word": "dispute",
             "meaning_bn": "বিরোধ; বিতর্ক",
-            "example": "The India-Bangladesh Ganga dispute is not about water – it has always been about politics This book examines how older generations in India are coping as the young migrate to other cities ‘Did not vote, votes taken away from us’: How BJP allegedly rigged a Muslim-majority seat in Bengal Anant Gupta & Ayush Tiwari despite threats, falling ad revenues and rising costs.",
+            "example": "Having spent many months in Bangladesh researching the politics of the Farakka barrage before the treaty was signed in December 1996, I find a striking similarity between the political dynamics surrounding the dispute then and now.",
             "synonyms": [
               "challenge",
               "conflict",
               "difference"
-            ],
-            "antonyms": []
-          },
-          {
-            "word": "extraordinary",
-            "meaning_bn": "অসাধারণ; অস্বাভাবিক",
-            "example": "Most were Gen Z, shows EC data 3 In a new book, a writer remembers how her Telugu mother recreated the cuisine in Calcutta of 1970s 4 Centre defends Imran Khan’s ‘Leave India’ notice, alleges actor concealed role in protest 5 ED arrests TMC MP in money laundering case, party links it to his vote against delimitation 6 Jean Larroquette (Croquette), 1934-2026: Remembering an extraordinary Aurovilian life 7 ‘Each of us is deeply in love with their own life’: Anne Carson in her Nobel lecture 8 ‘The forest is our god..",
-            "synonyms": [
-              "exceptional",
-              "noteworthy",
-              "outstanding",
-              "unparalleled"
-            ],
-            "antonyms": [
-              "ordinary"
-            ]
-          },
-          {
-            "word": "festival",
-            "meaning_bn": "উৎসব",
-            "example": "where will we go?’: Anguish over the felling of a forest in Maharashtra 9 Rush Hour: Madurai dargah allowed to hold annual festival, HC asks why CJP and AISA targeted & more 10 The India-Bangladesh Ganga dispute is not about water – it has always been about politics The India-Bangladesh Ganga dispute is not about water – it has always been about politics Its resolution in 1996 was aided by a convergence of political interests in Delhi, Dhaka and Kolkata.",
-            "synonyms": [
-              "feast",
-              "fete",
-              "fiesta"
             ],
             "antonyms": []
           }
@@ -2457,22 +2418,7 @@
             ]
           }
         },
-        "vocabulary": [
-          {
-            "word": "friendly",
-            "meaning_bn": "বন্ধুসুলভ; বন্ধুত্বপূর্ণ",
-            "example": "Of the ADB financing, $146.52 million will be allocated specifically to resilience measures, including the installation of more environmentally friendly gas-insulated switchgear.",
-            "synonyms": [
-              "affable",
-              "amiable",
-              "amicable"
-            ],
-            "antonyms": [
-              "hostile",
-              "unfriendly"
-            ]
-          }
-        ],
+        "vocabulary": [],
         "revision": {
           "flashcards": [
             {
@@ -2839,17 +2785,7 @@
             ]
           }
         },
-        "vocabulary": [
-          {
-            "word": "immediate",
-            "meaning_bn": "তাৎক্ষণিক; অবিলম্বে",
-            "example": "Cross-border water resources expert Malik Fida A Khan told Prothom Alo that if a new agreement is not reached by 12 December, Bangladesh will have little immediate scope for action.",
-            "synonyms": [
-              "instant"
-            ],
-            "antonyms": []
-          }
-        ],
+        "vocabulary": [],
         "revision": {
           "flashcards": [
             {
@@ -3437,30 +3373,7 @@
             ]
           }
         },
-        "vocabulary": [
-          {
-            "word": "critical",
-            "meaning_bn": "সংকটপূর্ণ; সমালোচনামূলক",
-            "example": "Beyond emissions reduction: Addressing Bangladesh's development challenges The recommendations come at a critical juncture for Bangladesh, as the country faces growing energy security concerns, climate-related challenges and pressure to create employment opportunities.",
-            "synonyms": [
-              "crucial",
-              "vital",
-              "serious"
-            ],
-            "antonyms": [
-              "noncritical"
-            ]
-          },
-          {
-            "word": "recommendation",
-            "meaning_bn": "সুপারিশ",
-            "example": "Young people have submitted 21 policy recommendations to the government, calling for energy security, economic prosperity, environmental sustainability and social justice to be prioritised in Bangladesh's first Long-Term Low Emission Development Strategy (LT-LEDS).",
-            "synonyms": [
-              "testimonial"
-            ],
-            "antonyms": []
-          }
-        ],
+        "vocabulary": [],
         "revision": {
           "flashcards": [
             {
@@ -3673,109 +3586,130 @@
   ],
   "words": [
     {
-      "Headword / phrase": "close",
-      "IPA": "/kləʊz/",
-      "Bangla phonetic": "ক্লোজ",
+      "Headword / phrase": "liability",
+      "IPA": "/laɪəˈbɪlɪti/",
+      "Bangla phonetic": "লআইঅবইলইটই",
+      "Part of speech / type": "Noun",
+      "Difficulty": "Advanced",
+      "Bangla meaning": "দায়, ঋণ",
+      "English definition": "A debt or obligation; something one is legally responsible for",
+      "Synonyms": "debt; financial obligation; indebtedness; pecuniary obligation",
+      "Antonyms": "assets; plus; asset",
+      "Word family / derivatives": "liability; liabilities",
+      "Collocations / patterns": "calculate liability; outstanding liability",
+      "Original example": "It also said liability should not automatically be shifted to customers.",
+      "Newspaper context note": "Bangladesh needs stronger remittance governance to make formal channels competitive, study finds",
+      "Source publication": "The Business Standard",
+      "Article headline": "Bangladesh needs stronger remittance governance to make formal channels competitive, study finds",
+      "Publication date": "2026-12-08",
+      "Direct source URL": "https://www.tbsnews.net/bangladesh/bangladesh-needs-stronger-remittance-governance-make-formal-channels-competitive-study",
+      "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+      "Priority": "High"
+    },
+    {
+      "Headword / phrase": "relinquish",
+      "IPA": "[ɹɪˈlɪŋkwɪʃ]",
+      "Bangla phonetic": "রইলইংকওইশ",
+      "Part of speech / type": "Verb",
+      "Difficulty": "Advanced",
+      "Bangla meaning": "ছেড়ে দেওয়া, ত্যাগ করা",
+      "English definition": "To give up something, especially unwillingly",
+      "Synonyms": "yield; dispense with; foreswear; forgo; free; give up; quit; release; renounce",
+      "Antonyms": "No direct antonym",
+      "Word family / derivatives": "relinquish; relinquishes; relinquished; relinquishing; relinquishment",
+      "Collocations / patterns": "relinquish its colony; relinquish power",
+      "Original example": "According to the notification, the appointment is subject to his relinquishing any employment or professional engagement with any other profession, business, or government, semi-government or private institution or organisation.",
+      "Newspaper context note": "Moksedul Momin appointed PM's assistant press secretary",
+      "Source publication": "UNB",
+      "Article headline": "Moksedul Momin appointed PM's assistant press secretary",
+      "Publication date": "2026-12-09",
+      "Direct source URL": "https://unb.com.bd/category/Bangladesh/moksedul-momin-appointed-pms-assistant-press-secretary/202444",
+      "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+      "Priority": "Medium"
+    },
+    {
+      "Headword / phrase": "apathy",
+      "IPA": "/ˈæ.pə.θi/",
+      "Bangla phonetic": "অ্যাপঅথই",
+      "Part of speech / type": "Noun",
+      "Difficulty": "Advanced",
+      "Bangla meaning": "উদাসীনতা",
+      "English definition": "Lack of interest or concern",
+      "Synonyms": "indifference; neutrality; spiritlessness",
+      "Antonyms": "initiative",
+      "Word family / derivatives": "apathy; apathies",
+      "Collocations / patterns": "apathy of the government; throw off apathy",
+      "Original example": "\"Everyone who truly loves this country... must now throw off their apathy.",
+      "Newspaper context note": "Germany's AfD takes control of regional government for first time since Second World War",
+      "Source publication": "The Business Standard",
+      "Article headline": "Germany's AfD takes control of regional government for first time since Second World War",
+      "Publication date": "2026-12-09",
+      "Direct source URL": "https://www.tbsnews.net/worldbiz/europe/germanys-afd-takes-control-regional-government-first-time-second-world-war-1627696",
+      "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+      "Priority": "Medium"
+    },
+    {
+      "Headword / phrase": "bemoan",
+      "IPA": "/bɪˈməʊn/",
+      "Bangla phonetic": "বইমঅউন",
+      "Part of speech / type": "Verb",
+      "Difficulty": "Advanced",
+      "Bangla meaning": "আক্ষেপ করা, বিলাপ করা",
+      "English definition": "To lament or complain about something",
+      "Synonyms": "lament; bewail; mourn; deplore; regret",
+      "Antonyms": "No direct antonym",
+      "Word family / derivatives": "bemoan; bemoans; bemoaned; bemoaning",
+      "Collocations / patterns": "bemoan a dark day",
+      "Original example": "And the German-Israeli Society bemoaned \"a dark day for democracy\".",
+      "Newspaper context note": "Germany gets first far-right state government since World War II as AfD takes power",
+      "Source publication": "Prothom Alo English",
+      "Article headline": "Germany gets first far-right state government since World War II as AfD takes power",
+      "Publication date": "2026-12-08",
+      "Direct source URL": "https://en.prothomalo.com/international/europe/9qhnb85uiv",
+      "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+      "Priority": "Medium"
+    },
+    {
+      "Headword / phrase": "initiate",
+      "IPA": "/ɪˈnɪʃieɪt/",
+      "Bangla phonetic": "ইনিশিয়েট",
       "Part of speech / type": "Verb",
       "Difficulty": "Intermediate",
-      "Bangla meaning": "বন্ধ করা; ঘনিষ্ঠ",
-      "English definition": "To shut something; near in distance or relationship.",
-      "Synonyms": "shut; close off; close up",
-      "Antonyms": "open; open up",
-      "Word family / derivatives": "close; closes; closing; closed; closely; closeness",
-      "Collocations / patterns": "close to the; close public-private cooperation; close family relationships",
-      "Original example": "Around 500 million of the people affected live in Africa, in the continent’s northeast and in countries close to the equator.",
-      "Newspaper context note": "Record November temps hit one billion people: AFP analysis of Copernicus data",
-      "Source publication": "The Bangladesh Today",
-      "Article headline": "Record November temps hit one billion people: AFP analysis of Copernicus data",
-      "Publication date": "2026-12-09",
-      "Direct source URL": "https://thebangladeshtoday.com/international/2026/12/09/40170",
-      "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
-      "Priority": "High"
-    },
-    {
-      "Headword / phrase": "direct",
-      "IPA": "/d(a)ɪˈɹɛkt/",
-      "Bangla phonetic": "ডাইরেক্ট",
-      "Part of speech / type": "Adjective",
-      "Difficulty": "Intermediate",
-      "Bangla meaning": "সরাসরি; প্রত্যক্ষ",
-      "English definition": "Straight, without anything in between; to guide or control.",
-      "Synonyms": "explicit; immediate",
-      "Antonyms": "indirect",
-      "Word family / derivatives": "direct; directs; directed; directing; directly; directness",
-      "Collocations / patterns": "direct supply agreements; foreign direct investment",
-      "Original example": "Net foreign direct investment (FDI) stood at $513 million, compared with $455 million a year earlier.",
-      "Newspaper context note": "Import surge doubles current account deficit to $2b in four months",
-      "Source publication": "The Business Standard",
-      "Article headline": "Import surge doubles current account deficit to $2b in four months",
-      "Publication date": "2026-12-08",
-      "Direct source URL": "https://www.tbsnews.net/economy/import-surge-nearly-doubles-current-account-deficit-2b-4-months-1626251",
-      "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
-      "Priority": "High"
-    },
-    {
-      "Headword / phrase": "immediate",
-      "IPA": "/ɪˈmiːdɪət/",
-      "Bangla phonetic": "ইমিডিয়েট",
-      "Part of speech / type": "Adjective",
-      "Difficulty": "Intermediate",
-      "Bangla meaning": "তাৎক্ষণিক; অবিলম্বে",
-      "English definition": "Happening at once, with no delay.",
-      "Synonyms": "instant",
+      "Bangla meaning": "শুরু করা; সূচনা করা",
+      "English definition": "To start something; to begin a process.",
+      "Synonyms": "broach; induct",
       "Antonyms": "No direct antonym",
-      "Word family / derivatives": "immediate; immediates; immediately; immediateness",
-      "Collocations / patterns": "the immediate consequence; the immediate withdrawal of; immediate lower post",
-      "Original example": "Cross-border water resources expert Malik Fida A Khan told Prothom Alo that if a new agreement is not reached by 12 December, Bangladesh will have little immediate scope for action.",
-      "Newspaper context note": "Ganges water-sharing treaty expires in 3 days, renewal uncertain",
-      "Source publication": "Prothom Alo English",
-      "Article headline": "Ganges water-sharing treaty expires in 3 days, renewal uncertain",
-      "Publication date": "2026-12-08",
-      "Direct source URL": "https://en.prothomalo.com/bangladesh/qsyt3v5a9o",
-      "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
-      "Priority": "High"
-    },
-    {
-      "Headword / phrase": "critical",
-      "IPA": "/ˈkɹɪtɪkəl/",
-      "Bangla phonetic": "ক্রিটিক্যাল",
-      "Part of speech / type": "Adjective",
-      "Difficulty": "Advanced",
-      "Bangla meaning": "সংকটপূর্ণ; সমালোচনামূলক",
-      "English definition": "Very serious or dangerous; expressing judgments about faults.",
-      "Synonyms": "crucial; vital; serious",
-      "Antonyms": "noncritical",
-      "Word family / derivatives": "critical; critically; criticalness",
-      "Collocations / patterns": "critical question; critical minerals",
-      "Original example": "Beyond emissions reduction: Addressing Bangladesh's development challenges The recommendations come at a critical juncture for Bangladesh, as the country faces growing energy security concerns, climate-related challenges and pressure to create employment opportunities.",
-      "Newspaper context note": "Government receives 21 youth-led recommendations for low-carbon future",
+      "Word family / derivatives": "initiate; initiates; initiating; initiated",
+      "Collocations / patterns": "to initiate discussions on; cannot initiate an independent",
+      "Original example": "Under the provision, the commission cannot initiate an independent investigation into such allegations.",
+      "Newspaper context note": "HC questions curbs on NHRC investigations into rights abuses by law enforcers",
       "Source publication": "The Business Standard",
-      "Article headline": "Government receives 21 youth-led recommendations for low-carbon future",
-      "Publication date": "2026-12-09",
-      "Direct source URL": "https://www.tbsnews.net/economy/corporates/government-receives-21-youth-led-recommendations-low-carbon-future-1628051",
+      "Article headline": "HC questions curbs on NHRC investigations into rights abuses by law enforcers",
+      "Publication date": "2026-12-08",
+      "Direct source URL": "https://www.tbsnews.net/bangladesh/court/hc-questions-curbs-nhrc-investigations-rights-abuses-law-enforcers-1627401",
       "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
-      "Priority": "High"
+      "Priority": "Medium"
     },
     {
-      "Headword / phrase": "friendly",
-      "IPA": "/ˈfɹɛndli/",
-      "Bangla phonetic": "ফ্রেন্ডলি",
+      "Headword / phrase": "resolute",
+      "IPA": "/ˈɹɛ.zəˌl(j)uːt/",
+      "Bangla phonetic": "রেজোলিউট",
       "Part of speech / type": "Adjective",
       "Difficulty": "Intermediate",
-      "Bangla meaning": "বন্ধুসুলভ; বন্ধুত্বপূর্ণ",
-      "English definition": "Kind and pleasant towards others; showing friendship.",
-      "Synonyms": "affable; amiable; amicable",
-      "Antonyms": "hostile; unfriendly",
-      "Word family / derivatives": "friendly; friendlies",
-      "Collocations / patterns": "friendly country; friendly relationship; moscow-friendly alternative",
-      "Original example": "Of the ADB financing, $146.52 million will be allocated specifically to resilience measures, including the installation of more environmentally friendly gas-insulated switchgear.",
-      "Newspaper context note": "ADB lends $200m to upgrade power distribution network around Dhaka",
-      "Source publication": "The Business Standard",
-      "Article headline": "ADB lends $200m to upgrade power distribution network around Dhaka",
+      "Bangla meaning": "দৃঢ়প্রতিজ্ঞ; অবিচল",
+      "English definition": "Firmly determined; not giving up.",
+      "Synonyms": "decisive; determined; firm",
+      "Antonyms": "irresolute",
+      "Word family / derivatives": "resolute; resolutely; resoluteness",
+      "Collocations / patterns": "resolute, steadfast",
+      "Original example": "Burnham welcomed Zelensky to Downing Street, where he told his Ukrainian counterpart that Britain's commitment to backing Kyiv was \"resolute\", \"steadfast\" and \"will not change\".",
+      "Newspaper context note": "Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts",
+      "Source publication": "Prothom Alo English",
+      "Article headline": "Ukraine's Zelensky urges US pressure on Russia as Trump threatens more funding cuts",
       "Publication date": "2026-12-08",
-      "Direct source URL": "https://www.tbsnews.net/bangladesh/adb-lends-200m-upgrade-power-distribution-network-around-dhaka-1627006",
+      "Direct source URL": "https://en.prothomalo.com/international/shfp4a55a4",
       "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
-      "Priority": "High"
+      "Priority": "Medium"
     },
     {
       "Headword / phrase": "dispute",
@@ -3789,117 +3723,12 @@
       "Antonyms": "No direct antonym",
       "Word family / derivatives": "dispute; disputes; disputing; disputed; disputation",
       "Collocations / patterns": "time-bound dispute resolution; dispute resolution",
-      "Original example": "The India-Bangladesh Ganga dispute is not about water – it has always been about politics This book examines how older generations in India are coping as the young migrate to other cities ‘Did not vote, votes taken away from us’: How BJP allegedly rigged a Muslim-majority seat in Bengal Anant Gupta & Ayush Tiwari despite threats, falling ad revenues and rising costs.",
+      "Original example": "Having spent many months in Bangladesh researching the politics of the Farakka barrage before the treaty was signed in December 1996, I find a striking similarity between the political dynamics surrounding the dispute then and now.",
       "Newspaper context note": "The India-Bangladesh Ganga dispute is not about water – it has always been about politics",
       "Source publication": "Scroll.In",
       "Article headline": "The India-Bangladesh Ganga dispute is not about water – it has always been about politics",
       "Publication date": "2026-12-09",
       "Direct source URL": "https://scroll.in/article/1097646/the-india-bangladesh-ganga-dispute-is-not-about-water-it-has-always-been-about-politics",
-      "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
-      "Priority": "High"
-    },
-    {
-      "Headword / phrase": "impose",
-      "IPA": "/ɪmˈpəʊz/",
-      "Bangla phonetic": "ইমপোজ",
-      "Part of speech / type": "Verb",
-      "Difficulty": "Intermediate",
-      "Bangla meaning": "আরোপ করা; চাপিয়ে দেওয়া",
-      "English definition": "To force a rule, tax or punishment on somebody.",
-      "Synonyms": "enforce; inflict; levy",
-      "Antonyms": "No direct antonym",
-      "Word family / derivatives": "impose; imposes; imposing; imposed",
-      "Collocations / patterns": "impose fines on; impose further fines",
-      "Original example": "Delhi Police Imposes 60-Day Drone Ban Near IGI Airport Amid Terror Attack Fears",
-      "Newspaper context note": "Nine Blips, One Flock? What Is India-Bangladesh Drone Row And What Does International Law Say",
-      "Source publication": "Outlookindia.Com",
-      "Article headline": "Nine Blips, One Flock? What Is India-Bangladesh Drone Row And What Does International Law Say",
-      "Publication date": "2026-12-09",
-      "Direct source URL": "https://www.outlookindia.com/international/india-bangladesh-drone-incursion-migratory-birds-chicago-convention-un-charter-randhir-jaiswal",
-      "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
-      "Priority": "High"
-    },
-    {
-      "Headword / phrase": "focus",
-      "IPA": "/ˈfəʊ.kəs/",
-      "Bangla phonetic": "ফোকাস",
-      "Part of speech / type": "Noun",
-      "Difficulty": "Intermediate",
-      "Bangla meaning": "মনোযোগ; কেন্দ্রবিন্দু",
-      "English definition": "The main point of attention or interest; to give attention to one thing.",
-      "Synonyms": "concentrate; focal point",
-      "Antonyms": "No direct antonym",
-      "Word family / derivatives": "focus; focuses; focused; focusing",
-      "Collocations / patterns": "focus particularly on; focus not only; into focus",
-      "Original example": "The roadmap focuses on five areas: macroeconomic stability, trade and market access, industrial transformation, human capital development and international cooperation.",
-      "Newspaper context note": "Bangladesh seeks stronger global support to navigate LDC graduation",
-      "Source publication": "The Business Standard",
-      "Article headline": "Bangladesh seeks stronger global support to navigate LDC graduation",
-      "Publication date": "2026-12-09",
-      "Direct source URL": "https://www.tbsnews.net/economy/bangladesh-seeks-stronger-global-support-navigate-ldc-graduation-1628636",
-      "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
-      "Priority": "High"
-    },
-    {
-      "Headword / phrase": "recommendation",
-      "IPA": "/ˌɹɛkəmənˈdeɪʃən/",
-      "Bangla phonetic": "রেকমেন্ডেশন",
-      "Part of speech / type": "Noun",
-      "Difficulty": "Intermediate",
-      "Bangla meaning": "সুপারিশ",
-      "English definition": "A suggestion that something is good or suitable; advice given formally.",
-      "Synonyms": "testimonial",
-      "Antonyms": "No direct antonym",
-      "Word family / derivatives": "recommendation; recommendations",
-      "Collocations / patterns": "investor's recommendation; under the recommendation; on the recommendation of",
-      "Original example": "Young people have submitted 21 policy recommendations to the government, calling for energy security, economic prosperity, environmental sustainability and social justice to be prioritised in Bangladesh's first Long-Term Low Emission Development Strategy (LT-LEDS).",
-      "Newspaper context note": "Government receives 21 youth-led recommendations for low-carbon future",
-      "Source publication": "The Business Standard",
-      "Article headline": "Government receives 21 youth-led recommendations for low-carbon future",
-      "Publication date": "2026-12-09",
-      "Direct source URL": "https://www.tbsnews.net/economy/corporates/government-receives-21-youth-led-recommendations-low-carbon-future-1628051",
-      "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
-      "Priority": "High"
-    },
-    {
-      "Headword / phrase": "extraordinary",
-      "IPA": "/ɪksˈtɹɔː(ɹ)dɪnəɹi/",
-      "Bangla phonetic": "এক্সট্রঅর্ডিনারি",
-      "Part of speech / type": "Adjective",
-      "Difficulty": "Intermediate",
-      "Bangla meaning": "অসাধারণ; অস্বাভাবিক",
-      "English definition": "Very unusual or remarkable; beyond what is ordinary.",
-      "Synonyms": "exceptional; noteworthy; outstanding; unparalleled",
-      "Antonyms": "ordinary",
-      "Word family / derivatives": "extraordinary; extraordinaries",
-      "Collocations / patterns": "at an extraordinary general meeting; extraordinary general meeting",
-      "Original example": "Most were Gen Z, shows EC data 3 In a new book, a writer remembers how her Telugu mother recreated the cuisine in Calcutta of 1970s 4 Centre defends Imran Khan’s ‘Leave India’ notice, alleges actor concealed role in protest 5 ED arrests TMC MP in money laundering case, party links it to his vote against delimitation 6 Jean Larroquette (Croquette), 1934-2026: Remembering an extraordinary Aurovilian life 7 ‘Each of us is deeply in love with their own life’: Anne Carson in her Nobel lecture 8 ‘The forest is our god..",
-      "Newspaper context note": "The India-Bangladesh Ganga dispute is not about water – it has always been about politics",
-      "Source publication": "Scroll.In",
-      "Article headline": "The India-Bangladesh Ganga dispute is not about water – it has always been about politics",
-      "Publication date": "2026-12-09",
-      "Direct source URL": "https://scroll.in/article/1097646/the-india-bangladesh-ganga-dispute-is-not-about-water-it-has-always-been-about-politics",
-      "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
-      "Priority": "High"
-    },
-    {
-      "Headword / phrase": "completion",
-      "IPA": "/kəmˈpliː.ʃən/",
-      "Bangla phonetic": "কমপ্লিশন",
-      "Part of speech / type": "Noun",
-      "Difficulty": "Intermediate",
-      "Bangla meaning": "সমাপ্তি",
-      "English definition": "The state of being finished, or the act of finishing something.",
-      "Synonyms": "conclusion; fulfilment",
-      "Antonyms": "No direct antonym",
-      "Word family / derivatives": "completion; completions",
-      "Collocations / patterns": "the national secondary education completion rate by 10 percentage; project is scheduled for completion by; work is scheduled for completion by 28 february, after",
-      "Original example": "It said national enrolment and completion rates alone do not capture educational inequalities, as household wealth, geographical location, disability and ethnicity affect access to and continuity of education.",
-      "Newspaper context note": "Only 25% of adolescent girls able to continue education after marriage: Unesco",
-      "Source publication": "The Business Standard",
-      "Article headline": "Only 25% of adolescent girls able to continue education after marriage: Unesco",
-      "Publication date": "2026-12-08",
-      "Direct source URL": "https://www.tbsnews.net/bangladesh/education/only-25-adolescent-girls-able-continue-education-after-marriage-unesco-1627201",
       "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
       "Priority": "High"
     },
@@ -3915,33 +3744,12 @@
       "Antonyms": "No direct antonym",
       "Word family / derivatives": "integrity; integrities",
       "Collocations / patterns": "fairness, dedication, integrity and accountability; the port's integrity; integrity-based training",
-      "Original example": "Mongla Port chairman calls for reforms to ensure transparency, accountability 08 December, 2026, 07:55 pm The chairman says digitalisation, transparent procedures and safe reporting channels are essential to curb unofficial payments and strengthen the port's integrity.",
+      "Original example": "The chairman says digitalisation, transparent procedures and safe reporting channels are essential to curb unofficial payments and strengthen the port's integrity.",
       "Newspaper context note": "Mongla Port chairman calls for reforms to ensure transparency, accountability",
       "Source publication": "The Business Standard",
       "Article headline": "Mongla Port chairman calls for reforms to ensure transparency, accountability",
       "Publication date": "2026-12-08",
       "Direct source URL": "https://www.tbsnews.net/bangladesh/mongla-port-chairman-calls-reforms-ensure-transparency-accountability-1627386",
-      "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
-      "Priority": "High"
-    },
-    {
-      "Headword / phrase": "negotiate",
-      "IPA": "/nəˈɡəʊ.ʃi.eɪt/",
-      "Bangla phonetic": "নেগোশিয়েট",
-      "Part of speech / type": "Verb",
-      "Difficulty": "Intermediate",
-      "Bangla meaning": "আলোচনা করে সমঝোতা করা; দর-কষাকষি করা",
-      "English definition": "To discuss something formally in order to reach an agreement.",
-      "Synonyms": "bargain; discuss terms",
-      "Antonyms": "No direct antonym",
-      "Word family / derivatives": "negotiate; negotiates; negotiating; negotiated",
-      "Collocations / patterns": "negotiations through diplomatic channels; water-sharing negotiations",
-      "Original example": "The latest discussions come at a crucial time, as both countries need to decide whether to negotiate a fresh agreement or extend the existing one, potentially with changes to its recruitment mechanism.",
-      "Newspaper context note": "Bangladesh, Malaysia discuss new MoU on worker recruitment as existing deal nears expiry",
-      "Source publication": "The Business Standard",
-      "Article headline": "Bangladesh, Malaysia discuss new MoU on worker recruitment as existing deal nears expiry",
-      "Publication date": "2026-12-09",
-      "Direct source URL": "https://www.tbsnews.net/bangladesh/migration/bangladesh-malaysia-discuss-new-mou-worker-recruitment-existing-deal-nears",
       "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
       "Priority": "High"
     },
@@ -3967,128 +3775,65 @@
       "Priority": "High"
     },
     {
-      "Headword / phrase": "festival",
-      "IPA": "/ˈfes.tɪ.vəl/",
-      "Bangla phonetic": "ফেস্টিভ্যাল",
-      "Part of speech / type": "Noun",
-      "Difficulty": "Basic",
-      "Bangla meaning": "উৎসব",
-      "English definition": "A day or period of celebration, often with special events and entertainment.",
-      "Synonyms": "feast; fete; fiesta",
+      "Headword / phrase": "negotiate",
+      "IPA": "/nəˈɡəʊ.ʃi.eɪt/",
+      "Bangla phonetic": "নেগোশিয়েট",
+      "Part of speech / type": "Verb",
+      "Difficulty": "Intermediate",
+      "Bangla meaning": "আলোচনা করে সমঝোতা করা; দর-কষাকষি করা",
+      "English definition": "To discuss something formally in order to reach an agreement.",
+      "Synonyms": "bargain; discuss terms",
       "Antonyms": "No direct antonym",
-      "Word family / derivatives": "festival; festivals",
-      "Collocations / patterns": "fest 26 - three-day festival celebrating art, food, music; winter fair – three-day festival featuring dance performances, live; while inaugurating a two-day festival titled 'colours of possibilities",
-      "Original example": "where will we go?’: Anguish over the felling of a forest in Maharashtra 9 Rush Hour: Madurai dargah allowed to hold annual festival, HC asks why CJP and AISA targeted & more 10 The India-Bangladesh Ganga dispute is not about water – it has always been about politics The India-Bangladesh Ganga dispute is not about water – it has always been about politics Its resolution in 1996 was aided by a convergence of political interests in Delhi, Dhaka and Kolkata.",
-      "Newspaper context note": "The India-Bangladesh Ganga dispute is not about water – it has always been about politics",
-      "Source publication": "Scroll.In",
-      "Article headline": "The India-Bangladesh Ganga dispute is not about water – it has always been about politics",
+      "Word family / derivatives": "negotiate; negotiates; negotiating; negotiated",
+      "Collocations / patterns": "negotiations through diplomatic channels; water-sharing negotiations",
+      "Original example": "The latest discussions come at a crucial time, as both countries need to decide whether to negotiate a fresh agreement or extend the existing one, potentially with changes to its recruitment mechanism.",
+      "Newspaper context note": "Bangladesh, Malaysia discuss new MoU on worker recruitment as existing deal nears expiry",
+      "Source publication": "The Business Standard",
+      "Article headline": "Bangladesh, Malaysia discuss new MoU on worker recruitment as existing deal nears expiry",
       "Publication date": "2026-12-09",
-      "Direct source URL": "https://scroll.in/article/1097646/the-india-bangladesh-ganga-dispute-is-not-about-water-it-has-always-been-about-politics",
-      "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
-      "Priority": "High"
-    },
-    {
-      "Headword / phrase": "delayed",
-      "IPA": "/dəˈleɪd/",
-      "Bangla phonetic": "ডিলেইড",
-      "Part of speech / type": "Adjective",
-      "Difficulty": "Intermediate",
-      "Bangla meaning": "বিলম্বিত; দেরিতে",
-      "English definition": "Happening later than expected or planned.",
-      "Synonyms": "hold-up; adjourn",
-      "Antonyms": "expedited",
-      "Word family / derivatives": "delayed",
-      "Collocations / patterns": "long-delayed terminal; appointment repeatedly delayed; delayed child marriage",
-      "Original example": "A 15-year agreement with a Japanese consortium will raise Bangladesh’s revenue share from 15% to 27%, paving the way for the long-delayed terminal to become operational.",
-      "Newspaper context note": "Third terminal set to become operational after deal with Japan: Minister",
-      "Source publication": "The Business Standard",
-      "Article headline": "Third terminal set to become operational after deal with Japan: Minister",
-      "Publication date": "2026-12-08",
-      "Direct source URL": "https://www.tbsnews.net/economy/aviation/third-terminal-set-become-operational-after-deal-japan-minister-1626846",
-      "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
-      "Priority": "High"
-    },
-    {
-      "Headword / phrase": "planned",
-      "IPA": "/plænd/",
-      "Bangla phonetic": "প্ল্যান্ড",
-      "Part of speech / type": "Adjective",
-      "Difficulty": "Intermediate",
-      "Bangla meaning": "পরিকল্পিত",
-      "English definition": "Decided in advance; arranged according to a plan.",
-      "Synonyms": "designed",
-      "Antonyms": "unplanned",
-      "Word family / derivatives": "planned",
-      "Collocations / patterns": "planned in upazilas; training centres planned across",
-      "Original example": "New hospital buildings are planned in 443 upazilas, including 51-bed facilities in 18 upazilas, 101-bed facilities in 305 and 120-bed facilities in 13.",
-      "Newspaper context note": "Ecnec approves 8 projects involving Tk72,745cr",
-      "Source publication": "The Business Standard",
-      "Article headline": "Ecnec approves 8 projects involving Tk72,745cr",
-      "Publication date": "2026-12-08",
-      "Direct source URL": "https://www.tbsnews.net/bangladesh/ecnec-approves-8-projects-involving-tk72745cr-1627191",
-      "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
-      "Priority": "High"
-    },
-    {
-      "Headword / phrase": "narrow",
-      "IPA": "/ˈnæɹəʊ/",
-      "Bangla phonetic": "ন্যারো",
-      "Part of speech / type": "Adjective",
-      "Difficulty": "Intermediate",
-      "Bangla meaning": "সংকীর্ণ; সরু",
-      "English definition": "Small in width; limited in range or amount.",
-      "Synonyms": "constrict; constricting; constrictive",
-      "Antonyms": "broad; wide; widen",
-      "Word family / derivatives": "narrow; narrows; narrowed; narrowing; narrowly; narrowness",
-      "Collocations / patterns": "narrow lead over; the city's narrow roads",
-      "Original example": "A hawkish former military chief, Eisenkot is holding talks with the ultra-Orthodox United Torah Judaism (UTJ) party to consolidate his narrow lead over Netanyahu's bloc in the Knesset and provide a cushion in case of defections in his own ranks.",
-      "Newspaper context note": "Israel’s Eisenkot seeks to expand support after announcing new govt",
-      "Source publication": "Prothom Alo English",
-      "Article headline": "Israel’s Eisenkot seeks to expand support after announcing new govt",
-      "Publication date": "2026-12-08",
-      "Direct source URL": "https://en.prothomalo.com/international/middle-east/22r818m4o2",
-      "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
-      "Priority": "High"
-    },
-    {
-      "Headword / phrase": "encouraging",
-      "IPA": "/ɪnˈkʌɹɪd͡ʒɪŋ/",
-      "Bangla phonetic": "এনকারেজিং",
-      "Part of speech / type": "Adjective",
-      "Difficulty": "Intermediate",
-      "Bangla meaning": "উৎসাহব্যঞ্জক; আশাব্যঞ্জক",
-      "English definition": "Giving hope or confidence; making somebody feel more confident.",
-      "Synonyms": "embolden",
-      "Antonyms": "discouraging",
-      "Word family / derivatives": "encouraging; encouragingly",
-      "Collocations / patterns": "an encouraging development; encouraging members to",
-      "Original example": "\"The alliance also seeks to deepen regional collaboration, encouraging members to share knowledge, champion values-based banking, and embed sustainable practices.",
-      "Newspaper context note": "BRAC Bank hosts Nepal’s NMB Bank for banking knowledge exchange",
-      "Source publication": "The Business Standard",
-      "Article headline": "BRAC Bank hosts Nepal’s NMB Bank for banking knowledge exchange",
-      "Publication date": "2026-12-08",
-      "Direct source URL": "https://www.tbsnews.net/economy/corporates/brac-bank-hosts-nepals-nmb-bank-banking-knowledge-exchange-1627116",
+      "Direct source URL": "https://www.tbsnews.net/bangladesh/migration/bangladesh-malaysia-discuss-new-mou-worker-recruitment-existing-deal-nears",
       "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
       "Priority": "Medium"
     },
     {
-      "Headword / phrase": "progressive",
-      "IPA": "/pɹəˈɡɹɛsɪv/",
-      "Bangla phonetic": "প্রোগ্রেসিভ",
+      "Headword / phrase": "inactive",
+      "IPA": "/ɪnˈæktɪv/",
+      "Bangla phonetic": "ইনঅ্যাকটিভ",
       "Part of speech / type": "Adjective",
-      "Difficulty": "Intermediate",
-      "Bangla meaning": "প্রগতিশীল; ক্রমবর্ধমান",
-      "English definition": "Favouring change and new ideas; developing gradually.",
-      "Synonyms": "advanced; advancing",
-      "Antonyms": "regressive; conservative",
-      "Word family / derivatives": "progressive; progressives; progressively; progressiveness",
-      "Collocations / patterns": "progressive congresswoman",
-      "Original example": "Progressive Congresswoman Alexandria Ocasio-Cortez is widely regarded as a leading potential contender for the seat.",
-      "Newspaper context note": "Why Chuck Schumer is stepping down and what it means for Democrats",
+      "Difficulty": "Basic",
+      "Bangla meaning": "নিষ্ক্রিয়; অচল",
+      "English definition": "Not active; not working or operating.",
+      "Synonyms": "dormant; dull; idle",
+      "Antonyms": "active",
+      "Word family / derivatives": "inactive; inactively; inactiveness; inactivation",
+      "Collocations / patterns": "be considered inactive",
+      "Original example": "A customer will be considered inactive if they have not inspected their locker for three consecutive years, failed to pay rental fees regularly and did not respond to notices from the bank.",
+      "Newspaper context note": "Banks cannot keep cash, dollars, firearms in lockers: Bangladesh Bank",
       "Source publication": "The Business Standard",
-      "Article headline": "Why Chuck Schumer is stepping down and what it means for Democrats",
+      "Article headline": "Banks cannot keep cash, dollars, firearms in lockers: Bangladesh Bank",
       "Publication date": "2026-12-08",
-      "Direct source URL": "https://www.tbsnews.net/explainer/why-chuck-schumer-stepping-down-and-what-it-means-democrats-1626741",
+      "Direct source URL": "https://www.tbsnews.net/economy/banking/banks-cannot-keep-cash-dollars-firearms-lockers-bb-1627316",
+      "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+      "Priority": "Medium"
+    },
+    {
+      "Headword / phrase": "seize",
+      "IPA": "/siːz/",
+      "Bangla phonetic": "সীজ",
+      "Part of speech / type": "Verb",
+      "Difficulty": "Intermediate",
+      "Bangla meaning": "বাজেয়াপ্ত করা; জব্দ করা",
+      "English definition": "To take possession of something by legal authority; to confiscate it.",
+      "Synonyms": "confiscate; commandeer; grasp; grip",
+      "Antonyms": "No direct antonym",
+      "Word family / derivatives": "seize; seizure; seizing",
+      "Collocations / patterns": "Customs seize 34 tonnes of banned artificial sweetener; freeze, seize or recover assets",
+      "Original example": "He also suggested selling assets already seized and under government control to raise funds for the bank's recapitalisation, instead of injecting fresh public money.",
+      "Newspaper context note": "Political solution needed to resolve Islami Bank crisis: Ahsan Mansur",
+      "Source publication": "The Business Standard",
+      "Article headline": "Political solution needed to resolve Islami Bank crisis: Ahsan Mansur",
+      "Publication date": "2026-12-08",
+      "Direct source URL": "https://www.tbsnews.net/economy/banking/political-solution-needed-resolve-islami-bank-crisis-ahsan-mansur-1626926",
       "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
       "Priority": "Medium"
     }
@@ -4356,142 +4101,142 @@
     {
       "no": 1,
       "section": "Vocabulary",
-      "question": "What does 'close' mean?",
+      "question": "What does 'liability' mean?",
       "options": {
-        "A": "A day or period of celebration, often with special events and entertainment.",
-        "B": "The main point of attention or interest; to give attention to one thing.",
-        "C": "To shut something; near in distance or relationship.",
-        "D": "A suggestion that something is good or suitable; advice given formally."
+        "A": "To take possession of something by legal authority; to confiscate it.",
+        "B": "A formal agreement between countries or groups to work together.",
+        "C": "A debt or obligation; something one is legally responsible for",
+        "D": "The quality of being honest and having strong moral principles."
       },
       "correct": "C",
-      "explanation": "'close' means: To shut something; near in distance or relationship. E.g. Around 500 million of the people affected live in Africa, in the continent’s northeast and in countries close to the equator.",
-      "source": "CA05"
+      "explanation": "'liability' means: A debt or obligation; something one is legally responsible for E.g. It also said liability should not automatically be shifted to customers.",
+      "source": "CA06"
     },
     {
       "no": 2,
       "section": "Vocabulary",
-      "question": "What does 'direct' mean?",
+      "question": "What does 'relinquish' mean?",
       "options": {
-        "A": "A formal agreement between countries or groups to work together.",
-        "B": "The state of being finished, or the act of finishing something.",
-        "C": "Giving hope or confidence; making somebody feel more confident.",
-        "D": "Straight, without anything in between; to guide or control."
+        "A": "To discuss something formally in order to reach an agreement.",
+        "B": "To take possession of something by legal authority; to confiscate it.",
+        "C": "A formal agreement between countries or groups to work together.",
+        "D": "To give up something, especially unwillingly"
       },
       "correct": "D",
-      "explanation": "'direct' means: Straight, without anything in between; to guide or control. E.g. Net foreign direct investment (FDI) stood at $513 million, compared with $455 million a year earlier.",
+      "explanation": "'relinquish' means: To give up something, especially unwillingly E.g. According to the notification, the appointment is subject to his relinquishing any employment or professional engagement with any other profession, business, or government, semi-government or private institution or organisation.",
       "source": "CA03"
     },
     {
       "no": 3,
       "section": "Vocabulary",
-      "question": "What does 'immediate' mean?",
+      "question": "What does 'apathy' mean?",
       "options": {
-        "A": "The quality of being honest and having strong moral principles.",
-        "B": "Very serious or dangerous; expressing judgments about faults.",
-        "C": "To discuss something formally in order to reach an agreement.",
-        "D": "Happening at once, with no delay."
+        "A": "To start something; to begin a process.",
+        "B": "To lament or complain about something",
+        "C": "Not active; not working or operating.",
+        "D": "Lack of interest or concern"
       },
       "correct": "D",
-      "explanation": "'immediate' means: Happening at once, with no delay. E.g. Cross-border water resources expert Malik Fida A Khan told Prothom Alo that if a new agreement is not reached by 12 December, Bangladesh will have little immediate scope for action.",
-      "source": "CA11"
+      "explanation": "'apathy' means: Lack of interest or concern E.g. \"Everyone who truly loves this country... must now throw off their apathy.",
+      "source": "CA04"
     },
     {
       "no": 4,
       "section": "Vocabulary",
-      "question": "What does 'critical' mean?",
+      "question": "What does 'bemoan' mean?",
       "options": {
-        "A": "Very serious or dangerous; expressing judgments about faults.",
-        "B": "A day or period of celebration, often with special events and entertainment.",
-        "C": "The main point of attention or interest; to give attention to one thing.",
-        "D": "A suggestion that something is good or suitable; advice given formally."
+        "A": "To lament or complain about something",
+        "B": "To take possession of something by legal authority; to confiscate it.",
+        "C": "A formal agreement between countries or groups to work together.",
+        "D": "The quality of being honest and having strong moral principles."
       },
       "correct": "A",
-      "explanation": "'critical' means: Very serious or dangerous; expressing judgments about faults. E.g. Beyond emissions reduction: Addressing Bangladesh's development challenges The recommendations come at a critical juncture for Bangladesh, as the country faces growing energy security concerns, climate-related challenges and pressure to create employment opportunities.",
-      "source": "CA14"
+      "explanation": "'bemoan' means: To lament or complain about something E.g. And the German-Israeli Society bemoaned \"a dark day for democracy\".",
+      "source": "CA04"
     },
     {
       "no": 5,
       "section": "Vocabulary",
-      "question": "What does 'friendly' mean?",
+      "question": "What does 'initiate' mean?",
       "options": {
-        "A": "A day or period of celebration, often with special events and entertainment.",
-        "B": "The main point of attention or interest; to give attention to one thing.",
-        "C": "Kind and pleasant towards others; showing friendship.",
-        "D": "A suggestion that something is good or suitable; advice given formally."
+        "A": "To take possession of something by legal authority; to confiscate it.",
+        "B": "A formal agreement between countries or groups to work together.",
+        "C": "To start something; to begin a process.",
+        "D": "The quality of being honest and having strong moral principles."
       },
       "correct": "C",
-      "explanation": "'friendly' means: Kind and pleasant towards others; showing friendship. E.g. Of the ADB financing, $146.52 million will be allocated specifically to resilience measures, including the installation of more environmentally friendly gas-insulated switchgear.",
-      "source": "CA09"
+      "explanation": "'initiate' means: To start something; to begin a process. E.g. Under the provision, the commission cannot initiate an independent investigation into such allegations.",
+      "source": "CA07"
     },
     {
       "no": 6,
       "section": "Vocabulary",
-      "question": "What does 'dispute' mean?",
+      "question": "What does 'resolute' mean?",
       "options": {
-        "A": "Favouring change and new ideas; developing gradually.",
-        "B": "A serious disagreement or argument.",
-        "C": "Very unusual or remarkable; beyond what is ordinary.",
-        "D": "Decided in advance; arranged according to a plan."
+        "A": "A serious disagreement or argument.",
+        "B": "Firmly determined; not giving up.",
+        "C": "To take possession of something by legal authority; to confiscate it.",
+        "D": "A formal agreement between countries or groups to work together."
       },
       "correct": "B",
-      "explanation": "'dispute' means: A serious disagreement or argument. E.g. The India-Bangladesh Ganga dispute is not about water – it has always been about politics This book examines how older generations in India are coping as the young migrate to other cities ‘Did not vote, votes taken away from us’: How BJP allegedly rigged a Muslim-majority seat in Bengal Anant Gupta & Ayush Tiwari despite threats, falling ad revenues and rising costs.",
-      "source": "CA08"
+      "explanation": "'resolute' means: Firmly determined; not giving up. E.g. Burnham welcomed Zelensky to Downing Street, where he told his Ukrainian counterpart that Britain's commitment to backing Kyiv was \"resolute\", \"steadfast\" and \"will not change\".",
+      "source": "CA06"
     },
     {
       "no": 7,
       "section": "Vocabulary",
-      "question": "What does 'impose' mean?",
+      "question": "What does 'dispute' mean?",
       "options": {
-        "A": "A day or period of celebration, often with special events and entertainment.",
-        "B": "The main point of attention or interest; to give attention to one thing.",
-        "C": "A suggestion that something is good or suitable; advice given formally.",
-        "D": "To force a rule, tax or punishment on somebody."
+        "A": "To take possession of something by legal authority; to confiscate it.",
+        "B": "A formal agreement between countries or groups to work together.",
+        "C": "The quality of being honest and having strong moral principles.",
+        "D": "A serious disagreement or argument."
       },
       "correct": "D",
-      "explanation": "'impose' means: To force a rule, tax or punishment on somebody. E.g. Delhi Police Imposes 60-Day Drone Ban Near IGI Airport Amid Terror Attack Fears",
+      "explanation": "'dispute' means: A serious disagreement or argument. E.g. Having spent many months in Bangladesh researching the politics of the Farakka barrage before the treaty was signed in December 1996, I find a striking similarity between the political dynamics surrounding the dispute then and now.",
       "source": "CA08"
     },
     {
       "no": 8,
       "section": "Vocabulary",
-      "question": "What does 'focus' mean?",
+      "question": "What does 'integrity' mean?",
       "options": {
-        "A": "The main point of attention or interest; to give attention to one thing.",
-        "B": "A day or period of celebration, often with special events and entertainment.",
-        "C": "Small in width; limited in range or amount.",
-        "D": "Happening later than expected or planned."
+        "A": "The quality of being honest and having strong moral principles.",
+        "B": "To take possession of something by legal authority; to confiscate it.",
+        "C": "A formal agreement between countries or groups to work together.",
+        "D": "A debt or obligation; something one is legally responsible for"
       },
       "correct": "A",
-      "explanation": "'focus' means: The main point of attention or interest; to give attention to one thing. E.g. The roadmap focuses on five areas: macroeconomic stability, trade and market access, industrial transformation, human capital development and international cooperation.",
-      "source": "CA01"
+      "explanation": "'integrity' means: The quality of being honest and having strong moral principles. E.g. The chairman says digitalisation, transparent procedures and safe reporting channels are essential to curb unofficial payments and strengthen the port's integrity.",
+      "source": "CA02"
     },
     {
       "no": 9,
       "section": "Vocabulary",
-      "question": "What does 'recommendation' mean?",
+      "question": "What does 'alliance' mean?",
       "options": {
-        "A": "A day or period of celebration, often with special events and entertainment.",
-        "B": "The main point of attention or interest; to give attention to one thing.",
-        "C": "A formal agreement between countries or groups to work together.",
-        "D": "A suggestion that something is good or suitable; advice given formally."
+        "A": "To take possession of something by legal authority; to confiscate it.",
+        "B": "The quality of being honest and having strong moral principles.",
+        "C": "A debt or obligation; something one is legally responsible for",
+        "D": "A formal agreement between countries or groups to work together."
       },
       "correct": "D",
-      "explanation": "'recommendation' means: A suggestion that something is good or suitable; advice given formally. E.g. Young people have submitted 21 policy recommendations to the government, calling for energy security, economic prosperity, environmental sustainability and social justice to be prioritised in Bangladesh's first Long-Term Low Emission Development Strategy (LT-LEDS).",
-      "source": "CA14"
+      "explanation": "'alliance' means: A formal agreement between countries or groups to work together. E.g. However, the EC did not invite the Awami League, whose activities have been banned, or political parties affiliated with the alliance led by the ousted party to join the discussions.",
+      "source": "CA04"
     },
     {
       "no": 10,
       "section": "Vocabulary",
-      "question": "What does 'extraordinary' mean?",
+      "question": "What does 'negotiate' mean?",
       "options": {
-        "A": "A day or period of celebration, often with special events and entertainment.",
-        "B": "Very unusual or remarkable; beyond what is ordinary.",
-        "C": "The main point of attention or interest; to give attention to one thing.",
-        "D": "A suggestion that something is good or suitable; advice given formally."
+        "A": "To take possession of something by legal authority; to confiscate it.",
+        "B": "To discuss something formally in order to reach an agreement.",
+        "C": "A formal agreement between countries or groups to work together.",
+        "D": "The quality of being honest and having strong moral principles."
       },
       "correct": "B",
-      "explanation": "'extraordinary' means: Very unusual or remarkable; beyond what is ordinary. E.g. Most were Gen Z, shows EC data 3 In a new book, a writer remembers how her Telugu mother recreated the cuisine in Calcutta of 1970s 4 Centre defends Imran Khan’s ‘Leave India’ notice, alleges actor concealed role in protest 5 ED arrests TMC MP in money laundering case, party links it to his vote against delimitation 6 Jean Larroquette (Croquette), 1934-2026: Remembering an extraordinary Aurovilian life 7 ‘Each of us is deeply in love with their own life’: Anne Carson in her Nobel lecture 8 ‘The forest is our god..",
-      "source": "CA08"
+      "explanation": "'negotiate' means: To discuss something formally in order to reach an agreement. E.g. The latest discussions come at a crucial time, as both countries need to decide whether to negotiate a fresh agreement or extend the existing one, potentially with changes to its recruitment mechanism.",
+      "source": "CA01"
     },
     {
       "no": 11,
@@ -4919,8 +4664,8 @@
       }
     ]
   },
-  "approved_by": "auto-15/15",
-  "approval_notes": "Auto-publish on 16/16 under Rudro's rule 2026-11-15 (reviewer 'auto-15/15' is the historical name of the grant; the gate is now 16 checks after the Phase 3 content check). Checks 1-15 verify form, check 16 verifies content against quoted sources (Edition 7 / Edition 20 lessons) -- spot-check before relying on it.",
+  "approved_by": "dry-run -- not approved",
+  "approval_notes": "Dry-run conversion of the v2 engine outputs for 2026-12-10. NOT published, NOT approved under Rudro's rule. Status is 'published' only because the edition validators hard-code that value; these files live in staging only (runs/<date>/app-format/) and were never copied to editions/.",
   "renovation_format": "learning-module-v2",
   "renovation_date": "2026-12-10"
 }
