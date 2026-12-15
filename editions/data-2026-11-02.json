@@ -231,37 +231,40 @@
     },
     "vocabulary": [
      {
-      "word": "tailback",
-      "meaning_bn": "যানজটের লম্বা সারি",
-      "example": "The blockade caused a tailback stretching at least 10km on both sides of the highway.",
+      "word": "escalate",
+      "meaning_bn": "তীব্রতর হওয়া; দ্রুত বেড়ে যাওয়া",
+      "example": "Tension escalated as protesters attempted twice to block the Nabinagar-Chandra highway in the Kabirpur area, disrupting traffic.",
       "synonyms": [
-       "traffic jam"
+       "intensify",
+       "step up"
       ],
       "antonyms": [
-       "clear road"
+       "weaken",
+       "de-escalate",
+       "step down"
       ]
      },
      {
-      "word": "disperse",
-      "meaning_bn": "ছত্রভঙ্গ করা; ছড়িয়ে দেওয়া",
-      "example": "Police and BGB members chased the protesters in an attempt to disperse them.",
+      "word": "unrest",
+      "meaning_bn": "অস্থিরতা; বিক্ষোভ",
+      "example": "The factories either declared a general holiday or suspended operations for the day amid the unrest.",
       "synonyms": [
-       "scatter"
+       "agitation",
+       "ferment",
+       "fermentation"
       ],
-      "antonyms": [
-       "gather"
-      ]
+      "antonyms": []
      },
      {
-      "word": "arson",
-      "meaning_bn": "অগ্নিসংযোগ; আগুন লাগানো",
-      "example": "The protests sparked clashes, arson and highway blockades in Dhaka and Gazipur.",
+      "word": "negotiation",
+      "meaning_bn": "আলোচনা; দর-কষাকষি",
+      "example": "“Negotiations over wages are beginning.",
       "synonyms": [
-       "fire-raising"
+       "talks",
+       "bargaining",
+       "discussion"
       ],
-      "antonyms": [
-       "firefighting"
-      ]
+      "antonyms": []
      }
     ],
     "revision": {
@@ -490,36 +493,30 @@
     },
     "vocabulary": [
      {
-      "word": "infiltrate",
-      "meaning_bn": "অনুপ্রবেশ করা; গোপনে ঢুকে পড়া",
-      "example": "Masked men who were not workers infiltrated the protests to create disorder.",
+      "word": "appoint",
+      "meaning_bn": "নিয়োগ দেওয়া",
+      "example": "He said specific persons have been appointed for communication from the Ministry of Home Affairs and the Police Department.",
       "synonyms": [
-       "penetrate"
+       "charge",
+       "constitute",
+       "name",
+       "nominate"
       ],
-      "antonyms": [
-       "withdraw"
-      ]
+      "antonyms": []
      },
      {
-      "word": "destabilise",
-      "meaning_bn": "অস্থিতিশীল করা; অস্থিরতা সৃষ্টি করা",
-      "example": "Police alleged that certain groups were trying to destabilise the industrial belt.",
+      "word": "cooperation",
+      "meaning_bn": "সহযোগিতা",
+      "example": "Informing that cooperation from garment factory owners was sought during the meeting, the Home Minister said some industrialists deliberately closed factories.",
       "synonyms": [
-       "undermine"
+       "collaboration",
+       "partnership",
+       "teamwork"
       ],
       "antonyms": [
-       "stabilise"
-      ]
-     },
-     {
-      "word": "surveillance",
-      "meaning_bn": "নজরদারি; পর্যবেক্ষণ",
-      "example": "The Home Minister said arrangements had been made for 24-hour surveillance of the garment industry.",
-      "synonyms": [
-       "monitoring"
-      ],
-      "antonyms": [
-       "neglect"
+       "contention",
+       "competition",
+       "rivalry"
       ]
      }
     ],
@@ -788,7 +785,34 @@
       ]
      }
     },
-    "vocabulary": [],
+    "vocabulary": [
+     {
+      "word": "undermine",
+      "meaning_bn": "দুর্বল করা; ক্ষুণ্ন করা",
+      "example": "However, they warned that rising production costs, fuel shortages, banking difficulties and industrial unrest could undermine growth, particularly as several major non-garment sectors recorded declines.",
+      "synonyms": [
+       "subvert",
+       "counteract",
+       "cave",
+       "sabotage",
+       "countermine"
+      ],
+      "antonyms": []
+     },
+     {
+      "word": "uncertainty",
+      "meaning_bn": "অনিশ্চয়তা",
+      "example": "Amid global economic uncertainty, he stressed the need to prevent domestic disruptions that could hurt businesses and people’s livelihoods.",
+      "synonyms": [
+       "doubt",
+       "doubtfulness",
+       "incertitude"
+      ],
+      "antonyms": [
+       "certainty"
+      ]
+     }
+    ],
     "revision": {
      "flashcards": [
       {
@@ -1026,25 +1050,16 @@
     },
     "vocabulary": [
      {
-      "word": "supplementary",
-      "meaning_bn": "সম্পূরক; অতিরিক্ত",
-      "example": "Supplementary HSC examinations for students who failed one or two subjects will begin on 2 December.",
+      "word": "coordination",
+      "meaning_bn": "সমন্বয়",
+      "example": "Prof Syed Akhtaruzzaman, chairman of the Dhaka Education Board and head of the Bangladesh Inter-Education Board Coordination Committee, confirmed the schedule to The Daily Star today.",
       "synonyms": [
-       "additional"
+       "cooperation",
+       "organisation",
+       "harmonisation"
       ],
       "antonyms": [
-       "primary"
-      ]
-     },
-     {
-      "word": "vacant",
-      "meaning_bn": "খালি; শূন্য; অপূর্ণ",
-      "example": "More than 800,000 seats in higher education may remain vacant this year.",
-      "synonyms": [
-       "empty"
-      ],
-      "antonyms": [
-       "occupied"
+       "incoordination"
       ]
      }
     ],
@@ -1291,30 +1306,7 @@
       ]
      }
     },
-    "vocabulary": [
-     {
-      "word": "hike",
-      "meaning_bn": "বৃদ্ধি; (দাম) বাড়ানো",
-      "example": "The regulator announced a hike of Tk 223 in the price of a 12kg LPG cylinder.",
-      "synonyms": [
-       "increase"
-      ],
-      "antonyms": [
-       "cut"
-      ]
-     },
-     {
-      "word": "regulator",
-      "meaning_bn": "নিয়ন্ত্রক সংস্থা; নিয়ামক",
-      "example": "The energy regulator adjusts LPG prices every month.",
-      "synonyms": [
-       "authority"
-      ],
-      "antonyms": [
-       "unregulated market"
-      ]
-     }
-    ],
+    "vocabulary": [],
     "revision": {
      "flashcards": [
       {
@@ -1531,41 +1523,7 @@
       ]
      }
     },
-    "vocabulary": [
-     {
-      "word": "preparedness",
-      "meaning_bn": "প্রস্তুতি; সতর্কতামূলক প্রস্তুতি",
-      "example": "The Prime Minister directed officials to strengthen earthquake preparedness across the country.",
-      "synonyms": [
-       "readiness"
-      ],
-      "antonyms": [
-       "unpreparedness"
-      ]
-     },
-     {
-      "word": "vulnerable",
-      "meaning_bn": "ঝুঁকিপূর্ণ; অসুরক্ষিত; আঘাতপ্রবণ",
-      "example": "Officials were told to identify vulnerable and old buildings in Dhaka.",
-      "synonyms": [
-       "at risk"
-      ],
-      "antonyms": [
-       "protected"
-      ]
-     },
-     {
-      "word": "compliance",
-      "meaning_bn": "(নিয়ম) মেনে চলা; অনুসরণ; সম্মতি",
-      "example": "The Prime Minister stressed ensuring compliance with the National Building Code in construction.",
-      "synonyms": [
-       "adherence"
-      ],
-      "antonyms": [
-       "violation"
-      ]
-     }
-    ],
+    "vocabulary": [],
     "revision": {
      "flashcards": [
       {
@@ -2040,13 +1998,30 @@
     "vocabulary": [
      {
       "word": "embezzlement",
-      "meaning_bn": "আত্মসাৎ; তহবিল তছরুপ",
-      "example": "The ACC approved three cases over the alleged embezzlement of Tk 1,121 crore from Janata Bank.",
+      "meaning_bn": "আত্মসাৎ",
+      "example": "The ACC found alleged embezzlement of Tk 141.28 crore through Springful Apparels, Tk 417.04 crore through Urban Fashions and Tk 563.16 crore through Midwest Garments.",
       "synonyms": [
-       "misappropriation"
+       "misappropriation",
+       "defalcation",
+       "peculation",
+       "misapplication"
+      ],
+      "antonyms": []
+     },
+     {
+      "word": "corruption",
+      "meaning_bn": "দুর্নীতি",
+      "example": "Anti-Corruption Commission (ACC) has approved three cases against ousted prime minister Sheikh Hasina's adviser Salman F Rahman, his son Ahmed Shayan Fazlur Rahman and 35 others over the alleged embezzlement and laundering of Tk 1,121.49 crore obtained from Janata Bank through fake import and export transactions.",
+      "synonyms": [
+       "depravity",
+       "putrescence",
+       "degeneracy",
+       "corruptness",
+       "rottenness"
       ],
       "antonyms": [
-       "restitution"
+       "incorruption",
+       "incorruptness"
       ]
      }
     ],
@@ -2237,15 +2212,46 @@
     },
     "vocabulary": [
      {
-      "word": "deadline",
-      "meaning_bn": "সময়সীমা; শেষ তারিখ",
-      "example": "Investigators missed 131 deadlines for submitting the Sagar-Runi investigation report.",
+      "word": "prosecutor",
+      "meaning_bn": "প্রসিকিউটর; অভিযোগকারী পক্ষের আইনজীবী",
+      "example": "However, he viewed the High Court’s decision to summon International Crimes Tribunal (ICT) Prosecutor Tanvir Hassan Zoha and the head of the task force as a positive development.",
       "synonyms": [
-       "time limit"
+       "prosecuting attorney",
+       "prosecuting officer"
       ],
-      "antonyms": [
-       "meeting a deadline"
-      ]
+      "antonyms": []
+     },
+     {
+      "word": "tribunal",
+      "meaning_bn": "ট্রাইব্যুনাল; বিশেষ আদালত",
+      "example": "However, he viewed the High Court’s decision to summon International Crimes Tribunal (ICT) Prosecutor Tanvir Hassan Zoha and the head of the task force as a positive development.",
+      "synonyms": [
+       "court",
+       "judicature"
+      ],
+      "antonyms": []
+     },
+     {
+      "word": "supreme",
+      "meaning_bn": "সর্বোচ্চ; পরম",
+      "example": "Meanwhile, the task force submitted a 27-page progress report to the registrar general of the Supreme Court on October 19.",
+      "synonyms": [
+       "dominant",
+       "sovereign",
+       "superior",
+       "ultimate"
+      ],
+      "antonyms": []
+     },
+     {
+      "word": "accountability",
+      "meaning_bn": "জবাবদিহি",
+      "example": "There should be accountability regarding how far the investigating agency has progressed based on the information he has obtained,” he told The Daily Star.",
+      "synonyms": [
+       "answerability",
+       "answerableness"
+      ],
+      "antonyms": []
      }
     ],
     "revision": {
@@ -2481,26 +2487,20 @@
     },
     "vocabulary": [
      {
-      "word": "absconding",
-      "meaning_bn": "পলাতক; আত্মগোপনে থাকা",
-      "example": "Six of the accused are in jail, while Mirza Azam remains absconding.",
-      "synonyms": [
-       "fugitive"
-      ],
-      "antonyms": [
-       "in custody"
-      ]
+      "word": "suppress",
+      "meaning_bn": "দমন করা",
+      "example": "He alleged that they helped plan, facilitate and implement a state policy to suppress the movement.",
+      "synonyms": [],
+      "antonyms": []
      },
      {
-      "word": "crackdown",
-      "meaning_bn": "কঠোর দমন; অভিযান",
-      "example": "The accused allegedly helped plan and implement the crackdown on the July uprising.",
+      "word": "enforcement",
+      "meaning_bn": "প্রয়োগ; কার্যকরকরণ",
+      "example": "Referring to the UN report, Tamim said that at a meeting on July 19, 2024, Hasina instructed senior law enforcement officials to arrest protest leaders and protesters, kill them and hide their bodies.",
       "synonyms": [
-       "suppression"
+       "implementation"
       ],
-      "antonyms": [
-       "tolerance"
-      ]
+      "antonyms": []
      }
     ],
     "revision": {
@@ -2740,7 +2740,25 @@
       ]
      }
     },
-    "vocabulary": [],
+    "vocabulary": [
+     {
+      "word": "assent",
+      "meaning_bn": "সম্মতি দেওয়া",
+      "example": "Once passed by Parliament and assented to by the President, it will turn into an act.",
+      "synonyms": [],
+      "antonyms": []
+     },
+     {
+      "word": "constitution",
+      "meaning_bn": "সংবিধান",
+      "example": "He said the Special Solar Power Ordinance, 2026, was promulgated under Article 93(1) of the Constitution to expedite the expansion of special solar power installation activities.",
+      "synonyms": [
+       "fundamental law",
+       "organic law"
+      ],
+      "antonyms": []
+     }
+    ],
     "revision": {
      "flashcards": [
       {
@@ -3244,7 +3262,24 @@
       ]
      }
     },
-    "vocabulary": [],
+    "vocabulary": [
+     {
+      "word": "exacerbate",
+      "meaning_bn": "আরও খারাপ করা",
+      "example": "An NBC News poll released on Sunday showed 60 per cent disapprove of his performance, particularly over high prices exacerbated by his now eight-month-long war against Iran.",
+      "synonyms": [
+       "aggravate",
+       "exasperate",
+       "worsen"
+      ],
+      "antonyms": [
+       "ameliorate",
+       "improve",
+       "meliorate",
+       "better"
+      ]
+     }
+    ],
     "revision": {
      "flashcards": [
       {
@@ -3717,37 +3752,13 @@
     },
     "vocabulary": [
      {
-      "word": "scapegoat",
-      "meaning_bn": "বলির পাঁঠা; দোষ চাপানো ব্যক্তি",
-      "example": "Abdul Hye described himself as the scapegoat for the BASIC Bank scandal.",
+      "word": "resignation",
+      "meaning_bn": "পদত্যাগ",
+      "example": "On 27 December, he submitted his resignation through an intermediary.",
       "synonyms": [
-       "fall guy"
+       "retirement"
       ],
-      "antonyms": [
-       "culprit"
-      ]
-     },
-     {
-      "word": "plunder",
-      "meaning_bn": "লুট করা; লুণ্ঠন",
-      "example": "Abdul Hye was accused of plundering BASIC Bank during his chairmanship.",
-      "synonyms": [
-       "loot"
-      ],
-      "antonyms": [
-       "protect"
-      ]
-     },
-     {
-      "word": "substantiate",
-      "meaning_bn": "প্রমাণ দ্বারা সমর্থন করা; সত্যতা প্রমাণ করা",
-      "example": "Several investigations by Bangladesh Bank have substantiated the allegations against him.",
-      "synonyms": [
-       "prove"
-      ],
-      "antonyms": [
-       "refute"
-      ]
+      "antonyms": []
      }
     ],
     "revision": {
@@ -3787,444 +3798,424 @@
  ],
  "words": [
   {
-   "Record type": "New word",
-   "Headword / phrase": "infiltrate",
-   "IPA": "/ˈɪnfɪltreɪt/",
-   "Bangla phonetic": "ইনফিলট্রেট",
-   "Part of speech / type": "Verb",
-   "Difficulty": "Advanced",
-   "Bangla meaning": "অনুপ্রবেশ করা; গোপনে ঢুকে পড়া",
-   "English definition": "To enter a group or place secretly in order to spy on it or cause disruption.",
-   "Synonyms": "penetrate; invade; slip into; insinuate",
-   "Antonyms": "withdraw; exit; leave openly",
-   "Word family / derivatives": "infiltration; infiltrator; infiltrated",
-   "Collocations / patterns": "infiltrate a protest; infiltrate a movement; infiltrate an organisation",
-   "Original example": "Masked men who were not workers infiltrated the protests to create disorder.",
-   "Newspaper context note": "Used by the Home Minister: masked men infiltrated the garment protests, according to video footage.",
-   "Source publication": "Prothom Alo English",
-   "Article headline": "Masked men infiltrated protests to create chaos, footage shows: Home Minister",
-   "Publication date": "2026-11-02",
-   "Direct source URL": "https://en.prothomalo.com/bangladesh/48pn06ucxj",
-   "BCS / Bank relevance": "Security and law-and-order vocabulary for BCS comprehension.",
-   "Priority": "High"
-  },
-  {
-   "Record type": "New word",
-   "Headword / phrase": "destabilise",
-   "IPA": "/diːˈsteɪbəlaɪz/",
-   "Bangla phonetic": "ডিসট্যাবিলাইজ",
-   "Part of speech / type": "Verb",
-   "Difficulty": "Advanced",
-   "Bangla meaning": "অস্থিতিশীল করা; অস্থিরতা সৃষ্টি করা",
-   "English definition": "To make a government, economy or situation unstable.",
-   "Synonyms": "undermine; unsettle; disrupt; sabotage",
-   "Antonyms": "stabilise; strengthen; secure",
-   "Word family / derivatives": "destabilised; destabilising; destabilisation",
-   "Collocations / patterns": "destabilise the country; destabilise an industry; attempt to destabilise",
-   "Original example": "Police alleged that certain groups were trying to destabilise the industrial belt.",
-   "Newspaper context note": "Used in the garment unrest reports: groups were allegedly trying to destabilise the industrial belt and the country.",
-   "Source publication": "The Daily Star",
-   "Article headline": "'Domestic, foreign conspiracies' behind garment unrest, senior police officials say",
-   "Publication date": "2026-11-02",
-   "Direct source URL": "https://www.thedailystar.net/news/crime-justice/news/domestic-foreign-conspiracies-behind-garment-unrest-senior-police-officials-say-4313776",
-   "BCS / Bank relevance": "Politics and security vocabulary for BCS essays and comprehension.",
-   "Priority": "High"
-  },
-  {
-   "Record type": "New word",
-   "Headword / phrase": "surveillance",
-   "IPA": "/sɜːˈveɪləns/",
-   "Bangla phonetic": "সার্ভেইলান্স",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Advanced",
-   "Bangla meaning": "নজরদারি; পর্যবেক্ষণ",
-   "English definition": "Close observation of a person, place or situation, especially by the police or security services.",
-   "Synonyms": "monitoring; observation; watch; scrutiny",
-   "Antonyms": "neglect; inattention",
-   "Word family / derivatives": "surveil; surveilled; surveilling",
-   "Collocations / patterns": "24-hour surveillance; under surveillance; surveillance camera",
-   "Original example": "The Home Minister said arrangements had been made for 24-hour surveillance of the garment industry.",
-   "Newspaper context note": "Used in the garment unrest report: 24-hour surveillance was arranged to monitor the situation in the garment industry.",
-   "Source publication": "Prothom Alo English",
-   "Article headline": "Factory owners, former MP, former state minister, involved in RMG workers’ protests: Home Minister",
-   "Publication date": "2026-11-02",
-   "Direct source URL": "https://en.prothomalo.com/bangladesh/city/4y0kfafcqa",
-   "BCS / Bank relevance": "Law-enforcement vocabulary for BCS and bank exams.",
-   "Priority": "High"
-  },
-  {
-   "Record type": "New word",
    "Headword / phrase": "embezzlement",
-   "IPA": "/ɪmˈbezlmənt/",
+   "IPA": "/ˌəmˈbɛzəlmənt/",
    "Bangla phonetic": "এমবেজলমেন্ট",
    "Part of speech / type": "Noun",
    "Difficulty": "Advanced",
-   "Bangla meaning": "আত্মসাৎ; তহবিল তছরুপ",
-   "English definition": "The crime of stealing money that you are responsible for managing.",
-   "Synonyms": "misappropriation; theft; fraud; pilfering",
-   "Antonyms": "honesty; restitution",
-   "Word family / derivatives": "embezzle; embezzled; embezzler",
-   "Collocations / patterns": "embezzlement of funds; alleged embezzlement; embezzlement case",
-   "Original example": "The ACC approved three cases over the alleged embezzlement of Tk 1,121 crore from Janata Bank.",
-   "Newspaper context note": "Used in the ACC report: alleged embezzlement and laundering of Tk 1,121.49 crore through fake import and export transactions.",
+   "Bangla meaning": "আত্মসাৎ",
+   "English definition": "Stealing money that one is trusted to look after.",
+   "Synonyms": "misappropriation; defalcation; peculation; misapplication",
+   "Antonyms": "No direct antonym",
+   "Word family / derivatives": "embezzle; embezzled; embezzling",
+   "Collocations / patterns": "embezzlement of funds; embezzlement charges; accused of embezzlement",
+   "Original example": "The ACC found alleged embezzlement of Tk 141.28 crore through Springful Apparels, Tk 417.04 crore through Urban Fashions and Tk 563.16 crore through Midwest Garments.",
+   "Newspaper context note": "ACC approves three cases against Salman and son over Tk 1,121 crore",
    "Source publication": "The Daily Star",
-   "Article headline": "ACC approves three cases against Salman, son Shayan over alleged Tk 1,121cr embezzlement",
+   "Article headline": "ACC approves three cases against Salman and son over Tk 1,121 crore",
    "Publication date": "2026-11-02",
    "Direct source URL": "https://www.thedailystar.net/news/crime-justice/news/acc-approves-three-cases-against-salman-son-shayan-over-alleged-tk-1121cr-embezzlement-4313846",
    "BCS / Bank relevance": "Core banking and anti-corruption vocabulary.",
-   "Priority": "High"
+   "Priority": "Medium"
   },
   {
-   "Record type": "New word",
-   "Headword / phrase": "absconding",
-   "IPA": "/əbˈskɒndɪŋ/",
-   "Bangla phonetic": "অ্যাবস্কন্ডিং",
-   "Part of speech / type": "Adjective / Verb",
+   "Headword / phrase": "exacerbate",
+   "IPA": "/ɪɡˈzæsəbeɪt/",
+   "Bangla phonetic": "এক্সাসারবেট",
+   "Part of speech / type": "Verb",
    "Difficulty": "Advanced",
-   "Bangla meaning": "পলাতক; আত্মগোপনে থাকা",
-   "English definition": "Having secretly left a place to escape arrest or the law.",
-   "Synonyms": "fugitive; on the run; in hiding; at large",
-   "Antonyms": "in custody; present; surrendered",
-   "Word family / derivatives": "abscond; absconded; absconder",
-   "Collocations / patterns": "remain absconding; absconding accused; abscond from custody",
-   "Original example": "Six of the accused are in jail, while Mirza Azam remains absconding.",
-   "Newspaper context note": "Used in the ICT report: six accused are in jail, while Mirza Azam remains absconding.",
+   "Bangla meaning": "আরও খারাপ করা",
+   "English definition": "To make a bad situation worse.",
+   "Synonyms": "aggravate; exasperate; worsen",
+   "Antonyms": "ameliorate; improve; meliorate; better",
+   "Word family / derivatives": "exacerbation; exacerbated",
+   "Collocations / patterns": "exacerbate the crisis; exacerbate tensions; exacerbated by",
+   "Original example": "An NBC News poll released on Sunday showed 60 per cent disapprove of his performance, particularly over high prices exacerbated by his now eight-month-long war against Iran.",
+   "Newspaper context note": "Trump and Democrats hold final rallies before US midterm elections",
+   "Source publication": "Prothom Alo English",
+   "Article headline": "Trump and Democrats hold final rallies before US midterm elections",
+   "Publication date": "2026-11-02",
+   "Direct source URL": "https://en.prothomalo.com/international/americas/uksdxj47lr",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "Medium"
+  },
+  {
+   "Headword / phrase": "suppress",
+   "IPA": "/səˈpɹɛs/",
+   "Bangla phonetic": "সঅপরএস",
+   "Part of speech / type": "Verb",
+   "Difficulty": "Advanced",
+   "Bangla meaning": "দমন করা",
+   "English definition": "To put an end to something by force; to hold back",
+   "Synonyms": "quash; bottle up; conquer; crush; curb; inhibit; oppress; repress; stamp down",
+   "Antonyms": "promulgate",
+   "Word family / derivatives": "suppress; suppresses; suppressed; suppressing",
+   "Collocations / patterns": "suppress those conspiring",
+   "Original example": "He alleged that they helped plan, facilitate and implement a state policy to suppress the movement.",
+   "Newspaper context note": "ICT files formal charge against seven Awami League leaders",
    "Source publication": "The Daily Star",
-   "Article headline": "ICT prosecution submits formal charge against seven AL leaders",
+   "Article headline": "ICT files formal charge against seven Awami League leaders",
    "Publication date": "2026-11-02",
    "Direct source URL": "https://www.thedailystar.net/news/crime-justice/news/ict-prosecution-submits-formal-charge-against-seven-al-leaders-4313591",
-   "BCS / Bank relevance": "Legal vocabulary for BCS criminal-law questions.",
-   "Priority": "High"
+   "BCS / Bank relevance": "Common in BCS synonym/antonym sets (suppress = crush/stifle).",
+   "Priority": "Medium"
   },
   {
-   "Record type": "New word",
-   "Headword / phrase": "crackdown",
-   "IPA": "/ˈkrækdaʊn/",
-   "Bangla phonetic": "ক্র্যাকডাউন",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "কঠোর দমন; অভিযান",
-   "English definition": "Severe action taken to restrict or punish an activity, group or movement.",
-   "Synonyms": "suppression; clampdown; purge; repression",
-   "Antonyms": "tolerance; leniency; relaxation",
-   "Word family / derivatives": "crack down (verb); crackdowns",
-   "Collocations / patterns": "crackdown on protesters; crackdown on corruption; police crackdown",
-   "Original example": "The accused allegedly helped plan and implement the crackdown on the July uprising.",
-   "Newspaper context note": "Used in the ICT report: the accused allegedly participated in the crackdown on the July 2024 uprising.",
-   "Source publication": "The Daily Star",
-   "Article headline": "ICT prosecution submits formal charge against seven AL leaders",
-   "Publication date": "2026-11-02",
-   "Direct source URL": "https://www.thedailystar.net/news/crime-justice/news/ict-prosecution-submits-formal-charge-against-seven-al-leaders-4313591",
-   "BCS / Bank relevance": "Common news noun for law, order and politics questions.",
-   "Priority": "High"
-  },
-  {
-   "Record type": "New word",
-   "Headword / phrase": "supplementary",
-   "IPA": "/ˌsʌplɪˈmentri/",
-   "Bangla phonetic": "সাপ্লিমেন্টারি",
-   "Part of speech / type": "Adjective",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "সম্পূরক; অতিরিক্ত",
-   "English definition": "Provided in addition to something else in order to improve or complete it.",
-   "Synonyms": "additional; extra; complementary; further",
-   "Antonyms": "primary; main; original",
-   "Word family / derivatives": "supplement; supplemented; supplementation",
-   "Collocations / patterns": "supplementary examination; supplementary budget; supplementary information",
-   "Original example": "Supplementary HSC examinations for students who failed one or two subjects will begin on 1 December.",
-   "Newspaper context note": "Used in the HSC report: supplementary examinations will be held for students who failed one or two subjects.",
-   "Source publication": "The Daily Star",
-   "Article headline": "Supplementary HSC exams from Dec 2, results likely by Dec 31",
-   "Publication date": "2026-11-02",
-   "Direct source URL": "https://www.thedailystar.net/news/education/news/supplementary-hsc-exams-dec-2-results-likely-dec-31-4313516",
-   "BCS / Bank relevance": "Education and budget vocabulary for BCS exams.",
-   "Priority": "High"
-  },
-  {
-   "Record type": "New word",
-   "Headword / phrase": "vacant",
-   "IPA": "/ˈveɪkənt/",
-   "Bangla phonetic": "ভেক্যান্ট",
-   "Part of speech / type": "Adjective",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "খালি; শূন্য; অপূর্ণ",
-   "English definition": "Not filled or occupied; empty.",
-   "Synonyms": "empty; unoccupied; unfilled; available",
-   "Antonyms": "occupied; filled; full",
-   "Word family / derivatives": "vacancy; vacancies; vacate",
-   "Collocations / patterns": "vacant seats; vacant post; remain vacant",
-   "Original example": "More than 800,000 seats in higher education may remain vacant this year.",
-   "Newspaper context note": "Used in the HSC report: over 800,000 seats in higher education may remain vacant, according to UGC data.",
-   "Source publication": "Prothom Alo English",
-   "Article headline": "HSC results: Fewer pass, over 800,000 seats in higher education to remain vacant",
-   "Publication date": "2026-11-02",
-   "Direct source URL": "https://en.prothomalo.com/youth/education/fyufu3wz3x",
-   "BCS / Bank relevance": "Common adjective in education and recruitment contexts.",
-   "Priority": "High"
-  },
-  {
-   "Record type": "New word",
-   "Headword / phrase": "hike",
-   "IPA": "/haɪk/",
-   "Bangla phonetic": "হাইক",
-   "Part of speech / type": "Noun / Verb",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "বৃদ্ধি; (দাম) বাড়ানো",
-   "English definition": "A sudden, usually large, increase in something, especially a price.",
-   "Synonyms": "increase; rise; raise; jump",
-   "Antonyms": "cut; decrease; reduction",
-   "Word family / derivatives": "hiked; hiking; hikes",
-   "Collocations / patterns": "price hike; hike in prices; hike the price",
-   "Original example": "The regulator announced a hike of Tk 223 in the price of a 12kg LPG cylinder.",
-   "Newspaper context note": "Used in the LPG report: the price of a 12kg cylinder was hiked by Tk 223 to Tk 2,060.",
-   "Source publication": "Prothom Alo English",
-   "Article headline": "LPG price hiked by Tk 223",
-   "Publication date": "2026-11-02",
-   "Direct source URL": "https://en.prothomalo.com/business/local/j8vs038a5d",
-   "BCS / Bank relevance": "Everyday economics vocabulary for price and inflation questions.",
-   "Priority": "High"
-  },
-  {
-   "Record type": "New word",
-   "Headword / phrase": "regulator",
-   "IPA": "/ˈreɡjuleɪtə/",
-   "Bangla phonetic": "রেগুলেটর",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "নিয়ন্ত্রক সংস্থা; নিয়ামক",
-   "English definition": "An organisation that controls an industry or activity by setting rules.",
-   "Synonyms": "authority; watchdog; overseer; supervisor",
-   "Antonyms": "No direct antonym",
-   "Word family / derivatives": "regulate; regulation; regulatory",
-   "Collocations / patterns": "energy regulator; financial regulator; market regulator",
-   "Original example": "The energy regulator adjusts LPG prices every month.",
-   "Newspaper context note": "Used in the LPG report: the Bangladesh Energy Regulatory Commission, the regulator, adjusts LPG prices every month.",
-   "Source publication": "Prothom Alo English",
-   "Article headline": "LPG price hiked by Tk 223",
-   "Publication date": "2026-11-02",
-   "Direct source URL": "https://en.prothomalo.com/business/local/j8vs038a5d",
-   "BCS / Bank relevance": "Key term for banking, energy and telecom regulation questions.",
-   "Priority": "High"
-  },
-  {
-   "Record type": "New word",
-   "Headword / phrase": "preparedness",
-   "IPA": "/prɪˈpeədness/",
-   "Bangla phonetic": "প্রিপেয়ার্ডনেস",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "প্রস্তুতি; সতর্কতামূলক প্রস্তুতি",
-   "English definition": "The state of being ready to deal with a difficult situation, such as a disaster.",
-   "Synonyms": "readiness; preparation; alertness",
-   "Antonyms": "unpreparedness; unreadiness",
-   "Word family / derivatives": "prepare; prepared; preparation",
-   "Collocations / patterns": "earthquake preparedness; disaster preparedness; emergency preparedness",
-   "Original example": "The Prime Minister directed officials to strengthen earthquake preparedness across the country.",
-   "Newspaper context note": "Used in the earthquake report: the Prime Minister directed authorities to strengthen preparations for earthquake risks.",
-   "Source publication": "Prothom Alo English",
-   "Article headline": "PM for comprehensive preparations to address earthquake risks",
-   "Publication date": "2026-11-02",
-   "Direct source URL": "https://en.prothomalo.com/bangladesh/government/st65zs9yxx",
-   "BCS / Bank relevance": "Disaster-management vocabulary for BCS general knowledge.",
-   "Priority": "High"
-  },
-  {
-   "Record type": "New word",
-   "Headword / phrase": "vulnerable",
-   "IPA": "/ˈvʌlnərəbəl/",
-   "Bangla phonetic": "ভালনারেবল",
-   "Part of speech / type": "Adjective",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "ঝুঁকিপূর্ণ; অসুরক্ষিত; আঘাতপ্রবণ",
-   "English definition": "Exposed to the possibility of being harmed or damaged.",
-   "Synonyms": "at risk; exposed; defenceless; susceptible",
-   "Antonyms": "protected; safe; secure",
-   "Word family / derivatives": "vulnerability; vulnerabilities; vulnerably",
-   "Collocations / patterns": "vulnerable buildings; vulnerable groups; vulnerable to (a risk)",
-   "Original example": "Officials were told to identify vulnerable and old buildings in Dhaka.",
-   "Newspaper context note": "Used in the earthquake report: the Prime Minister stressed identifying vulnerable and old buildings.",
-   "Source publication": "Prothom Alo English",
-   "Article headline": "PM for comprehensive preparations to address earthquake risks",
-   "Publication date": "2026-11-02",
-   "Direct source URL": "https://en.prothomalo.com/bangladesh/government/st65zs9yxx",
-   "BCS / Bank relevance": "Common adjective in disaster, climate and social-policy questions.",
-   "Priority": "High"
-  },
-  {
-   "Record type": "New word",
-   "Headword / phrase": "compliance",
-   "IPA": "/kəmˈplaɪəns/",
-   "Bangla phonetic": "কমপ্লায়েন্স",
-   "Part of speech / type": "Noun",
+   "Headword / phrase": "assent",
+   "IPA": "/əˈsɛnt/",
+   "Bangla phonetic": "অসএনট",
+   "Part of speech / type": "Verb",
    "Difficulty": "Advanced",
-   "Bangla meaning": "(নিয়ম) মেনে চলা; অনুসরণ; সম্মতি",
-   "English definition": "The act of obeying a rule, law or standard.",
-   "Synonyms": "adherence; conformity; observance; obedience",
-   "Antonyms": "non-compliance; violation; breach",
-   "Word family / derivatives": "comply; complies; compliant",
-   "Collocations / patterns": "compliance with (a code/law); ensure compliance; in compliance with",
-   "Original example": "The Prime Minister stressed ensuring compliance with the National Building Code in construction.",
-   "Newspaper context note": "Used in the earthquake report: the Prime Minister stressed ensuring compliance with the National Building Code.",
-   "Source publication": "Prothom Alo English",
-   "Article headline": "PM for comprehensive preparations to address earthquake risks",
+   "Bangla meaning": "সম্মতি দেওয়া",
+   "English definition": "To agree to something, especially after consideration",
+   "Synonyms": "agree; approval; consent; sanction; affirm; allow; astipulate; aver; soothe; stipulate; accede; acquiesce; acquiescence; comply",
+   "Antonyms": "dissent",
+   "Word family / derivatives": "assent; assents; assented; assenting; assentment",
+   "Collocations / patterns": "assent to the terms; presidential assent",
+   "Original example": "Once passed by Parliament and assented to by the President, it will turn into an act.",
+   "Newspaper context note": "Cabinet clears solar law as 4,000MW rooftop target needs $2 billion",
+   "Source publication": "The Business Standard",
+   "Article headline": "Cabinet clears solar law as 4,000MW rooftop target needs $2 billion",
    "Publication date": "2026-11-02",
-   "Direct source URL": "https://en.prothomalo.com/bangladesh/government/st65zs9yxx",
-   "BCS / Bank relevance": "Banking, corporate and legal vocabulary for BCS and bank exams.",
-   "Priority": "High"
+   "Direct source URL": "https://www.tbsnews.net/bangladesh/cabinet-clears-draft-law-expedite-solar-power-installations-1590776",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "Medium"
   },
   {
-   "Record type": "New word",
-   "Headword / phrase": "deadline",
-   "IPA": "/ˈdedlaɪn/",
-   "Bangla phonetic": "ডেডলাইন",
+   "Headword / phrase": "prosecutor",
+   "IPA": "/ˈprɑsəˌkjuːtər/",
+   "Bangla phonetic": "প্রসিকিউটর",
    "Part of speech / type": "Noun",
    "Difficulty": "Intermediate",
-   "Bangla meaning": "সময়সীমা; শেষ তারিখ",
-   "English definition": "The latest time or date by which something should be completed.",
-   "Synonyms": "cut-off; time limit; due date",
+   "Bangla meaning": "প্রসিকিউটর; অভিযোগকারী পক্ষের আইনজীবী",
+   "English definition": "A lawyer who brings a criminal case against someone.",
+   "Synonyms": "prosecuting attorney; prosecuting officer",
    "Antonyms": "No direct antonym",
-   "Word family / derivatives": "deadlines",
-   "Collocations / patterns": "miss a deadline; meet a deadline; set a deadline",
-   "Original example": "Investigators missed 131 deadlines for submitting the Sagar-Runi investigation report.",
-   "Newspaper context note": "Used in the Sagar-Runi report: 131 deadlines were missed for submitting the investigation report.",
+   "Word family / derivatives": "prosecute; prosecution; prosecuting",
+   "Collocations / patterns": "chief prosecutor; prosecutor said; prosecutor filed charges",
+   "Original example": "However, he viewed the High Court’s decision to summon International Crimes Tribunal (ICT) Prosecutor Tanvir Hassan Zoha and the head of the task force as a positive development.",
+   "Newspaper context note": "Sagar-Runi probe still unfinished after 131 missed deadlines",
    "Source publication": "The Daily Star",
-   "Article headline": "131 deadlines missed, Sagar-Runi families still wait for justice",
+   "Article headline": "Sagar-Runi probe still unfinished after 131 missed deadlines",
    "Publication date": "2026-11-02",
    "Direct source URL": "https://www.thedailystar.net/news/crime-justice/news/131-deadlines-missed-sagar-runi-families-still-wait-justice-4313496",
-   "BCS / Bank relevance": "Common administrative vocabulary.",
+   "BCS / Bank relevance": "BCS/Bank legal vocabulary — prosecutor/prosecution are standard polity words.",
    "Priority": "High"
   },
   {
-   "Record type": "New word",
-   "Headword / phrase": "scapegoat",
-   "IPA": "/ˈskeɪpɡəʊt/",
-   "Bangla phonetic": "স্কেপগোট",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Advanced",
-   "Bangla meaning": "বলির পাঁঠা; দোষ চাপানো ব্যক্তি",
-   "English definition": "A person who is blamed for the wrongdoings of others.",
-   "Synonyms": "fall guy; whipping boy; patsy",
-   "Antonyms": "culprit; offender",
-   "Word family / derivatives": "scapegoating; scapegoated",
-   "Collocations / patterns": "make someone a scapegoat; use as a scapegoat",
-   "Original example": "Abdul Hye described himself as the scapegoat for the BASIC Bank scandal.",
-   "Newspaper context note": "Used in the BASIC Bank investigation: former chairman Sheikh Abdul Hye called himself the scapegoat.",
-   "Source publication": "Prothom Alo English",
-   "Article headline": "Sheikh Abdul Hye flees to Canada after ‘plundering’ BASIC Bank",
-   "Publication date": "2026-11-02",
-   "Direct source URL": "https://en.prothomalo.com/business/local/rqcmcyv709",
-   "BCS / Bank relevance": "A vivid idiom-noun for essays and comprehension.",
-   "Priority": "High"
-  },
-  {
-   "Record type": "New word",
-   "Headword / phrase": "plunder",
-   "IPA": "/ˈplʌndə/",
-   "Bangla phonetic": "প্লান্ডার",
-   "Part of speech / type": "Verb / Noun",
-   "Difficulty": "Advanced",
-   "Bangla meaning": "লুট করা; লুণ্ঠন",
-   "English definition": "To steal goods or money, especially from a place or organisation, using power or force.",
-   "Synonyms": "loot; pillage; rob; ransack",
-   "Antonyms": "protect; restore; safeguard",
-   "Word family / derivatives": "plundered; plundering; plunderer",
-   "Collocations / patterns": "plunder a bank; plunder public funds",
-   "Original example": "Abdul Hye was accused of plundering BASIC Bank during his chairmanship.",
-   "Newspaper context note": "Used in the BASIC Bank headline: Sheikh Abdul Hye fled to Canada after 'plundering' BASIC Bank.",
-   "Source publication": "Prothom Alo English",
-   "Article headline": "Sheikh Abdul Hye flees to Canada after ‘plundering’ BASIC Bank",
-   "Publication date": "2026-11-02",
-   "Direct source URL": "https://en.prothomalo.com/business/local/rqcmcyv709",
-   "BCS / Bank relevance": "Strong verb for corruption and history questions.",
-   "Priority": "High"
-  },
-  {
-   "Record type": "New word",
-   "Headword / phrase": "substantiate",
-   "IPA": "/səbˈstænʃieɪt/",
-   "Bangla phonetic": "সাবস্ট্যানশিয়েট",
-   "Part of speech / type": "Verb",
-   "Difficulty": "Advanced",
-   "Bangla meaning": "প্রমাণ দ্বারা সমর্থন করা; সত্যতা প্রমাণ করা",
-   "English definition": "To provide evidence that proves something is true.",
-   "Synonyms": "prove; verify; confirm; corroborate",
-   "Antonyms": "refute; disprove; contradict",
-   "Word family / derivatives": "substantiated; substantiation; substantiating",
-   "Collocations / patterns": "substantiate an allegation; substantiate a claim",
-   "Original example": "Several investigations by Bangladesh Bank have substantiated the allegations against him.",
-   "Newspaper context note": "Used in the BASIC Bank investigation: Bangladesh Bank investigations substantiated the allegations against Abdul Hye.",
-   "Source publication": "Prothom Alo English",
-   "Article headline": "Sheikh Abdul Hye flees to Canada after ‘plundering’ BASIC Bank",
-   "Publication date": "2026-11-02",
-   "Direct source URL": "https://en.prothomalo.com/business/local/rqcmcyv709",
-   "BCS / Bank relevance": "Formal verb for legal and investigative writing.",
-   "Priority": "High"
-  },
-  {
-   "Record type": "New word",
-   "Headword / phrase": "tailback",
-   "IPA": "/ˈteɪlbæk/",
-   "Bangla phonetic": "টেইলব্যাক",
+   "Headword / phrase": "tribunal",
+   "IPA": "/traɪˈbjuːnəl/",
+   "Bangla phonetic": "ট্রাইব্যুনাল",
    "Part of speech / type": "Noun",
    "Difficulty": "Intermediate",
-   "Bangla meaning": "যানজটের লম্বা সারি",
-   "English definition": "A long line of traffic held up by an obstruction ahead.",
-   "Synonyms": "traffic jam; congestion; queue; gridlock",
-   "Antonyms": "clear road; free flow",
-   "Word family / derivatives": "tailbacks",
-   "Collocations / patterns": "10km tailbacks; long tailbacks; cause tailbacks",
-   "Original example": "The blockade caused a tailback stretching at least 10km on both sides of the highway.",
-   "Newspaper context note": "Used in the highway blockade report: the blockade caused tailbacks of at least 10km on the Dhaka-Tangail highway.",
-   "Source publication": "Prothom Alo English",
-   "Article headline": "Dhaka-Tangail highway blocked again by garment workers, BGB deployed",
-   "Publication date": "2026-11-02",
-   "Direct source URL": "https://en.prothomalo.com/bangladesh/local-news/mb318yaj97",
-   "BCS / Bank relevance": "Everyday British-English vocabulary for transport and news comprehension.",
-   "Priority": "High"
-  },
-  {
-   "Record type": "New word",
-   "Headword / phrase": "disperse",
-   "IPA": "/dɪˈspɜːs/",
-   "Bangla phonetic": "ডিসপার্স",
-   "Part of speech / type": "Verb",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "ছত্রভঙ্গ করা; ছড়িয়ে দেওয়া",
-   "English definition": "To make a crowd separate and go in different directions.",
-   "Synonyms": "scatter; break up; disband; dissolve",
-   "Antonyms": "gather; assemble; mobilise",
-   "Word family / derivatives": "dispersed; dispersing; dispersal",
-   "Collocations / patterns": "disperse a crowd; disperse protesters; disperse a gathering",
-   "Original example": "Police and BGB members chased the protesters in an attempt to disperse them.",
-   "Newspaper context note": "Used in the Gazipur protest report: police and BGB chased protesters in an attempt to disperse them.",
-   "Source publication": "Prothom Alo English",
-   "Article headline": "Garment workers’ protests: More than 150 factories closed in Gazipur",
-   "Publication date": "2026-11-02",
-   "Direct source URL": "https://en.prothomalo.com/bangladesh/local-news/xlw063dfid",
-   "BCS / Bank relevance": "Common verb in law-and-order reporting.",
-   "Priority": "High"
-  },
-  {
-   "Record type": "New word",
-   "Headword / phrase": "arson",
-   "IPA": "/ˈɑːsn/",
-   "Bangla phonetic": "আর্সন",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Advanced",
-   "Bangla meaning": "অগ্নিসংযোগ; আগুন লাগানো",
-   "English definition": "The criminal act of deliberately setting fire to property.",
-   "Synonyms": "fire-raising; incendiarism; torching",
+   "Bangla meaning": "ট্রাইব্যুনাল; বিশেষ আদালত",
+   "English definition": "A special court that settles disputes or tries particular cases.",
+   "Synonyms": "court; judicature",
    "Antonyms": "No direct antonym",
-   "Word family / derivatives": "arsonist; arsonists; arson attack",
-   "Collocations / patterns": "arson attack; arson and vandalism; charged with arson",
-   "Original example": "The protests sparked clashes, arson and highway blockades in Dhaka and Gazipur.",
-   "Newspaper context note": "Used in the garment unrest reports: protests sparked clashes, arson and highway blockades.",
+   "Word family / derivatives": "tribunals; tribunal court",
+   "Collocations / patterns": "tribunal verdict; tribunal delivered its verdict; international tribunal",
+   "Original example": "However, he viewed the High Court’s decision to summon International Crimes Tribunal (ICT) Prosecutor Tanvir Hassan Zoha and the head of the task force as a positive development.",
+   "Newspaper context note": "Sagar-Runi probe still unfinished after 131 missed deadlines",
    "Source publication": "The Daily Star",
-   "Article headline": "10 BGB platoons deployed in Gazipur amid RMG workers’ unrest",
+   "Article headline": "Sagar-Runi probe still unfinished after 131 missed deadlines",
    "Publication date": "2026-11-02",
-   "Direct source URL": "https://www.thedailystar.net/news/news/10-bgb-platoons-deployed-gazipur-amid-rmg-workers-unrest-4313401",
-   "BCS / Bank relevance": "Legal vocabulary for criminal-law questions.",
+   "Direct source URL": "https://www.thedailystar.net/news/crime-justice/news/131-deadlines-missed-sagar-runi-families-still-wait-justice-4313496",
+   "BCS / Bank relevance": "Core BCS/Bank legal vocabulary -- the International Crimes Tribunal is a standard topic.",
    "Priority": "High"
+  },
+  {
+   "Headword / phrase": "undermine",
+   "IPA": "/ʌndəˈmaɪn/",
+   "Bangla phonetic": "আন্ডারমাইন",
+   "Part of speech / type": "Verb",
+   "Difficulty": "Intermediate",
+   "Bangla meaning": "দুর্বল করা; ক্ষুণ্ন করা",
+   "English definition": "To weaken something gradually.",
+   "Synonyms": "subvert; counteract; cave; sabotage; countermine",
+   "Antonyms": "No direct antonym",
+   "Word family / derivatives": "undermined; undermining",
+   "Collocations / patterns": "undermine confidence; undermine efforts; undermine democracy",
+   "Original example": "However, they warned that rising production costs, fuel shortages, banking difficulties and industrial unrest could undermine growth, particularly as several major non-garment sectors recorded declines.",
+   "Newspaper context note": "Exports rise 4.4 percent to nearly $4 billion in October",
+   "Source publication": "The Daily Star",
+   "Article headline": "Exports rise 4.4 percent to nearly $4 billion in October",
+   "Publication date": "2026-11-02",
+   "Direct source URL": "https://www.thedailystar.net/business/economy/news/exports-rise-44-nearly-4b-october-4313131",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "Medium"
+  },
+  {
+   "Headword / phrase": "escalate",
+   "IPA": "/ˈɛs.kə.leɪt/",
+   "Bangla phonetic": "এস্কেলেট",
+   "Part of speech / type": "Verb",
+   "Difficulty": "Intermediate",
+   "Bangla meaning": "তীব্রতর হওয়া; দ্রুত বেড়ে যাওয়া",
+   "English definition": "To become more intense or serious; to increase rapidly.",
+   "Synonyms": "intensify; step up",
+   "Antonyms": "weaken; de-escalate; step down",
+   "Word family / derivatives": "escalation; escalated; escalating",
+   "Collocations / patterns": "escalate tensions; escalate the crisis; situation escalated",
+   "Original example": "Tension escalated as protesters attempted twice to block the Nabinagar-Chandra highway in the Kabirpur area, disrupting traffic.",
+   "Newspaper context note": "Garment unrest spreads as 264 factories shut in Savar-Ashulia",
+   "Source publication": "The Daily Star",
+   "Article headline": "Garment unrest spreads as 264 factories shut in Savar-Ashulia",
+   "Publication date": "2026-11-02",
+   "Direct source URL": "https://www.thedailystar.net/news/news/264-factories-ashulia-savar-shut-amid-labour-unrest-4313511",
+   "BCS / Bank relevance": "BCS/Bank vocabulary for unrest, conflict and crisis reporting.",
+   "Priority": "Medium"
+  },
+  {
+   "Headword / phrase": "coordination",
+   "IPA": "/kəʊˌɔː.dɪˈneɪ.ʃən/",
+   "Bangla phonetic": "কোঅর্ডিনেশন",
+   "Part of speech / type": "Noun",
+   "Difficulty": "Basic",
+   "Bangla meaning": "সমন্বয়",
+   "English definition": "The organisation of different parts or people so they work well together.",
+   "Synonyms": "cooperation; organisation; harmonisation",
+   "Antonyms": "incoordination",
+   "Word family / derivatives": "coordination",
+   "Collocations / patterns": "reforms and coordination were needed; working in coordination with the",
+   "Original example": "Prof Syed Akhtaruzzaman, chairman of the Dhaka Education Board and head of the Bangladesh Inter-Education Board Coordination Committee, confirmed the schedule to The Daily Star today.",
+   "Newspaper context note": "Supplementary HSC exams from 1 December as 800,000 higher-education seats may stay vacant",
+   "Source publication": "The Daily Star",
+   "Article headline": "Supplementary HSC exams from 1 December as 800,000 higher-education seats may stay vacant",
+   "Publication date": "2026-11-02",
+   "Direct source URL": "https://www.thedailystar.net/news/education/news/supplementary-hsc-exams-dec-2-results-likely-dec-31-4313516",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "High"
+  },
+  {
+   "Headword / phrase": "corruption",
+   "IPA": "/kəˈrʌpʃən/",
+   "Bangla phonetic": "করাপশন",
+   "Part of speech / type": "Noun",
+   "Difficulty": "Basic",
+   "Bangla meaning": "দুর্নীতি",
+   "English definition": "Dishonest use of power for personal gain.",
+   "Synonyms": "depravity; putrescence; degeneracy; corruptness; rottenness",
+   "Antonyms": "incorruption; incorruptness",
+   "Word family / derivatives": "corrupt; corrupted; corrupting",
+   "Collocations / patterns": "fight corruption; corruption allegation; corruption charges",
+   "Original example": "Anti-Corruption Commission (ACC) has approved three cases against ousted prime minister Sheikh Hasina's adviser Salman F Rahman, his son Ahmed Shayan Fazlur Rahman and 35 others over the alleged embezzlement and laundering of Tk 1,121.49 crore obtained from Janata Bank through fake import and export transactions.",
+   "Newspaper context note": "ACC approves three cases against Salman and son over Tk 1,121 crore",
+   "Source publication": "The Daily Star",
+   "Article headline": "ACC approves three cases against Salman and son over Tk 1,121 crore",
+   "Publication date": "2026-11-02",
+   "Direct source URL": "https://www.thedailystar.net/news/crime-justice/news/acc-approves-three-cases-against-salman-son-shayan-over-alleged-tk-1121cr-embezzlement-4313846",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "High"
+  },
+  {
+   "Headword / phrase": "unrest",
+   "IPA": "/ʌnˈrɛst/",
+   "Bangla phonetic": "আনরেস্ট",
+   "Part of speech / type": "Noun",
+   "Difficulty": "Basic",
+   "Bangla meaning": "অস্থিরতা; বিক্ষোভ",
+   "English definition": "A state of protest and disorder in a society.",
+   "Synonyms": "agitation; ferment; fermentation",
+   "Antonyms": "No direct antonym",
+   "Word family / derivatives": "unrest among; civil unrest",
+   "Collocations / patterns": "civil unrest; unrest in; spark unrest; RMG unrest",
+   "Original example": "The factories either declared a general holiday or suspended operations for the day amid the unrest.",
+   "Newspaper context note": "Garment unrest spreads as 264 factories shut in Savar-Ashulia",
+   "Source publication": "The Daily Star",
+   "Article headline": "Garment unrest spreads as 264 factories shut in Savar-Ashulia",
+   "Publication date": "2026-11-02",
+   "Direct source URL": "https://www.thedailystar.net/news/news/264-factories-ashulia-savar-shut-amid-labour-unrest-4313511",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "High"
+  },
+  {
+   "Headword / phrase": "appoint",
+   "IPA": "/əˈpɔɪnt/",
+   "Bangla phonetic": "অ্যাপয়েন্ট",
+   "Part of speech / type": "Verb",
+   "Difficulty": "Basic",
+   "Bangla meaning": "নিয়োগ দেওয়া",
+   "English definition": "To choose someone for a job.",
+   "Synonyms": "charge; constitute; name; nominate",
+   "Antonyms": "No direct antonym",
+   "Word family / derivatives": "appointment; appointed; appointing",
+   "Collocations / patterns": "appoint as; appoint a committee; appointed chairman",
+   "Original example": "He said specific persons have been appointed for communication from the Ministry of Home Affairs and the Police Department.",
+   "Newspaper context note": "Ministers allege masked outsiders and conspiracies behind garment unrest",
+   "Source publication": "Prothom Alo English",
+   "Article headline": "Ministers allege masked outsiders and conspiracies behind garment unrest",
+   "Publication date": "2026-11-02",
+   "Direct source URL": "https://en.prothomalo.com/bangladesh/city/4y0kfafcqa",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "High"
+  },
+  {
+   "Headword / phrase": "supreme",
+   "IPA": "/suːˈpriːm/",
+   "Bangla phonetic": "সুপ্রিম",
+   "Part of speech / type": "Adjective",
+   "Difficulty": "Basic",
+   "Bangla meaning": "সর্বোচ্চ; পরম",
+   "English definition": "Highest in rank, power or authority.",
+   "Synonyms": "dominant; sovereign; superior; ultimate",
+   "Antonyms": "No direct antonym",
+   "Word family / derivatives": "supreme; supremely",
+   "Collocations / patterns": "supreme court lawyer",
+   "Original example": "Meanwhile, the task force submitted a 27-page progress report to the registrar general of the Supreme Court on October 19.",
+   "Newspaper context note": "Sagar-Runi probe still unfinished after 131 missed deadlines",
+   "Source publication": "The Daily Star",
+   "Article headline": "Sagar-Runi probe still unfinished after 131 missed deadlines",
+   "Publication date": "2026-11-02",
+   "Direct source URL": "https://www.thedailystar.net/news/crime-justice/news/131-deadlines-missed-sagar-runi-families-still-wait-justice-4313496",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "High"
+  },
+  {
+   "Headword / phrase": "accountability",
+   "IPA": "/ə.ˌkaʊn.tə.ˈbɪl.ət.i/",
+   "Bangla phonetic": "অ্যাকাউন্টেবিলিটি",
+   "Part of speech / type": "Noun",
+   "Difficulty": "Basic",
+   "Bangla meaning": "জবাবদিহি",
+   "English definition": "Being responsible for decisions and answerable for them.",
+   "Synonyms": "answerability; answerableness",
+   "Antonyms": "No direct antonym",
+   "Word family / derivatives": "accountable; account",
+   "Collocations / patterns": "ensure accountability; accountability of; demand accountability",
+   "Original example": "There should be accountability regarding how far the investigating agency has progressed based on the information he has obtained,” he told The Daily Star.",
+   "Newspaper context note": "Sagar-Runi probe still unfinished after 131 missed deadlines",
+   "Source publication": "The Daily Star",
+   "Article headline": "Sagar-Runi probe still unfinished after 131 missed deadlines",
+   "Publication date": "2026-11-02",
+   "Direct source URL": "https://www.thedailystar.net/news/crime-justice/news/131-deadlines-missed-sagar-runi-families-still-wait-justice-4313496",
+   "BCS / Bank relevance": "Foundational BCS/Bank governance word for good-governance, corruption and public-administration questions.",
+   "Priority": "Medium"
+  },
+  {
+   "Headword / phrase": "constitution",
+   "IPA": "/ˌkɒn.stɪˈtjuː.ʃən/",
+   "Bangla phonetic": "কনস্টিটিউশন",
+   "Part of speech / type": "Noun",
+   "Difficulty": "Basic",
+   "Bangla meaning": "সংবিধান",
+   "English definition": "The set of basic laws by which a country is governed.",
+   "Synonyms": "fundamental law; organic law",
+   "Antonyms": "No direct antonym",
+   "Word family / derivatives": "constitution; constitutions",
+   "Collocations / patterns": "of the constitution allows the; the constitution (132nd amendment) bill; amend its constitution in accordance",
+   "Original example": "He said the Special Solar Power Ordinance, 2026, was promulgated under Article 93(1) of the Constitution to expedite the expansion of special solar power installation activities.",
+   "Newspaper context note": "Cabinet clears solar law as 4,000MW rooftop target needs $2 billion",
+   "Source publication": "The Business Standard",
+   "Article headline": "Cabinet clears solar law as 4,000MW rooftop target needs $2 billion",
+   "Publication date": "2026-11-02",
+   "Direct source URL": "https://www.tbsnews.net/bangladesh/cabinet-clears-draft-law-expedite-solar-power-installations-1590776",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "Medium"
+  },
+  {
+   "Headword / phrase": "cooperation",
+   "IPA": "/kowɑpəˈrejʃən/",
+   "Bangla phonetic": "কোঅপারেশন",
+   "Part of speech / type": "Noun",
+   "Difficulty": "Basic",
+   "Bangla meaning": "সহযোগিতা",
+   "English definition": "Working together.",
+   "Synonyms": "collaboration; partnership; teamwork",
+   "Antonyms": "contention; competition; rivalry",
+   "Word family / derivatives": "cooperate; cooperative",
+   "Collocations / patterns": "cooperation between; regional cooperation; cooperation agreement",
+   "Original example": "Informing that cooperation from garment factory owners was sought during the meeting, the Home Minister said some industrialists deliberately closed factories.",
+   "Newspaper context note": "Ministers allege masked outsiders and conspiracies behind garment unrest",
+   "Source publication": "Prothom Alo English",
+   "Article headline": "Ministers allege masked outsiders and conspiracies behind garment unrest",
+   "Publication date": "2026-11-02",
+   "Direct source URL": "https://en.prothomalo.com/bangladesh/city/4y0kfafcqa",
+   "BCS / Bank relevance": "BCS/Bank foreign-policy vocabulary — cooperation is a core international-relations word.",
+   "Priority": "Medium"
+  },
+  {
+   "Headword / phrase": "enforcement",
+   "IPA": "/ɪnˈfɔːs.mənt/",
+   "Bangla phonetic": "এনফোর্সমেন্ট",
+   "Part of speech / type": "Noun",
+   "Difficulty": "Basic",
+   "Bangla meaning": "প্রয়োগ; কার্যকরকরণ",
+   "English definition": "Making sure that a law, rule or decision is followed.",
+   "Synonyms": "implementation",
+   "Antonyms": "No direct antonym",
+   "Word family / derivatives": "enforcement; enforcements",
+   "Collocations / patterns": "the reach of law enforcement; intended to make law enforcement \"do their job\" and; a daily street-level law enforcement body but will support",
+   "Original example": "Referring to the UN report, Tamim said that at a meeting on July 19, 2024, Hasina instructed senior law enforcement officials to arrest protest leaders and protesters, kill them and hide their bodies.",
+   "Newspaper context note": "ICT files formal charge against seven Awami League leaders",
+   "Source publication": "The Daily Star",
+   "Article headline": "ICT files formal charge against seven Awami League leaders",
+   "Publication date": "2026-11-02",
+   "Direct source URL": "https://www.thedailystar.net/news/crime-justice/news/ict-prosecution-submits-formal-charge-against-seven-al-leaders-4313591",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "Medium"
+  },
+  {
+   "Headword / phrase": "negotiation",
+   "IPA": "/nɪˌɡəʊ.ʃiˈeɪ.ʃən/",
+   "Bangla phonetic": "নেগোশিয়েশন",
+   "Part of speech / type": "Noun",
+   "Difficulty": "Basic",
+   "Bangla meaning": "আলোচনা; দর-কষাকষি",
+   "English definition": "Talks aimed at reaching an agreement.",
+   "Synonyms": "talks; bargaining; discussion",
+   "Antonyms": "No direct antonym",
+   "Word family / derivatives": "negotiate; negotiation; negotiator; negotiated",
+   "Collocations / patterns": "in negotiation; negotiation with; enter negotiations",
+   "Original example": "“Negotiations over wages are beginning.",
+   "Newspaper context note": "Garment unrest spreads as 264 factories shut in Savar-Ashulia",
+   "Source publication": "The Daily Star",
+   "Article headline": "Garment unrest spreads as 264 factories shut in Savar-Ashulia",
+   "Publication date": "2026-11-02",
+   "Direct source URL": "https://www.thedailystar.net/news/news/264-factories-ashulia-savar-shut-amid-labour-unrest-4313511",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "Medium"
+  },
+  {
+   "Headword / phrase": "resignation",
+   "IPA": "/ˌrez.ɪɡˈneɪ.ʃən/",
+   "Bangla phonetic": "রেজিগনেশন",
+   "Part of speech / type": "Noun",
+   "Difficulty": "Basic",
+   "Bangla meaning": "পদত্যাগ",
+   "English definition": "The act of leaving a job or position, usually by telling your employer formally.",
+   "Synonyms": "retirement",
+   "Antonyms": "No direct antonym",
+   "Word family / derivatives": "resignation; resignations",
+   "Collocations / patterns": "of calls for infantino's resignation since his attempt in; fell vacant following the resignation of former education minister",
+   "Original example": "On 27 December, he submitted his resignation through an intermediary.",
+   "Newspaper context note": "BASIC Bank's Abdul Hye found in Canada after 'plundering' the bank",
+   "Source publication": "Prothom Alo English",
+   "Article headline": "BASIC Bank's Abdul Hye found in Canada after 'plundering' the bank",
+   "Publication date": "2026-11-02",
+   "Direct source URL": "https://en.prothomalo.com/business/local/rqcmcyv709",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "Medium"
+  },
+  {
+   "Headword / phrase": "uncertainty",
+   "IPA": "/ʌnˈsɜː.tən.ti/",
+   "Bangla phonetic": "আনসারটেনটি",
+   "Part of speech / type": "Noun",
+   "Difficulty": "Basic",
+   "Bangla meaning": "অনিশ্চয়তা",
+   "English definition": "A state of not knowing what will happen, or of doubting something.",
+   "Synonyms": "doubt; doubtfulness; incertitude",
+   "Antonyms": "certainty",
+   "Word family / derivatives": "uncertainty; uncertainties",
+   "Collocations / patterns": "harassment and uncertainty after moving; or face uncertainty over production",
+   "Original example": "Amid global economic uncertainty, he stressed the need to prevent domestic disruptions that could hurt businesses and people’s livelihoods.",
+   "Newspaper context note": "Exports rise 4.4 percent to nearly $4 billion in October",
+   "Source publication": "The Daily Star",
+   "Article headline": "Exports rise 4.4 percent to nearly $4 billion in October",
+   "Publication date": "2026-11-02",
+   "Direct source URL": "https://www.thedailystar.net/business/economy/news/exports-rise-44-nearly-4b-october-4313131",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "Medium"
   }
  ],
  "revision_words": [
@@ -4495,142 +4486,142 @@
   {
    "no": 1,
    "section": "Vocabulary",
-   "question": "The word 'infiltrate' most nearly means:",
+   "question": "What does 'embezzlement' mean?",
    "options": {
-    "A": "To guard a building",
-    "B": "To leave openly",
-    "C": "To enter secretly to spy or cause disruption",
-    "D": "To organise a meeting"
+    "A": "The act of leaving a job or position, usually by telling your employer formally.",
+    "B": "The organisation of different parts or people so they work well together.",
+    "C": "Stealing money that one is trusted to look after.",
+    "D": "A state of not knowing what will happen, or of doubting something."
    },
    "correct": "C",
-   "explanation": "To infiltrate is to enter a group or place secretly to spy on it or cause disruption.",
-   "source": "CA02"
+   "explanation": "'embezzlement' means: Stealing money that one is trusted to look after. E.g. The ACC found alleged embezzlement of Tk 141.28 crore through Springful Apparels, Tk 417.04 crore through Urban Fashions and Tk 563.16 crore through Midwest Garments.",
+   "source": "CA08"
   },
   {
    "no": 2,
    "section": "Vocabulary",
-   "question": "The word 'destabilise' most nearly means:",
+   "question": "What does 'exacerbate' mean?",
    "options": {
-    "A": "To build a factory",
-    "B": "To count votes",
-    "C": "To strengthen a government",
-    "D": "To make a government or situation unstable"
+    "A": "A special court that settles disputes or tries particular cases.",
+    "B": "Being responsible for decisions and answerable for them.",
+    "C": "To become more intense or serious; to increase rapidly.",
+    "D": "To make a bad situation worse."
    },
    "correct": "D",
-   "explanation": "To destabilise is to make a government, economy or situation unstable.",
-   "source": "CA02"
+   "explanation": "'exacerbate' means: To make a bad situation worse. E.g. An NBC News poll released on Sunday showed 60 per cent disapprove of his performance, particularly over high prices exacerbated by his now eight-month-long war against Iran.",
+   "source": "CA13"
   },
   {
    "no": 3,
    "section": "Vocabulary",
-   "question": "The word 'surveillance' most nearly means:",
+   "question": "What does 'suppress' mean?",
    "options": {
-    "A": "Close observation by police or security services",
-    "B": "A bank loan",
-    "C": "A public celebration",
-    "D": "A weather report"
+    "A": "To put an end to something by force; to hold back",
+    "B": "To agree to something, especially after consideration",
+    "C": "The set of basic laws by which a country is governed.",
+    "D": "Making sure that a law, rule or decision is followed."
    },
    "correct": "A",
-   "explanation": "Surveillance is close observation of a person, place or situation, especially by police or security services.",
-   "source": "CA02"
+   "explanation": "'suppress' means: To put an end to something by force; to hold back E.g. He alleged that they helped plan, facilitate and implement a state policy to suppress the movement.",
+   "source": "CA10"
   },
   {
    "no": 4,
    "section": "Vocabulary",
-   "question": "The word 'embezzlement' most nearly means:",
+   "question": "What does 'assent' mean?",
    "options": {
-    "A": "Borrowing from a bank",
-    "B": "Donating money",
-    "C": "Stealing money you are responsible for managing",
-    "D": "Paying tax on time"
+    "A": "The act of leaving a job or position, usually by telling your employer formally.",
+    "B": "The organisation of different parts or people so they work well together.",
+    "C": "To agree to something, especially after consideration",
+    "D": "A state of not knowing what will happen, or of doubting something."
    },
    "correct": "C",
-   "explanation": "Embezzlement is the crime of stealing money that you are responsible for managing.",
-   "source": "CA08"
+   "explanation": "'assent' means: To agree to something, especially after consideration E.g. Once passed by Parliament and assented to by the President, it will turn into an act.",
+   "source": "CA11"
   },
   {
    "no": 5,
    "section": "Vocabulary",
-   "question": "The word 'absconding' most nearly means:",
+   "question": "What does 'prosecutor' mean?",
    "options": {
-    "A": "Working in an office",
-    "B": "Having secretly left to escape arrest",
-    "C": "Sitting in jail",
-    "D": "Appearing in court"
+    "A": "The act of leaving a job or position, usually by telling your employer formally.",
+    "B": "A lawyer who brings a criminal case against someone.",
+    "C": "The organisation of different parts or people so they work well together.",
+    "D": "A state of not knowing what will happen, or of doubting something."
    },
    "correct": "B",
-   "explanation": "Absconding means having secretly left a place to escape arrest or the law.",
-   "source": "CA10"
+   "explanation": "'prosecutor' means: A lawyer who brings a criminal case against someone. E.g. However, he viewed the High Court’s decision to summon International Crimes Tribunal (ICT) Prosecutor Tanvir Hassan Zoha and the head of the task force as a positive development.",
+   "source": "CA09"
   },
   {
    "no": 6,
    "section": "Vocabulary",
-   "question": "The word 'crackdown' most nearly means:",
+   "question": "What does 'tribunal' mean?",
    "options": {
-    "A": "A school holiday",
-    "B": "Severe action to restrict or punish an activity",
-    "C": "A peaceful protest",
-    "D": "A trade agreement"
+    "A": "The act of leaving a job or position, usually by telling your employer formally.",
+    "B": "A special court that settles disputes or tries particular cases.",
+    "C": "The organisation of different parts or people so they work well together.",
+    "D": "A state of not knowing what will happen, or of doubting something."
    },
    "correct": "B",
-   "explanation": "A crackdown is severe action taken to restrict or punish an activity, group or movement.",
-   "source": "CA10"
+   "explanation": "'tribunal' means: A special court that settles disputes or tries particular cases. E.g. However, he viewed the High Court’s decision to summon International Crimes Tribunal (ICT) Prosecutor Tanvir Hassan Zoha and the head of the task force as a positive development.",
+   "source": "CA09"
   },
   {
    "no": 7,
    "section": "Vocabulary",
-   "question": "The word 'supplementary' most nearly means:",
+   "question": "What does 'undermine' mean?",
    "options": {
-    "A": "Provided in addition to complete something",
-    "B": "Cancelled or removed",
-    "C": "The main or original thing",
-    "D": "Forbidden by law"
+    "A": "To weaken something gradually.",
+    "B": "A state of protest and disorder in a society.",
+    "C": "Dishonest use of power for personal gain.",
+    "D": "Talks aimed at reaching an agreement."
    },
    "correct": "A",
-   "explanation": "Supplementary means provided in addition to something else to improve or complete it.",
-   "source": "CA04"
+   "explanation": "'undermine' means: To weaken something gradually. E.g. However, they warned that rising production costs, fuel shortages, banking difficulties and industrial unrest could undermine growth, particularly as several major non-garment sectors recorded declines.",
+   "source": "CA03"
   },
   {
    "no": 8,
    "section": "Vocabulary",
-   "question": "The word 'vacant' most nearly means:",
+   "question": "What does 'escalate' mean?",
    "options": {
-    "A": "Under repair",
-    "B": "Fully occupied",
-    "C": "Not filled or occupied",
-    "D": "Very expensive"
+    "A": "The act of leaving a job or position, usually by telling your employer formally.",
+    "B": "The organisation of different parts or people so they work well together.",
+    "C": "To become more intense or serious; to increase rapidly.",
+    "D": "A state of not knowing what will happen, or of doubting something."
    },
    "correct": "C",
-   "explanation": "Vacant means not filled or occupied; empty.",
-   "source": "CA04"
+   "explanation": "'escalate' means: To become more intense or serious; to increase rapidly. E.g. Tension escalated as protesters attempted twice to block the Nabinagar-Chandra highway in the Kabirpur area, disrupting traffic.",
+   "source": "CA01"
   },
   {
    "no": 9,
    "section": "Vocabulary",
-   "question": "The word 'hike' (in 'price hike') most nearly means:",
+   "question": "What does 'coordination' mean?",
    "options": {
-    "A": "A sudden fall in price",
-    "B": "A bank holiday",
-    "C": "A type of tax",
-    "D": "A sudden, usually large, increase in price"
+    "A": "The act of leaving a job or position, usually by telling your employer formally.",
+    "B": "Highest in rank, power or authority.",
+    "C": "To choose someone for a job.",
+    "D": "The organisation of different parts or people so they work well together."
    },
    "correct": "D",
-   "explanation": "A hike is a sudden, usually large, increase in something, especially a price.",
-   "source": "CA05"
+   "explanation": "'coordination' means: The organisation of different parts or people so they work well together. E.g. Prof Syed Akhtaruzzaman, chairman of the Dhaka Education Board and head of the Bangladesh Inter-Education Board Coordination Committee, confirmed the schedule to The Daily Star today.",
+   "source": "CA04"
   },
   {
    "no": 10,
    "section": "Vocabulary",
-   "question": "A 'regulator' is:",
+   "question": "What does 'corruption' mean?",
    "options": {
-    "A": "A trade union",
-    "B": "A type of bank account",
-    "C": "A person who pays tax",
-    "D": "An organisation that controls an industry by setting rules"
+    "A": "The act of leaving a job or position, usually by telling your employer formally.",
+    "B": "The organisation of different parts or people so they work well together.",
+    "C": "A state of not knowing what will happen, or of doubting something.",
+    "D": "Dishonest use of power for personal gain."
    },
    "correct": "D",
-   "explanation": "A regulator is an organisation that controls an industry or activity by setting rules.",
-   "source": "CA05"
+   "explanation": "'corruption' means: Dishonest use of power for personal gain. E.g. Anti-Corruption Commission (ACC) has approved three cases against ousted prime minister Sheikh Hasina's adviser Salman F Rahman, his son Ahmed Shayan Fazlur Rahman and 35 others over the alleged embezzlement and laundering of Tk 1,121.49 crore obtained from Janata Bank through fake import and export transactions.",
+   "source": "CA08"
   },
   {
    "no": 11,
