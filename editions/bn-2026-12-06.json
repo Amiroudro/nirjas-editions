@@ -1,928 +1,928 @@
 {
-  "edition_date": "2026-12-06",
-  "status": "published",
-  "language": "bn",
-  "english_fallback_allowed": false,
-  "note": "Bengali overlay rendered from the v2 engine's Bangla fact lines (fact_lines) and sanitised v2 questions. Figures, dates, names and money are rendered in authentic Bengali: Bangla digits, Bangla month names, Taka as টাকা/কোটি/লাখ, and Bengali transliterations of proper nouns. Source publication names stay as in English. English fallback is disabled for this overlay (english_fallback_allowed is false).",
-  "stories": {
-    "CA01": {
-      "headline": "১৯ মনোনয়ন পেয়ে ক্রিটিকস চয়েস অ্যাওয়ার্ডসের রেকর্ড ভেঙেছে 'দ্য ওডিসি'",
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/05/screenshot_2026-12-05_132632.png",
-      "summary": "১৯টি মনোনয়ন রয়েছে। ১৮টি মনোনয়ন রয়েছে। ১১টি মনোনয়ন রয়েছে। ১০টি মনোনয়ন রয়েছে।",
-      "why_it_matters": "বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।",
-      "exam_facts": "১৯টি মনোনয়ন রয়েছে। ১৮টি মনোনয়ন রয়েছে। ১১টি মনোনয়ন রয়েছে। ১০টি মনোনয়ন রয়েছে।",
-      "key_people": "",
-      "figures": "১৯; ১৯; ১৮; ১১; ১০",
-      "one_liner": "১৯টি মনোনয়ন রয়েছে। ১৮টি মনোনয়ন রয়েছে।",
-      "key_facts": [
-        {
-          "label": "কতটি মনোনয়ন?",
-          "value": "১৯",
-          "original": "১৯টি মনোনয়ন রয়েছে।"
-        }
-      ],
-      "what_happened": [
-        "১৯টি মনোনয়ন রয়েছে।",
-        "১৮টি মনোনয়ন রয়েছে।",
-        "১১টি মনোনয়ন রয়েছে।",
-        "১০টি মনোনয়ন রয়েছে।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।"
-        },
-        {
-          "q": "'The Odyssey' breaks Critics Choice Awards record with ______ nominations — Which number goes in the blank?",
-          "a": "১৯"
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "______টি মনোনয়ন রয়েছে।",
-          "answer": "১৯"
-        },
-        {
-          "cloze": "______টি মনোনয়ন রয়েছে।",
-          "answer": "১৮"
-        }
-      ],
-      "keywords": [
-        "odyssey",
-        "breaks",
-        "critics",
-        "choice",
-        "awards"
-      ],
-      "detail": "১৯টি মনোনয়ন রয়েছে। ১৮টি মনোনয়ন রয়েছে। ১১টি মনোনয়ন রয়েছে। ১০টি মনোনয়ন রয়েছে।"
-    },
-    "CA02": {
-      "headline": "৪০০ মিটার মেডলিতে বিশ্বরেকর্ড ভেঙেছেন মার্শাঁ, ৫০ মিটার ফ্রিস্টাইলে দুবার রেকর্ড ভেঙেছেন ডগলাস",
-      "image_url": "",
-      "summary": "পাঁচবারের অলিম্পিক পদকজয়ী ২২.৬৯ সেকেন্ড সময় নিয়েছে।",
-      "why_it_matters": "বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।",
-      "exam_facts": "পাঁচবারের অলিম্পিক পদকজয়ী ২২.৬৯ সেকেন্ড সময় নিয়েছে।",
-      "key_people": "",
-      "figures": "৪০০; ২০০; ৪০০; ৫০; ২২.৬৯",
-      "one_liner": "৪০০ মিটার মেডলিতে বিশ্বরেকর্ড ভেঙেছেন মার্শাঁ, ৫০ মিটার ফ্রিস্টাইলে দুবার রেকর্ড ভেঙেছেন ডগলাস। পাঁচবারের অলিম্পিক পদকজয়ী ২২.৬৯ সেকেন্ড সময় নিয়েছে।",
-      "key_facts": [
-        {
-          "label": "পাঁচবারের অলিম্পিক পদকজয়ীর সময় কত?",
-          "value": "২২.৬৯",
-          "original": "পাঁচবারের অলিম্পিক পদকজয়ী ২২.৬৯ সেকেন্ড সময় নিয়েছে।"
-        }
-      ],
-      "what_happened": [
-        "পাঁচবারের অলিম্পিক পদকজয়ী ২২.৬৯ সেকেন্ড সময় নিয়েছে।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।"
-        },
-        {
-          "q": "European Aquatics Championships - Paris Aquatic Centre, Paris, France - আগস্ট ১৫, ২০২৬ France's Leon Marchand in action during the Men's ______m Butterfly Final REUTERS/Gonzalo Fuentes — Which number goes in the blank?",
-          "a": "২০০ metres"
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "পাঁচবারের অলিম্পিক পদকজয়ী ______ সেকেন্ড সময় নিয়েছে।",
-          "answer": "২২.৬৯"
-        }
-      ],
-      "keywords": [
-        "marchand",
-        "smashes",
-        "৪০০m",
-        "medley",
-        "world"
-      ],
-      "detail": "পাঁচবারের অলিম্পিক পদকজয়ী ২২.৬৯ সেকেন্ড সময় নিয়েছে।"
-    },
-    "CA03": {
-      "headline": "রপ্তানি বাড়াতে ৫ দফা পরিকল্পনা দিয়েছেন বৈশ্বিক ক্রেতারা",
-      "image_url": "",
-      "summary": "পোশাকশ্রমিকদের সর্বনিম্ন মাসিক মজুরি ৪,৫০০ টাকায় দাঁড়িয়েছে।",
-      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "পোশাকশ্রমিকদের সর্বনিম্ন মাসিক মজুরি ৪,৫০০ টাকায় দাঁড়িয়েছে।",
-      "key_people": "",
-      "figures": "৪,৫০০ টাকা",
-      "one_liner": "রপ্তানি বাড়াতে ৫ দফা পরিকল্পনা দিয়েছেন বৈশ্বিক ক্রেতারা। পোশাকশ্রমিকদের সর্বনিম্ন মাসিক মজুরি ৪,৫০০ টাকায় দাঁড়িয়েছে।",
-      "key_facts": [
-        {
-          "label": "পোশাকশ্রমিকদের সর্বনিম্ন মাসিক মজুরি কত?",
-          "value": "৪,৫০০ টাকা",
-          "original": "পোশাকশ্রমিকদের সর্বনিম্ন মাসিক মজুরি ৪,৫০০ টাকায় দাঁড়িয়েছে।"
-        }
-      ],
-      "what_happened": [
-        "পোশাকশ্রমিকদের সর্বনিম্ন মাসিক মজুরি ৪,৫০০ টাকায় দাঁড়িয়েছে।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
-        },
-        {
-          "q": "The minimum monthly wage for garment workers was raised by টাকা ______ to টাকা ১৭,০০০, from টাকা ১২,৫০০ set three years ago. — Which number goes in the blank?",
-          "a": "৪,৫০০"
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "পোশাকশ্রমিকদের সর্বনিম্ন মাসিক মজুরি ______য় দাঁড়িয়েছে।",
-          "answer": "৪,৫০০ টাকা"
-        }
-      ],
-      "keywords": [
-        "global",
-        "buyers",
-        "offer",
-        "point",
-        "plan"
-      ],
-      "detail": "পোশাকশ্রমিকদের সর্বনিম্ন মাসিক মজুরি ৪,৫০০ টাকায় দাঁড়িয়েছে।"
-    },
-    "CA04": {
-      "headline": "৮,৫৫৬ কোটি টাকার চট্টগ্রাম-কক্সবাজার মহাসড়ক প্রকল্পে ২ বছর পর পরামর্শক নিয়োগ দেওয়া হয়েছে",
-      "image_url": "",
-      "summary": "৮,৫৫৬ কোটি টাকার চট্টগ্রাম-কক্সবাজার মহাসড়ক প্রকল্পে ২ বছর পর পরামর্শক নিয়োগ দেওয়া হয়েছে।",
-      "why_it_matters": "পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে।",
-      "exam_facts": "৮,৫৫৬ কোটি টাকার চট্টগ্রাম-কক্সবাজার মহাসড়ক প্রকল্পে ২ বছর পর পরামর্শক নিয়োগ দেওয়া হয়েছে।",
-      "key_people": "",
-      "figures": "২",
-      "one_liner": "৮,৫৫৬ কোটি টাকার চট্টগ্রাম-কক্সবাজার মহাসড়ক প্রকল্পে ২ বছর পর পরামর্শক নিয়োগ দেওয়া হয়েছে।",
-      "key_facts": [
-        {
-          "label": "এটি কবে প্রকাশিত হয়েছে?",
-          "value": "৫ ডিসেম্বর ২০২৬",
-          "original": "৮,৫৫৬ কোটি টাকার চট্টগ্রাম-কক্সবাজার মহাসড়ক প্রকল্পে ২ বছর পর পরামর্শক নিয়োগ দেওয়া হয়েছে।"
-        }
-      ],
-      "what_happened": [
-        "৮,৫৫৬ কোটি টাকার চট্টগ্রাম-কক্সবাজার মহাসড়ক প্রকল্পে ২ বছর পর পরামর্শক নিয়োগ দেওয়া হয়েছে।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে।"
-        },
-        {
-          "q": "Approved by the Executive Committee of the National Economic Council (Ecnec) on, the project কী (৩১ অক্টোবর ২০২৩ অনুযায়ী)?",
-          "a": "Approved by the Executive Committee of the National Economic Council (Ecnec) on ৩১ অক্টোবর ২০২৩, the project gained fresh momentum following the appointment of a Japanese-led consultancy consortium in জানুয়ারি this year."
-        }
-      ],
-      "recall_cards": [],
-      "keywords": [
-        "consultant",
-        "appointed",
-        "years",
-        "৫৫৬cr",
-        "chattogram"
-      ],
-      "detail": "৮,৫৫৬ কোটি টাকার চট্টগ্রাম-কক্সবাজার মহাসড়ক প্রকল্পে ২ বছর পর পরামর্শক নিয়োগ দেওয়া হয়েছে।"
-    },
-    "CA05": {
-      "headline": "কিশোরগঞ্জ-৩ উপনির্বাচনে সুমনকে মনোনয়ন দিয়েছে বিএনপি",
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/04/sumon_bnp.jpg",
-      "summary": "কিশোরগঞ্জ-৩ উপনির্বাচনে সুমনকে মনোনয়ন দিয়েছে বিএনপি।",
-      "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
-      "exam_facts": "কিশোরগঞ্জ-৩ উপনির্বাচনে সুমনকে মনোনয়ন দিয়েছে বিএনপি।",
-      "key_people": "",
-      "figures": "৩",
-      "one_liner": "কিশোরগঞ্জ-৩ উপনির্বাচনে সুমনকে মনোনয়ন দিয়েছে বিএনপি।",
-      "key_facts": [
-        {
-          "label": "এটি কবে প্রকাশিত হয়েছে?",
-          "value": "৪ ডিসেম্বর ২০২৬",
-          "original": "কিশোরগঞ্জ-৩ উপনির্বাচনে সুমনকে মনোনয়ন দিয়েছে বিএনপি।"
-        }
-      ],
-      "what_happened": [
-        "কিশোরগঞ্জ-৩ উপনির্বাচনে সুমনকে মনোনয়ন দিয়েছে বিএনপি।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।"
-        },
-        {
-          "q": "According to the Election Commission's schedule, is the deadline for submitting nomination papers to কী (৬ ডিসেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "According to the Election Commission's schedule, ৬ ডিসেম্বর is the deadline for submitting nomination papers to the returning officer."
-        }
-      ],
-      "recall_cards": [],
-      "keywords": [
-        "picks",
-        "sumon",
-        "kishoreganj",
-        "election"
-      ],
-      "detail": "কিশোরগঞ্জ-৩ উপনির্বাচনে সুমনকে মনোনয়ন দিয়েছে বিএনপি।"
-    },
-    "CA06": {
-      "headline": "তিন দশক পরও শিল্পের সঙ্গে সম্পর্ক গড়তে হিমশিম খাচ্ছে শাবিপ্রবি",
-      "image_url": "",
-      "summary": "৯,৪০০ জন শিক্ষার্থী রয়েছে।",
-      "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
-      "exam_facts": "৯,৪০০ জন শিক্ষার্থী রয়েছে।",
-      "key_people": "",
-      "figures": "৬; ১,৬৪৩; ৯,৪০০; ৭৫ শতাংশ",
-      "one_liner": "তিন দশক পরও শিল্পের সঙ্গে সম্পর্ক গড়তে হিমশিম খাচ্ছে শাবিপ্রবি। ৯,৪০০ জন শিক্ষার্থী রয়েছে।",
-      "key_facts": [
-        {
-          "label": "কতজন শিক্ষার্থী?",
-          "value": "৯,৪০০",
-          "original": "৯,৪০০ জন শিক্ষার্থী রয়েছে।"
-        }
-      ],
-      "what_happened": [
-        "৯,৪০০ জন শিক্ষার্থী রয়েছে।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
-        },
-        {
-          "q": "On ______ ৭, ৮ and ১৭ নভেম্বর, this correspondent spoke to the heads of ২৭ departments and two institutes at the university, as well as researchers and teachers. — Which number goes in the blank?",
-          "a": "৬"
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "______ জন শিক্ষার্থী রয়েছে।",
-          "answer": "৯,৪০০"
-        }
-      ],
-      "keywords": [
-        "sust",
-        "struggles",
-        "build",
-        "industry",
-        "links"
-      ],
-      "detail": "৯,৪০০ জন শিক্ষার্থী রয়েছে।"
-    },
-    "CA07": {
-      "headline": "ভারতের অলিম্পিক প্রধান হিসেবে দায়িত্ব নিয়েছেন গগন নারাং",
-      "image_url": "",
-      "summary": "তিনি ২০২৪ সালের প্যারিস অলিম্পিকে ভারতের শেফ দ্য মিশনও ছিলেন।",
-      "why_it_matters": "প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।",
-      "exam_facts": "তিনি ২০২৪ সালের প্যারিস অলিম্পিকে ভারতের শেফ দ্য মিশনও ছিলেন।",
-      "key_people": "",
-      "figures": "৪৩; ২০৩৬; ২০২৪",
-      "one_liner": "তিনি ২০২৪ সালের প্যারিস অলিম্পিকে ভারতের শেফ দ্য মিশনও ছিলেন।",
-      "key_facts": [
-        {
-          "label": "এটি কবে প্রকাশিত হয়েছে?",
-          "value": "৫ ডিসেম্বর ২০২৬",
-          "original": "তিনি ২০২৪ সালের প্যারিস অলিম্পিকে ভারতের শেফ দ্য মিশনও ছিলেন।"
-        }
-      ],
-      "what_happened": [
-        "তিনি ২০২৪ সালের প্যারিস অলিম্পিকে ভারতের শেফ দ্য মিশনও ছিলেন।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।"
-        },
-        {
-          "q": "Milano Cortina ২০২৬ Olympics - Figure Skating - Pair Skating - Short Program - কী (১৫ ফেব্রুয়ারি ২০২৬ অনুযায়ী)?",
-          "a": "Milano Cortina ২০২৬ Olympics - Figure Skating - Pair Skating - Short Program - Milano Ice Skating Arena, Milan, Italy - ফেব্রুয়ারি ১৫, ২০২৬."
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "তিনি ______ সালের প্যারিস অলিম্পিকে ভারতের শেফ দ্য মিশনও ছিলেন।",
-          "answer": "২০২৪"
-        }
-      ],
-      "keywords": [
-        "gagan",
-        "narang",
-        "takes",
-        "charge",
-        "india"
-      ],
-      "detail": "তিনি ২০২৪ সালের প্যারিস অলিম্পিকে ভারতের শেফ দ্য মিশনও ছিলেন।"
-    },
-    "CA08": {
-      "headline": "কিশোরগঞ্জ-৩ উপনির্বাচনে সাইফুল ইসলামকে মনোনয়ন দিয়েছে বিএনপি",
-      "image_url": "",
-      "summary": "কিশোরগঞ্জ-৩ উপনির্বাচনে সাইফুল ইসলামকে মনোনয়ন দিয়েছে বিএনপি।",
-      "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
-      "exam_facts": "কিশোরগঞ্জ-৩ উপনির্বাচনে সাইফুল ইসলামকে মনোনয়ন দিয়েছে বিএনপি।",
-      "key_people": "",
-      "figures": "৩",
-      "one_liner": "কিশোরগঞ্জ-৩ উপনির্বাচনে সাইফুল ইসলামকে মনোনয়ন দিয়েছে বিএনপি।",
-      "key_facts": [
-        {
-          "label": "এটি কবে প্রকাশিত হয়েছে?",
-          "value": "৪ ডিসেম্বর ২০২৬",
-          "original": "কিশোরগঞ্জ-৩ উপনির্বাচনে সাইফুল ইসলামকে মনোনয়ন দিয়েছে বিএনপি।"
-        }
-      ],
-      "what_happened": [
-        "কিশোরগঞ্জ-৩ উপনির্বাচনে সাইফুল ইসলামকে মনোনয়ন দিয়েছে বিএনপি।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।"
-        },
-        {
-          "q": "Under the Election Commission schedule, nomination papers must be filed by কী (৬ ডিসেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "Under the Election Commission schedule, nomination papers must be filed by ডিসেম্বর ৬."
-        }
-      ],
-      "recall_cards": [],
-      "keywords": [
-        "picks",
-        "saiful",
-        "islam",
-        "kishoreganj",
-        "polls"
-      ],
-      "detail": "কিশোরগঞ্জ-৩ উপনির্বাচনে সাইফুল ইসলামকে মনোনয়ন দিয়েছে বিএনপি।"
-    },
-    "CA09": {
-      "headline": "ভূমি রেকর্ড ৩.৬২ মিলিয়ন",
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/05/helal_ctg.jpg",
-      "summary": "ভূমি রেকর্ড ৩.৬২ মিলিয়নে দাঁড়িয়েছে। ভূমি মন্ত্রণালয় ৮৫.২ মিলিয়ন ভূমি রেকর্ড ডিজিটালাইজ করার চুক্তি স্বাক্ষর করেছে। হোল্ডিং রেকর্ড ২.০১ মিলিয়নে দাঁড়িয়েছে।",
-      "why_it_matters": "আন্তর্জাতিক সংস্থার সিদ্ধান্ত বাংলাদেশের অর্থনীতি ও কূটনীতির সঙ্গে যুক্ত বলে পরীক্ষায় আসে।",
-      "exam_facts": "ভূমি রেকর্ড ৩.৬২ মিলিয়নে দাঁড়িয়েছে। ভূমি মন্ত্রণালয় ৮৫.২ মিলিয়ন ভূমি রেকর্ড ডিজিটালাইজ করার চুক্তি স্বাক্ষর করেছে। হোল্ডিং রেকর্ড ২.০১ মিলিয়নে দাঁড়িয়েছে।",
-      "key_people": "",
-      "figures": "৩.৬২ মিলিয়ন; ৮৫.২ মিলিয়ন; ৩.৬২ মিলিয়ন; ২.০১ মিলিয়ন",
-      "one_liner": "ভূমি রেকর্ড ৩.৬২ মিলিয়নে দাঁড়িয়েছে। ভূমি মন্ত্রণালয় ৮৫.২ মিলিয়ন ভূমি রেকর্ড ডিজিটালাইজ করার চুক্তি স্বাক্ষর করেছে।",
-      "key_facts": [
-        {
-          "label": "ভূমি রেকর্ড কতটি?",
-          "value": "৩.৬২ মিলিয়ন",
-          "original": "ভূমি রেকর্ড ৩.৬২ মিলিয়নে দাঁড়িয়েছে।"
-        },
-        {
-          "label": "হোল্ডিং রেকর্ড কতটি?",
-          "value": "প্রায় ২.০১ মিলিয়ন",
-          "original": "হোল্ডিং রেকর্ড ২.০১ মিলিয়নে দাঁড়িয়েছে।"
-        }
-      ],
-      "what_happened": [
-        "ভূমি রেকর্ড ৩.৬২ মিলিয়নে দাঁড়িয়েছে।",
-        "ভূমি মন্ত্রণালয় ৮৫.২ মিলিয়ন ভূমি রেকর্ড ডিজিটালাইজ করার চুক্তি স্বাক্ষর করেছে।",
-        "হোল্ডিং রেকর্ড ২.০১ মিলিয়নে দাঁড়িয়েছে।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] আন্তর্জাতিক সংস্থার সিদ্ধান্ত বাংলাদেশের অর্থনীতি ও কূটনীতির সঙ্গে যুক্ত বলে পরীক্ষায় আসে।"
-        },
-        {
-          "q": "initiative was formally launched at an inception workshop at the Primary Teachers Training Institute কী (৫ ডিসেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "The initiative was formally launched at an inception workshop at the Primary Teachers Training Institute in Chattogram today (৫ ডিসেম্বর), jointly organised by the ministry's Land Management Automation Project, the Chattogram district administration and UNDP."
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "ভূমি রেকর্ড ______ে দাঁড়িয়েছে।",
-          "answer": "৩.৬২ মিলিয়ন"
-        },
-        {
-          "cloze": "ভূমি মন্ত্রণালয় ______ ভূমি রেকর্ড ডিজিটালাইজ করার চুক্তি স্বাক্ষর করেছে।",
-          "answer": "৮৫.২ মিলিয়ন"
-        }
-      ],
-      "keywords": [
-        "digitisation",
-        "land",
-        "records",
-        "begins",
-        "chattogram"
-      ],
-      "detail": "ভূমি রেকর্ড ৩.৬২ মিলিয়নে দাঁড়িয়েছে। ভূমি মন্ত্রণালয় ৮৫.২ মিলিয়ন ভূমি রেকর্ড ডিজিটালাইজ করার চুক্তি স্বাক্ষর করেছে। হোল্ডিং রেকর্ড ২.০১ মিলিয়নে দাঁড়িয়েছে।"
-    },
-    "CA10": {
-      "headline": "নারী ১০",
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/05/prime_minister_jamuna_bridge.jpeg",
-      "summary": "১০ জন নারী রয়েছে। ৯,০০০ জন শ্রমিক রয়েছে। ৪০টি বন্ধ কল রয়েছে। বিতরণ ফ্যামিলি কার্ড শুরু হয়েছে।",
-      "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
-      "exam_facts": "১০ জন নারী রয়েছে। ৯,০০০ জন শ্রমিক রয়েছে। ৪০টি বন্ধ কল রয়েছে। বিতরণ ফ্যামিলি কার্ড শুরু হয়েছে।",
-      "key_people": "",
-      "figures": "১০; ৯,০০০; ৪০; ১৫০,০০০",
-      "one_liner": "১০ জন নারী রয়েছে। ৯,০০০ জন শ্রমিক রয়েছে।",
-      "key_facts": [
-        {
-          "label": "কতজন নারী?",
-          "value": "১০",
-          "original": "১০ জন নারী রয়েছে।"
-        },
-        {
-          "label": "কতটি বন্ধ কল?",
-          "value": "৪০",
-          "original": "৪০টি বন্ধ কল রয়েছে।"
-        }
-      ],
-      "what_happened": [
-        "১০ জন নারী রয়েছে।",
-        "৯,০০০ জন শ্রমিক রয়েছে।",
-        "৪০টি বন্ধ কল রয়েছে।",
-        "বিতরণ ফ্যামিলি কার্ড শুরু হয়েছে।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।"
-        },
-        {
-          "q": "Prime Minister Tarique Rahman ( ) said the proposed second Jamuna Bridge would be কী (৫ ডিসেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "Prime Minister Tarique Rahman today (৫ ডিসেম্বর) said the proposed second Jamuna Bridge would be planned with priority given to the eight districts of Rangpur division to ensure people in the region benefit from the project."
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "______ জন নারী রয়েছে।",
-          "answer": "১০"
-        },
-        {
-          "cloze": "______ জন শ্রমিক রয়েছে।",
-          "answer": "৯,০০০"
-        }
-      ],
-      "keywords": [
-        "announces",
-        "second",
-        "jamuna",
-        "bridge",
-        "benefit"
-      ],
-      "detail": "১০ জন নারী রয়েছে। ৯,০০০ জন শ্রমিক রয়েছে। ৪০টি বন্ধ কল রয়েছে। বিতরণ ফ্যামিলি কার্ড শুরু হয়েছে।"
-    },
-    "CA11": {
-      "headline": "একদিনের সফরে বগুড়া ও গাইবান্ধার উদ্দেশে রওনা হয়েছেন প্রধানমন্ত্রী",
-      "image_url": "",
-      "summary": "একদিনের সফরে বগুড়া ও গাইবান্ধার উদ্দেশে রওনা হয়েছেন প্রধানমন্ত্রী।",
-      "why_it_matters": "প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।",
-      "exam_facts": "একদিনের সফরে বগুড়া ও গাইবান্ধার উদ্দেশে রওনা হয়েছেন প্রধানমন্ত্রী।",
-      "key_people": "",
-      "figures": "৮",
-      "one_liner": "একদিনের সফরে বগুড়া ও গাইবান্ধার উদ্দেশে রওনা হয়েছেন প্রধানমন্ত্রী।",
-      "key_facts": [
-        {
-          "label": "এটি কবে প্রকাশিত হয়েছে?",
-          "value": "৫ ডিসেম্বর ২০২৬",
-          "original": "একদিনের সফরে বগুড়া ও গাইবান্ধার উদ্দেশে রওনা হয়েছেন প্রধানমন্ত্রী।"
-        }
-      ],
-      "what_happened": [
-        "একদিনের সফরে বগুড়া ও গাইবান্ধার উদ্দেশে রওনা হয়েছেন প্রধানমন্ত্রী।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।"
-        },
-        {
-          "q": "PM leaves for Bogura, Gaibandha on daylong visit কী (৫ ডিসেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "PM leaves for Bogura, Gaibandha on daylong visit"
-        }
-      ],
-      "recall_cards": [],
-      "keywords": [
-        "leaves",
-        "bogura",
-        "gaibandha",
-        "daylong",
-        "visit"
-      ],
-      "detail": "একদিনের সফরে বগুড়া ও গাইবান্ধার উদ্দেশে রওনা হয়েছেন প্রধানমন্ত্রী।"
-    },
-    "CA12": {
-      "headline": "রাশিয়ার সারভ পারমাণবিক অস্ত্র গবেষণা কেন্দ্র কী, যেখানে পাঁচ কর্মী নিহত হয়েছেন?",
-      "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/04/d1c5b040-efbc-11f1-a716-1bf9cf1a0445.jpg.jpg",
-      "summary": "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ ৪০০ কিলোমিটারে দাঁড়িয়েছে। আগে আরজামাস-১৬ নামে পরিচিত এই গোপন কেন্দ্রটি সোভিয়েত ইউনিয়নের প্রথম পারমাণবিক বোমা তৈরি করেছিল এবং এখনও রাশিয়ার দুটি প্রধান পারমাণবিক অস্ত্র গবেষণাগারের একটি।",
-      "why_it_matters": "বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।",
-      "exam_facts": "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ ৪০০ কিলোমিটারে দাঁড়িয়েছে। আগে আরজামাস-১৬ নামে পরিচিত এই গোপন কেন্দ্রটি সোভিয়েত ইউনিয়নের প্রথম পারমাণবিক বোমা তৈরি করেছিল এবং এখনও রাশিয়ার দুটি প্রধান পারমাণবিক অস্ত্র গবেষণাগারের একটি।",
-      "key_people": "",
-      "figures": "৪০০ কিলোমিটার",
-      "one_liner": "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ ৪০০ কিলোমিটারে দাঁড়িয়েছে। আগে আরজামাস-১৬ নামে পরিচিত এই গোপন কেন্দ্রটি সোভিয়েত ইউনিয়নের প্রথম পারমাণবিক বোমা তৈরি করেছিল এবং এখনও রাশিয়ার দুটি প্রধান পারমাণবিক অস্ত্র গবেষণাগারের একটি।",
-      "key_facts": [
-        {
-          "label": "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ কত দূরে?",
-          "value": "প্রায় ৪০০ কিলোমিটার",
-          "original": "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ ৪০০ কিলোমিটারে দাঁড়িয়েছে।"
-        }
-      ],
-      "what_happened": [
-        "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ ৪০০ কিলোমিটারে দাঁড়িয়েছে।",
-        "আগে আরজামাস-১৬ নামে পরিচিত এই গোপন কেন্দ্রটি সোভিয়েত ইউনিয়নের প্রথম পারমাণবিক বোমা তৈরি করেছিল এবং এখনও রাশিয়ার দুটি প্রধান পারমাণবিক অস্ত্র গবেষণাগারের একটি।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।"
-        },
-        {
-          "q": "Formerly known as Arzamas-১৬, the secretive facility developed the Soviet Union's first atomic bomb কী (৪ ডিসেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "Formerly known as Arzamas-১৬, the secretive facility developed the Soviet Union's first atomic bomb and remains one of Russia's two principal nuclear weapons laboratories."
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ ______ে দাঁড়িয়েছে।",
-          "answer": "৪০০ কিলোমিটার"
-        }
-      ],
-      "keywords": [
-        "russia's",
-        "sarov",
-        "nuclear",
-        "weapons",
-        "research"
-      ],
-      "detail": "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ ৪০০ কিলোমিটারে দাঁড়িয়েছে। আগে আরজামাস-১৬ নামে পরিচিত এই গোপন কেন্দ্রটি সোভিয়েত ইউনিয়নের প্রথম পারমাণবিক বোমা তৈরি করেছিল এবং এখনও রাশিয়ার দুটি প্রধান পারমাণবিক অস্ত্র গবেষণাগারের একটি।"
-    },
-    "CA13": {
-      "headline": "নোবেল পুরস্কার না পাওয়ার সঙ্গে নোবেল চেয়ারের অপসারণকে যুক্ত করলেন ট্রাম্প",
-      "image_url": "",
-      "summary": "২০২৫ সালের বিজয়ী, ভেনেজুয়েলার বিরোধীদলীয় নেতা মারিয়া কোরিনা মাচাদো, ভেনেজুয়েলায় তাঁর প্রচেষ্টার জন্য যুক্তরাষ্ট্রের সমর্থন চেয়ে চলতি বছরের জানুয়ারিতে ট্রাম্পকে তাঁর নোবেল শান্তি পুরস্কারের স্বর্ণপদক দিয়েছিলেন।",
-      "why_it_matters": "পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে।",
-      "exam_facts": "২০২৫ সালের বিজয়ী, ভেনেজুয়েলার বিরোধীদলীয় নেতা মারিয়া কোরিনা মাচাদো, ভেনেজুয়েলায় তাঁর প্রচেষ্টার জন্য যুক্তরাষ্ট্রের সমর্থন চেয়ে চলতি বছরের জানুয়ারিতে ট্রাম্পকে তাঁর নোবেল শান্তি পুরস্কারের স্বর্ণপদক দিয়েছিলেন।",
-      "key_people": "",
-      "figures": "৮; ১৮৯৫",
-      "one_liner": "২০২৫ সালের বিজয়ী, ভেনেজুয়েলার বিরোধীদলীয় নেতা মারিয়া কোরিনা মাচাদো, ভেনেজুয়েলায় তাঁর প্রচেষ্টার জন্য যুক্তরাষ্ট্রের সমর্থন চেয়ে চলতি বছরের জানুয়ারিতে ট্রাম্পকে তাঁর নোবেল শান্তি পুরস্কারের স্বর্ণপদক দিয়েছিলেন।",
-      "key_facts": [
-        {
-          "label": "এটি কবে প্রকাশিত হয়েছে?",
-          "value": "৪ ডিসেম্বর ২০২৬",
-          "original": "২০২৫ সালের বিজয়ী, ভেনেজুয়েলার বিরোধীদলীয় নেতা মারিয়া কোরিনা মাচাদো, ভেনেজুয়েলায় তাঁর প্রচেষ্টার জন্য যুক্তরাষ্ট্রের সমর্থন চেয়ে চলতি বছরের জানুয়ারিতে ট্রাম্পকে তাঁর নোবেল শান্তি পুরস্কারের স্বর্ণপদক দিয়েছিলেন।"
-        }
-      ],
-      "what_happened": [
-        "২০২৫ সালের বিজয়ী, ভেনেজুয়েলার বিরোধীদলীয় নেতা মারিয়া কোরিনা মাচাদো, ভেনেজুয়েলায় তাঁর প্রচেষ্টার জন্য যুক্তরাষ্ট্রের সমর্থন চেয়ে চলতি বছরের জানুয়ারিতে ট্রাম্পকে তাঁর নোবেল শান্তি পুরস্কারের স্বর্ণপদক দিয়েছিলেন।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে।"
-        },
-        {
-          "q": "US President Donald Trump participates in a bilateral signing ceremony with Azerbaijani President Ilham কী (১ ডিসেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "US President Donald Trump participates in a bilateral signing ceremony with Azerbaijani President Ilham Aliyev at the White House in Washington, DC, US, ডিসেম্বর ১, ২০২৬."
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "______ সালের বিজয়ী, ভেনেজুয়েলার বিরোধীদলীয় নেতা মারিয়া কোরিনা মাচাদো, ভেনেজুয়েলায় তাঁর প্রচেষ্টার জন্য যুক্তরাষ্ট্রের সমর্থন চেয়ে চলতি বছরের জানুয়ারিতে ট্রাম্পকে তাঁর নোবেল শান্তি পুরস্কারের স্বর্ণপদক দিয়েছিলেন।",
-          "answer": "২০২৫"
-        }
-      ],
-      "keywords": [
-        "trump",
-        "links",
-        "nobel",
-        "chair's",
-        "ouster"
-      ],
-      "detail": "২০২৫ সালের বিজয়ী, ভেনেজুয়েলার বিরোধীদলীয় নেতা মারিয়া কোরিনা মাচাদো, ভেনেজুয়েলায় তাঁর প্রচেষ্টার জন্য যুক্তরাষ্ট্রের সমর্থন চেয়ে চলতি বছরের জানুয়ারিতে ট্রাম্পকে তাঁর নোবেল শান্তি পুরস্কারের স্বর্ণপদক দিয়েছিলেন।"
-    },
-    "CA14": {
-      "headline": "সাবেক এফই সম্পাদক শাহ হোসেন ইমামকে আজিমপুরে দাফন করা হয়েছে",
-      "image_url": "",
-      "summary": "সাবেক এফই সম্পাদক শাহ হোসেন ইমামকে আজিমপুরে দাফন করা হয়েছে।",
-      "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
-      "exam_facts": "সাবেক এফই সম্পাদক শাহ হোসেন ইমামকে আজিমপুরে দাফন করা হয়েছে।",
-      "key_people": "",
-      "figures": "২৫",
-      "one_liner": "সাবেক এফই সম্পাদক শাহ হোসেন ইমামকে আজিমপুরে দাফন করা হয়েছে।",
-      "key_facts": [
-        {
-          "label": "এটি কবে প্রকাশিত হয়েছে?",
-          "value": "৫ ডিসেম্বর ২০২৬",
-          "original": "সাবেক এফই সম্পাদক শাহ হোসেন ইমামকে আজিমপুরে দাফন করা হয়েছে।"
-        }
-      ],
-      "what_happened": [
-        "সাবেক এফই সম্পাদক শাহ হোসেন ইমামকে আজিমপুরে দাফন করা হয়েছে।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
-          "a": "[পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।"
-        },
-        {
-          "q": "He had been suffering from illness for some time and passed way at a কী (১ ডিসেম্বর ২০২৬ অনুযায়ী)?",
-          "a": "He had been suffering from illness for some time and passed way at a city hospital on Tuesday (১ ডিসেম্বর ২০২৬) night."
-        }
-      ],
-      "recall_cards": [],
-      "keywords": [
-        "former",
-        "editor",
-        "shah",
-        "husain",
-        "imam"
-      ],
-      "detail": "সাবেক এফই সম্পাদক শাহ হোসেন ইমামকে আজিমপুরে দাফন করা হয়েছে।"
-    },
-    "CA15": {
-      "headline": "মোংলার গতি ধরে রাখা",
-      "image_url": "",
-      "summary": "মোংলা বন্দর কর্তৃপক্ষের রাজস্ব, নিট মুনাফা ও পণ্য পরিচালনার ২০২৫-২৬ অর্থবছরের সংখ্যায় আমরা আনন্দিতভাবে অবাক হয়েছি।",
-      "why_it_matters": "মতামত: মোংলা বন্দর কর্তৃপক্ষের রাজস্ব, নিট মুনাফা ও পণ্য পরিচালনার ২০২৫-২৬ অর্থবছরের সংখ্যায় আমরা আনন্দিতভাবে অবাক হয়েছি।",
-      "exam_facts": "মোংলা বন্দর কর্তৃপক্ষের রাজস্ব, নিট মুনাফা ও পণ্য পরিচালনার ২০২৫-২৬ অর্থবছরের সংখ্যায় আমরা আনন্দিতভাবে অবাক হয়েছি।",
-      "key_people": "",
-      "figures": "প্রকাশিত ৪ ডিসেম্বর ২০২৬.",
-      "one_liner": "মোংলা বন্দর কর্তৃপক্ষের রাজস্ব, নিট মুনাফা ও পণ্য পরিচালনার ২০২৫-২৬ অর্থবছরের সংখ্যায় আমরা আনন্দিতভাবে অবাক হয়েছি।",
-      "key_facts": [
-        {
-          "label": "মতামতটি কোথায় প্রকাশিত হয়েছে?",
-          "value": "ঢাকা ট্রিবিউন",
-          "original": "মোংলা বন্দর কর্তৃপক্ষের রাজস্ব, নিট মুনাফা ও পণ্য পরিচালনার ২০২৫-২৬ অর্থবছরের সংখ্যায় আমরা আনন্দিতভাবে অবাক হয়েছি।"
-        }
-      ],
-      "what_happened": [
-        "মোংলা বন্দর কর্তৃপক্ষের রাজস্ব, নিট মুনাফা ও পণ্য পরিচালনার ২০২৫-২৬ অর্থবছরের সংখ্যায় আমরা আনন্দিতভাবে অবাক হয়েছি।"
-      ],
-      "exam_qa": [
-        {
-          "q": "এই সম্পাদকীয়টি কোন বিষয়ে?",
-          "a": "মোংলার গতি ধরে রাখা"
-        },
-        {
-          "q": "কোন প্রকাশনা এই সম্পাদকীয়টি প্রকাশ করেছে?",
-          "a": "Dhaka Tribune"
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "এই সম্পাদকীয়ের মূল বক্তব্য ______।",
-          "answer": "We are pleasantly surprised by the numbers mentioned by the Mongla Port Authority with regard to its revenue, net profit, and cargo handling for FY ২৬. That the port earned টাকা৪০৭.০৬ crore in revenue -."
-        },
-        {
-          "cloze": "এই সম্পাদকীয়টি প্রকাশ করেছে ______।",
-          "answer": "Dhaka Tribune"
-        }
-      ],
-      "keywords": [
-        "keeping",
-        "momentum",
-        "mongla"
-      ],
-      "detail": "মোংলা বন্দর কর্তৃপক্ষের রাজস্ব, নিট মুনাফা ও পণ্য পরিচালনার ২০২৫-২৬ অর্থবছরের সংখ্যায় আমরা আনন্দিতভাবে অবাক হয়েছি।"
+ "edition_date": "2026-12-06",
+ "status": "published",
+ "language": "bn",
+ "english_fallback_allowed": false,
+ "note": "Bengali overlay rendered from the v2 engine's Bangla fact lines (fact_lines) and sanitised v2 questions. Figures, dates, names and money are rendered in authentic Bengali: Bangla digits, Bangla month names, Taka as টাকা/কোটি/লাখ, and Bengali transliterations of proper nouns. Source publication names stay as in English. English fallback is disabled for this overlay (english_fallback_allowed is false).",
+ "stories": {
+  "CA01": {
+   "headline": "১৯ মনোনয়ন পেয়ে ক্রিটিকস চয়েস অ্যাওয়ার্ডসের রেকর্ড ভেঙেছে 'দ্য ওডিসি'",
+   "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/05/screenshot_2026-12-05_132632.png",
+   "summary": "১৯টি মনোনয়ন রয়েছে। ১৮টি মনোনয়ন রয়েছে। ১১টি মনোনয়ন রয়েছে। ১০টি মনোনয়ন রয়েছে।",
+   "why_it_matters": "বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।",
+   "exam_facts": "১৯টি মনোনয়ন রয়েছে। ১৮টি মনোনয়ন রয়েছে। ১১টি মনোনয়ন রয়েছে। ১০টি মনোনয়ন রয়েছে।",
+   "key_people": "",
+   "figures": "১৯; ১৯; ১৮; ১১; ১০",
+   "one_liner": "১৯টি মনোনয়ন রয়েছে। ১৮টি মনোনয়ন রয়েছে।",
+   "key_facts": [
+    {
+     "label": "কতটি মনোনয়ন?",
+     "value": "১৯",
+     "original": "১৯টি মনোনয়ন রয়েছে।"
     }
+   ],
+   "what_happened": [
+    "১৯টি মনোনয়ন রয়েছে।",
+    "১৮টি মনোনয়ন রয়েছে।",
+    "১১টি মনোনয়ন রয়েছে।",
+    "১০টি মনোনয়ন রয়েছে।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।"
+    },
+    {
+     "q": "'The Odyssey' breaks Critics Choice Awards record with ______ nominations — Which number goes in the blank?",
+     "a": "১৯"
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "______টি মনোনয়ন রয়েছে।",
+     "answer": "১৯"
+    },
+    {
+     "cloze": "______টি মনোনয়ন রয়েছে।",
+     "answer": "১৮"
+    }
+   ],
+   "keywords": [
+    "odyssey",
+    "breaks",
+    "critics",
+    "choice",
+    "awards"
+   ],
+   "detail": "১৯টি মনোনয়ন রয়েছে। ১৮টি মনোনয়ন রয়েছে। ১১টি মনোনয়ন রয়েছে। ১০টি মনোনয়ন রয়েছে।"
   },
-  "mcqs": {
-    "1": {
-      "question": "‘welfare’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "পরিবেশ",
-        "B": "কল্যাণ; মঙ্গল",
-        "C": "কর্পোরেশন; নিগম",
-        "D": "আন্দোলন; চলাচল"
-      },
-      "explanation": "‘welfare’ মানে কল্যাণ; মঙ্গল।"
-    },
-    "2": {
-      "question": "‘production’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "বিতরণ",
-        "B": "অভিজ্ঞতা",
-        "C": "ব্যবস্থা; আয়োজন",
-        "D": "উৎপাদন"
-      },
-      "explanation": "‘production’ মানে উৎপাদন।"
-    },
-    "3": {
-      "question": "‘practical’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "ব্যবহারিক; বাস্তব",
-        "B": "সুযোগ",
-        "C": "পৌরসভা",
-        "D": "দায়িত্ব"
-      },
-      "explanation": "‘practical’ মানে ব্যবহারিক; বাস্তব।"
-    },
-    "4": {
-      "question": "‘responsibility’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "পরিবেশ",
-        "B": "দায়িত্ব",
-        "C": "কর্পোরেশন; নিগম",
-        "D": "আন্দোলন; চলাচল"
-      },
-      "explanation": "‘responsibility’ মানে দায়িত্ব।"
-    },
-    "5": {
-      "question": "‘environment’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "সুবিধা; স্থাপনা",
-        "B": "শিল্প-সংক্রান্ত; শিল্পভিত্তিক",
-        "C": "অর্জন; সাফল্য",
-        "D": "পরিবেশ"
-      },
-      "explanation": "‘environment’ মানে পরিবেশ।"
-    },
-    "6": {
-      "question": "‘experience’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "অভিজ্ঞতা",
-        "B": "পরিবেশ",
-        "C": "কর্পোরেশন; নিগম",
-        "D": "আন্দোলন; চলাচল"
-      },
-      "explanation": "‘experience’ মানে অভিজ্ঞতা।"
-    },
-    "7": {
-      "question": "‘distribution’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "পরিবেশ",
-        "B": "কর্পোরেশন; নিগম",
-        "C": "আন্দোলন; চলাচল",
-        "D": "বিতরণ"
-      },
-      "explanation": "‘distribution’ মানে বিতরণ।"
-    },
-    "8": {
-      "question": "‘foundation’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "মনোনয়ন",
-        "B": "পরিবেশ",
-        "C": "কর্পোরেশন; নিগম",
-        "D": "ভিত্তি; প্রতিষ্ঠা"
-      },
-      "explanation": "‘foundation’ মানে ভিত্তি; প্রতিষ্ঠা।"
-    },
-    "9": {
-      "question": "‘industrial’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "শিল্প-সংক্রান্ত; শিল্পভিত্তিক",
-        "B": "পরিবেশ",
-        "C": "কর্পোরেশন; নিগম",
-        "D": "আন্দোলন; চলাচল"
-      },
-      "explanation": "‘industrial’ মানে শিল্প-সংক্রান্ত; শিল্পভিত্তিক।"
-    },
-    "10": {
-      "question": "‘municipality’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "পরিবেশ",
-        "B": "কর্পোরেশন; নিগম",
-        "C": "পৌরসভা",
-        "D": "আন্দোলন; চলাচল"
-      },
-      "explanation": "‘municipality’ মানে পৌরসভা।"
-    },
-    "11": {
-      "question": "‘air force’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "মাসিক ভাতা",
-        "B": "স্বাস্থ্যসেবা",
-        "C": "বিমান বাহিনী",
-        "D": "যৌথ উদ্যোগ"
-      },
-      "explanation": "‘air force’ বলতে বিমান বাহিনী বোঝায়।"
-    },
-    "12": {
-      "question": "‘joint initiative’ বলতে কী বোঝায়?",
-      "options": {
-        "A": "মাসিক ভাতা",
-        "B": "স্বাস্থ্যসেবা",
-        "C": "যৌথ উদ্যোগ",
-        "D": "গবেষণা কেন্দ্র"
-      },
-      "explanation": "‘joint initiative’ বলতে যৌথ উদ্যোগ বোঝায়।"
-    },
-    "13": {
-      "question": "'The Odyssey' breaks Critics Choice Awards record with ______ nominations — Which number goes in the blank?",
-      "options": {
-        "A": "১৯",
-        "B": "১০",
-        "C": "৩০",
-        "D": "৪০"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "14": {
-      "question": "European Aquatics Championships - Paris Aquatic Centre, Paris, France - আগস্ট ১৫, ২০২৬ France's Leon Marchand in action during the Men's ______m Butterfly Final REUTERS/Gonzalo Fuentes — Which number goes in the blank?",
-      "options": {
-        "A": "১৯০ metres",
-        "B": "২১০ metres",
-        "C": "২২০ metres",
-        "D": "২০০ metres"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "15": {
-      "question": "The minimum monthly wage for garment workers was raised by টাকা ______ to টাকা ১৭,০০০, from টাকা ১২,৫০০ set three years ago. — Which number goes in the blank?",
-      "options": {
-        "A": "৪,৪০০",
-        "B": "৪,৬০০",
-        "C": "৪,৫০০",
-        "D": "৪,৭০০"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "16": {
-      "question": "Consultant appointed ______ years after টাকা৮,৫৫৬cr Chattogram-Cox’s Bazar highway dev project approval — Which number goes in the blank?",
-      "options": {
-        "A": "২",
-        "B": "৩",
-        "C": "৪",
-        "D": "১"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "17": {
-      "question": "On ______ ৭, ৮ and ১৭ নভেম্বর, this correspondent spoke to the heads of ২৭ departments and two institutes at the university, as well as researchers and teachers. — Which number goes in the blank?",
-      "options": {
-        "A": "৭",
-        "B": "৬",
-        "C": "৮",
-        "D": "৫"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "18": {
-      "question": "On ২৩ নভেম্বর, the Ministry of Land and UNDP signed an agreement to digitise around ______ million land records across ৬১ districts over ১৯ months. — Which number goes in the blank?",
-      "options": {
-        "A": "৭৬.৭ million",
-        "B": "৯৩.৭ million",
-        "C": "৮৫.২ million",
-        "D": "১০৬.৫ million"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "19": {
-      "question": "The prime minister said seven state-owned mills and factories had already been reopened, creating jobs for around ______ workers. — Which number goes in the blank?",
-      "options": {
-        "A": "৮,৯০০",
-        "B": "৯,০০০",
-        "C": "৯,১০০",
-        "D": "৯,২০০"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "20": {
-      "question": "Five staff members were killed in a serious incident at a nuclear weapons research centre in Sarov, about ______km (২৫০ miles) east of Moscow, Russian authorities said on Friday. — Which number goes in the blank?",
-      "options": {
-        "A": "৩৯০ km",
-        "B": "৪১০ km",
-        "C": "৪০০ km",
-        "D": "৪২০ km"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "21": {
-      "question": "The peace prize is awarded by a body consisting of five members, all appointed by the Norwegian parliament, following the wish expressed by Swedish industrialist Alfred Nobel in his ______ will. — Which number goes in the blank?",
-      "options": {
-        "A": "১৮০০",
-        "B": "১৮৯৫",
-        "C": "২০০০",
-        "D": "২১০০"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "22": {
-      "question": "The film surpassed the previous record of ______ nominations held by \"Barbie\", set three years ago. — Which number goes in the blank?",
-      "options": {
-        "A": "১০",
-        "B": "৩০",
-        "C": "৪০",
-        "D": "১৮"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "23": {
-      "question": "Marchand smashes ______m medley world record, Douglass breaks ৫০m freestyle record twice — Which number goes in the blank?",
-      "options": {
-        "A": "৩৯০ metres",
-        "B": "৪০০ metres",
-        "C": "৪১০ metres",
-        "D": "৪২০ metres"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "24": {
-      "question": "Every year, ______ students have the opportunity to enrol in undergraduate programmes across its departments. — Which number goes in the blank?",
-      "options": {
-        "A": "১,৬৪৩",
-        "B": "১,৫০০",
-        "C": "১,৭০০",
-        "D": "১,৮০০"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
-    },
-    "25": {
-      "question": "Digitisation of ______m land records begins in Chattogram — Which number goes in the blank?",
-      "options": {
-        "A": "৩.২৬ million",
-        "B": "৩.৯৮ million",
-        "C": "৪.৫৩ million",
-        "D": "৩.৬২ million"
-      },
-      "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  "CA02": {
+   "headline": "৪০০ মিটার মেডলিতে বিশ্বরেকর্ড ভেঙেছেন মার্শাঁ, ৫০ মিটার ফ্রিস্টাইলে দুবার রেকর্ড ভেঙেছেন ডগলাস",
+   "image_url": "",
+   "summary": "পাঁচবারের অলিম্পিক পদকজয়ী ২২.৬৯ সেকেন্ড সময় নিয়েছে।",
+   "why_it_matters": "বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।",
+   "exam_facts": "পাঁচবারের অলিম্পিক পদকজয়ী ২২.৬৯ সেকেন্ড সময় নিয়েছে।",
+   "key_people": "",
+   "figures": "৪০০; ২০০; ৪০০; ৫০; ২২.৬৯",
+   "one_liner": "৪০০ মিটার মেডলিতে বিশ্বরেকর্ড ভেঙেছেন মার্শাঁ, ৫০ মিটার ফ্রিস্টাইলে দুবার রেকর্ড ভেঙেছেন ডগলাস। পাঁচবারের অলিম্পিক পদকজয়ী ২২.৬৯ সেকেন্ড সময় নিয়েছে।",
+   "key_facts": [
+    {
+     "label": "পাঁচবারের অলিম্পিক পদকজয়ীর সময় কত?",
+     "value": "২২.৬৯",
+     "original": "পাঁচবারের অলিম্পিক পদকজয়ী ২২.৬৯ সেকেন্ড সময় নিয়েছে।"
     }
+   ],
+   "what_happened": [
+    "পাঁচবারের অলিম্পিক পদকজয়ী ২২.৬৯ সেকেন্ড সময় নিয়েছে।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] বড় টুর্নামেন্ট ও রেকর্ড খেলাধুলা বিষয়ক সাধারণ জ্ঞানে আসে।"
+    },
+    {
+     "q": "European Aquatics Championships - Paris Aquatic Centre, Paris, France - আগস্ট ১৫, ২০২৬ France's Leon Marchand in action during the Men's ______m Butterfly Final REUTERS/Gonzalo Fuentes — Which number goes in the blank?",
+     "a": "২০০ metres"
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "পাঁচবারের অলিম্পিক পদকজয়ী ______ সেকেন্ড সময় নিয়েছে।",
+     "answer": "২২.৬৯"
+    }
+   ],
+   "keywords": [
+    "marchand",
+    "smashes",
+    "৪০০m",
+    "medley",
+    "world"
+   ],
+   "detail": "পাঁচবারের অলিম্পিক পদকজয়ী ২২.৬৯ সেকেন্ড সময় নিয়েছে।"
+  },
+  "CA03": {
+   "headline": "রপ্তানি বাড়াতে ৫ দফা পরিকল্পনা দিয়েছেন বৈশ্বিক ক্রেতারা",
+   "image_url": "",
+   "summary": "পোশাকশ্রমিকদের সর্বনিম্ন মাসিক মজুরি ৪,৫০০ টাকায় দাঁড়িয়েছে।",
+   "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+   "exam_facts": "পোশাকশ্রমিকদের সর্বনিম্ন মাসিক মজুরি ৪,৫০০ টাকায় দাঁড়িয়েছে।",
+   "key_people": "",
+   "figures": "৪,৫০০ টাকা",
+   "one_liner": "রপ্তানি বাড়াতে ৫ দফা পরিকল্পনা দিয়েছেন বৈশ্বিক ক্রেতারা। পোশাকশ্রমিকদের সর্বনিম্ন মাসিক মজুরি ৪,৫০০ টাকায় দাঁড়িয়েছে।",
+   "key_facts": [
+    {
+     "label": "পোশাকশ্রমিকদের সর্বনিম্ন মাসিক মজুরি কত?",
+     "value": "৪,৫০০ টাকা",
+     "original": "পোশাকশ্রমিকদের সর্বনিম্ন মাসিক মজুরি ৪,৫০০ টাকায় দাঁড়িয়েছে।"
+    }
+   ],
+   "what_happened": [
+    "পোশাকশ্রমিকদের সর্বনিম্ন মাসিক মজুরি ৪,৫০০ টাকায় দাঁড়িয়েছে।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+    },
+    {
+     "q": "The minimum monthly wage for garment workers was raised by টাকা ______ to টাকা ১৭,০০০, from টাকা ১২,৫০০ set three years ago. — Which number goes in the blank?",
+     "a": "৪,৫০০"
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "পোশাকশ্রমিকদের সর্বনিম্ন মাসিক মজুরি ______য় দাঁড়িয়েছে।",
+     "answer": "৪,৫০০ টাকা"
+    }
+   ],
+   "keywords": [
+    "global",
+    "buyers",
+    "offer",
+    "point",
+    "plan"
+   ],
+   "detail": "পোশাকশ্রমিকদের সর্বনিম্ন মাসিক মজুরি ৪,৫০০ টাকায় দাঁড়িয়েছে।"
+  },
+  "CA04": {
+   "headline": "৮,৫৫৬ কোটি টাকার চট্টগ্রাম-কক্সবাজার মহাসড়ক প্রকল্পে ২ বছর পর পরামর্শক নিয়োগ দেওয়া হয়েছে",
+   "image_url": "",
+   "summary": "৮,৫৫৬ কোটি টাকার চট্টগ্রাম-কক্সবাজার মহাসড়ক প্রকল্পে ২ বছর পর পরামর্শক নিয়োগ দেওয়া হয়েছে।",
+   "why_it_matters": "পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে।",
+   "exam_facts": "৮,৫৫৬ কোটি টাকার চট্টগ্রাম-কক্সবাজার মহাসড়ক প্রকল্পে ২ বছর পর পরামর্শক নিয়োগ দেওয়া হয়েছে।",
+   "key_people": "",
+   "figures": "২",
+   "one_liner": "৮,৫৫৬ কোটি টাকার চট্টগ্রাম-কক্সবাজার মহাসড়ক প্রকল্পে ২ বছর পর পরামর্শক নিয়োগ দেওয়া হয়েছে।",
+   "key_facts": [
+    {
+     "label": "এটি কবে প্রকাশিত হয়েছে?",
+     "value": "৫ ডিসেম্বর ২০২৬",
+     "original": "৮,৫৫৬ কোটি টাকার চট্টগ্রাম-কক্সবাজার মহাসড়ক প্রকল্পে ২ বছর পর পরামর্শক নিয়োগ দেওয়া হয়েছে।"
+    }
+   ],
+   "what_happened": [
+    "৮,৫৫৬ কোটি টাকার চট্টগ্রাম-কক্সবাজার মহাসড়ক প্রকল্পে ২ বছর পর পরামর্শক নিয়োগ দেওয়া হয়েছে।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে।"
+    },
+    {
+     "q": "Approved by the Executive Committee of the National Economic Council (Ecnec) on, the project কী (৩১ অক্টোবর ২০২৩ অনুযায়ী)?",
+     "a": "Approved by the Executive Committee of the National Economic Council (Ecnec) on ৩১ অক্টোবর ২০২৩, the project gained fresh momentum following the appointment of a Japanese-led consultancy consortium in জানুয়ারি this year."
+    }
+   ],
+   "recall_cards": [],
+   "keywords": [
+    "consultant",
+    "appointed",
+    "years",
+    "৫৫৬cr",
+    "chattogram"
+   ],
+   "detail": "৮,৫৫৬ কোটি টাকার চট্টগ্রাম-কক্সবাজার মহাসড়ক প্রকল্পে ২ বছর পর পরামর্শক নিয়োগ দেওয়া হয়েছে।"
+  },
+  "CA05": {
+   "headline": "কিশোরগঞ্জ-৩ উপনির্বাচনে সুমনকে মনোনয়ন দিয়েছে বিএনপি",
+   "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/04/sumon_bnp.jpg",
+   "summary": "কিশোরগঞ্জ-৩ উপনির্বাচনে সুমনকে মনোনয়ন দিয়েছে বিএনপি।",
+   "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
+   "exam_facts": "কিশোরগঞ্জ-৩ উপনির্বাচনে সুমনকে মনোনয়ন দিয়েছে বিএনপি।",
+   "key_people": "",
+   "figures": "৩",
+   "one_liner": "কিশোরগঞ্জ-৩ উপনির্বাচনে সুমনকে মনোনয়ন দিয়েছে বিএনপি।",
+   "key_facts": [
+    {
+     "label": "এটি কবে প্রকাশিত হয়েছে?",
+     "value": "৪ ডিসেম্বর ২০২৬",
+     "original": "কিশোরগঞ্জ-৩ উপনির্বাচনে সুমনকে মনোনয়ন দিয়েছে বিএনপি।"
+    }
+   ],
+   "what_happened": [
+    "কিশোরগঞ্জ-৩ উপনির্বাচনে সুমনকে মনোনয়ন দিয়েছে বিএনপি।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।"
+    },
+    {
+     "q": "According to the Election Commission's schedule, is the deadline for submitting nomination papers to কী (৬ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+     "a": "According to the Election Commission's schedule, ৬ ডিসেম্বর is the deadline for submitting nomination papers to the returning officer."
+    }
+   ],
+   "recall_cards": [],
+   "keywords": [
+    "picks",
+    "sumon",
+    "kishoreganj",
+    "election"
+   ],
+   "detail": "কিশোরগঞ্জ-৩ উপনির্বাচনে সুমনকে মনোনয়ন দিয়েছে বিএনপি।"
+  },
+  "CA06": {
+   "headline": "তিন দশক পরও শিল্পের সঙ্গে সম্পর্ক গড়তে হিমশিম খাচ্ছে শাবিপ্রবি",
+   "image_url": "",
+   "summary": "৯,৪০০ জন শিক্ষার্থী রয়েছে।",
+   "why_it_matters": "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+   "exam_facts": "৯,৪০০ জন শিক্ষার্থী রয়েছে।",
+   "key_people": "",
+   "figures": "৬; ১,৬৪৩; ৯,৪০০; ৭৫ শতাংশ",
+   "one_liner": "তিন দশক পরও শিল্পের সঙ্গে সম্পর্ক গড়তে হিমশিম খাচ্ছে শাবিপ্রবি। ৯,৪০০ জন শিক্ষার্থী রয়েছে।",
+   "key_facts": [
+    {
+     "label": "কতজন শিক্ষার্থী?",
+     "value": "৯,৪০০",
+     "original": "৯,৪০০ জন শিক্ষার্থী রয়েছে।"
+    }
+   ],
+   "what_happened": [
+    "৯,৪০০ জন শিক্ষার্থী রয়েছে।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+    },
+    {
+     "q": "On ______ ৭, ৮ and ১৭ নভেম্বর, this correspondent spoke to the heads of ২৭ departments and two institutes at the university, as well as researchers and teachers. — Which number goes in the blank?",
+     "a": "৬"
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "______ জন শিক্ষার্থী রয়েছে।",
+     "answer": "৯,৪০০"
+    }
+   ],
+   "keywords": [
+    "sust",
+    "struggles",
+    "build",
+    "industry",
+    "links"
+   ],
+   "detail": "৯,৪০০ জন শিক্ষার্থী রয়েছে।"
+  },
+  "CA07": {
+   "headline": "ভারতের অলিম্পিক প্রধান হিসেবে দায়িত্ব নিয়েছেন গগন নারাং",
+   "image_url": "",
+   "summary": "তিনি ২০২৪ সালের প্যারিস অলিম্পিকে ভারতের শেফ দ্য মিশনও ছিলেন।",
+   "why_it_matters": "প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।",
+   "exam_facts": "তিনি ২০২৪ সালের প্যারিস অলিম্পিকে ভারতের শেফ দ্য মিশনও ছিলেন।",
+   "key_people": "",
+   "figures": "৪৩; ২০৩৬; ২০২৪",
+   "one_liner": "তিনি ২০২৪ সালের প্যারিস অলিম্পিকে ভারতের শেফ দ্য মিশনও ছিলেন।",
+   "key_facts": [
+    {
+     "label": "এটি কবে প্রকাশিত হয়েছে?",
+     "value": "৫ ডিসেম্বর ২০২৬",
+     "original": "তিনি ২০২৪ সালের প্যারিস অলিম্পিকে ভারতের শেফ দ্য মিশনও ছিলেন।"
+    }
+   ],
+   "what_happened": [
+    "তিনি ২০২৪ সালের প্যারিস অলিম্পিকে ভারতের শেফ দ্য মিশনও ছিলেন।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।"
+    },
+    {
+     "q": "Milano Cortina ২০২৬ Olympics - Figure Skating - Pair Skating - Short Program - কী (১৫ ফেব্রুয়ারি ২০২৬ অনুযায়ী)?",
+     "a": "Milano Cortina ২০২৬ Olympics - Figure Skating - Pair Skating - Short Program - Milano Ice Skating Arena, Milan, Italy - ফেব্রুয়ারি ১৫, ২০২৬."
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "তিনি ______ সালের প্যারিস অলিম্পিকে ভারতের শেফ দ্য মিশনও ছিলেন।",
+     "answer": "২০২৪"
+    }
+   ],
+   "keywords": [
+    "gagan",
+    "narang",
+    "takes",
+    "charge",
+    "india"
+   ],
+   "detail": "তিনি ২০২৪ সালের প্যারিস অলিম্পিকে ভারতের শেফ দ্য মিশনও ছিলেন।"
+  },
+  "CA08": {
+   "headline": "কিশোরগঞ্জ-৩ উপনির্বাচনে সাইফুল ইসলামকে মনোনয়ন দিয়েছে বিএনপি",
+   "image_url": "",
+   "summary": "কিশোরগঞ্জ-৩ উপনির্বাচনে সাইফুল ইসলামকে মনোনয়ন দিয়েছে বিএনপি।",
+   "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
+   "exam_facts": "কিশোরগঞ্জ-৩ উপনির্বাচনে সাইফুল ইসলামকে মনোনয়ন দিয়েছে বিএনপি।",
+   "key_people": "",
+   "figures": "৩",
+   "one_liner": "কিশোরগঞ্জ-৩ উপনির্বাচনে সাইফুল ইসলামকে মনোনয়ন দিয়েছে বিএনপি।",
+   "key_facts": [
+    {
+     "label": "এটি কবে প্রকাশিত হয়েছে?",
+     "value": "৪ ডিসেম্বর ২০২৬",
+     "original": "কিশোরগঞ্জ-৩ উপনির্বাচনে সাইফুল ইসলামকে মনোনয়ন দিয়েছে বিএনপি।"
+    }
+   ],
+   "what_happened": [
+    "কিশোরগঞ্জ-৩ উপনির্বাচনে সাইফুল ইসলামকে মনোনয়ন দিয়েছে বিএনপি।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।"
+    },
+    {
+     "q": "Under the Election Commission schedule, nomination papers must be filed by কী (৬ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+     "a": "Under the Election Commission schedule, nomination papers must be filed by ডিসেম্বর ৬."
+    }
+   ],
+   "recall_cards": [],
+   "keywords": [
+    "picks",
+    "saiful",
+    "islam",
+    "kishoreganj",
+    "polls"
+   ],
+   "detail": "কিশোরগঞ্জ-৩ উপনির্বাচনে সাইফুল ইসলামকে মনোনয়ন দিয়েছে বিএনপি।"
+  },
+  "CA09": {
+   "headline": "ভূমি রেকর্ড ৩.৬২ মিলিয়ন",
+   "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/05/helal_ctg.jpg",
+   "summary": "ভূমি রেকর্ড ৩.৬২ মিলিয়নে দাঁড়িয়েছে। ভূমি মন্ত্রণালয় ৮৫.২ মিলিয়ন ভূমি রেকর্ড ডিজিটালাইজ করার চুক্তি স্বাক্ষর করেছে। হোল্ডিং রেকর্ড ২.০১ মিলিয়নে দাঁড়িয়েছে।",
+   "why_it_matters": "আন্তর্জাতিক সংস্থার সিদ্ধান্ত বাংলাদেশের অর্থনীতি ও কূটনীতির সঙ্গে যুক্ত বলে পরীক্ষায় আসে।",
+   "exam_facts": "ভূমি রেকর্ড ৩.৬২ মিলিয়নে দাঁড়িয়েছে। ভূমি মন্ত্রণালয় ৮৫.২ মিলিয়ন ভূমি রেকর্ড ডিজিটালাইজ করার চুক্তি স্বাক্ষর করেছে। হোল্ডিং রেকর্ড ২.০১ মিলিয়নে দাঁড়িয়েছে।",
+   "key_people": "",
+   "figures": "৩.৬২ মিলিয়ন; ৮৫.২ মিলিয়ন; ৩.৬২ মিলিয়ন; ২.০১ মিলিয়ন",
+   "one_liner": "ভূমি রেকর্ড ৩.৬২ মিলিয়নে দাঁড়িয়েছে। ভূমি মন্ত্রণালয় ৮৫.২ মিলিয়ন ভূমি রেকর্ড ডিজিটালাইজ করার চুক্তি স্বাক্ষর করেছে।",
+   "key_facts": [
+    {
+     "label": "ভূমি রেকর্ড কতটি?",
+     "value": "৩.৬২ মিলিয়ন",
+     "original": "ভূমি রেকর্ড ৩.৬২ মিলিয়নে দাঁড়িয়েছে।"
+    },
+    {
+     "label": "হোল্ডিং রেকর্ড কতটি?",
+     "value": "প্রায় ২.০১ মিলিয়ন",
+     "original": "হোল্ডিং রেকর্ড ২.০১ মিলিয়নে দাঁড়িয়েছে।"
+    }
+   ],
+   "what_happened": [
+    "ভূমি রেকর্ড ৩.৬২ মিলিয়নে দাঁড়িয়েছে।",
+    "ভূমি মন্ত্রণালয় ৮৫.২ মিলিয়ন ভূমি রেকর্ড ডিজিটালাইজ করার চুক্তি স্বাক্ষর করেছে।",
+    "হোল্ডিং রেকর্ড ২.০১ মিলিয়নে দাঁড়িয়েছে।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] আন্তর্জাতিক সংস্থার সিদ্ধান্ত বাংলাদেশের অর্থনীতি ও কূটনীতির সঙ্গে যুক্ত বলে পরীক্ষায় আসে।"
+    },
+    {
+     "q": "initiative was formally launched at an inception workshop at the Primary Teachers Training Institute কী (৫ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+     "a": "The initiative was formally launched at an inception workshop at the Primary Teachers Training Institute in Chattogram today (৫ ডিসেম্বর), jointly organised by the ministry's Land Management Automation Project, the Chattogram district administration and UNDP."
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "ভূমি রেকর্ড ______ে দাঁড়িয়েছে।",
+     "answer": "৩.৬২ মিলিয়ন"
+    },
+    {
+     "cloze": "ভূমি মন্ত্রণালয় ______ ভূমি রেকর্ড ডিজিটালাইজ করার চুক্তি স্বাক্ষর করেছে।",
+     "answer": "৮৫.২ মিলিয়ন"
+    }
+   ],
+   "keywords": [
+    "digitisation",
+    "land",
+    "records",
+    "begins",
+    "chattogram"
+   ],
+   "detail": "ভূমি রেকর্ড ৩.৬২ মিলিয়নে দাঁড়িয়েছে। ভূমি মন্ত্রণালয় ৮৫.২ মিলিয়ন ভূমি রেকর্ড ডিজিটালাইজ করার চুক্তি স্বাক্ষর করেছে। হোল্ডিং রেকর্ড ২.০১ মিলিয়নে দাঁড়িয়েছে।"
+  },
+  "CA10": {
+   "headline": "নারী ১০",
+   "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2026/12/05/prime_minister_jamuna_bridge.jpeg",
+   "summary": "১০ জন নারী রয়েছে। ৯,০০০ জন শ্রমিক রয়েছে। ৪০টি বন্ধ কল রয়েছে। বিতরণ ফ্যামিলি কার্ড শুরু হয়েছে।",
+   "why_it_matters": "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
+   "exam_facts": "১০ জন নারী রয়েছে। ৯,০০০ জন শ্রমিক রয়েছে। ৪০টি বন্ধ কল রয়েছে। বিতরণ ফ্যামিলি কার্ড শুরু হয়েছে।",
+   "key_people": "",
+   "figures": "১০; ৯,০০০; ৪০; ১৫০,০০০",
+   "one_liner": "১০ জন নারী রয়েছে। ৯,০০০ জন শ্রমিক রয়েছে।",
+   "key_facts": [
+    {
+     "label": "কতজন নারী?",
+     "value": "১০",
+     "original": "১০ জন নারী রয়েছে।"
+    },
+    {
+     "label": "কতটি বন্ধ কল?",
+     "value": "৪০",
+     "original": "৪০টি বন্ধ কল রয়েছে।"
+    }
+   ],
+   "what_happened": [
+    "১০ জন নারী রয়েছে।",
+    "৯,০০০ জন শ্রমিক রয়েছে।",
+    "৪০টি বন্ধ কল রয়েছে।",
+    "বিতরণ ফ্যামিলি কার্ড শুরু হয়েছে।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।"
+    },
+    {
+     "q": "Prime Minister Tarique Rahman ( ) said the proposed second Jamuna Bridge would be কী (৫ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+     "a": "Prime Minister Tarique Rahman today (৫ ডিসেম্বর) said the proposed second Jamuna Bridge would be planned with priority given to the eight districts of Rangpur division to ensure people in the region benefit from the project."
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "______ জন নারী রয়েছে।",
+     "answer": "১০"
+    },
+    {
+     "cloze": "______ জন শ্রমিক রয়েছে।",
+     "answer": "৯,০০০"
+    }
+   ],
+   "keywords": [
+    "announces",
+    "second",
+    "jamuna",
+    "bridge",
+    "benefit"
+   ],
+   "detail": "১০ জন নারী রয়েছে। ৯,০০০ জন শ্রমিক রয়েছে। ৪০টি বন্ধ কল রয়েছে। বিতরণ ফ্যামিলি কার্ড শুরু হয়েছে।"
+  },
+  "CA11": {
+   "headline": "একদিনের সফরে বগুড়া ও গাইবান্ধার উদ্দেশে রওনা হয়েছেন প্রধানমন্ত্রী",
+   "image_url": "",
+   "summary": "একদিনের সফরে বগুড়া ও গাইবান্ধার উদ্দেশে রওনা হয়েছেন প্রধানমন্ত্রী।",
+   "why_it_matters": "প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।",
+   "exam_facts": "একদিনের সফরে বগুড়া ও গাইবান্ধার উদ্দেশে রওনা হয়েছেন প্রধানমন্ত্রী।",
+   "key_people": "",
+   "figures": "৮",
+   "one_liner": "একদিনের সফরে বগুড়া ও গাইবান্ধার উদ্দেশে রওনা হয়েছেন প্রধানমন্ত্রী।",
+   "key_facts": [
+    {
+     "label": "এটি কবে প্রকাশিত হয়েছে?",
+     "value": "৫ ডিসেম্বর ২০২৬",
+     "original": "একদিনের সফরে বগুড়া ও গাইবান্ধার উদ্দেশে রওনা হয়েছেন প্রধানমন্ত্রী।"
+    }
+   ],
+   "what_happened": [
+    "একদিনের সফরে বগুড়া ও গাইবান্ধার উদ্দেশে রওনা হয়েছেন প্রধানমন্ত্রী।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] প্রতিবেশী দেশ ও বৈশ্বিক সম্পর্কের খবর আন্তর্জাতিক বিষয়াবলি অংশের জন্য গুরুত্বপূর্ণ।"
+    },
+    {
+     "q": "PM leaves for Bogura, Gaibandha on daylong visit কী (৫ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+     "a": "PM leaves for Bogura, Gaibandha on daylong visit"
+    }
+   ],
+   "recall_cards": [],
+   "keywords": [
+    "leaves",
+    "bogura",
+    "gaibandha",
+    "daylong",
+    "visit"
+   ],
+   "detail": "একদিনের সফরে বগুড়া ও গাইবান্ধার উদ্দেশে রওনা হয়েছেন প্রধানমন্ত্রী।"
+  },
+  "CA12": {
+   "headline": "রাশিয়ার সারভ পারমাণবিক অস্ত্র গবেষণা কেন্দ্র কী, যেখানে পাঁচ কর্মী নিহত হয়েছেন?",
+   "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/04/d1c5b040-efbc-11f1-a716-1bf9cf1a0445.jpg.jpg",
+   "summary": "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ ৪০০ কিলোমিটারে দাঁড়িয়েছে। আগে আরজামাস-১৬ নামে পরিচিত এই গোপন কেন্দ্রটি সোভিয়েত ইউনিয়নের প্রথম পারমাণবিক বোমা তৈরি করেছিল এবং এখনও রাশিয়ার দুটি প্রধান পারমাণবিক অস্ত্র গবেষণাগারের একটি।",
+   "why_it_matters": "বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।",
+   "exam_facts": "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ ৪০০ কিলোমিটারে দাঁড়িয়েছে। আগে আরজামাস-১৬ নামে পরিচিত এই গোপন কেন্দ্রটি সোভিয়েত ইউনিয়নের প্রথম পারমাণবিক বোমা তৈরি করেছিল এবং এখনও রাশিয়ার দুটি প্রধান পারমাণবিক অস্ত্র গবেষণাগারের একটি।",
+   "key_people": "",
+   "figures": "৪০০ কিলোমিটার",
+   "one_liner": "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ ৪০০ কিলোমিটারে দাঁড়িয়েছে। আগে আরজামাস-১৬ নামে পরিচিত এই গোপন কেন্দ্রটি সোভিয়েত ইউনিয়নের প্রথম পারমাণবিক বোমা তৈরি করেছিল এবং এখনও রাশিয়ার দুটি প্রধান পারমাণবিক অস্ত্র গবেষণাগারের একটি।",
+   "key_facts": [
+    {
+     "label": "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ কত দূরে?",
+     "value": "প্রায় ৪০০ কিলোমিটার",
+     "original": "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ ৪০০ কিলোমিটারে দাঁড়িয়েছে।"
+    }
+   ],
+   "what_happened": [
+    "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ ৪০০ কিলোমিটারে দাঁড়িয়েছে।",
+    "আগে আরজামাস-১৬ নামে পরিচিত এই গোপন কেন্দ্রটি সোভিয়েত ইউনিয়নের প্রথম পারমাণবিক বোমা তৈরি করেছিল এবং এখনও রাশিয়ার দুটি প্রধান পারমাণবিক অস্ত্র গবেষণাগারের একটি।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] বিজ্ঞান ও প্রযুক্তির অগ্রগতি সাধারণ বিজ্ঞান অংশের প্রশ্নের উৎস।"
+    },
+    {
+     "q": "Formerly known as Arzamas-১৬, the secretive facility developed the Soviet Union's first atomic bomb কী (৪ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+     "a": "Formerly known as Arzamas-১৬, the secretive facility developed the Soviet Union's first atomic bomb and remains one of Russia's two principal nuclear weapons laboratories."
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ ______ে দাঁড়িয়েছে।",
+     "answer": "৪০০ কিলোমিটার"
+    }
+   ],
+   "keywords": [
+    "russia's",
+    "sarov",
+    "nuclear",
+    "weapons",
+    "research"
+   ],
+   "detail": "পারমাণবিক অস্ত্র গবেষণা কেন্দ্র সারভ ৪০০ কিলোমিটারে দাঁড়িয়েছে। আগে আরজামাস-১৬ নামে পরিচিত এই গোপন কেন্দ্রটি সোভিয়েত ইউনিয়নের প্রথম পারমাণবিক বোমা তৈরি করেছিল এবং এখনও রাশিয়ার দুটি প্রধান পারমাণবিক অস্ত্র গবেষণাগারের একটি।"
+  },
+  "CA13": {
+   "headline": "নোবেল পুরস্কার না পাওয়ার সঙ্গে নোবেল চেয়ারের অপসারণকে যুক্ত করলেন ট্রাম্প",
+   "image_url": "",
+   "summary": "২০২৫ সালের বিজয়ী, ভেনেজুয়েলার বিরোধীদলীয় নেতা মারিয়া কোরিনা মাচাদো, ভেনেজুয়েলায় তাঁর প্রচেষ্টার জন্য যুক্তরাষ্ট্রের সমর্থন চেয়ে চলতি বছরের জানুয়ারিতে ট্রাম্পকে তাঁর নোবেল শান্তি পুরস্কারের স্বর্ণপদক দিয়েছিলেন।",
+   "why_it_matters": "পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে।",
+   "exam_facts": "২০২৫ সালের বিজয়ী, ভেনেজুয়েলার বিরোধীদলীয় নেতা মারিয়া কোরিনা মাচাদো, ভেনেজুয়েলায় তাঁর প্রচেষ্টার জন্য যুক্তরাষ্ট্রের সমর্থন চেয়ে চলতি বছরের জানুয়ারিতে ট্রাম্পকে তাঁর নোবেল শান্তি পুরস্কারের স্বর্ণপদক দিয়েছিলেন।",
+   "key_people": "",
+   "figures": "৮; ১৮৯৫",
+   "one_liner": "২০২৫ সালের বিজয়ী, ভেনেজুয়েলার বিরোধীদলীয় নেতা মারিয়া কোরিনা মাচাদো, ভেনেজুয়েলায় তাঁর প্রচেষ্টার জন্য যুক্তরাষ্ট্রের সমর্থন চেয়ে চলতি বছরের জানুয়ারিতে ট্রাম্পকে তাঁর নোবেল শান্তি পুরস্কারের স্বর্ণপদক দিয়েছিলেন।",
+   "key_facts": [
+    {
+     "label": "এটি কবে প্রকাশিত হয়েছে?",
+     "value": "৪ ডিসেম্বর ২০২৬",
+     "original": "২০২৫ সালের বিজয়ী, ভেনেজুয়েলার বিরোধীদলীয় নেতা মারিয়া কোরিনা মাচাদো, ভেনেজুয়েলায় তাঁর প্রচেষ্টার জন্য যুক্তরাষ্ট্রের সমর্থন চেয়ে চলতি বছরের জানুয়ারিতে ট্রাম্পকে তাঁর নোবেল শান্তি পুরস্কারের স্বর্ণপদক দিয়েছিলেন।"
+    }
+   ],
+   "what_happened": [
+    "২০২৫ সালের বিজয়ী, ভেনেজুয়েলার বিরোধীদলীয় নেতা মারিয়া কোরিনা মাচাদো, ভেনেজুয়েলায় তাঁর প্রচেষ্টার জন্য যুক্তরাষ্ট্রের সমর্থন চেয়ে চলতি বছরের জানুয়ারিতে ট্রাম্পকে তাঁর নোবেল শান্তি পুরস্কারের স্বর্ণপদক দিয়েছিলেন।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] পুরস্কার, নিয়োগ ও বিশিষ্ট ব্যক্তির তথ্য পরীক্ষার সাধারণ জ্ঞান অংশে থাকে।"
+    },
+    {
+     "q": "US President Donald Trump participates in a bilateral signing ceremony with Azerbaijani President Ilham কী (১ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+     "a": "US President Donald Trump participates in a bilateral signing ceremony with Azerbaijani President Ilham Aliyev at the White House in Washington, DC, US, ডিসেম্বর ১, ২০২৬."
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "______ সালের বিজয়ী, ভেনেজুয়েলার বিরোধীদলীয় নেতা মারিয়া কোরিনা মাচাদো, ভেনেজুয়েলায় তাঁর প্রচেষ্টার জন্য যুক্তরাষ্ট্রের সমর্থন চেয়ে চলতি বছরের জানুয়ারিতে ট্রাম্পকে তাঁর নোবেল শান্তি পুরস্কারের স্বর্ণপদক দিয়েছিলেন।",
+     "answer": "২০২৫"
+    }
+   ],
+   "keywords": [
+    "trump",
+    "links",
+    "nobel",
+    "chair's",
+    "ouster"
+   ],
+   "detail": "২০২৫ সালের বিজয়ী, ভেনেজুয়েলার বিরোধীদলীয় নেতা মারিয়া কোরিনা মাচাদো, ভেনেজুয়েলায় তাঁর প্রচেষ্টার জন্য যুক্তরাষ্ট্রের সমর্থন চেয়ে চলতি বছরের জানুয়ারিতে ট্রাম্পকে তাঁর নোবেল শান্তি পুরস্কারের স্বর্ণপদক দিয়েছিলেন।"
+  },
+  "CA14": {
+   "headline": "সাবেক এফই সম্পাদক শাহ হোসেন ইমামকে আজিমপুরে দাফন করা হয়েছে",
+   "image_url": "",
+   "summary": "সাবেক এফই সম্পাদক শাহ হোসেন ইমামকে আজিমপুরে দাফন করা হয়েছে।",
+   "why_it_matters": "আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।",
+   "exam_facts": "সাবেক এফই সম্পাদক শাহ হোসেন ইমামকে আজিমপুরে দাফন করা হয়েছে।",
+   "key_people": "",
+   "figures": "২৫",
+   "one_liner": "সাবেক এফই সম্পাদক শাহ হোসেন ইমামকে আজিমপুরে দাফন করা হয়েছে।",
+   "key_facts": [
+    {
+     "label": "এটি কবে প্রকাশিত হয়েছে?",
+     "value": "৫ ডিসেম্বর ২০২৬",
+     "original": "সাবেক এফই সম্পাদক শাহ হোসেন ইমামকে আজিমপুরে দাফন করা হয়েছে।"
+    }
+   ],
+   "what_happened": [
+    "সাবেক এফই সম্পাদক শাহ হোসেন ইমামকে আজিমপুরে দাফন করা হয়েছে।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই খবরটি কেন গুরুত্বপূর্ণ?",
+     "a": "[পটভূমি] আইন, অধ্যাদেশ বা সরকারি সিদ্ধান্ত পরীক্ষায় রাষ্ট্র, আইন ও প্রশাসন অংশে জিজ্ঞাসা করা হয়।"
+    },
+    {
+     "q": "He had been suffering from illness for some time and passed way at a কী (১ ডিসেম্বর ২০২৬ অনুযায়ী)?",
+     "a": "He had been suffering from illness for some time and passed way at a city hospital on Tuesday (১ ডিসেম্বর ২০২৬) night."
+    }
+   ],
+   "recall_cards": [],
+   "keywords": [
+    "former",
+    "editor",
+    "shah",
+    "husain",
+    "imam"
+   ],
+   "detail": "সাবেক এফই সম্পাদক শাহ হোসেন ইমামকে আজিমপুরে দাফন করা হয়েছে।"
+  },
+  "CA15": {
+   "headline": "মোংলার গতি ধরে রাখা",
+   "image_url": "",
+   "summary": "মোংলা বন্দর কর্তৃপক্ষের রাজস্ব, নিট মুনাফা ও পণ্য পরিচালনার ২০২৫-২৬ অর্থবছরের সংখ্যায় আমরা আনন্দিতভাবে অবাক হয়েছি।",
+   "why_it_matters": "মতামত: মোংলা বন্দর কর্তৃপক্ষের রাজস্ব, নিট মুনাফা ও পণ্য পরিচালনার ২০২৫-২৬ অর্থবছরের সংখ্যায় আমরা আনন্দিতভাবে অবাক হয়েছি।",
+   "exam_facts": "মোংলা বন্দর কর্তৃপক্ষের রাজস্ব, নিট মুনাফা ও পণ্য পরিচালনার ২০২৫-২৬ অর্থবছরের সংখ্যায় আমরা আনন্দিতভাবে অবাক হয়েছি।",
+   "key_people": "",
+   "figures": "প্রকাশিত ৪ ডিসেম্বর ২০২৬.",
+   "one_liner": "মোংলা বন্দর কর্তৃপক্ষের রাজস্ব, নিট মুনাফা ও পণ্য পরিচালনার ২০২৫-২৬ অর্থবছরের সংখ্যায় আমরা আনন্দিতভাবে অবাক হয়েছি।",
+   "key_facts": [
+    {
+     "label": "মতামতটি কোথায় প্রকাশিত হয়েছে?",
+     "value": "ঢাকা ট্রিবিউন",
+     "original": "মোংলা বন্দর কর্তৃপক্ষের রাজস্ব, নিট মুনাফা ও পণ্য পরিচালনার ২০২৫-২৬ অর্থবছরের সংখ্যায় আমরা আনন্দিতভাবে অবাক হয়েছি।"
+    }
+   ],
+   "what_happened": [
+    "মোংলা বন্দর কর্তৃপক্ষের রাজস্ব, নিট মুনাফা ও পণ্য পরিচালনার ২০২৫-২৬ অর্থবছরের সংখ্যায় আমরা আনন্দিতভাবে অবাক হয়েছি।"
+   ],
+   "exam_qa": [
+    {
+     "q": "এই সম্পাদকীয়টি কোন বিষয়ে?",
+     "a": "মোংলার গতি ধরে রাখা"
+    },
+    {
+     "q": "কোন প্রকাশনা এই সম্পাদকীয়টি প্রকাশ করেছে?",
+     "a": "Dhaka Tribune"
+    }
+   ],
+   "recall_cards": [
+    {
+     "cloze": "এই সম্পাদকীয়ের মূল বক্তব্য ______।",
+     "answer": "We are pleasantly surprised by the numbers mentioned by the Mongla Port Authority with regard to its revenue, net profit, and cargo handling for FY ২৬. That the port earned টাকা৪০৭.০৬ crore in revenue -."
+    },
+    {
+     "cloze": "এই সম্পাদকীয়টি প্রকাশ করেছে ______।",
+     "answer": "Dhaka Tribune"
+    }
+   ],
+   "keywords": [
+    "keeping",
+    "momentum",
+    "mongla"
+   ],
+   "detail": "মোংলা বন্দর কর্তৃপক্ষের রাজস্ব, নিট মুনাফা ও পণ্য পরিচালনার ২০২৫-২৬ অর্থবছরের সংখ্যায় আমরা আনন্দিতভাবে অবাক হয়েছি।"
   }
+ },
+ "mcqs": {
+  "1": {
+   "question": "‘consortium’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "ভূরাজনৈতিক",
+    "B": "কনসোর্টিয়াম; যৌথ উদ্যোগ",
+    "C": "হয়রানি",
+    "D": "তদারকি; ভুলবশত বাদ পড়া"
+   },
+   "explanation": "‘consortium’ মানে কনসোর্টিয়াম; যৌথ উদ্যোগ।"
+  },
+  "2": {
+   "question": "‘geopolitical’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "ঘুষ লেনদেন",
+    "B": "মোতায়েন",
+    "C": "জামানত",
+    "D": "ভূরাজনৈতিক"
+   },
+   "explanation": "‘geopolitical’ মানে ভূরাজনৈতিক।"
+  },
+  "3": {
+   "question": "‘disarmament’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "নিরস্ত্রীকরণ",
+    "B": "কঠোর পরীক্ষা; নজরদারি",
+    "C": "ভূরাজনৈতিক",
+    "D": "হয়রানি"
+   },
+   "explanation": "‘disarmament’ মানে নিরস্ত্রীকরণ।"
+  },
+  "4": {
+   "question": "‘anarchy’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "ভূরাজনৈতিক",
+    "B": "নৈরাজ্য",
+    "C": "হয়রানি",
+    "D": "তদারকি; ভুলবশত বাদ পড়া"
+   },
+   "explanation": "‘anarchy’ মানে নৈরাজ্য।"
+  },
+  "5": {
+   "question": "‘collateral’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "ভূরাজনৈতিক",
+    "B": "হয়রানি",
+    "C": "তদারকি; ভুলবশত বাদ পড়া",
+    "D": "জামানত"
+   },
+   "explanation": "‘collateral’ মানে জামানত।"
+  },
+  "6": {
+   "question": "‘scrutiny’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "কঠোর পরীক্ষা; নজরদারি",
+    "B": "ভূরাজনৈতিক",
+    "C": "হয়রানি",
+    "D": "তদারকি; ভুলবশত বাদ পড়া"
+   },
+   "explanation": "‘scrutiny’ মানে কঠোর পরীক্ষা; নজরদারি।"
+  },
+  "7": {
+   "question": "‘oversight’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "ভূরাজনৈতিক",
+    "B": "পরবর্তী",
+    "C": "উদ্ভাবন",
+    "D": "তদারকি; ভুলবশত বাদ পড়া"
+   },
+   "explanation": "‘oversight’ মানে তদারকি; ভুলবশত বাদ পড়া।"
+  },
+  "8": {
+   "question": "‘innovation’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "ভূরাজনৈতিক",
+    "B": "হয়রানি",
+    "C": "উদ্ভাবন",
+    "D": "তদারকি; ভুলবশত বাদ পড়া"
+   },
+   "explanation": "‘innovation’ মানে উদ্ভাবন।"
+  },
+  "9": {
+   "question": "‘subsequent’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "পরবর্তী",
+    "B": "ভূরাজনৈতিক",
+    "C": "হয়রানি",
+    "D": "তদারকি; ভুলবশত বাদ পড়া"
+   },
+   "explanation": "‘subsequent’ মানে পরবর্তী।"
+  },
+  "10": {
+   "question": "‘bribery’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "ভূরাজনৈতিক",
+    "B": "হয়রানি",
+    "C": "ঘুষ লেনদেন",
+    "D": "তদারকি; ভুলবশত বাদ পড়া"
+   },
+   "explanation": "‘bribery’ মানে ঘুষ লেনদেন।"
+  },
+  "11": {
+   "question": "‘air force’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "মাসিক ভাতা",
+    "B": "স্বাস্থ্যসেবা",
+    "C": "বিমান বাহিনী",
+    "D": "যৌথ উদ্যোগ"
+   },
+   "explanation": "‘air force’ বলতে বিমান বাহিনী বোঝায়।"
+  },
+  "12": {
+   "question": "‘joint initiative’ বলতে কী বোঝায়?",
+   "options": {
+    "A": "মাসিক ভাতা",
+    "B": "স্বাস্থ্যসেবা",
+    "C": "যৌথ উদ্যোগ",
+    "D": "গবেষণা কেন্দ্র"
+   },
+   "explanation": "‘joint initiative’ বলতে যৌথ উদ্যোগ বোঝায়।"
+  },
+  "13": {
+   "question": "'The Odyssey' breaks Critics Choice Awards record with ______ nominations — Which number goes in the blank?",
+   "options": {
+    "A": "১৯",
+    "B": "১০",
+    "C": "৩০",
+    "D": "৪০"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "14": {
+   "question": "European Aquatics Championships - Paris Aquatic Centre, Paris, France - আগস্ট ১৫, ২০২৬ France's Leon Marchand in action during the Men's ______m Butterfly Final REUTERS/Gonzalo Fuentes — Which number goes in the blank?",
+   "options": {
+    "A": "১৯০ metres",
+    "B": "২১০ metres",
+    "C": "২২০ metres",
+    "D": "২০০ metres"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "15": {
+   "question": "The minimum monthly wage for garment workers was raised by টাকা ______ to টাকা ১৭,০০০, from টাকা ১২,৫০০ set three years ago. — Which number goes in the blank?",
+   "options": {
+    "A": "৪,৪০০",
+    "B": "৪,৬০০",
+    "C": "৪,৫০০",
+    "D": "৪,৭০০"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "16": {
+   "question": "Consultant appointed ______ years after টাকা৮,৫৫৬cr Chattogram-Cox’s Bazar highway dev project approval — Which number goes in the blank?",
+   "options": {
+    "A": "২",
+    "B": "৩",
+    "C": "৪",
+    "D": "১"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "17": {
+   "question": "On ______ ৭, ৮ and ১৭ নভেম্বর, this correspondent spoke to the heads of ২৭ departments and two institutes at the university, as well as researchers and teachers. — Which number goes in the blank?",
+   "options": {
+    "A": "৭",
+    "B": "৬",
+    "C": "৮",
+    "D": "৫"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "18": {
+   "question": "On ২৩ নভেম্বর, the Ministry of Land and UNDP signed an agreement to digitise around ______ million land records across ৬১ districts over ১৯ months. — Which number goes in the blank?",
+   "options": {
+    "A": "৭৬.৭ million",
+    "B": "৯৩.৭ million",
+    "C": "৮৫.২ million",
+    "D": "১০৬.৫ million"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "19": {
+   "question": "The prime minister said seven state-owned mills and factories had already been reopened, creating jobs for around ______ workers. — Which number goes in the blank?",
+   "options": {
+    "A": "৮,৯০০",
+    "B": "৯,০০০",
+    "C": "৯,১০০",
+    "D": "৯,২০০"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "20": {
+   "question": "Five staff members were killed in a serious incident at a nuclear weapons research centre in Sarov, about ______km (২৫০ miles) east of Moscow, Russian authorities said on Friday. — Which number goes in the blank?",
+   "options": {
+    "A": "৩৯০ km",
+    "B": "৪১০ km",
+    "C": "৪০০ km",
+    "D": "৪২০ km"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "21": {
+   "question": "The peace prize is awarded by a body consisting of five members, all appointed by the Norwegian parliament, following the wish expressed by Swedish industrialist Alfred Nobel in his ______ will. — Which number goes in the blank?",
+   "options": {
+    "A": "১৮০০",
+    "B": "১৮৯৫",
+    "C": "২০০০",
+    "D": "২১০০"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "22": {
+   "question": "The film surpassed the previous record of ______ nominations held by \"Barbie\", set three years ago. — Which number goes in the blank?",
+   "options": {
+    "A": "১০",
+    "B": "৩০",
+    "C": "৪০",
+    "D": "১৮"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "23": {
+   "question": "Marchand smashes ______m medley world record, Douglass breaks ৫০m freestyle record twice — Which number goes in the blank?",
+   "options": {
+    "A": "৩৯০ metres",
+    "B": "৪০০ metres",
+    "C": "৪১০ metres",
+    "D": "৪২০ metres"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "24": {
+   "question": "Every year, ______ students have the opportunity to enrol in undergraduate programmes across its departments. — Which number goes in the blank?",
+   "options": {
+    "A": "১,৬৪৩",
+    "B": "১,৫০০",
+    "C": "১,৭০০",
+    "D": "১,৮০০"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  },
+  "25": {
+   "question": "Digitisation of ______m land records begins in Chattogram — Which number goes in the blank?",
+   "options": {
+    "A": "৩.২৬ million",
+    "B": "৩.৯৮ million",
+    "C": "৪.৫৩ million",
+    "D": "৩.৬২ million"
+   },
+   "explanation": "সঠিক উত্তর — উৎসের উদ্ধৃতিতে এই তথ্যই আছে।"
+  }
+ }
 }

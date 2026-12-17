@@ -6,7 +6,7 @@
  "status": "published",
  "counts": {
   "stories": 14,
-  "words": 20,
+  "words": 12,
   "phrases": 10,
   "mcqs": 25,
   "revision_words": 5
@@ -241,65 +241,7 @@
       ]
      }
     },
-    "vocabulary": [
-     {
-      "word": "morale",
-      "meaning_bn": "মনোবল; মানসিক দৃঢ়তা",
-      "example": "Purposeful relationships build confidence and morale.",
-      "synonyms": [
-       "confidence",
-       "spirit",
-       "enthusiasm"
-      ],
-      "antonyms": [
-       "discouragement",
-       "despair",
-       "low spirits"
-      ]
-     },
-     {
-      "word": "unemployment",
-      "meaning_bn": "বেকারত্ব",
-      "example": "Youth unemployment is 8.07% against a national 3.66%.",
-      "synonyms": [
-       "joblessness"
-      ],
-      "antonyms": [
-       "employment"
-      ]
-     },
-     {
-      "word": "structural",
-      "meaning_bn": "কাঠামোগত",
-      "example": "The causes of youth joblessness are structural.",
-      "synonyms": [
-       "systemic"
-      ],
-      "antonyms": []
-     },
-     {
-      "word": "mismatch",
-      "meaning_bn": "অমিল; অসামঞ্জস্য",
-      "example": "A skills mismatch leaves graduates without jobs.",
-      "synonyms": [
-       "gap"
-      ],
-      "antonyms": [
-       "match"
-      ]
-     },
-     {
-      "word": "invest",
-      "meaning_bn": "বিনিয়োগ করা",
-      "example": "Young people should invest their time carefully.",
-      "synonyms": [
-       "put in"
-      ],
-      "antonyms": [
-       "waste"
-      ]
-     }
-    ],
+    "vocabulary": [],
     "revision": {
      "flashcards": [
       {
@@ -591,71 +533,7 @@
       ]
      }
     },
-    "vocabulary": [
-     {
-      "word": "provocation",
-      "meaning_bn": "উসকানি; প্ররোচনা",
-      "example": "Protests followed weeks of provocation over low pay.",
-      "synonyms": [
-       "incitement",
-       "instigation",
-       "goading"
-      ],
-      "antonyms": [
-       "pacification",
-       "calming",
-       "deterrence"
-      ]
-     },
-     {
-      "word": "lifeline",
-      "meaning_bn": "জীবনরেখা; বাঁচার অবলম্বন",
-      "example": "The RMG sector is a lifeline for millions of workers.",
-      "synonyms": [
-       "mainstay",
-       "backbone",
-       "lifeblood"
-      ],
-      "antonyms": [
-       "burden",
-       "liability",
-       "drain"
-      ]
-     },
-     {
-      "word": "protest",
-      "meaning_bn": "বিক্ষোভ; প্রতিবাদ",
-      "example": "Workers protested for weeks seeking higher pay.",
-      "synonyms": [
-       "demonstration"
-      ],
-      "antonyms": [
-       "acceptance"
-      ]
-     },
-     {
-      "word": "shift",
-      "meaning_bn": "স্থানান্তর করা",
-      "example": "Orders worth $254 million shifted abroad.",
-      "synonyms": [
-       "move"
-      ],
-      "antonyms": [
-       "stay"
-      ]
-     },
-     {
-      "word": "satisfied",
-      "meaning_bn": "সন্তুষ্ট",
-      "example": "Workers were not completely satisfied with the outcome.",
-      "synonyms": [
-       "content"
-      ],
-      "antonyms": [
-       "dissatisfied"
-      ]
-     }
-    ],
+    "vocabulary": [],
     "revision": {
      "flashcards": [
       {
@@ -925,67 +803,30 @@
     },
     "vocabulary": [
      {
-      "word": "retaliation",
-      "meaning_bn": "প্রতিশোধ; পাল্টা আঘাত",
-      "example": "Section 301 allows retaliation against unfair trade practices.",
-      "synonyms": [
-       "revenge",
-       "reprisal",
-       "counteraction"
-      ],
-      "antonyms": [
-       "forgiveness",
-       "reconciliation",
-       "restraint"
-      ]
+      "word": "truce",
+      "meaning_bn": "যুদ্ধবিরতি",
+      "example": "The US official also said the new duties would not exceed tariff limits in any trade deals with the Trump administration, including a 20 per cent cap for China during Trump's second term under a year-old truce with Beijing that is due to expire on January 10.",
+      "synonyms": [],
+      "antonyms": []
      },
      {
-      "word": "protectionism",
-      "meaning_bn": "সংরক্ষণবাদ; দেশীয় শিল্প রক্ষার নীতি",
-      "example": "Tariffs are a form of protectionism for domestic industry.",
-      "synonyms": [
-       "trade protection",
-       "tariff barriers",
-       "economic nationalism"
-      ],
-      "antonyms": [
-       "free trade",
-       "liberalisation",
-       "open trade"
-      ]
+      "word": "justification",
+      "meaning_bn": "ন্যায্যতা; যুক্তি",
+      "example": "\"It is another reminder that while the legal justification for tariffs keeps changing, US protectionism is becoming increasingly difficult to unwind,\" ING analysts wrote.",
+      "synonyms": [],
+      "antonyms": []
      },
      {
-      "word": "propose",
-      "meaning_bn": "প্রস্তাব দেওয়া",
-      "example": "Trump proposed new tariffs on 14 partners.",
+      "word": "tariff",
+      "meaning_bn": "শুল্ক",
+      "example": "The tariffs would also not apply to about $30 billion worth of Chinese imports that the US is considering for tariff reductions under a bilateral process, the official said.",
       "synonyms": [
-       "suggest"
+       "duty",
+       "tax",
+       "levy",
+       "charge"
       ],
-      "antonyms": [
-       "reject"
-      ]
-     },
-     {
-      "word": "excess",
-      "meaning_bn": "অতিরিক্ত; উদ্বৃত্ত",
-      "example": "The probe targeted excess industrial capacity.",
-      "synonyms": [
-       "surplus"
-      ],
-      "antonyms": [
-       "shortage"
-      ]
-     },
-     {
-      "word": "cap",
-      "meaning_bn": "সীমা",
-      "example": "Duties will not exceed negotiated caps.",
-      "synonyms": [
-       "limit"
-      ],
-      "antonyms": [
-       "unlimited"
-      ]
+      "antonyms": []
      }
     ],
     "revision": {
@@ -1274,65 +1115,7 @@
       ]
      }
     },
-    "vocabulary": [
-     {
-      "word": "heist",
-      "meaning_bn": "বড় ধরনের চুরি; ডাকাতি",
-      "example": "Hackers stole $81 million in the Bangladesh Bank heist.",
-      "synonyms": [
-       "robbery",
-       "theft",
-       "burglary"
-      ],
-      "antonyms": [
-       "restitution",
-       "lawful recovery"
-      ]
-     },
-     {
-      "word": "postponement",
-      "meaning_bn": "স্থগিতকরণ; মুলতবি",
-      "example": "The probe report was deferred for the 100th time.",
-      "synonyms": [
-       "deferral",
-       "delay",
-       "adjournment"
-      ],
-      "antonyms": [
-       "advancement",
-       "promptness"
-      ]
-     },
-     {
-      "word": "defer",
-      "meaning_bn": "পেছানো; স্থগিত করা",
-      "example": "The court deferred the probe report.",
-      "synonyms": [
-       "postpone"
-      ],
-      "antonyms": [
-       "advance"
-      ]
-     },
-     {
-      "word": "launder",
-      "meaning_bn": "অর্থ পাচার করা",
-      "example": "The stolen money was believed to be laundered.",
-      "synonyms": [
-       "clean illegally"
-      ],
-      "antonyms": []
-     },
-     {
-      "word": "investigation",
-      "meaning_bn": "তদন্ত",
-      "example": "The CID has investigated the case since 2016.",
-      "synonyms": [
-       "inquiry"
-      ],
-      "antonyms": []
-     }
-    ],
+    "vocabulary": [],
     "revision": {
      "flashcards": [
       {
@@ -1617,64 +1400,11 @@
     },
     "vocabulary": [
      {
-      "word": "commissioning",
-      "meaning_bn": "চালুকরণ; পরীক্ষামূলক চালু করার প্রক্রিয়া",
-      "example": "Unit 1 entered Stage C of power start-up commissioning.",
-      "synonyms": [
-       "start-up",
-       "activation",
-       "inauguration"
-      ],
-      "antonyms": [
-       "decommissioning",
-       "shutdown"
-      ]
-     },
-     {
-      "word": "provisional",
-      "meaning_bn": "অস্থায়ী; সাময়িক",
-      "example": "Provisional acceptance of the power unit must be verified.",
-      "synonyms": [
-       "temporary",
-       "interim",
-       "conditional"
-      ],
-      "antonyms": [
-       "permanent",
-       "final",
-       "definitive"
-      ]
-     },
-     {
-      "word": "criticality",
-      "meaning_bn": "ক্রিটিক্যালিটি",
-      "example": "Unit 1 achieved initial criticality in October 2026.",
-      "synonyms": [
-       "chain reaction start"
-      ],
+      "word": "sustain",
+      "meaning_bn": "টিকিয়ে রাখা; বজায় রাখা",
+      "example": "Just as the submerged portion of an iceberg sustains its visible peak, beneath the surface lies the remaining 80% of the nuclear system.",
+      "synonyms": [],
       "antonyms": []
-     },
-     {
-      "word": "readiness",
-      "meaning_bn": "প্রস্তুতি",
-      "example": "The column argues readiness of the operating organisation is key.",
-      "synonyms": [
-       "preparedness"
-      ],
-      "antonyms": [
-       "unreadiness"
-      ]
-     },
-     {
-      "word": "irreversible",
-      "meaning_bn": "অপরিবর্তনীয়",
-      "example": "Starting a reactor is irreversible once critical.",
-      "synonyms": [
-       "permanent"
-      ],
-      "antonyms": [
-       "reversible"
-      ]
      }
     ],
     "revision": {
@@ -1907,58 +1637,10 @@
     },
     "vocabulary": [
      {
-      "word": "ousted",
-      "meaning_bn": "ক্ষমতাচ্যুত; উৎখাতকৃত",
-      "example": "Hasina was ousted in August 2024.",
-      "synonyms": [
-       "deposed",
-       "overthrown",
-       "removed"
-      ],
-      "antonyms": [
-       "installed",
-       "elected",
-       "reinstated"
-      ]
-     },
-     {
       "word": "extradition",
       "meaning_bn": "প্রত্যর্পণ",
-      "example": "Dhaka's extradition request is being examined.",
-      "synonyms": [
-       "handover for trial"
-      ],
-      "antonyms": []
-     },
-     {
-      "word": "voluntary",
-      "meaning_bn": "স্বেচ্ছায়",
-      "example": "A voluntary return is different from extradition.",
-      "synonyms": [
-       "willing"
-      ],
-      "antonyms": [
-       "forced"
-      ]
-     },
-     {
-      "word": "separate",
-      "meaning_bn": "আলাদা",
-      "example": "The return plan and extradition are separate issues.",
-      "synonyms": [
-       "distinct"
-      ],
-      "antonyms": [
-       "same"
-      ]
-     },
-     {
-      "word": "briefing",
-      "meaning_bn": "ব্রিফিং",
-      "example": "The MEA gave a briefing on 25 November.",
-      "synonyms": [
-       "information session"
-      ],
+      "example": "India's foreign ministry said on 25 November that Sheikh Hasina's reported plan to return voluntarily to Bangladesh and Dhaka's request for her extradition are two separate matters.",
+      "synonyms": [],
       "antonyms": []
      }
     ],
@@ -2228,57 +1910,7 @@
       ]
      }
     },
-    "vocabulary": [
-     {
-      "word": "invest",
-      "meaning_bn": "বিনিয়োগ করা",
-      "example": "Sanko and DBL will invest $300m in a denim plant.",
-      "synonyms": [
-       "put money into"
-      ],
-      "antonyms": [
-       "withdraw"
-      ]
-     },
-     {
-      "word": "joint",
-      "meaning_bn": "যৌথ",
-      "example": "The plant is a joint investment by Sanko and DBL.",
-      "synonyms": [
-       "combined"
-      ],
-      "antonyms": [
-       "separate"
-      ]
-     },
-     {
-      "word": "capacity",
-      "meaning_bn": "ক্ষমতা; উৎপাদন ক্ষমতা",
-      "example": "The plant will produce about 10 million metres a month.",
-      "synonyms": [
-       "ability"
-      ],
-      "antonyms": []
-     },
-     {
-      "word": "spinning",
-      "meaning_bn": "সুতা কাটা",
-      "example": "The plant includes an integrated spinning unit.",
-      "synonyms": [
-       "yarn-making"
-      ],
-      "antonyms": []
-     },
-     {
-      "word": "shareholder",
-      "meaning_bn": "শেয়ারধারী",
-      "example": "Sanko family shareholders will own 49%.",
-      "synonyms": [
-       "stakeholder"
-      ],
-      "antonyms": []
-     }
-    ],
+    "vocabulary": [],
     "revision": {
      "flashcards": [
       {
@@ -2553,57 +2185,7 @@
       ]
      }
     },
-    "vocabulary": [
-     {
-      "word": "digital",
-      "meaning_bn": "ডিজিটাল",
-      "example": "The collections were completed entirely in digital form.",
-      "synonyms": [
-       "electronic"
-      ],
-      "antonyms": [
-       "paper-based"
-      ]
-     },
-     {
-      "word": "transfer",
-      "meaning_bn": "স্থানান্তর করা",
-      "example": "Documents were prepared and transferred in under an hour.",
-      "synonyms": [
-       "send"
-      ],
-      "antonyms": [
-       "receive"
-      ]
-     },
-     {
-      "word": "courier",
-      "meaning_bn": "কুরিয়ার",
-      "example": "No courier services were used.",
-      "synonyms": [
-       "messenger"
-      ],
-      "antonyms": []
-     },
-     {
-      "word": "scale",
-      "meaning_bn": "পরিসর; মাত্রা",
-      "example": "Digital trade reached everyday scale.",
-      "synonyms": [
-       "level"
-      ],
-      "antonyms": []
-     },
-     {
-      "word": "settlement",
-      "meaning_bn": "নিষ্পত্তি; পরিশোধ",
-      "example": "Banks settle trade documents without paper.",
-      "synonyms": [
-       "payment"
-      ],
-      "antonyms": []
-     }
-    ],
+    "vocabulary": [],
     "revision": {
      "flashcards": [
       {
@@ -2882,69 +2464,11 @@
     },
     "vocabulary": [
      {
-      "word": "stipulated",
-      "meaning_bn": "নির্ধারিত; শর্তে উল্লিখিত",
-      "example": "Bangladesh wants at least 80% of its stipulated share.",
-      "synonyms": [
-       "specified",
-       "agreed",
-       "prescribed"
-      ],
-      "antonyms": [
-       "unspecified",
-       "unstated"
-      ]
-     },
-     {
-      "word": "scarcity",
-      "meaning_bn": "ঘাটতি; অভাব",
-      "example": "The treaty protects water entitlement during scarcity.",
-      "synonyms": [
-       "shortage",
-       "dearth",
-       "insufficiency"
-      ],
-      "antonyms": [
-       "abundance",
-       "surplus",
-       "plenty"
-      ]
-     },
-     {
-      "word": "jurisdiction",
-      "meaning_bn": "এখতিয়ার; অধিক্ষেত্র",
-      "example": "Renewal is outside the Joint Committee's jurisdiction.",
-      "synonyms": [
-       "authority",
-       "domain",
-       "purview"
-      ],
-      "antonyms": [
-       "lack of authority",
-       "exclusion"
-      ]
-     },
-     {
-      "word": "expiry",
-      "meaning_bn": "মেয়াদ শেষ",
-      "example": "The treaty nears expiry on 12 December 2026.",
-      "synonyms": [
-       "end"
-      ],
-      "antonyms": [
-       "renewal"
-      ]
-     },
-     {
-      "word": "guarantee",
-      "meaning_bn": "নিশ্চয়তা",
-      "example": "Dhaka seeks a water-flow guarantee.",
-      "synonyms": [
-       "assurance"
-      ],
-      "antonyms": [
-       "risk"
-      ]
+      "word": "provision",
+      "meaning_bn": "বিধান; ব্যবস্থা",
+      "example": "Bangladesh has called for a guaranteed water-flow provision in a new Ganges water-sharing agreement with India, as the 30-year treaty signed on 12 December 1996 expires on 12 December with no formal negotiations yet under way.",
+      "synonyms": [],
+      "antonyms": []
      }
     ],
     "revision": {
@@ -3254,67 +2778,39 @@
     },
     "vocabulary": [
      {
-      "word": "evasion",
-      "meaning_bn": "ফাঁকি; এড়িয়ে যাওয়া",
-      "example": "Tax evasion is worsening fiscal pressure.",
-      "synonyms": [
-       "avoidance",
-       "dodging",
-       "non-payment"
-      ],
-      "antonyms": [
-       "compliance",
-       "payment",
-       "honesty"
-      ]
-     },
-     {
-      "word": "accountability",
-      "meaning_bn": "জবাবদিহি; দায়বদ্ধতা",
-      "example": "The article calls for better governance and accountability.",
-      "synonyms": [
-       "responsibility",
-       "answerability",
-       "transparency"
-      ],
-      "antonyms": [
-       "impunity",
-       "unaccountability",
-       "irresponsibility"
-      ]
-     },
-     {
-      "word": "forecast",
-      "meaning_bn": "পূর্বাভাস",
-      "example": "The IMF forecast 3.2% growth for FY2026-27.",
-      "synonyms": [
-       "projection"
-      ],
-      "antonyms": [
-       "actual"
-      ]
-     },
-     {
-      "word": "deficit",
-      "meaning_bn": "ঘাটতি",
-      "example": "The budget deficit is projected at Tk 2,00,000 crore.",
-      "synonyms": [
-       "shortfall"
-      ],
-      "antonyms": [
-       "surplus"
-      ]
-     },
-     {
       "word": "sluggish",
-      "meaning_bn": "মন্থর; ধীর",
-      "example": "Weak remittances and sluggish exports add pressure.",
-      "synonyms": [
-       "slow"
-      ],
-      "antonyms": [
-       "brisk"
-      ]
+      "meaning_bn": "মন্থর; ধীরগতির",
+      "example": "The article flags several challenges facing the economy, including sluggish remittance inflows, weaker-than-expected export growth, concerns over inflated costs of mega projects, rising non-performing loans (NPLs) in the banking sector and a credit crunch in industrial financing.",
+      "synonyms": [],
+      "antonyms": []
+     },
+     {
+      "word": "expenditure",
+      "meaning_bn": "ব্যয়; খরচ",
+      "example": "While the prime minister's decision to cut personal expenditure may signal political commitment to fiscal discipline, the article argues that broader reforms are essential.",
+      "synonyms": [],
+      "antonyms": []
+     },
+     {
+      "word": "inadequate",
+      "meaning_bn": "অপর্যাপ্ত; অযোগ্য",
+      "example": "It also points to inadequate foreign direct investment (FDI), which has constrained employment generation, industrial investment and export growth in recent years.",
+      "synonyms": [],
+      "antonyms": []
+     },
+     {
+      "word": "outlook",
+      "meaning_bn": "সম্ভাবনা; দৃষ্টিভঙ্গি",
+      "example": "If the current trend continues, the budget deficit could widen further, making the economic outlook increasingly uncertain.",
+      "synonyms": [],
+      "antonyms": []
+     },
+     {
+      "word": "mandatory",
+      "meaning_bn": "বাধ্যতামূলক",
+      "example": "High fixed costs, ongoing mega projects and mandatory economic and social spending commitments are adding to financial pressures, with the country facing an apparent cash crunch.",
+      "synonyms": [],
+      "antonyms": []
      }
     ],
     "revision": {
@@ -3607,55 +3103,7 @@
       ]
      }
     },
-    "vocabulary": [
-     {
-      "word": "candidate",
-      "meaning_bn": "প্রার্থী; পরীক্ষার্থী",
-      "example": "44,635 candidates submitted final applications.",
-      "synonyms": [
-       "applicant"
-      ],
-      "antonyms": []
-     },
-     {
-      "word": "instruction",
-      "meaning_bn": "নির্দেশনা",
-      "example": "The PSC issued instructions for candidates.",
-      "synonyms": [
-       "direction"
-      ],
-      "antonyms": []
-     },
-     {
-      "word": "venue",
-      "meaning_bn": "কেন্দ্র; স্থান",
-      "example": "The exam will be held at Dhaka centres only.",
-      "synonyms": [
-       "centre"
-      ],
-      "antonyms": []
-     },
-     {
-      "word": "random",
-      "meaning_bn": "এলোমেলো; দৈব",
-      "example": "Seats are assigned through a random selection process.",
-      "synonyms": [
-       "chance"
-      ],
-      "antonyms": [
-       "planned"
-      ]
-     },
-     {
-      "word": "sequence",
-      "meaning_bn": "ক্রম; ধারাবাহিকতা",
-      "example": "Registration numbers are arranged in even and odd sequences.",
-      "synonyms": [
-       "order"
-      ],
-      "antonyms": []
-     }
-    ],
+    "vocabulary": [],
     "revision": {
      "flashcards": [
       {
@@ -3915,63 +3363,11 @@
     },
     "vocabulary": [
      {
-      "word": "displacement",
-      "meaning_bn": "বাস্তুচ্যুতি; স্থানচ্যুতি",
-      "example": "Climate shocks displace families.",
-      "synonyms": [
-       "dislocation",
-       "uprooting",
-       "eviction"
-      ],
-      "antonyms": [
-       "resettlement",
-       "stability",
-       "rootedness"
-      ]
-     },
-     {
-      "word": "resilience",
-      "meaning_bn": "সহনশীলতা",
-      "example": "Climate action must deliver inclusive resilience.",
-      "synonyms": [
-       "toughness"
-      ],
-      "antonyms": [
-       "fragility"
-      ]
-     },
-     {
-      "word": "exposure",
-      "meaning_bn": "ঝুঁকির মুখে পড়া",
-      "example": "Displacement raises exposure to violence.",
-      "synonyms": [
-       "vulnerability"
-      ],
-      "antonyms": [
-       "protection"
-      ]
-     },
-     {
-      "word": "activism",
-      "meaning_bn": "সক্রিয়তা; আন্দোলন",
-      "example": "The column was written on the eve of 16 Days of Activism.",
-      "synonyms": [
-       "campaigning"
-      ],
-      "antonyms": [
-       "passivity"
-      ]
-     },
-     {
-      "word": "inclusive",
-      "meaning_bn": "অন্তর্ভুক্তিমূলক",
-      "example": "Climate action must be inclusive.",
-      "synonyms": [
-       "all-embracing"
-      ],
-      "antonyms": [
-       "exclusive"
-      ]
+      "word": "prone",
+      "meaning_bn": "প্রবণ; ঝুঁকিপূর্ণ",
+      "example": "The BBS-UNFPA Violence Against Women Survey 2024 found that 81% of ever-married women in disaster-prone areas had experienced violence by their husbands during their lifetime, compared with 74% in non-disaster-prone areas.",
+      "synonyms": [],
+      "antonyms": []
      }
     ],
     "revision": {
@@ -4197,66 +3593,7 @@
       ]
      }
     },
-    "vocabulary": [
-     {
-      "word": "breadwinner",
-      "meaning_bn": "পরিবারের উপার্জনকারী; রোজগারকারী",
-      "example": "Mushfiq is the eldest son and a breadwinner.",
-      "synonyms": [
-       "earner",
-       "provider",
-       "supporter"
-      ],
-      "antonyms": [
-       "dependent",
-       "non-earner"
-      ]
-     },
-     {
-      "word": "meagre",
-      "meaning_bn": "সামান্য; অপ্রতুল; নগণ্য",
-      "example": "Guards live on meagre wages.",
-      "synonyms": [
-       "scanty",
-       "paltry",
-       "inadequate"
-      ],
-      "antonyms": [
-       "generous",
-       "abundant",
-       "ample"
-      ]
-     },
-     {
-      "word": "afford",
-      "meaning_bn": "সামর্থ্য থাকা; কিনতে পারা",
-      "example": "Guards can barely afford to live in Dhaka.",
-      "synonyms": [
-       "manage"
-      ],
-      "antonyms": [
-       "cannot afford"
-      ]
-     },
-     {
-      "word": "shift",
-      "meaning_bn": "কর্মঘণ্টা; পালা",
-      "example": "Guards work long shifts.",
-      "synonyms": [
-       "work period"
-      ],
-      "antonyms": []
-     },
-     {
-      "word": "tip",
-      "meaning_bn": "টিপ; বখশিশ",
-      "example": "Murad got a Tk 500 tip at a ceremony.",
-      "synonyms": [
-       "gratuity"
-      ],
-      "antonyms": []
-     }
-    ],
+    "vocabulary": [],
     "revision": {
      "flashcards": [
       {
@@ -4623,423 +3960,255 @@
  ],
  "words": [
   {
-   "Headword / phrase": "morale",
-   "IPA": "/məˈrɑːl/",
-   "Bangla phonetic": "মোরাল",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "মনোবল; মানসিক দৃঢ়তা",
-   "English definition": "Confidence, enthusiasm and mental strength; the feeling of hope and determination in a person or group.",
-   "Synonyms": "confidence; spirit; enthusiasm",
-   "Antonyms": "discouragement; despair; low spirits",
-   "Word family / derivatives": "moral; morale-boosting",
-   "Collocations / patterns": "boost morale; low morale; staff morale; drain morale",
-   "Original example": "Who encourages them, who shows them the path to skills, and who silently drains their time and morale all shape their future.",
-   "Newspaper context note": "The writer argues that the people around a young person can drain their time and morale, shaping their future for better or worse.",
-   "Source publication": "The Business Standard",
-   "Article headline": "Impactful social relationships: A smarter investment for Bangladesh's youth",
-   "Publication date": "2026-11-25",
-   "Direct source URL": "https://www.tbsnews.net/thoughts/impactful-social-relationships-smarter-investment-bangladeshs-youth-1613316",
-   "BCS / Bank relevance": "Core BCS/Bank word for passages on youth, motivation, workplace and leadership; often confused with 'moral'.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "provocation",
-   "IPA": "/ˌprɒvəˈkeɪʃn/",
-   "Bangla phonetic": "প্রোভোকেশন",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "উসকানি; প্ররোচনা",
-   "English definition": "An action or speech intended to make someone angry or to stir up trouble.",
-   "Synonyms": "incitement; instigation; goading",
-   "Antonyms": "pacification; calming; deterrence",
-   "Word family / derivatives": "provoke; provocative; provocatively",
-   "Collocations / patterns": "propaganda, provocation or misinformation; respond to provocation; avoid provocation",
-   "Original example": "\"Let us not be influenced by any kind of propaganda, provocation or misinformation,\" he said, the state-news agency BSS reported.",
-   "Newspaper context note": "A garment union leader urges workers not to be swayed by propaganda, provocation or misinformation during the wage protests.",
-   "Source publication": "Yahoo",
-   "Article headline": "Bangladesh garment workers win wage rise after weeks of protests",
-   "Publication date": "2026-11-25",
-   "Direct source URL": "https://www.yahoo.com/news/videos/bangladesh-garment-workers-win-wage-112509738.html",
-   "BCS / Bank relevance": "High-frequency BCS/Bank noun for law-and-order, protest and diplomacy passages; family 'provoke/provocative' also tested.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "lifeline",
-   "IPA": "/ˈlaɪflaɪn/",
-   "Bangla phonetic": "লাইফলাইন",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "জীবনরেখা; বাঁচার অবলম্বন",
-   "English definition": "Something essential that keeps a person, organisation or economy alive and functioning.",
-   "Synonyms": "mainstay; backbone; lifeblood",
-   "Antonyms": "burden; liability; drain",
-   "Word family / derivatives": "lifeline (compound noun); lifesaver",
-   "Collocations / patterns": "economic lifeline; a lifeline for the economy; the industry is a lifeline",
-   "Original example": "The garment industry, which clothes millions of consumers across Europe and North America, is Bangladesh's economic lifeline, accounting for four-fifths of export earnings and employing more than four million people.",
-   "Newspaper context note": "The article calls the garment industry Bangladesh's economic lifeline because it earns four-fifths of export income and employs over four million people.",
-   "Source publication": "Yahoo",
-   "Article headline": "Bangladesh garment workers win wage rise after weeks of protests",
-   "Publication date": "2026-11-25",
-   "Direct source URL": "https://www.yahoo.com/news/videos/bangladesh-garment-workers-win-wage-112509738.html",
-   "BCS / Bank relevance": "Core metaphor for BCS/Bank economy passages on garments, remittance and exports; 'economic lifeline' is a set collocation.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "retaliation",
-   "IPA": "/rɪˌtæliˈeɪʃn/",
-   "Bangla phonetic": "রিট্যালিয়েশন",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Advanced",
-   "Bangla meaning": "প্রতিশোধ; পাল্টা আঘাত",
-   "English definition": "The act of striking back or taking revenge in response to an attack, injury or unfair action.",
-   "Synonyms": "revenge; reprisal; counteraction",
-   "Antonyms": "forgiveness; reconciliation; restraint",
-   "Word family / derivatives": "retaliate; retaliatory; retaliator",
-   "Collocations / patterns": "threaten retaliation; retaliation against tariffs; fear of retaliation",
-   "Original example": "Beijing earlier reiterated its opposition to \"trade wars\" and dismissed the notion of overcapacity, but stopped short of threatening retaliation.",
-   "Newspaper context note": "China rejected the idea of overcapacity behind the new US tariffs but did not threaten to hit back with tariffs of its own.",
-   "Source publication": "Prothom Alo English",
-   "Article headline": "US proposes up to 20pc new tariffs on 14 major trading partners, including Bangladesh, China, India",
-   "Publication date": "2026-11-25",
-   "Direct source URL": "https://en.prothomalo.com/business/local/ffog42c7y5",
-   "BCS / Bank relevance": "Key trade-diplomacy noun for BCS/Bank international affairs and tariff questions; 'retaliatory tariff' is a standard phrase.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "undeterred",
-   "IPA": "/ˌʌndɪˈtɜːd/",
-   "Bangla phonetic": "আনডিটার্ড",
+   "Headword / phrase": "sluggish",
+   "IPA": "/ˈslʌɡ.ɪʃ/",
+   "Bangla phonetic": "স্লাগিশ",
    "Part of speech / type": "Adjective",
    "Difficulty": "Advanced",
-   "Bangla meaning": "অদম্য; দমে না গিয়ে; ভয় না পেয়ে",
-   "English definition": "Not discouraged or held back by difficulties, failures or opposition.",
-   "Synonyms": "undaunted; resolute; unfazed",
-   "Antonyms": "discouraged; deterred; intimidated",
-   "Word family / derivatives": "deter; deterrent; deterrence",
-   "Collocations / patterns": "undeterred by defeat; undeterred in his push; undeterred by losses",
-   "Original example": "US President Donald Trump on Wednesday (25 November) fired a new tariff salvo on 14 major trading ​partners, including China, Japan and the European Union, undeterred in his protectionist push by the losses his Republican Party suffered in US midterm elections.",
-   "Newspaper context note": "Trump pressed ahead with new tariffs despite his party's losses in the US midterm elections.",
-   "Source publication": "The Business Standard",
-   "Article headline": "Trump proposes new tariffs on 14 trading partners to fight excess factory capacity",
-   "Publication date": "2026-11-25",
-   "Direct source URL": "https://www.tbsnews.net/world/trump-proposes-new-tariffs-14-trading-partners-1614031",
-   "BCS / Bank relevance": "Advanced adjective for BCS/Bank comprehension and précis; the 'deter/deterrent/undeterred' family is a recurring test item.",
+   "Bangla meaning": "মন্থর; ধীরগতির",
+   "English definition": "Slow-moving or lacking energy",
+   "Synonyms": "slow; lethargic; dull",
+   "Antonyms": "brisk; lively",
+   "Word family / derivatives": "sluggish",
+   "Collocations / patterns": "sluggish growth; sluggish economy",
+   "Original example": "The article flags several challenges facing the economy, including sluggish remittance inflows, weaker-than-expected export growth, concerns over inflated costs of mega projects, rising non-performing loans (NPLs) in the banking sector and a credit crunch in industrial financing.",
+   "Newspaper context note": "Bangladesh's GDP growth hits 25-year low of 3.2% amid mounting economic woes",
+   "Source publication": "National Herald",
+   "Article headline": "Bangladesh's GDP growth hits 25-year low of 3.2% amid mounting economic woes",
+   "Publication date": "2026-11-24",
+   "Direct source URL": "https://www.nationalheraldindia.com/international/bangladeshs-gdp-growth-hits-25-year-low-of-32-per-cent-amid-mounting-economic-woes",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
    "Priority": "High"
   },
   {
-   "Headword / phrase": "protectionism",
-   "IPA": "/prəˈtekʃənɪzəm/",
-   "Bangla phonetic": "প্রোটেকশনিজম",
+   "Headword / phrase": "extradition",
+   "IPA": "/ˌek.strəˈdɪʃ.ən/",
+   "Bangla phonetic": "এক্সট্রাডিশন",
    "Part of speech / type": "Noun",
    "Difficulty": "Advanced",
-   "Bangla meaning": "সংরক্ষণবাদ; দেশীয় শিল্প রক্ষার নীতি",
-   "English definition": "The policy of protecting a country's own industries from foreign competition by taxing imports and limiting trade.",
-   "Synonyms": "trade protection; tariff barriers; economic nationalism",
-   "Antonyms": "free trade; liberalisation; open trade",
-   "Word family / derivatives": "protectionist; protect; protection",
-   "Collocations / patterns": "US protectionism; rising protectionism; protectionism is difficult to unwind",
+   "Bangla meaning": "প্রত্যর্পণ",
+   "English definition": "Sending a person accused of a crime back to the country where the crime was committed",
+   "Synonyms": "return; handover; deportation",
+   "Antonyms": "No direct antonym",
+   "Word family / derivatives": "extradition",
+   "Collocations / patterns": "extradition treaty; seek extradition",
+   "Original example": "India's foreign ministry said on 25 November that Sheikh Hasina's reported plan to return voluntarily to Bangladesh and Dhaka's request for her extradition are two separate matters.",
+   "Newspaper context note": "Hasina's return plan, extradition separate issues, says India's MEA",
+   "Source publication": "The Daily Star",
+   "Article headline": "Hasina's return plan, extradition separate issues, says India's MEA",
+   "Publication date": "2026-11-25",
+   "Direct source URL": "https://www.thedailystar.net/news/bangladesh/diplomacy/news/hasinas-return-plan-extradition-separate-issues-says-indias-mea-4333521",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "High"
+  },
+  {
+   "Headword / phrase": "truce",
+   "IPA": "/truːs/",
+   "Bangla phonetic": "ট্রুস",
+   "Part of speech / type": "Noun",
+   "Difficulty": "Advanced",
+   "Bangla meaning": "যুদ্ধবিরতি",
+   "English definition": "An agreement to stop fighting for a time",
+   "Synonyms": "ceasefire; armistice",
+   "Antonyms": "war; hostilities",
+   "Word family / derivatives": "truce",
+   "Collocations / patterns": "declare a truce; truce talks",
+   "Original example": "The US official also said the new duties would not exceed tariff limits in any trade deals with the Trump administration, including a 20 per cent cap for China during Trump's second term under a year-old truce with Beijing that is due to expire on January 10.",
+   "Newspaper context note": "US unveils proposed tariffs on major partners, including EU and China",
+   "Source publication": "Prothom Alo English",
+   "Article headline": "US unveils proposed tariffs on major partners, including EU and China",
+   "Publication date": "2026-11-25",
+   "Direct source URL": "https://en.prothomalo.com/business/local/ffog42c7y5",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "High"
+  },
+  {
+   "Headword / phrase": "expenditure",
+   "IPA": "/ɪkˈspen.dɪ.tʃər/",
+   "Bangla phonetic": "এক্সপেন্ডিচার",
+   "Part of speech / type": "Noun",
+   "Difficulty": "Intermediate",
+   "Bangla meaning": "ব্যয়; খরচ",
+   "English definition": "Money spent by a government or organisation",
+   "Synonyms": "spending; outlay; expense",
+   "Antonyms": "income; revenue",
+   "Word family / derivatives": "expenditure",
+   "Collocations / patterns": "public expenditure; development expenditure",
+   "Original example": "While the prime minister's decision to cut personal expenditure may signal political commitment to fiscal discipline, the article argues that broader reforms are essential.",
+   "Newspaper context note": "Bangladesh's GDP growth hits 25-year low of 3.2% amid mounting economic woes",
+   "Source publication": "National Herald",
+   "Article headline": "Bangladesh's GDP growth hits 25-year low of 3.2% amid mounting economic woes",
+   "Publication date": "2026-11-24",
+   "Direct source URL": "https://www.nationalheraldindia.com/international/bangladeshs-gdp-growth-hits-25-year-low-of-32-per-cent-amid-mounting-economic-woes",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "High"
+  },
+  {
+   "Headword / phrase": "inadequate",
+   "IPA": "/ɪnˈæd.ɪ.kwət/",
+   "Bangla phonetic": "ইনঅ্যাডিকুয়েট",
+   "Part of speech / type": "Adjective",
+   "Difficulty": "Intermediate",
+   "Bangla meaning": "অপর্যাপ্ত; অযোগ্য",
+   "English definition": "Not enough or not good enough",
+   "Synonyms": "insufficient; deficient; poor",
+   "Antonyms": "adequate; sufficient",
+   "Word family / derivatives": "inadequate",
+   "Collocations / patterns": "inadequate funding; inadequate facilities",
+   "Original example": "It also points to inadequate foreign direct investment (FDI), which has constrained employment generation, industrial investment and export growth in recent years.",
+   "Newspaper context note": "Bangladesh's GDP growth hits 25-year low of 3.2% amid mounting economic woes",
+   "Source publication": "National Herald",
+   "Article headline": "Bangladesh's GDP growth hits 25-year low of 3.2% amid mounting economic woes",
+   "Publication date": "2026-11-24",
+   "Direct source URL": "https://www.nationalheraldindia.com/international/bangladeshs-gdp-growth-hits-25-year-low-of-32-per-cent-amid-mounting-economic-woes",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "High"
+  },
+  {
+   "Headword / phrase": "justification",
+   "IPA": "/ˌdʒʌs.tɪ.fɪˈkeɪ.ʃən/",
+   "Bangla phonetic": "জাস্টিফিকেশন",
+   "Part of speech / type": "Noun",
+   "Difficulty": "Intermediate",
+   "Bangla meaning": "ন্যায্যতা; যুক্তি",
+   "English definition": "A good reason for doing something",
+   "Synonyms": "reason; defence; grounds",
+   "Antonyms": "No direct antonym",
+   "Word family / derivatives": "justification",
+   "Collocations / patterns": "no justification; legal justification",
    "Original example": "\"It is another reminder that while the legal justification for tariffs keeps changing, US protectionism is becoming increasingly difficult to unwind,\" ING analysts wrote.",
-   "Newspaper context note": "ING analysts warn that American protectionism is getting harder to reverse even as the legal basis for the tariffs keeps changing.",
+   "Newspaper context note": "US unveils proposed tariffs on major partners, including EU and China",
    "Source publication": "Prothom Alo English",
-   "Article headline": "US proposes up to 20pc new tariffs on 14 major trading partners, including Bangladesh, China, India",
+   "Article headline": "US unveils proposed tariffs on major partners, including EU and China",
    "Publication date": "2026-11-25",
    "Direct source URL": "https://en.prothomalo.com/business/local/ffog42c7y5",
-   "BCS / Bank relevance": "Central BCS/Bank economics term for trade, tariff and globalisation questions; pairs with 'free trade' and 'liberalisation'.",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
    "Priority": "High"
   },
   {
-   "Headword / phrase": "postponement",
-   "IPA": "/pəʊstˈpəʊnmənt/",
-   "Bangla phonetic": "পোস্টপোনমেন্ট",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "স্থগিতকরণ; মুলতবি",
-   "English definition": "The act of delaying something to a later time than originally planned.",
-   "Synonyms": "deferral; delay; adjournment",
-   "Antonyms": "advancement; promptness",
-   "Word family / derivatives": "postpone; postponed",
-   "Collocations / patterns": "the 100th postponement; postponement of the report; repeated postponement",
-   "Original example": "The submission of the investigation report in the Bangladesh Bank reserve heist case has been deferred once again, marking the 100th postponement.",
-   "Newspaper context note": "The CID again failed to submit its probe report on the 2016 reserve heist, the 100th time the submission has been put off.",
-   "Source publication": "The Business Standard",
-   "Article headline": "Bangladesh Bank reserve heist probe report deferred for 100th time",
-   "Publication date": "2026-11-25",
-   "Direct source URL": "https://www.tbsnews.net/bangladesh/bangladesh-bank-reserve-heist-probe-report-deferred-100th-time-1613416",
-   "BCS / Bank relevance": "Standard BCS/Bank noun for court, investigation and administrative-delay passages; 'postpone/postponement' is a frequent test pair.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "heist",
-   "IPA": "/haɪst/",
-   "Bangla phonetic": "হাইস্ট",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "বড় ধরনের চুরি; ডাকাতি",
-   "English definition": "A large-scale robbery or theft, especially of money or valuables from a bank or institution.",
-   "Synonyms": "robbery; theft; burglary",
-   "Antonyms": "restitution; lawful recovery",
-   "Word family / derivatives": "heist (also a verb)",
-   "Collocations / patterns": "reserve heist; bank heist; the 2016 heist",
-   "Original example": "The submission of the investigation report in the Bangladesh Bank reserve heist case has been deferred once again, marking the 100th postponement.",
-   "Newspaper context note": "The case concerns the 2016 theft of $81 million from Bangladesh Bank's account with the US Federal Reserve Bank.",
-   "Source publication": "The Business Standard",
-   "Article headline": "Bangladesh Bank reserve heist probe report deferred for 100th time",
-   "Publication date": "2026-11-25",
-   "Direct source URL": "https://www.tbsnews.net/bangladesh/bangladesh-bank-reserve-heist-probe-report-deferred-100th-time-1613416",
-   "BCS / Bank relevance": "The 2016 Bangladesh Bank reserve heist is a staple BCS/Bank current-affairs topic; 'heist' itself is a common exam word.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "commissioning",
-   "IPA": "/kəˈmɪʃənɪŋ/",
-   "Bangla phonetic": "কমিশনিং",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Advanced",
-   "Bangla meaning": "চালুকরণ; পরীক্ষামূলক চালু করার প্রক্রিয়া",
-   "English definition": "The process of testing and starting up a new plant, machine or system so that it is ready for regular operation.",
-   "Synonyms": "start-up; activation; inauguration",
-   "Antonyms": "decommissioning; shutdown",
-   "Word family / derivatives": "commission; decommission; decommissioning",
-   "Collocations / patterns": "power start-up commissioning; commissioning stage; enter Stage C of commissioning",
-   "Original example": "Power Unit 1 of the Rooppur Nuclear Power Plant (Rooppur NPP) has officially entered Stage C of its power start-up commissioning after successfully achieving initial criticality.",
-   "Newspaper context note": "Rooppur's first reactor has reached initial criticality and is moving through the start-up stages towards supplying power to the national grid.",
-   "Source publication": "The Business Standard",
-   "Article headline": "Sparking the grid: Readiness challenges of the operating organisation of Rooppur NPP",
-   "Publication date": "2026-11-25",
-   "Direct source URL": "https://www.tbsnews.net/thoughts/sparking-grid-readiness-challenges-operating-organisation-rooppur-npp-1613311",
-   "BCS / Bank relevance": "Technical noun for BCS/Bank science, energy and infrastructure questions; Rooppur is a recurring exam topic.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "provisional",
-   "IPA": "/prəˈvɪʒənl/",
-   "Bangla phonetic": "প্রোভিশনাল",
+   "Headword / phrase": "prone",
+   "IPA": "/prəʊn/",
+   "Bangla phonetic": "প্রোন",
    "Part of speech / type": "Adjective",
    "Difficulty": "Intermediate",
-   "Bangla meaning": "অস্থায়ী; সাময়িক",
-   "English definition": "Temporary and conditional; arranged for the present time but likely to change before becoming final.",
-   "Synonyms": "temporary; interim; conditional",
-   "Antonyms": "permanent; final; definitive",
-   "Word family / derivatives": "provision; provisionally",
-   "Collocations / patterns": "provisional acceptance; provisional estimate; provisional arrangement",
-   "Original example": "Keeping this \"tiger\" under control requires flawless trial runs and secure provisional acceptance of the power unit from the vendor or general contractor, verifying all technical and economic metrics against the plant's design.",
-   "Newspaper context note": "Before Rooppur's reactor can run fully, the plant needs secure provisional acceptance of the unit from its vendor, with all technical and economic measures checked against the design.",
-   "Source publication": "The Business Standard",
-   "Article headline": "Sparking the grid: Readiness challenges of the operating organisation of Rooppur NPP",
-   "Publication date": "2026-11-25",
-   "Direct source URL": "https://www.tbsnews.net/thoughts/sparking-grid-readiness-challenges-operating-organisation-rooppur-npp-1613311",
-   "BCS / Bank relevance": "Common BCS/Bank adjective for administration, results and appointment passages; contrasts with 'permanent' and 'final'.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "ousted",
-   "IPA": "/ˈaʊstɪd/",
-   "Bangla phonetic": "আউস্টেড",
-   "Part of speech / type": "Adjective / Verb (past participle)",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "ক্ষমতাচ্যুত; উৎখাতকৃত",
-   "English definition": "Forcibly removed from a position of power, especially a political office.",
-   "Synonyms": "deposed; overthrown; removed",
-   "Antonyms": "installed; elected; reinstated",
-   "Word family / derivatives": "oust; ouster",
-   "Collocations / patterns": "ousted prime minister; ousted from power; ousted leader",
-   "Original example": "Sheikh Hasina fled to India on 5 August 2024 after being ousted from power amid a mass uprising.",
-   "Newspaper context note": "The article recalls that Hasina left for India after losing power in the July mass uprising of 2024.",
-   "Source publication": "Prothom Alo English",
-   "Article headline": "Hasina's plan to return to Bangladesh, extradition request are separate matters: India",
-   "Publication date": "2026-11-25",
-   "Direct source URL": "https://en.prothomalo.com/international/india/m2psjurwf4",
-   "BCS / Bank relevance": "Key political vocabulary for BCS/Bank questions on the 2024 uprising and regime change; 'oust/ouster' is a standard test family.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "stipulated",
-   "IPA": "/ˈstɪpjəleɪtɪd/",
-   "Bangla phonetic": "স্টিপিউলেটেড",
-   "Part of speech / type": "Adjective",
-   "Difficulty": "Advanced",
-   "Bangla meaning": "নির্ধারিত; শর্তে উল্লিখিত",
-   "English definition": "Stated or agreed as a condition in an agreement, law or contract; fixed as a requirement.",
-   "Synonyms": "specified; agreed; prescribed",
-   "Antonyms": "unspecified; unstated",
-   "Word family / derivatives": "stipulate; stipulation",
-   "Collocations / patterns": "stipulated share; stipulated deadline; stipulated timeframe",
-   "Original example": "Under the 1977 agreement, Bangladesh was entitled to receive at least 80 percent of its stipulated share during any 10-day period when water availability at Farakka during the dry season.",
-   "Newspaper context note": "The 1977 water-sharing agreement entitled Bangladesh to at least 80 percent of its agreed share in any 10-day dry-season period, a guarantee missing from the 1996 treaty.",
-   "Source publication": "Prothom Alo English",
-   "Article headline": "Dhaka seeks water-flow guarantee as Ganges treaty nears expiry",
-   "Publication date": "2026-11-25",
-   "Direct source URL": "https://en.prothomalo.com/bangladesh/government/9gjq4tmqxf",
-   "BCS / Bank relevance": "Formal legal adjective for BCS/Bank treaty, agreement and contract passages; 'stipulate/stipulation' is a recurring test family.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "scarcity",
-   "IPA": "/ˈskeəsəti/",
-   "Bangla phonetic": "স্কেয়ারসিটি",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "ঘাটতি; অভাব",
-   "English definition": "A situation in which something is in short supply; not enough of something to meet demand.",
-   "Synonyms": "shortage; dearth; insufficiency",
-   "Antonyms": "abundance; surplus; plenty",
-   "Word family / derivatives": "scarce; scarcely; scarceness",
-   "Collocations / patterns": "periods of scarcity; water scarcity; scarcity of resources",
-   "Original example": "Bangladesh wants a similar safeguard incorporated into the new arrangement to protect its water entitlement during periods of scarcity.",
-   "Newspaper context note": "Dhaka wants a guarantee clause in the new Ganges agreement so its water share is protected when river flows fall in the dry season.",
-   "Source publication": "Prothom Alo English",
-   "Article headline": "Dhaka seeks water-flow guarantee as Ganges treaty nears expiry",
-   "Publication date": "2026-11-25",
-   "Direct source URL": "https://en.prothomalo.com/bangladesh/government/9gjq4tmqxf",
-   "BCS / Bank relevance": "Core economics and environment noun for BCS/Bank questions on water, resources and the Ganges treaty.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "jurisdiction",
-   "IPA": "/ˌdʒʊərɪsˈdɪkʃn/",
-   "Bangla phonetic": "জুরিসডিকশন",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Advanced",
-   "Bangla meaning": "এখতিয়ার; অধিক্ষেত্র",
-   "English definition": "The official power or authority to make legal decisions and judgements over a particular area, subject or matter.",
-   "Synonyms": "authority; domain; purview",
-   "Antonyms": "lack of authority; exclusion",
-   "Word family / derivatives": "jurisdictional; jurisprudence",
-   "Collocations / patterns": "fall under the jurisdiction of; outside the jurisdiction; under the court's jurisdiction",
-   "Original example": "However, treaty renewal was not discussed at the meeting, as negotiations on a new agreement fall under the jurisdiction of the two governments and their political leadership.",
-   "Newspaper context note": "Renewing the Ganges treaty was not on the Joint Rivers Commission's agenda because it belongs to the two governments, not the commission.",
-   "Source publication": "Prothom Alo English",
-   "Article headline": "Dhaka seeks water-flow guarantee as Ganges treaty nears expiry",
-   "Publication date": "2026-11-25",
-   "Direct source URL": "https://en.prothomalo.com/bangladesh/government/9gjq4tmqxf",
-   "BCS / Bank relevance": "Central legal noun for BCS/Bank polity, court and treaty questions; 'jurisdiction/jurisprudence' is a classic test family.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "evasion",
-   "IPA": "/ɪˈveɪʒn/",
-   "Bangla phonetic": "ইভেশন",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "ফাঁকি; এড়িয়ে যাওয়া",
-   "English definition": "The act of avoiding something that should be done, especially avoiding paying tax or obeying a law.",
-   "Synonyms": "avoidance; dodging; non-payment",
-   "Antonyms": "compliance; payment; honesty",
-   "Word family / derivatives": "evade; evasive; evasively",
-   "Collocations / patterns": "tax evasion; widespread tax evasion; evasion of duty",
-   "Original example": "Widespread tax evasion has further compounded the country's economic difficulties.",
-   "Newspaper context note": "The article lists tax evasion among the pressures behind Bangladesh's 25-year low GDP growth of 3.2 percent.",
-   "Source publication": "National Herald",
-   "Article headline": "Bangladesh's GDP growth hits 25-year low of 3.2% amid mounting economic woes",
-   "Publication date": "2026-11-24",
-   "Direct source URL": "https://www.nationalheraldindia.com/international/bangladeshs-gdp-growth-hits-25-year-low-of-32-per-cent-amid-mounting-economic-woes",
-   "BCS / Bank relevance": "Core BCS/Bank economics word for revenue, NBR and fiscal questions; 'tax evasion' is a set collocation.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "accountability",
-   "IPA": "/əˌkaʊntəˈbɪləti/",
-   "Bangla phonetic": "অ্যাকাউন্ট্যাবিলিটি",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "জবাবদিহি; দায়বদ্ধতা",
-   "English definition": "The duty to explain one's actions and accept responsibility for them; being answerable for what one does.",
-   "Synonyms": "responsibility; answerability; transparency",
-   "Antonyms": "impunity; unaccountability; irresponsibility",
-   "Word family / derivatives": "accountable; account; accountably",
-   "Collocations / patterns": "inadequate accountability; accountability and transparency; demand accountability",
-   "Original example": "Weak governance, lack of transparency and inadequate accountability have contributed to corruption over the years, the article observes, adding that it remains unclear whether the country has moved beyond these longstanding problems.",
-   "Newspaper context note": "The article blames weak governance and poor accountability for the corruption that has worsened Bangladesh's economic pressures.",
-   "Source publication": "National Herald",
-   "Article headline": "Bangladesh's GDP growth hits 25-year low of 3.2% amid mounting economic woes",
-   "Publication date": "2026-11-24",
-   "Direct source URL": "https://www.nationalheraldindia.com/international/bangladeshs-gdp-growth-hits-25-year-low-of-32-per-cent-amid-mounting-economic-woes",
-   "BCS / Bank relevance": "Foundational BCS/Bank governance word for good-governance, corruption and public-administration questions.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "displacement",
-   "IPA": "/dɪsˈpleɪsmənt/",
-   "Bangla phonetic": "ডিসপ্লেসমেন্ট",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Advanced",
-   "Bangla meaning": "বাস্তুচ্যুতি; স্থানচ্যুতি",
-   "English definition": "The act of forcing people to leave their homes or the place where they live, often because of disaster, conflict or development.",
-   "Synonyms": "dislocation; uprooting; eviction",
-   "Antonyms": "resettlement; stability; rootedness",
-   "Word family / derivatives": "displace; displaced",
-   "Collocations / patterns": "climate displacement; displacement and unsafe living conditions; mass displacement",
-   "Original example": "Displacement and unsafe living conditions can also increase their exposure to violence, exploitation, and other forms of abuse.",
-   "Newspaper context note": "Climate shocks displace families and push them into unsafe living conditions, raising the risk of violence against women and girls.",
+   "Bangla meaning": "প্রবণ; ঝুঁকিপূর্ণ",
+   "English definition": "Likely to suffer from or do something bad",
+   "Synonyms": "susceptible; vulnerable; inclined",
+   "Antonyms": "resistant",
+   "Word family / derivatives": "prone",
+   "Collocations / patterns": "flood-prone; prone to error",
+   "Original example": "The BBS-UNFPA Violence Against Women Survey 2024 found that 81% of ever-married women in disaster-prone areas had experienced violence by their husbands during their lifetime, compared with 74% in non-disaster-prone areas.",
+   "Newspaper context note": "Climate justice is gender justice: Why climate action must address gender-based violence",
    "Source publication": "The Business Standard",
    "Article headline": "Climate justice is gender justice: Why climate action must address gender-based violence",
    "Publication date": "2026-11-25",
    "Direct source URL": "https://www.tbsnews.net/thoughts/climate-justice-gender-justice-why-climate-action-must-address-gender-based-violence",
-   "BCS / Bank relevance": "Key BCS/Bank climate, disaster and migration term; 'displaced people' and climate displacement recur in exam passages.",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
    "Priority": "High"
   },
   {
-   "Headword / phrase": "breadwinner",
-   "IPA": "/ˈbredwɪnə(r)/",
-   "Bangla phonetic": "ব্রেডউইনার",
+   "Headword / phrase": "outlook",
+   "IPA": "/ˈaʊt.lʊk/",
+   "Bangla phonetic": "আউটলুক",
    "Part of speech / type": "Noun",
    "Difficulty": "Intermediate",
-   "Bangla meaning": "পরিবারের উপার্জনকারী; রোজগারকারী",
-   "English definition": "The member of a family who earns the money that the family lives on.",
-   "Synonyms": "earner; provider; supporter",
-   "Antonyms": "dependent; non-earner",
-   "Word family / derivatives": "breadwinning",
-   "Collocations / patterns": "sole breadwinner; the family breadwinner; main breadwinner",
-   "Original example": "In the village, he was the sole breadwinner.",
-   "Newspaper context note": "Security guard Murad Ali used to be the only earner in his village family before his son and wife also started working in Dhaka.",
-   "Source publication": "The Business Standard",
-   "Article headline": "The men guarding Dhaka can barely afford to live in it",
-   "Publication date": "2026-11-25",
-   "Direct source URL": "https://www.tbsnews.net/features/panorama/men-guarding-dhaka-can-barely-afford-live-it-1614231",
-   "BCS / Bank relevance": "Everyday BCS/Bank vocabulary for passages on wages, poverty and family economics; 'sole breadwinner' is a set phrase.",
-   "Priority": "Medium"
-  },
-  {
-   "Headword / phrase": "meagre",
-   "IPA": "/ˈmiːɡə(r)/",
-   "Bangla phonetic": "মিগার",
-   "Part of speech / type": "Adjective",
-   "Difficulty": "Advanced",
-   "Bangla meaning": "সামান্য; অপ্রতুল; নগণ্য",
-   "English definition": "Very small in amount or quantity; much less than what is needed or expected.",
-   "Synonyms": "scanty; paltry; inadequate",
-   "Antonyms": "generous; abundant; ample",
-   "Word family / derivatives": "meagrely; meagreness",
-   "Collocations / patterns": "a meagre wage; meagre earnings; a meagre income",
-   "Original example": "He spent four years making capsule shells at a pharmaceutical factory for a meagre Tk115 a day.",
-   "Newspaper context note": "Guard Mushfiq once earned only Tk115 a day making capsule shells at a pharmaceutical factory, a wage the article calls meagre.",
-   "Source publication": "The Business Standard",
-   "Article headline": "The men guarding Dhaka can barely afford to live in it",
-   "Publication date": "2026-11-25",
-   "Direct source URL": "https://www.tbsnews.net/features/panorama/men-guarding-dhaka-can-barely-afford-live-it-1614231",
-   "BCS / Bank relevance": "Advanced BCS/Bank adjective for wage, poverty and living-standard passages; a classic synonym/antonym test word.",
+   "Bangla meaning": "সম্ভাবনা; দৃষ্টিভঙ্গি",
+   "English definition": "The likely future situation; a person's view",
+   "Synonyms": "prospect; forecast; attitude",
+   "Antonyms": "No direct antonym",
+   "Word family / derivatives": "outlook",
+   "Collocations / patterns": "economic outlook; positive outlook",
+   "Original example": "If the current trend continues, the budget deficit could widen further, making the economic outlook increasingly uncertain.",
+   "Newspaper context note": "Bangladesh's GDP growth hits 25-year low of 3.2% amid mounting economic woes",
+   "Source publication": "National Herald",
+   "Article headline": "Bangladesh's GDP growth hits 25-year low of 3.2% amid mounting economic woes",
+   "Publication date": "2026-11-24",
+   "Direct source URL": "https://www.nationalheraldindia.com/international/bangladeshs-gdp-growth-hits-25-year-low-of-32-per-cent-amid-mounting-economic-woes",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
    "Priority": "High"
   },
   {
-   "Headword / phrase": "rectify",
-   "IPA": "/ˈrektɪfaɪ/",
-   "Bangla phonetic": "রেক্টিফাই",
+   "Headword / phrase": "mandatory",
+   "IPA": "/ˈmæn.də.tər.i/",
+   "Bangla phonetic": "ম্যান্ডেটরি",
+   "Part of speech / type": "Adjective",
+   "Difficulty": "Intermediate",
+   "Bangla meaning": "বাধ্যতামূলক",
+   "English definition": "Required by law or rule",
+   "Synonyms": "compulsory; obligatory; required",
+   "Antonyms": "optional; voluntary",
+   "Word family / derivatives": "mandatory",
+   "Collocations / patterns": "mandatory requirement; mandatory disclosure",
+   "Original example": "High fixed costs, ongoing mega projects and mandatory economic and social spending commitments are adding to financial pressures, with the country facing an apparent cash crunch.",
+   "Newspaper context note": "Bangladesh's GDP growth hits 25-year low of 3.2% amid mounting economic woes",
+   "Source publication": "National Herald",
+   "Article headline": "Bangladesh's GDP growth hits 25-year low of 3.2% amid mounting economic woes",
+   "Publication date": "2026-11-24",
+   "Direct source URL": "https://www.nationalheraldindia.com/international/bangladeshs-gdp-growth-hits-25-year-low-of-32-per-cent-amid-mounting-economic-woes",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "High"
+  },
+  {
+   "Headword / phrase": "provision",
+   "IPA": "/prəˈvɪʒ.ən/",
+   "Bangla phonetic": "প্রভিশন",
+   "Part of speech / type": "Noun",
+   "Difficulty": "Intermediate",
+   "Bangla meaning": "বিধান; ব্যবস্থা",
+   "English definition": "A condition or rule in a law or agreement; the act of supplying something",
+   "Synonyms": "clause; stipulation; supply",
+   "Antonyms": "No direct antonym",
+   "Word family / derivatives": "provision",
+   "Collocations / patterns": "constitutional provision; provision of services",
+   "Original example": "Bangladesh has called for a guaranteed water-flow provision in a new Ganges water-sharing agreement with India, as the 30-year treaty signed on 12 December 1996 expires on 12 December with no formal negotiations yet under way.",
+   "Newspaper context note": "Dhaka seeks water-flow guarantee as Ganges treaty nears expiry",
+   "Source publication": "The Financial Express",
+   "Article headline": "Dhaka seeks water-flow guarantee as Ganges treaty nears expiry",
+   "Publication date": "2026-11-25",
+   "Direct source URL": "https://today.thefinancialexpress.com.bd/metro-news/dhaka-seeks-water-flow-guarantee-as-ganges-treaty-nears-expiry-1795624476",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "High"
+  },
+  {
+   "Headword / phrase": "sustain",
+   "IPA": "/səˈsteɪn/",
+   "Bangla phonetic": "সাস্টেইন",
    "Part of speech / type": "Verb",
    "Difficulty": "Intermediate",
-   "Bangla meaning": "সংশোধন করা; ঠিক করা",
-   "English definition": "To correct something that is wrong; to put right a mistake, fault or unfair practice.",
-   "Synonyms": "correct; remedy; amend",
-   "Antonyms": "worsen; corrupt; damage",
-   "Word family / derivatives": "rectification; rectifiable",
-   "Collocations / patterns": "rectify unfair trade practices; rectify a mistake; rectify the situation",
-   "Original example": "Separately, the United States Trade Representative proposed a new 10% tariff on imports of Brazil's finished Embraer commercial aircraft, and to raise duties on imports of Brazilian sugar that exceed quotas as part of an effort to push Brasilia to rectify alleged unfair trade practices.",
-   "Newspaper context note": "The US is using tariff pressure to push Brazil to correct what it calls unfair trade practices in aircraft and sugar.",
+   "Bangla meaning": "টিকিয়ে রাখা; বজায় রাখা",
+   "English definition": "To keep something going over time",
+   "Synonyms": "maintain; support; uphold",
+   "Antonyms": "end; abandon",
+   "Word family / derivatives": "sustain",
+   "Collocations / patterns": "sustain growth; sustain pressure",
+   "Original example": "Just as the submerged portion of an iceberg sustains its visible peak, beneath the surface lies the remaining 80% of the nuclear system.",
+   "Newspaper context note": "Sparking the grid: Readiness challenges of the operating organisation of Rooppur NPP",
    "Source publication": "The Business Standard",
-   "Article headline": "Trump proposes new tariffs on 14 trading partners to fight excess factory capacity",
+   "Article headline": "Sparking the grid: Readiness challenges of the operating organisation of Rooppur NPP",
    "Publication date": "2026-11-25",
-   "Direct source URL": "https://www.tbsnews.net/world/trump-proposes-new-tariffs-14-trading-partners-1614031",
-   "BCS / Bank relevance": "Common BCS/Bank verb for trade, governance and error-correction passages; 'rectify/rectification' is a standard test pair.",
+   "Direct source URL": "https://www.tbsnews.net/thoughts/sparking-grid-readiness-challenges-operating-organisation-rooppur-npp-1613311",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "High"
+  },
+  {
+   "Headword / phrase": "tariff",
+   "IPA": "/ˈtærəf/",
+   "Bangla phonetic": "ট্যারিফ",
+   "Part of speech / type": "Noun",
+   "Difficulty": "Intermediate",
+   "Bangla meaning": "শুল্ক",
+   "English definition": "A tax on imported goods.",
+   "Synonyms": "duty; tax; levy; charge",
+   "Antonyms": "No direct antonym",
+   "Word family / derivatives": "tariffs; tariff wall",
+   "Collocations / patterns": "tariff wall; impose tariffs; tariff on imports; tariff rate",
+   "Original example": "The tariffs would also not apply to about $30 billion worth of Chinese imports that the US is considering for tariff reductions under a bilateral process, the official said.",
+   "Newspaper context note": "US unveils proposed tariffs on major partners, including EU and China",
+   "Source publication": "Prothom Alo English",
+   "Article headline": "US unveils proposed tariffs on major partners, including EU and China",
+   "Publication date": "2026-11-25",
+   "Direct source URL": "https://en.prothomalo.com/business/local/ffog42c7y5",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
    "Priority": "High"
   }
  ],
@@ -5306,142 +4475,142 @@
   {
    "no": 1,
    "section": "Vocabulary",
-   "question": "What does 'morale' mean?",
+   "question": "What does 'sluggish' mean?",
    "options": {
-    "A": "Confidence, enthusiasm and mental strength; the feeling of hope and determination in a person or group.",
-    "B": "The act of forcing people to leave their homes or the place where they live, often because of disaster, conflict or development.",
-    "C": "The policy of protecting a country's own industries from foreign competition by taxing imports and limiting trade.",
-    "D": "The official power or authority to make legal decisions and judgements over a particular area, subject or matter."
+    "A": "Slow-moving or lacking energy",
+    "B": "Sending a person accused of a crime back to the country where the crime was committed",
+    "C": "A condition or rule in a law or agreement; the act of supplying something",
+    "D": "The likely future situation; a person's view"
    },
    "correct": "A",
-   "explanation": "'morale' means: Confidence, enthusiasm and mental strength; the feeling of hope and determination in a person or group. E.g. Who encourages them, who shows them the path to skills, and who silently drains their time and morale all shape their future.",
-   "source": "CA01"
+   "explanation": "'sluggish' means: Slow-moving or lacking energy E.g. The article flags several challenges facing the economy, including sluggish remittance inflows, weaker-than-expected export growth, concerns over inflated costs of mega projects, rising non-performing loans (NPLs) in the banking sector and a credit crunch in industrial financing.",
+   "source": "CA11"
   },
   {
    "no": 2,
    "section": "Vocabulary",
-   "question": "What does 'provocation' mean?",
+   "question": "What does 'extradition' mean?",
    "options": {
-    "A": "An action or speech intended to make someone angry or to stir up trouble.",
-    "B": "The process of testing and starting up a new plant, machine or system so that it is ready for regular operation.",
-    "C": "The duty to explain one's actions and accept responsibility for them; being answerable for what one does.",
-    "D": "Temporary and conditional; arranged for the present time but likely to change before becoming final."
+    "A": "Sending a person accused of a crime back to the country where the crime was committed",
+    "B": "Money spent by a government or organisation",
+    "C": "Likely to suffer from or do something bad",
+    "D": "An agreement to stop fighting for a time"
    },
    "correct": "A",
-   "explanation": "'provocation' means: An action or speech intended to make someone angry or to stir up trouble. E.g. \"Let us not be influenced by any kind of propaganda, provocation or misinformation,\" he said, the state-news agency BSS reported.",
-   "source": "CA02"
+   "explanation": "'extradition' means: Sending a person accused of a crime back to the country where the crime was committed E.g. India's foreign ministry said on 25 November that Sheikh Hasina's reported plan to return voluntarily to Bangladesh and Dhaka's request for her extradition are two separate matters.",
+   "source": "CA06"
   },
   {
    "no": 3,
    "section": "Vocabulary",
-   "question": "What does 'lifeline' mean?",
+   "question": "What does 'truce' mean?",
    "options": {
-    "A": "The act of avoiding something that should be done, especially avoiding paying tax or obeying a law.",
-    "B": "The act of striking back or taking revenge in response to an attack, injury or unfair action.",
-    "C": "Something essential that keeps a person, organisation or economy alive and functioning.",
-    "D": "A large-scale robbery or theft, especially of money or valuables from a bank or institution."
+    "A": "Sending a person accused of a crime back to the country where the crime was committed",
+    "B": "A condition or rule in a law or agreement; the act of supplying something",
+    "C": "An agreement to stop fighting for a time",
+    "D": "The likely future situation; a person's view"
    },
    "correct": "C",
-   "explanation": "'lifeline' means: Something essential that keeps a person, organisation or economy alive and functioning. E.g. The garment industry, which clothes millions of consumers across Europe and North America, is Bangladesh's economic lifeline, accounting for four-fifths of export earnings and employing more than four million people.",
-   "source": "CA02"
+   "explanation": "'truce' means: An agreement to stop fighting for a time E.g. The US official also said the new duties would not exceed tariff limits in any trade deals with the Trump administration, including a 20 per cent cap for China during Trump's second term under a year-old truce with Beijing that is due to expire on January 10.",
+   "source": "CA03"
   },
   {
    "no": 4,
    "section": "Vocabulary",
-   "question": "What does 'retaliation' mean?",
+   "question": "What does 'expenditure' mean?",
    "options": {
-    "A": "The act of forcing people to leave their homes or the place where they live, often because of disaster, conflict or development.",
-    "B": "The policy of protecting a country's own industries from foreign competition by taxing imports and limiting trade.",
-    "C": "The official power or authority to make legal decisions and judgements over a particular area, subject or matter.",
-    "D": "The act of striking back or taking revenge in response to an attack, injury or unfair action."
+    "A": "Sending a person accused of a crime back to the country where the crime was committed",
+    "B": "A condition or rule in a law or agreement; the act of supplying something",
+    "C": "The likely future situation; a person's view",
+    "D": "Money spent by a government or organisation"
    },
    "correct": "D",
-   "explanation": "'retaliation' means: The act of striking back or taking revenge in response to an attack, injury or unfair action. E.g. Beijing earlier reiterated its opposition to \"trade wars\" and dismissed the notion of overcapacity, but stopped short of threatening retaliation.",
-   "source": "CA03"
+   "explanation": "'expenditure' means: Money spent by a government or organisation E.g. While the prime minister's decision to cut personal expenditure may signal political commitment to fiscal discipline, the article argues that broader reforms are essential.",
+   "source": "CA11"
   },
   {
    "no": 5,
    "section": "Vocabulary",
-   "question": "What does 'undeterred' mean?",
+   "question": "What does 'inadequate' mean?",
    "options": {
-    "A": "A situation in which something is in short supply; not enough of something to meet demand.",
-    "B": "Stated or agreed as a condition in an agreement, law or contract; fixed as a requirement.",
-    "C": "Not discouraged or held back by difficulties, failures or opposition.",
-    "D": "To correct something that is wrong; to put right a mistake, fault or unfair practice."
+    "A": "A good reason for doing something",
+    "B": "To keep something going over time",
+    "C": "Not enough or not good enough",
+    "D": "Sending a person accused of a crime back to the country where the crime was committed"
    },
    "correct": "C",
-   "explanation": "'undeterred' means: Not discouraged or held back by difficulties, failures or opposition. E.g. US President Donald Trump on Wednesday (25 November) fired a new tariff salvo on 14 major trading partners, including China, Japan and the European Union, undeterred in his protectionist push by the losses his Republican Party suffered in US midterm elections.",
-   "source": "CA15"
+   "explanation": "'inadequate' means: Not enough or not good enough E.g. It also points to inadequate foreign direct investment (FDI), which has constrained employment generation, industrial investment and export growth in recent years.",
+   "source": "CA11"
   },
   {
    "no": 6,
    "section": "Vocabulary",
-   "question": "What does 'protectionism' mean?",
+   "question": "What does 'justification' mean?",
    "options": {
-    "A": "The act of forcing people to leave their homes or the place where they live, often because of disaster, conflict or development.",
-    "B": "Very small in amount or quantity; much less than what is needed or expected.",
-    "C": "Forcibly removed from a position of power, especially a political office.",
-    "D": "The policy of protecting a country's own industries from foreign competition by taxing imports and limiting trade."
+    "A": "Sending a person accused of a crime back to the country where the crime was committed",
+    "B": "A condition or rule in a law or agreement; the act of supplying something",
+    "C": "The likely future situation; a person's view",
+    "D": "A good reason for doing something"
    },
    "correct": "D",
-   "explanation": "'protectionism' means: The policy of protecting a country's own industries from foreign competition by taxing imports and limiting trade. E.g. \"It is another reminder that while the legal justification for tariffs keeps changing, US protectionism is becoming increasingly difficult to unwind,\" ING analysts wrote.",
+   "explanation": "'justification' means: A good reason for doing something E.g. \"It is another reminder that while the legal justification for tariffs keeps changing, US protectionism is becoming increasingly difficult to unwind,\" ING analysts wrote.",
    "source": "CA03"
   },
   {
    "no": 7,
    "section": "Vocabulary",
-   "question": "What does 'postponement' mean?",
+   "question": "What does 'prone' mean?",
    "options": {
-    "A": "The act of forcing people to leave their homes or the place where they live, often because of disaster, conflict or development.",
-    "B": "The policy of protecting a country's own industries from foreign competition by taxing imports and limiting trade.",
-    "C": "The act of delaying something to a later time than originally planned.",
-    "D": "The official power or authority to make legal decisions and judgements over a particular area, subject or matter."
+    "A": "Sending a person accused of a crime back to the country where the crime was committed",
+    "B": "A condition or rule in a law or agreement; the act of supplying something",
+    "C": "Likely to suffer from or do something bad",
+    "D": "The likely future situation; a person's view"
    },
    "correct": "C",
-   "explanation": "'postponement' means: The act of delaying something to a later time than originally planned. E.g. The submission of the investigation report in the Bangladesh Bank reserve heist case has been deferred once again, marking the 100th postponement.",
-   "source": "CA04"
+   "explanation": "'prone' means: Likely to suffer from or do something bad E.g. The BBS-UNFPA Violence Against Women Survey 2024 found that 81% of ever-married women in disaster-prone areas had experienced violence by their husbands during their lifetime, compared with 74% in non-disaster-prone areas.",
+   "source": "CA12"
   },
   {
    "no": 8,
    "section": "Vocabulary",
-   "question": "What does 'heist' mean?",
+   "question": "What does 'outlook' mean?",
    "options": {
-    "A": "The act of forcing people to leave their homes or the place where they live, often because of disaster, conflict or development.",
-    "B": "The policy of protecting a country's own industries from foreign competition by taxing imports and limiting trade.",
-    "C": "A large-scale robbery or theft, especially of money or valuables from a bank or institution.",
-    "D": "The official power or authority to make legal decisions and judgements over a particular area, subject or matter."
+    "A": "Sending a person accused of a crime back to the country where the crime was committed",
+    "B": "A condition or rule in a law or agreement; the act of supplying something",
+    "C": "The likely future situation; a person's view",
+    "D": "A tax on imported goods."
    },
    "correct": "C",
-   "explanation": "'heist' means: A large-scale robbery or theft, especially of money or valuables from a bank or institution. E.g. The submission of the investigation report in the Bangladesh Bank reserve heist case has been deferred once again, marking the 100th postponement.",
-   "source": "CA04"
+   "explanation": "'outlook' means: The likely future situation; a person's view E.g. If the current trend continues, the budget deficit could widen further, making the economic outlook increasingly uncertain.",
+   "source": "CA11"
   },
   {
    "no": 9,
    "section": "Vocabulary",
-   "question": "What does 'commissioning' mean?",
+   "question": "What does 'mandatory' mean?",
    "options": {
-    "A": "The act of forcing people to leave their homes or the place where they live, often because of disaster, conflict or development.",
-    "B": "The policy of protecting a country's own industries from foreign competition by taxing imports and limiting trade.",
-    "C": "The official power or authority to make legal decisions and judgements over a particular area, subject or matter.",
-    "D": "The process of testing and starting up a new plant, machine or system so that it is ready for regular operation."
+    "A": "Sending a person accused of a crime back to the country where the crime was committed",
+    "B": "Required by law or rule",
+    "C": "The likely future situation; a person's view",
+    "D": "A condition or rule in a law or agreement; the act of supplying something"
    },
-   "correct": "D",
-   "explanation": "'commissioning' means: The process of testing and starting up a new plant, machine or system so that it is ready for regular operation. E.g. Power Unit 1 of the Rooppur Nuclear Power Plant (Rooppur NPP) has officially entered Stage C of its power start-up commissioning after successfully achieving initial criticality.",
-   "source": "CA05"
+   "correct": "B",
+   "explanation": "'mandatory' means: Required by law or rule E.g. High fixed costs, ongoing mega projects and mandatory economic and social spending commitments are adding to financial pressures, with the country facing an apparent cash crunch.",
+   "source": "CA11"
   },
   {
    "no": 10,
    "section": "Vocabulary",
-   "question": "What does 'provisional' mean?",
+   "question": "What does 'provision' mean?",
    "options": {
-    "A": "The act of forcing people to leave their homes or the place where they live, often because of disaster, conflict or development.",
-    "B": "Temporary and conditional; arranged for the present time but likely to change before becoming final.",
-    "C": "The policy of protecting a country's own industries from foreign competition by taxing imports and limiting trade.",
-    "D": "The official power or authority to make legal decisions and judgements over a particular area, subject or matter."
+    "A": "Sending a person accused of a crime back to the country where the crime was committed",
+    "B": "A condition or rule in a law or agreement; the act of supplying something",
+    "C": "The likely future situation; a person's view",
+    "D": "Money spent by a government or organisation"
    },
    "correct": "B",
-   "explanation": "'provisional' means: Temporary and conditional; arranged for the present time but likely to change before becoming final. E.g. Keeping this \"tiger\" under control requires flawless trial runs and secure provisional acceptance of the power unit from the vendor or general contractor, verifying all technical and economic metrics against the plant's design.",
-   "source": "CA05"
+   "explanation": "'provision' means: A condition or rule in a law or agreement; the act of supplying something E.g. Bangladesh has called for a guaranteed water-flow provision in a new Ganges water-sharing agreement with India, as the 30-year treaty signed on 12 December 1996 expires on 12 December with no formal negotiations yet under way.",
+   "source": "CA09"
   },
   {
    "no": 11,

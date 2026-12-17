@@ -6,7 +6,7 @@
  "status": "published",
  "counts": {
   "stories": 14,
-  "words": 20,
+  "words": 12,
   "phrases": 10,
   "mcqs": 25,
   "revision_words": 5
@@ -261,74 +261,18 @@
     },
     "vocabulary": [
      {
-      "word": "oligarchic",
-      "meaning_bn": "অল্পসংখ্যক ক্ষমতাধর গোষ্ঠীর শাসন-সংক্রান্ত; গোষ্ঠীতান্ত্রিক",
-      "example": "The reforms aim to break oligarchic control of banks.",
-      "synonyms": [
-       "elitist",
-       "plutocratic",
-       "exclusive"
-      ],
-      "antonyms": [
-       "democratic",
-       "egalitarian",
-       "popular"
-      ]
-     },
-     {
-      "word": "tenure",
-      "meaning_bn": "মেয়াদ; পদে থাকার সময়কাল",
-      "example": "A director's maximum consecutive tenure would fall from 12 years to 6.",
-      "synonyms": [
-       "term",
-       "term of office",
-       "period in office"
-      ],
-      "antonyms": [
-       "removal",
-       "dismissal",
-       "vacancy"
-      ]
-     },
-     {
       "word": "conceal",
       "meaning_bn": "গোপন করা; লুকানো",
-      "example": "Proxy shareholders conceal the real ownership of banks.",
-      "synonyms": [
-       "hide",
-       "cover up",
-       "disguise"
-      ],
-      "antonyms": [
-       "reveal",
-       "disclose",
-       "expose"
-      ]
+      "example": "Opportunities to conceal the actual ownership structure through proxy shareholders, nominees and affiliated entities must be closed.",
+      "synonyms": [],
+      "antonyms": []
      },
      {
-      "word": "proxy",
-      "meaning_bn": "প্রতিনিধি; অন্যের পক্ষে কাজ করা ব্যক্তি বা সংস্থা",
-      "example": "Boards must be freed from proxy shareholders.",
-      "synonyms": [
-       "representative",
-       "agent",
-       "stand-in"
-      ],
-      "antonyms": [
-       "principal",
-       "owner in person"
-      ]
-     },
-     {
-      "word": "affiliated",
-      "meaning_bn": "অধিভুক্ত; সংশ্লিষ্ট",
-      "example": "One director may represent one affiliated entity.",
-      "synonyms": [
-       "associated"
-      ],
-      "antonyms": [
-       "independent"
-      ]
+      "word": "consecutive",
+      "meaning_bn": "ধারাবাহিক; পরপর",
+      "example": "Under the existing law, an individual can serve as a director of the same bank for 12 consecutive years.",
+      "synonyms": [],
+      "antonyms": []
      }
     ],
     "revision": {
@@ -591,61 +535,11 @@
     },
     "vocabulary": [
      {
-      "word": "clarification",
-      "meaning_bn": "স্পষ্টীকরণ; ব্যাখ্যা",
-      "example": "Bangladesh Bank issued a clarification on cash assistance.",
-      "synonyms": [
-       "explanation",
-       "elucidation",
-       "statement"
-      ],
-      "antonyms": [
-       "confusion",
-       "ambiguity",
-       "obscurity"
-      ]
-     },
-     {
-      "word": "export",
-      "meaning_bn": "রপ্তানি",
-      "example": "Fabric toy exporters will get cash assistance.",
-      "synonyms": [
-       "ship abroad"
-      ],
-      "antonyms": [
-       "import"
-      ]
-     },
-     {
-      "word": "incentive",
-      "meaning_bn": "প্রণোদনা",
-      "example": "Cash assistance is an export incentive.",
-      "synonyms": [
-       "encouragement"
-      ],
-      "antonyms": [
-       "disincentive"
-      ]
-     },
-     {
-      "word": "circular",
-      "meaning_bn": "সার্কুলার; পরিপত্র",
-      "example": "The rates are in FEPCD-1 Circular No 17.",
-      "synonyms": [
-       "directive"
-      ],
+      "word": "compliance",
+      "meaning_bn": "মেনে চলা; প্রতিপালন",
+      "example": "Banks must also ensure compliance with the instructions in FE Circular No 34, issued on 10 November 2021, when disbursing cash assistance to companies located in specialised economic zones.",
+      "synonyms": [],
       "antonyms": []
-     },
-     {
-      "word": "applicable",
-      "meaning_bn": "প্রযোজ্য",
-      "example": "All other applicable instructions remain unchanged.",
-      "synonyms": [
-       "relevant"
-      ],
-      "antonyms": [
-       "irrelevant"
-      ]
      }
     ],
     "revision": {
@@ -899,69 +793,18 @@
     },
     "vocabulary": [
      {
-      "word": "deteriorating",
-      "meaning_bn": "অবনতিশীল; ক্রমশ খারাপ হচ্ছে এমন",
-      "example": "The roadmap aims to fix deteriorating bank governance.",
-      "synonyms": [
-       "worsening",
-       "declining",
-       "degrading"
-      ],
-      "antonyms": [
-       "improving",
-       "recovering",
-       "strengthening"
-      ]
-     },
-     {
-      "word": "viability",
-      "meaning_bn": "টিকে থাকার সক্ষমতা; কার্যকারিতা",
-      "example": "Reforms aim to restore banks' viability.",
-      "synonyms": [
-       "feasibility",
-       "sustainability",
-       "workability"
-      ],
-      "antonyms": [
-       "unviability",
-       "impracticability",
-       "failure"
-      ]
-     },
-     {
-      "word": "sustainable",
-      "meaning_bn": "টেকসই",
-      "example": "The roadmap seeks sustainable stability in banks.",
-      "synonyms": [
-       "durable",
-       "lasting",
-       "viable"
-      ],
-      "antonyms": [
-       "unsustainable",
-       "short-lived",
-       "temporary"
-      ]
-     },
-     {
-      "word": "roadmap",
-      "meaning_bn": "রূপরেখা; কর্মপরিকল্পনা",
-      "example": "Bangladesh Bank rolled out a 4-year roadmap.",
-      "synonyms": [
-       "plan"
-      ],
+      "word": "recurrence",
+      "meaning_bn": "পুনরাবৃত্তি",
+      "example": "In a statement on Tuesday, the central bank said this programme is expected to strengthen the financial foundation of banks over the next four years, instill discipline in loan management, and enhance the capacity to prevent a recurrence of the current crisis.",
+      "synonyms": [],
       "antonyms": []
      },
      {
-      "word": "confidence",
-      "meaning_bn": "আস্থা; বিশ্বাস",
-      "example": "The roadmap aims to restore public confidence in banks.",
-      "synonyms": [
-       "trust"
-      ],
-      "antonyms": [
-       "distrust"
-      ]
+      "word": "transparent",
+      "meaning_bn": "স্বচ্ছ",
+      "example": "The main objectives of this initiative are to identify existing weaknesses in the banking sector, address them systematically and build a more transparent, accountable and stable banking system.",
+      "synonyms": [],
+      "antonyms": []
      }
     ],
     "revision": {
@@ -1247,57 +1090,32 @@
     },
     "vocabulary": [
      {
+      "word": "hindrance",
+      "meaning_bn": "বাধা; প্রতিবন্ধকতা",
+      "example": "He said city residents had the right to move around without hindrance, while rickshaw drivers also had the right to live and work.",
+      "synonyms": [],
+      "antonyms": []
+     },
+     {
       "word": "livelihood",
-      "meaning_bn": "জীবিকা; জীবনধারণের উপায়",
-      "example": "A sudden ban could cut drivers' livelihoods.",
-      "synonyms": [
-       "living",
-       "income",
-       "occupation"
-      ],
-      "antonyms": [
-       "unemployment",
-       "destitution",
-       "joblessness"
-      ]
-     },
-     {
-      "word": "rent",
-      "meaning_bn": "ভাড়া",
-      "example": "Drivers pay Tk 10,323 a month in rent.",
-      "synonyms": [
-       "hire charge"
-      ],
+      "meaning_bn": "জীবিকা",
+      "example": "Some 42.2 per cent of the drivers surveyed had faced a major livelihood crisis in the previous year.",
+      "synonyms": [],
       "antonyms": []
      },
      {
-      "word": "survey",
-      "meaning_bn": "জরিপ; সমীক্ষা",
-      "example": "The study surveyed 450 drivers.",
-      "synonyms": [
-       "study"
-      ],
+      "word": "inclusive",
+      "meaning_bn": "অন্তর্ভুক্তিমূলক",
+      "example": "Mehnaz Rabbani, BIGD’s director of operations, presented the findings at a policy dialogue titled ‘Battery-powered rickshaws: Livelihoods and an inclusive, sustainable transition’ at the CIRDAP auditorium in the capital today, Tuesday.",
+      "synonyms": [],
       "antonyms": []
      },
      {
-      "word": "licence",
-      "meaning_bn": "লাইসেন্স; অনুমতিপত্র",
-      "example": "96% of drivers have no licence.",
-      "synonyms": [
-       "permit"
-      ],
+      "word": "framework",
+      "meaning_bn": "কাঠামো",
+      "example": "Alongside road safety, environmental risks and the regulatory framework, the lives and livelihoods of people working in the sector would also have to be considered.",
+      "synonyms": [],
       "antonyms": []
-     },
-     {
-      "word": "accident",
-      "meaning_bn": "দুর্ঘটনা",
-      "example": "26.7% had at least one road accident in May.",
-      "synonyms": [
-       "crash"
-      ],
-      "antonyms": [
-       "safety"
-      ]
      }
     ],
     "revision": {
@@ -1520,67 +1338,7 @@
       ]
      }
     },
-    "vocabulary": [
-     {
-      "word": "convenient",
-      "meaning_bn": "সুবিধাজনক",
-      "example": "The partnership makes motorcycle purchases more convenient.",
-      "synonyms": [
-       "handy",
-       "suitable",
-       "easy"
-      ],
-      "antonyms": [
-       "inconvenient",
-       "awkward",
-       "difficult"
-      ]
-     },
-     {
-      "word": "engagement",
-      "meaning_bn": "সম্পৃক্ততা; অংশগ্রহণ; যোগাযোগ",
-      "example": "Joint marketing and customer engagement are planned.",
-      "synonyms": [
-       "involvement",
-       "participation",
-       "interaction"
-      ],
-      "antonyms": [
-       "disengagement",
-       "detachment",
-       "indifference"
-      ]
-     },
-     {
-      "word": "partnership",
-      "meaning_bn": "অংশীদারিত্ব",
-      "example": "Bank Asia signed a partnership with BGIC.",
-      "synonyms": [
-       "alliance"
-      ],
-      "antonyms": []
-     },
-     {
-      "word": "coverage",
-      "meaning_bn": "বিমা সুবিধা; আওতা",
-      "example": "Customers will get insurance coverage for two-wheelers.",
-      "synonyms": [
-       "protection"
-      ],
-      "antonyms": []
-     },
-     {
-      "word": "bundled",
-      "meaning_bn": "একসঙ্গে দেওয়া",
-      "example": "Financing and insurance are bundled together.",
-      "synonyms": [
-       "combined"
-      ],
-      "antonyms": [
-       "separate"
-      ]
-     }
-    ],
+    "vocabulary": [],
     "revision": {
      "flashcards": [
       {
@@ -1835,66 +1593,7 @@
       ]
      }
     },
-    "vocabulary": [
-     {
-      "word": "granular",
-      "meaning_bn": "খুঁটিনাটি; অত্যন্ত বিস্তারিত",
-      "example": "NEIR would generate real-time, granular data on handsets.",
-      "synonyms": [
-       "detailed",
-       "fine-grained",
-       "specific"
-      ],
-      "antonyms": [
-       "broad",
-       "general",
-       "coarse"
-      ]
-     },
-     {
-      "word": "device",
-      "meaning_bn": "ডিভাইস; যন্ত্র",
-      "example": "NEIR covers every active mobile device.",
-      "synonyms": [
-       "gadget"
-      ],
-      "antonyms": []
-     },
-     {
-      "word": "register",
-      "meaning_bn": "নিবন্ধন করা",
-      "example": "Every handset will be registered under NEIR.",
-      "synonyms": [
-       "enrol"
-      ],
-      "antonyms": [
-       "remove"
-      ]
-     },
-     {
-      "word": "illegal",
-      "meaning_bn": "অবৈধ",
-      "example": "Illegal handsets will be blocked from networks.",
-      "synonyms": [
-       "unlawful"
-      ],
-      "antonyms": [
-       "legal"
-      ]
-     },
-     {
-      "word": "verify",
-      "meaning_bn": "যাচাই করা",
-      "example": "Buyers must verify the phone's IMEI before purchase.",
-      "synonyms": [
-       "check",
-       "confirm"
-      ],
-      "antonyms": [
-       "ignore"
-      ]
-     }
-    ],
+    "vocabulary": [],
     "revision": {
      "flashcards": [
       {
@@ -2149,62 +1848,11 @@
     },
     "vocabulary": [
      {
-      "word": "exploiting",
-      "meaning_bn": "সুযোগের অপব্যবহার করা; শোষণ করা",
-      "example": "Aggregators are exploiting due dates to charge higher rates.",
-      "synonyms": [
-       "taking advantage of",
-       "manipulating",
-       "abusing"
-      ],
-      "antonyms": [
-       "protecting",
-       "supporting",
-       "overlooking"
-      ]
-     },
-     {
       "word": "shortage",
-      "meaning_bn": "ঘাটতি",
-      "example": "A monthly $1 billion dollar shortage stalled trading.",
-      "synonyms": [
-       "deficit",
-       "scarcity"
-      ],
-      "antonyms": [
-       "surplus"
-      ]
-     },
-     {
-      "word": "schedule",
-      "meaning_bn": "সময়সূচি",
-      "example": "Bangladesh Bank will collect LC payment schedules early.",
-      "synonyms": [
-       "timetable"
-      ],
+      "meaning_bn": "ঘাটতি; স্বল্পতা",
+      "example": "Interbank dollar trading remains stalled amid a monthly $1 billion shortage.",
+      "synonyms": [],
       "antonyms": []
-     },
-     {
-      "word": "manipulation",
-      "meaning_bn": "কারসাজি",
-      "example": "Early schedules aim to curb rate manipulation.",
-      "synonyms": [
-       "rigging"
-      ],
-      "antonyms": [
-       "fairness"
-      ]
-     },
-     {
-      "word": "unified",
-      "meaning_bn": "একীভূত; একক",
-      "example": "Bankers proposed unified remittance exchange rates.",
-      "synonyms": [
-       "single"
-      ],
-      "antonyms": [
-       "separate"
-      ]
      }
     ],
     "revision": {
@@ -2442,61 +2090,11 @@
     },
     "vocabulary": [
      {
-      "word": "proportionate",
-      "meaning_bn": "আনুপাতিক; পরিস্থিতির উপযুক্ত মাত্রার",
-      "example": "Law enforcement was told to take firm, professional and proportionate action.",
-      "synonyms": [
-       "proportional",
-       "commensurate",
-       "appropriate"
-      ],
-      "antonyms": [
-       "disproportionate",
-       "excessive",
-       "inadequate"
-      ]
-     },
-     {
-      "word": "undermine",
-      "meaning_bn": "ক্ষুণ্ন করা; দুর্বল করা",
-      "example": "The party was accused of trying to undermine peace.",
-      "synonyms": [
-       "weaken"
-      ],
-      "antonyms": [
-       "strengthen"
-      ]
-     },
-     {
-      "word": "briefing",
-      "meaning_bn": "ব্রিফিং; অবহিতকরণ",
-      "example": "The minister gave a briefing to diplomats.",
-      "synonyms": [
-       "information session"
-      ],
+      "word": "vandalism",
+      "meaning_bn": "ভাঙচুর; ধ্বংসযজ্ঞ",
+      "example": "These included crude bomb explosions, petrol bomb attacks, arson, vandalism, looting, attacks on police facilities and blockades of major highways.",
+      "synonyms": [],
       "antonyms": []
-     },
-     {
-      "word": "allegation",
-      "meaning_bn": "অভিযোগ",
-      "example": "The government made allegations against the party.",
-      "synonyms": [
-       "accusation"
-      ],
-      "antonyms": [
-       "defence"
-      ]
-     },
-     {
-      "word": "suspend",
-      "meaning_bn": "স্থগিত করা",
-      "example": "The party's registration was suspended.",
-      "synonyms": [
-       "halt"
-      ],
-      "antonyms": [
-       "restore"
-      ]
      }
     ],
     "revision": {
@@ -2770,67 +2368,7 @@
       ]
      }
     },
-    "vocabulary": [
-     {
-      "word": "ancestral",
-      "meaning_bn": "পৈতৃক; পূর্বপুরুষের",
-      "example": "Yunus said his ancestral home in Chattogram was targeted.",
-      "synonyms": [
-       "hereditary",
-       "inherited",
-       "family"
-      ],
-      "antonyms": [
-       "acquired",
-       "new",
-       "unrelated"
-      ]
-     },
-     {
-      "word": "perpetrators",
-      "meaning_bn": "অপরাধী; দুষ্কৃতকারী",
-      "example": "He urged the government to bring the perpetrators to justice.",
-      "synonyms": [
-       "offenders",
-       "culprits",
-       "wrongdoers"
-      ],
-      "antonyms": [
-       "victims",
-       "innocents",
-       "bystanders"
-      ]
-     },
-     {
-      "word": "allege",
-      "meaning_bn": "অভিযোগ করা",
-      "example": "Yunus alleged arson attacks on his microlending banks.",
-      "synonyms": [
-       "claim"
-      ],
-      "antonyms": [
-       "deny"
-      ]
-     },
-     {
-      "word": "arson",
-      "meaning_bn": "অগ্নিসংযোগ",
-      "example": "Branches were allegedly attacked with petrol bombs in arson attacks.",
-      "synonyms": [
-       "fire-setting"
-      ],
-      "antonyms": []
-     },
-     {
-      "word": "replicate",
-      "meaning_bn": "অনুকরণ করা; অনুরূপভাবে চালু করা",
-      "example": "The microcredit model has been replicated worldwide.",
-      "synonyms": [
-       "copy"
-      ],
-      "antonyms": []
-     }
-    ],
+    "vocabulary": [],
     "revision": {
      "flashcards": [
       {
@@ -3118,62 +2656,11 @@
     },
     "vocabulary": [
      {
-      "word": "ailing",
-      "meaning_bn": "সংকটে থাকা; দুর্দশাগ্রস্ত; অসুস্থ",
-      "example": "The government moves to revive the ailing paper mill.",
-      "synonyms": [
-       "struggling",
-       "troubled",
-       "failing"
-      ],
-      "antonyms": [
-       "thriving",
-       "healthy",
-       "flourishing"
-      ]
-     },
-     {
-      "word": "revive",
-      "meaning_bn": "পুনরুজ্জীবিত করা",
-      "example": "The government moves to revive Karnaphuli Paper Mills.",
-      "synonyms": [
-       "restore"
-      ],
-      "antonyms": [
-       "abandon"
-      ]
-     },
-     {
-      "word": "decline",
-      "meaning_bn": "হ্রাস; পতন",
-      "example": "Production fell by about 87%.",
-      "synonyms": [
-       "fall",
-       "decrease"
-      ],
-      "antonyms": [
-       "rise"
-      ]
-     },
-     {
-      "word": "feasibility",
-      "meaning_bn": "সম্ভাব্যতা",
-      "example": "A feasibility study has been done for the new plant.",
-      "synonyms": [
-       "practicality"
-      ],
+      "word": "tenure",
+      "meaning_bn": "মেয়াদ; কার্যকাল",
+      "example": "They also said that the previous Awami League government failed to take effective initiatives to modernise the mill during its tenure.",
+      "synonyms": [],
       "antonyms": []
-     },
-     {
-      "word": "integrated",
-      "meaning_bn": "সমন্বিত; একীভূত",
-      "example": "An integrated pulp and paper mill is proposed.",
-      "synonyms": [
-       "combined"
-      ],
-      "antonyms": [
-       "separate"
-      ]
      }
     ],
     "revision": {
@@ -3441,61 +2928,7 @@
       ]
      }
     },
-    "vocabulary": [
-     {
-      "word": "linguistic",
-      "meaning_bn": "ভাষাগত; ভাষা-সংক্রান্ত",
-      "example": "The bulletin aims to overcome linguistic barriers for AI.",
-      "synonyms": [
-       "language-related",
-       "verbal",
-       "philological"
-      ],
-      "antonyms": [
-       "non-linguistic",
-       "non-verbal"
-      ]
-     },
-     {
-      "word": "inaugural",
-      "meaning_bn": "উদ্বোধনী; প্রথম",
-      "example": "The inaugural issue was released on 24 November 2026.",
-      "synonyms": [
-       "first",
-       "opening"
-      ],
-      "antonyms": [
-       "final"
-      ]
-     },
-     {
-      "word": "milestone",
-      "meaning_bn": "মাইলফলক",
-      "example": "The bulletin aims to become a milestone in AI education.",
-      "synonyms": [
-       "landmark"
-      ],
-      "antonyms": []
-     },
-     {
-      "word": "adaptation",
-      "meaning_bn": "অভিযোজন; খাপ খাওয়ানো",
-      "example": "Khan stressed AI adaptation and regulation.",
-      "synonyms": [
-       "adjustment"
-      ],
-      "antonyms": []
-     },
-     {
-      "word": "quarterly",
-      "meaning_bn": "ত্রৈমাসিক",
-      "example": "It is Bangladesh's first AI-focused quarterly bulletin.",
-      "synonyms": [
-       "every three months"
-      ],
-      "antonyms": []
-     }
-    ],
+    "vocabulary": [],
     "revision": {
      "flashcards": [
       {
@@ -3764,69 +3197,7 @@
       ]
      }
     },
-    "vocabulary": [
-     {
-      "word": "viable",
-      "meaning_bn": "কার্যকর; টেকসইভাবে চলার যোগ্য",
-      "example": "Success depends on commercially viable terms.",
-      "synonyms": [
-       "feasible",
-       "workable",
-       "sustainable"
-      ],
-      "antonyms": [
-       "unviable",
-       "impracticable",
-       "unworkable"
-      ]
-     },
-     {
-      "word": "rooftop",
-      "meaning_bn": "ছাদের ওপরের",
-      "example": "Rooftop solar gets an export incentive.",
-      "synonyms": [
-       "roof-mounted"
-      ],
-      "antonyms": []
-     },
-     {
-      "word": "incentive",
-      "meaning_bn": "প্রণোদনা",
-      "example": "A Tk10.5/kWh export incentive is offered.",
-      "synonyms": [
-       "encouragement"
-      ],
-      "antonyms": [
-       "disincentive"
-      ]
-     },
-     {
-      "word": "obligation",
-      "meaning_bn": "বাধ্যবাধকতা",
-      "example": "The ordinance turns rooftop obligations into investment.",
-      "synonyms": [
-       "duty"
-      ],
-      "antonyms": [
-       "choice"
-      ]
-     },
-     {
-      "word": "sustainable",
-      "meaning_bn": "টেকসই",
-      "example": "The ordinance aims at sustainable investment.",
-      "synonyms": [
-       "durable",
-       "lasting",
-       "viable"
-      ],
-      "antonyms": [
-       "unsustainable",
-       "short-lived",
-       "temporary"
-      ]
-     }
-    ],
+    "vocabulary": [],
     "revision": {
      "flashcards": [
       {
@@ -4090,60 +3461,7 @@
       ]
      }
     },
-    "vocabulary": [
-     {
-      "word": "tariff",
-      "meaning_bn": "শুল্ক",
-      "example": "The US prepares new tariffs on 16 economies.",
-      "synonyms": [
-       "duty",
-       "tax"
-      ],
-      "antonyms": []
-     },
-     {
-      "word": "subsidy",
-      "meaning_bn": "ভর্তুকি",
-      "example": "Foreign industrial subsidies created surplus production.",
-      "synonyms": [
-       "support"
-      ],
-      "antonyms": [
-       "tax"
-      ]
-     },
-     {
-      "word": "surplus",
-      "meaning_bn": "উদ্বৃত্ত",
-      "example": "Excess state support created surplus production.",
-      "synonyms": [
-       "excess"
-      ],
-      "antonyms": [
-       "shortage"
-      ]
-     },
-     {
-      "word": "burden",
-      "meaning_bn": "বোঝা",
-      "example": "China faces the highest tariff burden.",
-      "synonyms": [
-       "load"
-      ],
-      "antonyms": [
-       "relief"
-      ]
-     },
-     {
-      "word": "investigation",
-      "meaning_bn": "তদন্ত",
-      "example": "The tariffs follow an investigation into foreign industrial policies.",
-      "synonyms": [
-       "inquiry"
-      ],
-      "antonyms": []
-     }
-    ],
+    "vocabulary": [],
     "revision": {
      "flashcards": [
       {
@@ -4526,45 +3844,87 @@
  ],
  "words": [
   {
-   "Headword / phrase": "oligarchic",
-   "IPA": "/ˌɒlɪˈɡɑːkɪk/",
-   "Bangla phonetic": "অলিগারকিক",
-   "Part of speech / type": "Adjective",
+   "Headword / phrase": "hindrance",
+   "IPA": "/ˈhɪn.drəns/",
+   "Bangla phonetic": "হিনড্র্যান্স",
+   "Part of speech / type": "Noun",
    "Difficulty": "Advanced",
-   "Bangla meaning": "অল্পসংখ্যক ক্ষমতাধর গোষ্ঠীর শাসন-সংক্রান্ত; গোষ্ঠীতান্ত্রিক",
-   "English definition": "Relating to rule by a small group of powerful people, especially wealthy families or business groups.",
-   "Synonyms": "elitist; plutocratic; exclusive",
-   "Antonyms": "democratic; egalitarian; popular",
-   "Word family / derivatives": "oligarchy; oligarch; oligarchically",
-   "Collocations / patterns": "oligarchic control; oligarchic rule; break oligarchic control",
-   "Original example": "We are reforming the sector precisely to break this oligarchic control.",
-   "Newspaper context note": "The adviser says the draft banking-law amendments aim to break oligarchic control of bank boards by a few families and business groups.",
+   "Bangla meaning": "বাধা; প্রতিবন্ধকতা",
+   "English definition": "Something that makes progress difficult",
+   "Synonyms": "obstacle; impediment; barrier",
+   "Antonyms": "help; aid",
+   "Word family / derivatives": "hindrance",
+   "Collocations / patterns": "major hindrance; hindrance to growth",
+   "Original example": "He said city residents had the right to move around without hindrance, while rickshaw drivers also had the right to live and work.",
+   "Newspaper context note": "Battery-rickshaw drivers earn Tk 29,000 a month, pay Tk 10,323 in rent",
    "Source publication": "Prothom Alo English",
-   "Article headline": "We are reforming the banking sector to break oligarchic control",
+   "Article headline": "Battery-rickshaw drivers earn Tk 29,000 a month, pay Tk 10,323 in rent",
    "Publication date": "2026-11-24",
-   "Direct source URL": "https://en.prothomalo.com/opinion/interview/gu16lf21kq",
-   "BCS / Bank relevance": "Core BCS/Bank adjective for bank governance, family control of banks and political economy passages.",
+   "Direct source URL": "https://en.prothomalo.com/bangladesh/8za4d69h1q",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
    "Priority": "High"
   },
   {
-   "Headword / phrase": "tenure",
-   "IPA": "/ˈtenjə(r)/",
-   "Bangla phonetic": "টেনিওর",
+   "Headword / phrase": "recurrence",
+   "IPA": "/rɪˈkʌr.əns/",
+   "Bangla phonetic": "রিকারেন্স",
+   "Part of speech / type": "Noun",
+   "Difficulty": "Advanced",
+   "Bangla meaning": "পুনরাবৃত্তি",
+   "English definition": "Happening again",
+   "Synonyms": "return; repetition; reappearance",
+   "Antonyms": "No direct antonym",
+   "Word family / derivatives": "recurrence",
+   "Collocations / patterns": "prevent recurrence; recurrence of floods",
+   "Original example": "In a statement on Tuesday, the central bank said this programme is expected to strengthen the financial foundation of banks over the next four years, instill discipline in loan management, and enhance the capacity to prevent a recurrence of the current crisis.",
+   "Newspaper context note": "Bangladesh Bank rolls out roadmap to restore public confidence in banks",
+   "Source publication": "bdnews24.com",
+   "Article headline": "Bangladesh Bank rolls out roadmap to restore public confidence in banks",
+   "Publication date": "2026-11-24",
+   "Direct source URL": "https://bdnews24.com/business/cfy6siz3oi",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "High"
+  },
+  {
+   "Headword / phrase": "vandalism",
+   "IPA": "/ˈvæn.dəl.ɪ.zəm/",
+   "Bangla phonetic": "ভ্যান্ডালিজম",
    "Part of speech / type": "Noun",
    "Difficulty": "Intermediate",
-   "Bangla meaning": "মেয়াদ; পদে থাকার সময়কাল",
-   "English definition": "The period of time during which a person holds a particular office or position.",
-   "Synonyms": "term; term of office; period in office",
-   "Antonyms": "removal; dismissal; vacancy",
-   "Word family / derivatives": "tenured; tenures (plural)",
-   "Collocations / patterns": "tenure of office; tenure of a director; maximum consecutive tenure",
-   "Original example": "That is why we have proposed reducing the maximum consecutive tenure of a director from 12 years to six.",
-   "Newspaper context note": "The draft proposes cutting a bank director's maximum consecutive tenure from 12 years to six.",
+   "Bangla meaning": "ভাঙচুর; ধ্বংসযজ্ঞ",
+   "English definition": "Deliberate destruction of public or private property",
+   "Synonyms": "destruction; defacement",
+   "Antonyms": "No direct antonym",
+   "Word family / derivatives": "vandalism",
+   "Collocations / patterns": "acts of vandalism; vandalism charges",
+   "Original example": "These included crude bomb explosions, petrol bomb attacks, arson, vandalism, looting, attacks on police facilities and blockades of major highways.",
+   "Newspaper context note": "Awami League trying to undermine Bangladesh peace and stability: State Minister to diplomats",
    "Source publication": "Prothom Alo English",
-   "Article headline": "We are reforming the banking sector to break oligarchic control",
+   "Article headline": "Awami League trying to undermine Bangladesh peace and stability: State Minister to diplomats",
    "Publication date": "2026-11-24",
-   "Direct source URL": "https://en.prothomalo.com/opinion/interview/gu16lf21kq",
-   "BCS / Bank relevance": "High-frequency BCS/Bank noun for appointments, service rules and bank-board questions.",
+   "Direct source URL": "https://en.prothomalo.com/bangladesh/178tc173bb",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "High"
+  },
+  {
+   "Headword / phrase": "livelihood",
+   "IPA": "/ˈlaɪv.li.hʊd/",
+   "Bangla phonetic": "লাইভলিহুড",
+   "Part of speech / type": "Noun",
+   "Difficulty": "Intermediate",
+   "Bangla meaning": "জীবিকা",
+   "English definition": "The way a person earns money to live",
+   "Synonyms": "living; income; occupation",
+   "Antonyms": "No direct antonym",
+   "Word family / derivatives": "livelihood",
+   "Collocations / patterns": "lose livelihood; livelihood support",
+   "Original example": "Some 42.2 per cent of the drivers surveyed had faced a major livelihood crisis in the previous year.",
+   "Newspaper context note": "Battery-rickshaw drivers earn Tk 29,000 a month, pay Tk 10,323 in rent",
+   "Source publication": "Prothom Alo English",
+   "Article headline": "Battery-rickshaw drivers earn Tk 29,000 a month, pay Tk 10,323 in rent",
+   "Publication date": "2026-11-24",
+   "Direct source URL": "https://en.prothomalo.com/bangladesh/8za4d69h1q",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
    "Priority": "High"
   },
   {
@@ -4574,375 +3934,165 @@
    "Part of speech / type": "Verb",
    "Difficulty": "Intermediate",
    "Bangla meaning": "গোপন করা; লুকানো",
-   "English definition": "To hide something so that it cannot be seen or known.",
+   "English definition": "To hide something from view or knowledge",
    "Synonyms": "hide; cover up; disguise",
-   "Antonyms": "reveal; disclose; expose",
-   "Word family / derivatives": "concealment; concealed; concealing",
-   "Collocations / patterns": "conceal the ownership structure; conceal the truth; conceal information",
+   "Antonyms": "reveal; disclose",
+   "Word family / derivatives": "conceal",
+   "Collocations / patterns": "conceal information; conceal identity",
    "Original example": "Opportunities to conceal the actual ownership structure through proxy shareholders, nominees and affiliated entities must be closed.",
-   "Newspaper context note": "The adviser says chances to conceal who really owns a bank, through proxy shareholders and nominees, must be closed.",
+   "Newspaper context note": "We are reforming the banking sector to break oligarchic control",
    "Source publication": "Prothom Alo English",
    "Article headline": "We are reforming the banking sector to break oligarchic control",
    "Publication date": "2026-11-24",
    "Direct source URL": "https://en.prothomalo.com/opinion/interview/gu16lf21kq",
-   "BCS / Bank relevance": "Core BCS/Bank verb for governance, corruption and banking passages; concealment is a classic exam word family.",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
    "Priority": "High"
   },
   {
-   "Headword / phrase": "proxy",
-   "IPA": "/ˈprɒksi/",
-   "Bangla phonetic": "প্রক্সি",
+   "Headword / phrase": "shortage",
+   "IPA": "/ˈʃɔː.tɪdʒ/",
+   "Bangla phonetic": "শর্টেজ",
    "Part of speech / type": "Noun",
    "Difficulty": "Intermediate",
-   "Bangla meaning": "প্রতিনিধি; অন্যের পক্ষে কাজ করা ব্যক্তি বা সংস্থা",
-   "English definition": "A person or company authorised to act for another, especially to vote or take decisions on their behalf.",
-   "Synonyms": "representative; agent; stand-in",
-   "Antonyms": "principal; owner in person",
-   "Word family / derivatives": "proxies (plural)",
-   "Collocations / patterns": "proxy shareholders; proxy vote; by proxy",
-   "Original example": "A business group can exert influence over a board through relatives, close associates, affiliated companies, proxy shareholders or companies linked to its interests, in addition to family members.",
-   "Newspaper context note": "Business groups can control a bank board through proxy shareholders who act for them, not just through family members.",
-   "Source publication": "Prothom Alo English",
-   "Article headline": "We are reforming the banking sector to break oligarchic control",
-   "Publication date": "2026-11-24",
-   "Direct source URL": "https://en.prothomalo.com/opinion/interview/gu16lf21kq",
-   "BCS / Bank relevance": "Core BCS/Bank noun for bank governance, corporate control and shareholder questions.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "clarification",
-   "IPA": "/ˌklærɪfɪˈkeɪʃn/",
-   "Bangla phonetic": "ক্ল্যারিফিকেশন",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "স্পষ্টীকরণ; ব্যাখ্যা",
-   "English definition": "An explanation that makes something clearer or easier to understand.",
-   "Synonyms": "explanation; elucidation; statement",
-   "Antonyms": "confusion; ambiguity; obscurity",
-   "Word family / derivatives": "clarify; clarified; clarifying",
-   "Collocations / patterns": "issue a clarification; seek clarification; clarification in a notice",
-   "Original example": "The central bank's Foreign Exchange Policy Department (FEPD) issued the clarification in a notice today (24 November).",
-   "Newspaper context note": "Bangladesh Bank issued a clarification on the cash assistance rates for fabric toy and tent exports.",
-   "Source publication": "The Business Standard",
-   "Article headline": "Bangladesh Bank clarifies cash assistance for fabric toy, tent exports",
-   "Publication date": "2026-11-24",
-   "Direct source URL": "https://www.tbsnews.net/economy/bangladesh-bank-clarifies-cash-assistance-fabric-toy-tent-exports-1612856",
-   "BCS / Bank relevance": "High-frequency BCS/Bank noun for central-bank circulars, export policy and official notices.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "deteriorating",
-   "IPA": "/dɪˈtɪəriəreɪtɪŋ/",
-   "Bangla phonetic": "ডিটেরিওরেটিং",
-   "Part of speech / type": "Adjective",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "অবনতিশীল; ক্রমশ খারাপ হচ্ছে এমন",
-   "English definition": "Becoming worse over time; declining in quality or condition.",
-   "Synonyms": "worsening; declining; degrading",
-   "Antonyms": "improving; recovering; strengthening",
-   "Word family / derivatives": "deteriorate; deterioration; deteriorated",
-   "Collocations / patterns": "deteriorating asset quality; deteriorating conditions; deteriorating situation",
-   "Original example": "The review, nearing completion, has revealed the extent of longstanding irregularities, poor loan management and deteriorating asset quality.",
-   "Newspaper context note": "Bangladesh Bank's asset quality review found deteriorating asset quality behind rising non-performing loans.",
-   "Source publication": "bdnews24.com",
-   "Article headline": "Bangladesh Bank rolls out roadmap to restore public confidence in banks",
-   "Publication date": "2026-11-24",
-   "Direct source URL": "https://bdnews24.com/business/cfy6siz3oi",
-   "BCS / Bank relevance": "Core BCS/Bank adjective for banking, economy and current-affairs passages on decline.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "viability",
-   "IPA": "/ˌvaɪəˈbɪləti/",
-   "Bangla phonetic": "ভায়াবিলিটি",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Advanced",
-   "Bangla meaning": "টিকে থাকার সক্ষমতা; কার্যকারিতা",
-   "English definition": "The ability of something to work successfully or to continue to exist.",
-   "Synonyms": "feasibility; sustainability; workability",
-   "Antonyms": "unviability; impracticability; failure",
-   "Word family / derivatives": "viable; viability of a bank; financial viability",
-   "Collocations / patterns": "financial viability; restore viability; economic viability",
-   "Original example": "Recovery and Structural Reform Bank-specific recovery and restructuring plans have been formulated to address vulnerabilities and restore financial viability.",
-   "Newspaper context note": "Bank-specific recovery plans aim to restore the financial viability of struggling banks.",
-   "Source publication": "bdnews24.com",
-   "Article headline": "Bangladesh Bank rolls out roadmap to restore public confidence in banks",
-   "Publication date": "2026-11-24",
-   "Direct source URL": "https://bdnews24.com/business/cfy6siz3oi",
-   "BCS / Bank relevance": "Core BCS/Bank noun for banking reform, business and project-appraisal questions.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "sustainable",
-   "IPA": "/səˈsteɪnəbəl/",
-   "Bangla phonetic": "সাসটেইনেবল",
-   "Part of speech / type": "Adjective",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "টেকসই",
-   "English definition": "Able to continue over a long period without harming resources or the environment; able to be maintained.",
-   "Synonyms": "durable; lasting; viable",
-   "Antonyms": "unsustainable; short-lived; temporary",
-   "Word family / derivatives": "sustainability; sustainably; sustain",
-   "Collocations / patterns": "sustainable economic growth; sustainable development; sustainable transition",
-   "Original example": "The central bank expects the four-year reform programme to establish a more stable, transparent and accountable financial sector, strengthen public confidence and support macroeconomic stability and sustainable economic growth.",
-   "Newspaper context note": "The four-year banking reform programme is expected to support sustainable economic growth.",
-   "Source publication": "bdnews24.com",
-   "Article headline": "Bangladesh Bank rolls out roadmap to restore public confidence in banks",
-   "Publication date": "2026-11-24",
-   "Direct source URL": "https://bdnews24.com/business/cfy6siz3oi",
-   "BCS / Bank relevance": "Core BCS/Bank adjective for economy, environment and development passages; a past BCS favourite.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "livelihood",
-   "IPA": "/ˈlaɪvlihʊd/",
-   "Bangla phonetic": "লাইভলিহুড",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "জীবিকা; জীবনধারণের উপায়",
-   "English definition": "The way in which a person earns money in order to live.",
-   "Synonyms": "living; income; occupation",
-   "Antonyms": "unemployment; destitution; joblessness",
-   "Word family / derivatives": "livelihoods (plural)",
-   "Collocations / patterns": "livelihood crisis; protect livelihoods; livelihoods of drivers",
-   "Original example": "Some 42.2 per cent of the drivers surveyed had faced a major livelihood crisis in the previous year.",
-   "Newspaper context note": "A BRAC-BIGD study found 42.2% of battery-rickshaw drivers had faced a major livelihood crisis in the previous year.",
-   "Source publication": "Prothom Alo English",
-   "Article headline": "Battery-rickshaw drivers earn Tk 29,000 a month, pay Tk 10,323 in rent",
-   "Publication date": "2026-11-24",
-   "Direct source URL": "https://en.prothomalo.com/bangladesh/8za4d69h1q",
-   "BCS / Bank relevance": "Core BCS/Bank noun for informal economy, labour and urban-livelihood questions.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "convenient",
-   "IPA": "/kənˈviːniənt/",
-   "Bangla phonetic": "কনভিনিয়েন্ট",
-   "Part of speech / type": "Adjective",
-   "Difficulty": "Basic",
-   "Bangla meaning": "সুবিধাজনক",
-   "English definition": "Easy to use or suitable for a particular purpose; causing little difficulty.",
-   "Synonyms": "handy; suitable; easy",
-   "Antonyms": "inconvenient; awkward; difficult",
-   "Word family / derivatives": "convenience; conveniently",
-   "Collocations / patterns": "more convenient; convenient and accessible; convenient for customers",
-   "Original example": "The partnership aims to make motorcycle purchases more convenient and accessible by bringing together financing and vehicle insurance, according to a press release.",
-   "Newspaper context note": "Bank Asia and Bangladesh General Insurance aim to make motorcycle purchases more convenient by bundling loans with insurance.",
-   "Source publication": "The Business Standard",
-   "Article headline": "Bank Asia partners with Bangladesh General Insurance for two-wheeler coverage",
-   "Publication date": "2026-11-24",
-   "Direct source URL": "https://www.tbsnews.net/economy/corporates/bank-asia-partners-bangladesh-general-insurance-two-wheeler-coverage-1612896",
-   "BCS / Bank relevance": "High-frequency BCS/Bank adjective for banking services, retail and formal writing passages.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "engagement",
-   "IPA": "/ɪnˈɡeɪdʒmənt/",
-   "Bangla phonetic": "এনগেজমেন্ট",
-   "Part of speech / type": "Noun",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "সম্পৃক্ততা; অংশগ্রহণ; যোগাযোগ",
-   "English definition": "Involvement in something, or the process of communicating with and involving people.",
-   "Synonyms": "involvement; participation; interaction",
-   "Antonyms": "disengagement; detachment; indifference",
-   "Word family / derivatives": "engage; engaged; engaging",
-   "Collocations / patterns": "customer engagement; constructive engagement; engagement programmes",
-   "Original example": "The agreement also provides for joint marketing initiatives, customer engagement programmes and promotional activities to raise awareness and improve access to financial and insurance services.",
-   "Newspaper context note": "The Bank Asia-BGIC agreement covers customer engagement programmes to widen access to financial and insurance services.",
-   "Source publication": "The Business Standard",
-   "Article headline": "Bank Asia partners with Bangladesh General Insurance for two-wheeler coverage",
-   "Publication date": "2026-11-24",
-   "Direct source URL": "https://www.tbsnews.net/economy/corporates/bank-asia-partners-bangladesh-general-insurance-two-wheeler-coverage-1612896",
-   "BCS / Bank relevance": "High-value BCS/Bank noun for banking, diplomacy and management passages.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "granular",
-   "IPA": "/ˈɡrænjələ(r)/",
-   "Bangla phonetic": "গ্র্যানিউলার",
-   "Part of speech / type": "Adjective",
-   "Difficulty": "Advanced",
-   "Bangla meaning": "খুঁটিনাটি; অত্যন্ত বিস্তারিত",
-   "English definition": "Very detailed, breaking something down into small, specific parts.",
-   "Synonyms": "detailed; fine-grained; specific",
-   "Antonyms": "broad; general; coarse",
-   "Word family / derivatives": "granularity",
-   "Collocations / patterns": "granular data; granular detail; granular picture",
-   "Original example": "If designed with even modest foresight, it will generate something Bangladesh has never had before: real-time, granular, demand-side data on who owns a smartphone, what kind, at what price point, and where.",
-   "Newspaper context note": "NEIR could generate real-time, granular data on who owns a smartphone, what kind, at what price and where.",
-   "Source publication": "The Business Standard",
-   "Article headline": "NEIR could be a goldmine for Bangladesh's digital policymaking",
-   "Publication date": "2026-11-24",
-   "Direct source URL": "https://www.tbsnews.net/thoughts/neir-could-be-goldmine-bangladeshs-digital-policymaking-1613106",
-   "BCS / Bank relevance": "Live current-affairs adjective for ICT, data and policymaking passages; an exam-level data word.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "exploiting",
-   "IPA": "/ɪkˈsplɔɪtɪŋ/",
-   "Bangla phonetic": "এক্সপ্লয়টিং",
-   "Part of speech / type": "Verb",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "সুযোগের অপব্যবহার করা; শোষণ করা",
-   "English definition": "Taking unfair advantage of a situation or of other people for one's own benefit.",
-   "Synonyms": "taking advantage of; manipulating; abusing",
-   "Antonyms": "protecting; supporting; overlooking",
-   "Word family / derivatives": "exploit; exploitation; exploited",
-   "Collocations / patterns": "exploiting demand; exploiting a shortage; exploiting loopholes",
-   "Original example": "The central bank found that aggregators were exploiting demand from large government payments to charge higher rates, driving up the cost of foreign currency in the market, a deputy managing director (DMD) and head of treasury at a private bank told The Business Standard on condition of anonymity.",
-   "Newspaper context note": "Bangladesh Bank found remittance aggregators were exploiting demand on large government payment days to charge higher dollar rates.",
+   "Bangla meaning": "ঘাটতি; স্বল্পতা",
+   "English definition": "A situation where there is not enough of something",
+   "Synonyms": "scarcity; lack; deficit",
+   "Antonyms": "surplus; abundance",
+   "Word family / derivatives": "shortage",
+   "Collocations / patterns": "food shortage; shortage of funds",
+   "Original example": "Interbank dollar trading remains stalled amid a monthly $1 billion shortage.",
+   "Newspaper context note": "BB to collect LC payment schedules early as aggregators exploit due dates",
    "Source publication": "The Business Standard",
    "Article headline": "BB to collect LC payment schedules early as aggregators exploit due dates",
    "Publication date": "2026-11-24",
    "Direct source URL": "https://www.tbsnews.net/economy/banking/bb-collect-lc-payment-schedules-early-aggregators-exploit-due-dates-1613166",
-   "BCS / Bank relevance": "Core BCS/Bank verb form for foreign-exchange, market and ethics passages.",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
    "Priority": "High"
   },
   {
-   "Headword / phrase": "proportionate",
-   "IPA": "/prəˈpɔːʃənət/",
-   "Bangla phonetic": "প্রপোরশনেট",
-   "Part of speech / type": "Adjective",
-   "Difficulty": "Advanced",
-   "Bangla meaning": "আনুপাতিক; পরিস্থিতির উপযুক্ত মাত্রার",
-   "English definition": "Corresponding in size, amount or degree to something else; appropriate to the situation.",
-   "Synonyms": "proportional; commensurate; appropriate",
-   "Antonyms": "disproportionate; excessive; inadequate",
-   "Word family / derivatives": "proportion; proportionally; proportionate response",
-   "Collocations / patterns": "proportionate action; proportionate response; firm, professional and proportionate",
-   "Original example": "Law enforcement agencies had been instructed to take firm, professional and proportionate action, he added.",
-   "Newspaper context note": "Law enforcement was instructed to take firm, professional and proportionate action against the violence.",
-   "Source publication": "Prothom Alo English",
-   "Article headline": "Awami League trying to undermine Bangladesh peace and stability: State Minister to diplomats",
-   "Publication date": "2026-11-24",
-   "Direct source URL": "https://en.prothomalo.com/bangladesh/178tc173bb",
-   "BCS / Bank relevance": "High-value BCS/Bank adjective for law-and-order, governance and formal writing passages.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "ancestral",
-   "IPA": "/ænˈsestrəl/",
-   "Bangla phonetic": "অ্যানসেস্ট্রাল",
-   "Part of speech / type": "Adjective",
-   "Difficulty": "Intermediate",
-   "Bangla meaning": "পৈতৃক; পূর্বপুরুষের",
-   "English definition": "Relating to or inherited from one's ancestors; belonging to one's family for a long time.",
-   "Synonyms": "hereditary; inherited; family",
-   "Antonyms": "acquired; new; unrelated",
-   "Word family / derivatives": "ancestor; ancestry; ancestral home",
-   "Collocations / patterns": "ancestral home; ancestral property; ancestral land",
-   "Original example": "He added that the targets included his ancestral home in Chattogram, where he first launched the initiative that grew into Grameen Bank and where two of his younger brothers live with their families.",
-   "Newspaper context note": "Yunus said the targets included his ancestral home in Chattogram, where he first launched the initiative that grew into Grameen Bank.",
-   "Source publication": "Yahoo",
-   "Article headline": "Bangladesh's Yunus alleges arson attacks on his microlending banks",
-   "Publication date": "2026-11-24",
-   "Direct source URL": "https://www.yahoo.com/news/world/articles/bangladeshs-yunus-alleges-arson-attacks-154832491.html",
-   "BCS / Bank relevance": "High-frequency BCS/Bank adjective for biography, history and property passages.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "perpetrators",
-   "IPA": "/ˈpɜːpətreɪtəz/",
-   "Bangla phonetic": "পারপেট্রেটরস",
+   "Headword / phrase": "tenure",
+   "IPA": "/ˈten.jər/",
+   "Bangla phonetic": "টেনিউর",
    "Part of speech / type": "Noun",
-   "Difficulty": "Advanced",
-   "Bangla meaning": "অপরাধী; দুষ্কৃতকারী",
-   "English definition": "People who carry out a harmful, illegal or immoral act.",
-   "Synonyms": "offenders; culprits; wrongdoers",
-   "Antonyms": "victims; innocents; bystanders",
-   "Word family / derivatives": "perpetrator (singular); perpetrate; perpetration",
-   "Collocations / patterns": "bring the perpetrators to justice; perpetrators of violence; perpetrators of attacks",
-   "Original example": "Yunus urged the Bangladeshi government to protect Grameen Bank, of which the microcredit model has been replicated worldwide, and to bring the perpetrators to justice.",
-   "Newspaper context note": "Yunus urged the government to protect Grameen Bank and bring the perpetrators of the attacks to justice.",
-   "Source publication": "Yahoo",
-   "Article headline": "Bangladesh's Yunus alleges arson attacks on his microlending banks",
-   "Publication date": "2026-11-24",
-   "Direct source URL": "https://www.yahoo.com/news/world/articles/bangladeshs-yunus-alleges-arson-attacks-154832491.html",
-   "BCS / Bank relevance": "Core BCS/Bank noun for law, crime and human-rights passages.",
-   "Priority": "High"
-  },
-  {
-   "Headword / phrase": "ailing",
-   "IPA": "/ˈeɪlɪŋ/",
-   "Bangla phonetic": "এইলিং",
-   "Part of speech / type": "Adjective",
    "Difficulty": "Intermediate",
-   "Bangla meaning": "সংকটে থাকা; দুর্দশাগ্রস্ত; অসুস্থ",
-   "English definition": "In poor condition; suffering serious problems and in need of help or revival.",
-   "Synonyms": "struggling; troubled; failing",
-   "Antonyms": "thriving; healthy; flourishing",
-   "Word family / derivatives": "ail; ailment",
-   "Collocations / patterns": "ailing industry; ailing state-owned enterprise; ailing mill",
-   "Original example": "Last October, BCIC Chairman Md Babul Miah visited KPM and discussed possible ways to revive the ailing state-owned industrial enterprises.",
-   "Newspaper context note": "BCIC discussed ways to revive the ailing state-owned Karnaphuli Paper Mills.",
+   "Bangla meaning": "মেয়াদ; কার্যকাল",
+   "English definition": "The period during which a job or position is held",
+   "Synonyms": "term; incumbency; period in office",
+   "Antonyms": "No direct antonym",
+   "Word family / derivatives": "tenure",
+   "Collocations / patterns": "during his tenure; tenure extension",
+   "Original example": "They also said that the previous Awami League government failed to take effective initiatives to modernise the mill during its tenure.",
+   "Newspaper context note": "Govt moves to revive ailing Karnaphuli Paper Mills",
    "Source publication": "Prothom Alo English",
    "Article headline": "Govt moves to revive ailing Karnaphuli Paper Mills",
    "Publication date": "2026-11-24",
    "Direct source URL": "https://en.prothomalo.com/business/local/oqjftm1pwo",
-   "BCS / Bank relevance": "Core BCS/Bank adjective for state-owned enterprises, industry and economy passages.",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
    "Priority": "High"
   },
   {
-   "Headword / phrase": "linguistic",
-   "IPA": "/lɪŋˈɡwɪstɪk/",
-   "Bangla phonetic": "লিঙ্গুইস্টিক",
+   "Headword / phrase": "inclusive",
+   "IPA": "/ɪnˈkluː.sɪv/",
+   "Bangla phonetic": "ইনক্লুসিভ",
    "Part of speech / type": "Adjective",
    "Difficulty": "Intermediate",
-   "Bangla meaning": "ভাষাগত; ভাষা-সংক্রান্ত",
-   "English definition": "Relating to language or to the study of language.",
-   "Synonyms": "language-related; verbal; philological",
-   "Antonyms": "non-linguistic; non-verbal",
-   "Word family / derivatives": "linguistics; linguist; linguistically",
-   "Collocations / patterns": "linguistic barriers; linguistic diversity; linguistic skills",
-   "Original example": "Masud Jamil Khan also emphasised overcoming linguistic barriers to establish Bangla as a perfect language for AI.",
-   "Newspaper context note": "The AI bulletin editor emphasised overcoming linguistic barriers to establish Bangla as a language for AI.",
-   "Source publication": "The Business Standard",
-   "Article headline": "Bangladesh's first AI bulletin 'AI for the Global South' launched",
+   "Bangla meaning": "অন্তর্ভুক্তিমূলক",
+   "English definition": "Including all kinds of people or groups",
+   "Synonyms": "comprehensive; all-embracing",
+   "Antonyms": "exclusive",
+   "Word family / derivatives": "inclusive",
+   "Collocations / patterns": "inclusive growth; inclusive society",
+   "Original example": "Mehnaz Rabbani, BIGD’s director of operations, presented the findings at a policy dialogue titled ‘Battery-powered rickshaws: Livelihoods and an inclusive, sustainable transition’ at the CIRDAP auditorium in the capital today, Tuesday.",
+   "Newspaper context note": "Battery-rickshaw drivers earn Tk 29,000 a month, pay Tk 10,323 in rent",
+   "Source publication": "Prothom Alo English",
+   "Article headline": "Battery-rickshaw drivers earn Tk 29,000 a month, pay Tk 10,323 in rent",
    "Publication date": "2026-11-24",
-   "Direct source URL": "https://www.tbsnews.net/bangladesh/bangladeshs-first-ai-bulletin-ai-global-south-launched-1612921",
-   "BCS / Bank relevance": "Core BCS/Bank adjective for language, education and AI passages.",
+   "Direct source URL": "https://en.prothomalo.com/bangladesh/8za4d69h1q",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
    "Priority": "High"
   },
   {
-   "Headword / phrase": "viable",
-   "IPA": "/ˈvaɪəbəl/",
-   "Bangla phonetic": "ভায়াবল",
+   "Headword / phrase": "transparent",
+   "IPA": "/trænsˈpær.ənt/",
+   "Bangla phonetic": "ট্রান্সপ্যারেন্ট",
    "Part of speech / type": "Adjective",
    "Difficulty": "Intermediate",
-   "Bangla meaning": "কার্যকর; টেকসইভাবে চলার যোগ্য",
-   "English definition": "Able to work successfully; able to be maintained or continued.",
-   "Synonyms": "feasible; workable; sustainable",
-   "Antonyms": "unviable; impracticable; unworkable",
-   "Word family / derivatives": "viability; viably",
-   "Collocations / patterns": "commercially viable; financially viable; economically viable",
-   "Original example": "The challenge now is to make these arrangements commercially viable, technically reliable and institutionally implementable.",
-   "Newspaper context note": "The solar column says the challenge is to make rooftop-solar arrangements commercially viable.",
-   "Source publication": "The Business Standard",
-   "Article headline": "New solar ordinance: Turning rooftop obligations into sustainable investment",
+   "Bangla meaning": "স্বচ্ছ",
+   "English definition": "Open and honest, with nothing hidden; easy to see through",
+   "Synonyms": "open; clear; accountable",
+   "Antonyms": "secretive; opaque",
+   "Word family / derivatives": "transparent",
+   "Collocations / patterns": "transparent process; transparent election",
+   "Original example": "The main objectives of this initiative are to identify existing weaknesses in the banking sector, address them systematically and build a more transparent, accountable and stable banking system.",
+   "Newspaper context note": "Bangladesh Bank rolls out roadmap to restore public confidence in banks",
+   "Source publication": "bdnews24.com",
+   "Article headline": "Bangladesh Bank rolls out roadmap to restore public confidence in banks",
    "Publication date": "2026-11-24",
-   "Direct source URL": "https://www.tbsnews.net/thoughts/new-solar-ordinance-turning-rooftop-obligations-sustainable-investment-1612276",
-   "BCS / Bank relevance": "Core BCS/Bank adjective for energy, business and project-appraisal questions.",
+   "Direct source URL": "https://bdnews24.com/business/cfy6siz3oi",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
    "Priority": "High"
   },
   {
-   "Headword / phrase": "insignificant",
-   "IPA": "/ˌɪnsɪɡˈnɪfɪkənt/",
-   "Bangla phonetic": "ইনসিগনিফিক্যান্ট",
+   "Headword / phrase": "compliance",
+   "IPA": "/kəmˈplaɪ.əns/",
+   "Bangla phonetic": "কমপ্লায়্যান্স",
+   "Part of speech / type": "Noun",
+   "Difficulty": "Intermediate",
+   "Bangla meaning": "মেনে চলা; প্রতিপালন",
+   "English definition": "Obeying a law, rule or request",
+   "Synonyms": "obedience; adherence; conformity",
+   "Antonyms": "violation; defiance",
+   "Word family / derivatives": "compliance",
+   "Collocations / patterns": "ensure compliance; compliance with rules",
+   "Original example": "Banks must also ensure compliance with the instructions in FE Circular No 34, issued on 10 November 2021, when disbursing cash assistance to companies located in specialised economic zones.",
+   "Newspaper context note": "Bangladesh Bank clarifies cash assistance for fabric toy, tent exports",
+   "Source publication": "The Business Standard",
+   "Article headline": "Bangladesh Bank clarifies cash assistance for fabric toy, tent exports",
+   "Publication date": "2026-11-24",
+   "Direct source URL": "https://www.tbsnews.net/economy/bangladesh-bank-clarifies-cash-assistance-fabric-toy-tent-exports-1612856",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "High"
+  },
+  {
+   "Headword / phrase": "consecutive",
+   "IPA": "/kənˈsek.jə.tɪv/",
+   "Bangla phonetic": "কনসেকিউটিভ",
    "Part of speech / type": "Adjective",
    "Difficulty": "Intermediate",
-   "Bangla meaning": "তুচ্ছ; নগণ্য",
-   "English definition": "Too small or unimportant to be worth considering.",
-   "Synonyms": "trivial; negligible; minor",
-   "Antonyms": "significant; important; substantial",
-   "Word family / derivatives": "significance; significantly; significant",
-   "Collocations / patterns": "not insignificant; insignificant increase; insignificant amount",
-   "Original example": "However, he said the increase was not insignificant.",
-   "Newspaper context note": "Workers' representative Babul Akter said the Tk4,500 wage increase was not insignificant.",
-   "Source publication": "The Business Standard",
-   "Article headline": "Minimum garment wage set at Tk 17,000 after vote, workers accept decision despite dissatisfaction",
-   "Publication date": "2026-11-25",
-   "Direct source URL": "https://www.tbsnews.net/economy/rmg/minimum-garment-wage-set-tk17000-after-vote-workers-accept-decision-despite",
-   "BCS / Bank relevance": "High-frequency BCS/Bank adjective for economy, wage and formal writing passages; 'not insignificant' is a common newspaper phrase.",
+   "Bangla meaning": "ধারাবাহিক; পরপর",
+   "English definition": "Following one after another without interruption",
+   "Synonyms": "successive; sequential; in a row",
+   "Antonyms": "interrupted",
+   "Word family / derivatives": "consecutive",
+   "Collocations / patterns": "three consecutive days; consecutive terms",
+   "Original example": "Under the existing law, an individual can serve as a director of the same bank for 12 consecutive years.",
+   "Newspaper context note": "We are reforming the banking sector to break oligarchic control",
+   "Source publication": "Prothom Alo English",
+   "Article headline": "We are reforming the banking sector to break oligarchic control",
+   "Publication date": "2026-11-24",
+   "Direct source URL": "https://en.prothomalo.com/opinion/interview/gu16lf21kq",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
+   "Priority": "High"
+  },
+  {
+   "Headword / phrase": "framework",
+   "IPA": "/ˈfreɪm.wɜːk/",
+   "Bangla phonetic": "ফ্রেমওয়ার্ক",
+   "Part of speech / type": "Noun",
+   "Difficulty": "Intermediate",
+   "Bangla meaning": "কাঠামো",
+   "English definition": "A structure of rules, ideas or systems supporting something",
+   "Synonyms": "structure; system; scheme",
+   "Antonyms": "No direct antonym",
+   "Word family / derivatives": "framework",
+   "Collocations / patterns": "legal framework; policy framework",
+   "Original example": "Alongside road safety, environmental risks and the regulatory framework, the lives and livelihoods of people working in the sector would also have to be considered.",
+   "Newspaper context note": "Battery-rickshaw drivers earn Tk 29,000 a month, pay Tk 10,323 in rent",
+   "Source publication": "Prothom Alo English",
+   "Article headline": "Battery-rickshaw drivers earn Tk 29,000 a month, pay Tk 10,323 in rent",
+   "Publication date": "2026-11-24",
+   "Direct source URL": "https://en.prothomalo.com/bangladesh/8za4d69h1q",
+   "BCS / Bank relevance": "BCS/Bank English vocabulary — common in newspaper reporting and exam passages.",
    "Priority": "High"
   }
  ],
@@ -5209,142 +4359,142 @@
   {
    "no": 1,
    "section": "Vocabulary",
-   "question": "What does 'oligarchic' mean?",
+   "question": "What does 'hindrance' mean?",
    "options": {
-    "A": "Relating to rule by a small group of powerful people, especially wealthy families or business groups.",
-    "B": "A person or company authorised to act for another, especially to vote or take decisions on their behalf.",
-    "C": "Able to continue over a long period without harming resources or the environment; able to be maintained.",
-    "D": "Relating to or inherited from one's ancestors; belonging to one's family for a long time."
+    "A": "Something that makes progress difficult",
+    "B": "A structure of rules, ideas or systems supporting something",
+    "C": "Open and honest, with nothing hidden; easy to see through",
+    "D": "Deliberate destruction of public or private property"
    },
    "correct": "A",
-   "explanation": "'oligarchic' means: Relating to rule by a small group of powerful people, especially wealthy families or business groups. E.g. We are reforming the sector precisely to break this oligarchic control.",
-   "source": "CA01"
+   "explanation": "'hindrance' means: Something that makes progress difficult E.g. He said city residents had the right to move around without hindrance, while rickshaw drivers also had the right to live and work.",
+   "source": "CA04"
   },
   {
    "no": 2,
    "section": "Vocabulary",
-   "question": "What does 'tenure' mean?",
+   "question": "What does 'recurrence' mean?",
    "options": {
-    "A": "Corresponding in size, amount or degree to something else; appropriate to the situation.",
-    "B": "The period of time during which a person holds a particular office or position.",
-    "C": "Involvement in something, or the process of communicating with and involving people.",
-    "D": "Taking unfair advantage of a situation or of other people for one's own benefit."
+    "A": "A situation where there is not enough of something",
+    "B": "Happening again",
+    "C": "The period during which a job or position is held",
+    "D": "Following one after another without interruption"
    },
    "correct": "B",
-   "explanation": "'tenure' means: The period of time during which a person holds a particular office or position. E.g. That is why we have proposed reducing the maximum consecutive tenure of a director from 12 years to six.",
-   "source": "CA01"
+   "explanation": "'recurrence' means: Happening again E.g. In a statement on Tuesday, the central bank said this programme is expected to strengthen the financial foundation of banks over the next four years, instill discipline in loan management, and enhance the capacity to prevent a recurrence of the current crisis.",
+   "source": "CA03"
   },
   {
    "no": 3,
    "section": "Vocabulary",
-   "question": "What does 'conceal' mean?",
+   "question": "What does 'vandalism' mean?",
    "options": {
-    "A": "In poor condition; suffering serious problems and in need of help or revival.",
-    "B": "Easy to use or suitable for a particular purpose; causing little difficulty.",
-    "C": "The ability of something to work successfully or to continue to exist.",
-    "D": "To hide something so that it cannot be seen or known."
+    "A": "A structure of rules, ideas or systems supporting something",
+    "B": "Open and honest, with nothing hidden; easy to see through",
+    "C": "To hide something from view or knowledge",
+    "D": "Deliberate destruction of public or private property"
    },
    "correct": "D",
-   "explanation": "'conceal' means: To hide something so that it cannot be seen or known. E.g. Opportunities to conceal the actual ownership structure through proxy shareholders, nominees and affiliated entities must be closed.",
-   "source": "CA01"
+   "explanation": "'vandalism' means: Deliberate destruction of public or private property E.g. These included crude bomb explosions, petrol bomb attacks, arson, vandalism, looting, attacks on police facilities and blockades of major highways.",
+   "source": "CA09"
   },
   {
    "no": 4,
    "section": "Vocabulary",
-   "question": "What does 'proxy' mean?",
+   "question": "What does 'livelihood' mean?",
    "options": {
-    "A": "An explanation that makes something clearer or easier to understand.",
-    "B": "Very detailed, breaking something down into small, specific parts.",
-    "C": "A person or company authorised to act for another, especially to vote or take decisions on their behalf.",
-    "D": "Able to work successfully; able to be maintained or continued."
+    "A": "Including all kinds of people or groups",
+    "B": "A structure of rules, ideas or systems supporting something",
+    "C": "The way a person earns money to live",
+    "D": "Open and honest, with nothing hidden; easy to see through"
    },
    "correct": "C",
-   "explanation": "'proxy' means: A person or company authorised to act for another, especially to vote or take decisions on their behalf. E.g. A business group can exert influence over a board through relatives, close associates, affiliated companies, proxy shareholders or companies linked to its interests, in addition to family members.",
-   "source": "CA01"
+   "explanation": "'livelihood' means: The way a person earns money to live E.g. Some 42.2 per cent of the drivers surveyed had faced a major livelihood crisis in the previous year.",
+   "source": "CA04"
   },
   {
    "no": 5,
    "section": "Vocabulary",
-   "question": "What does 'clarification' mean?",
+   "question": "What does 'conceal' mean?",
    "options": {
-    "A": "An explanation that makes something clearer or easier to understand.",
-    "B": "A person or company authorised to act for another, especially to vote or take decisions on their behalf.",
-    "C": "Able to continue over a long period without harming resources or the environment; able to be maintained.",
-    "D": "Relating to rule by a small group of powerful people, especially wealthy families or business groups."
+    "A": "To hide something from view or knowledge",
+    "B": "A structure of rules, ideas or systems supporting something",
+    "C": "Open and honest, with nothing hidden; easy to see through",
+    "D": "Deliberate destruction of public or private property"
    },
    "correct": "A",
-   "explanation": "'clarification' means: An explanation that makes something clearer or easier to understand. E.g. The central bank's Foreign Exchange Policy Department (FEPD) issued the clarification in a notice today (24 November).",
-   "source": "CA02"
+   "explanation": "'conceal' means: To hide something from view or knowledge E.g. Opportunities to conceal the actual ownership structure through proxy shareholders, nominees and affiliated entities must be closed.",
+   "source": "CA01"
   },
   {
    "no": 6,
    "section": "Vocabulary",
-   "question": "What does 'deteriorating' mean?",
+   "question": "What does 'shortage' mean?",
    "options": {
-    "A": "A person or company authorised to act for another, especially to vote or take decisions on their behalf.",
-    "B": "Becoming worse over time; declining in quality or condition.",
-    "C": "Able to continue over a long period without harming resources or the environment; able to be maintained.",
-    "D": "Relating to rule by a small group of powerful people, especially wealthy families or business groups."
+    "A": "A structure of rules, ideas or systems supporting something",
+    "B": "A situation where there is not enough of something",
+    "C": "Open and honest, with nothing hidden; easy to see through",
+    "D": "Deliberate destruction of public or private property"
    },
    "correct": "B",
-   "explanation": "'deteriorating' means: Becoming worse over time; declining in quality or condition. E.g. The review, nearing completion, has revealed the extent of longstanding irregularities, poor loan management and deteriorating asset quality.",
-   "source": "CA03"
+   "explanation": "'shortage' means: A situation where there is not enough of something E.g. Interbank dollar trading remains stalled amid a monthly $1 billion shortage.",
+   "source": "CA07"
   },
   {
    "no": 7,
    "section": "Vocabulary",
-   "question": "What does 'viability' mean?",
+   "question": "What does 'tenure' mean?",
    "options": {
-    "A": "A person or company authorised to act for another, especially to vote or take decisions on their behalf.",
-    "B": "Able to continue over a long period without harming resources or the environment; able to be maintained.",
-    "C": "Relating to rule by a small group of powerful people, especially wealthy families or business groups.",
-    "D": "The ability of something to work successfully or to continue to exist."
+    "A": "A structure of rules, ideas or systems supporting something",
+    "B": "Open and honest, with nothing hidden; easy to see through",
+    "C": "Deliberate destruction of public or private property",
+    "D": "The period during which a job or position is held"
    },
    "correct": "D",
-   "explanation": "'viability' means: The ability of something to work successfully or to continue to exist. E.g. Recovery and Structural Reform Bank-specific recovery and restructuring plans have been formulated to address vulnerabilities and restore financial viability.",
-   "source": "CA03"
+   "explanation": "'tenure' means: The period during which a job or position is held E.g. They also said that the previous Awami League government failed to take effective initiatives to modernise the mill during its tenure.",
+   "source": "CA10"
   },
   {
    "no": 8,
    "section": "Vocabulary",
-   "question": "What does 'sustainable' mean?",
+   "question": "What does 'inclusive' mean?",
    "options": {
-    "A": "The way in which a person earns money in order to live.",
-    "B": "Able to continue over a long period without harming resources or the environment; able to be maintained.",
-    "C": "People who carry out a harmful, illegal or immoral act.",
-    "D": "Too small or unimportant to be worth considering."
+    "A": "A structure of rules, ideas or systems supporting something",
+    "B": "Including all kinds of people or groups",
+    "C": "Open and honest, with nothing hidden; easy to see through",
+    "D": "Deliberate destruction of public or private property"
    },
    "correct": "B",
-   "explanation": "'sustainable' means: Able to continue over a long period without harming resources or the environment; able to be maintained. E.g. The central bank expects the four-year reform programme to establish a more stable, transparent and accountable financial sector, strengthen public confidence and support macroeconomic stability and sustainable economic growth.",
-   "source": "CA03"
+   "explanation": "'inclusive' means: Including all kinds of people or groups E.g. Mehnaz Rabbani, BIGD’s director of operations, presented the findings at a policy dialogue titled ‘Battery-powered rickshaws: Livelihoods and an inclusive, sustainable transition’ at the CIRDAP auditorium in the capital today, Tuesday.",
+   "source": "CA04"
   },
   {
    "no": 9,
    "section": "Vocabulary",
-   "question": "What does 'livelihood' mean?",
+   "question": "What does 'transparent' mean?",
    "options": {
-    "A": "A person or company authorised to act for another, especially to vote or take decisions on their behalf.",
-    "B": "Able to continue over a long period without harming resources or the environment; able to be maintained.",
-    "C": "Relating to rule by a small group of powerful people, especially wealthy families or business groups.",
-    "D": "The way in which a person earns money in order to live."
+    "A": "A structure of rules, ideas or systems supporting something",
+    "B": "Obeying a law, rule or request",
+    "C": "Deliberate destruction of public or private property",
+    "D": "Open and honest, with nothing hidden; easy to see through"
    },
    "correct": "D",
-   "explanation": "'livelihood' means: The way in which a person earns money in order to live. E.g. Some 42.2 per cent of the drivers surveyed had faced a major livelihood crisis in the previous year.",
-   "source": "CA04"
+   "explanation": "'transparent' means: Open and honest, with nothing hidden; easy to see through E.g. The main objectives of this initiative are to identify existing weaknesses in the banking sector, address them systematically and build a more transparent, accountable and stable banking system.",
+   "source": "CA03"
   },
   {
    "no": 10,
    "section": "Vocabulary",
-   "question": "What does 'convenient' mean?",
+   "question": "What does 'compliance' mean?",
    "options": {
-    "A": "A person or company authorised to act for another, especially to vote or take decisions on their behalf.",
-    "B": "Able to continue over a long period without harming resources or the environment; able to be maintained.",
-    "C": "Relating to rule by a small group of powerful people, especially wealthy families or business groups.",
-    "D": "Easy to use or suitable for a particular purpose; causing little difficulty."
+    "A": "A structure of rules, ideas or systems supporting something",
+    "B": "Open and honest, with nothing hidden; easy to see through",
+    "C": "Obeying a law, rule or request",
+    "D": "Deliberate destruction of public or private property"
    },
-   "correct": "D",
-   "explanation": "'convenient' means: Easy to use or suitable for a particular purpose; causing little difficulty. E.g. The partnership aims to make motorcycle purchases more convenient and accessible by bringing together financing and vehicle insurance, according to a press release.",
-   "source": "CA05"
+   "correct": "C",
+   "explanation": "'compliance' means: Obeying a law, rule or request E.g. Banks must also ensure compliance with the instructions in FE Circular No 34, issued on 10 November 2021, when disbursing cash assistance to companies located in specialised economic zones.",
+   "source": "CA02"
   },
   {
    "no": 11,
