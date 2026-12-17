@@ -19,9 +19,9 @@
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/11/26/adb_16x9.png",
       "event_date": "2026-12-10",
       "article_date": "2026-12-10",
-      "summary": "The inflation is forecast at 10.9%. The current fiscal year is forecast at 4.4%. The inflation is forecast at 9.5%.",
-      "why_it_matters": "Key fact to remember: Living costs to stay high in Bangladesh as ADB projects 9.5% inflation in FY27. This is the one to carry into BCS/Bank questions on the economy and banking.",
-      "exam_facts": "According to its Asian Development Outlook December 2026 released today (9 December), \"Inflation is projected to remain elevated at 9.5% in FY2027, above the September forecast of 9.0%, reflecting more persistent price pressures than previously anticipated. Bangladesh's overall inflation declined in November , falling to 7.97% at the national level, the lowest in 52 months, according to the latest report released by the BBS on Monday (7 December).",
+      "summary": "ADB projects inflation will remain elevated at 9.5% in FY27, above its September forecast of 9.0%, keeping living costs high. The IMF has warned inflation may hit 10.9% in FY27, while BIDS projects the economy could grow by 4.4% in the current fiscal year even without major policy changes.",
+      "why_it_matters": "Key fact to remember: Living costs to stay high in Bangladesh as ADB projects 9.5% inflation in FY27.. This is the one to carry into BCS/Bank questions on the economy and banking.",
+      "exam_facts": "ADB projects inflation will remain elevated at 9.5% in FY27, above its September forecast of 9.0%, keeping living costs high. The IMF has warned inflation may hit 10.9% in FY27, while BIDS projects the economy could grow by 4.4% in the current fiscal year even without major policy changes.",
       "exam_relevance": "Economy and banking -- core BCS/Bank economy topic.",
       "key_people": "",
       "figures": "9.5% (2026-12-09); 10.9% (2026-10-13); 7.97% (2026-12-07); 4.4% (2026-12-06); 9.5% (2026-12-10)",
@@ -36,22 +36,21 @@
       "one_liner": "Living costs to stay high in Bangladesh as ADB projects 9.5% inflation in FY27.",
       "key_facts": [
         {
-          "label": "What is the inflation?",
+          "label": "What inflation does the IMF warn Bangladesh may hit in FY27?",
           "value": "10.9%",
-          "original": "The International Monetary Fund (IMF), in its World Economic Outlook, released on 13 October, warned that Bangladesh's inflation may hit 10.9% in FY27 ."
+          "original": "The International Monetary Fund (IMF) warned that Bangladesh's inflation may hit 10.9% in FY27."
         },
         {
-          "label": "By how much did the current fiscal year rise?",
+          "label": "What growth does BIDS project for the current fiscal year?",
           "value": "4.4%",
-          "original": "In contrast, according to a preliminary projection by the Bangladesh Institute of Development Studies (BIDS), presented on Sunday (6 December), Bangladesh's economy could grow by 4.4% in the current fiscal year, even without major policy changes."
+          "original": "BIDS projects the economy could grow by 4.4% in the current fiscal year even without major policy changes."
         }
       ],
       "what_happened": [
-        "According to its Asian Development Outlook December 2026 released today (9 December), \"Inflation is projected to remain elevated at 9.5% in FY2027, above the September forecast of 9.0%, reflecting more persistent price pressures than previously anticipated.",
-        "The inflation is forecast at 10.9%.",
-        "Bangladesh's overall inflation declined in November , falling to 7.97% at the national level, the lowest in 52 months, according to the latest report released by the BBS on Monday (7 December).",
-        "The current fiscal year is forecast at 4.4%.",
-        "The inflation is forecast at 9.5%."
+        "ADB projects inflation will remain elevated at 9.5% in FY27, above its September forecast of 9.0%, keeping living costs high.",
+        "The IMF has warned inflation may hit 10.9% in FY27.",
+        "Bangladesh's overall inflation declined in November, falling to 7.97% at the national level, the lowest in 52 months, according to the BBS.",
+        "BIDS projects the economy could grow by 4.4% in the current fiscal year even without major policy changes."
       ],
       "exam_qa": [
         {
@@ -65,11 +64,11 @@
       ],
       "recall_cards": [
         {
-          "cloze": "According to its Asian Development Outlook December 2026 released today (9 December), \"Inflation is projected to remain elevated at ______ in FY2027, above the September forecast of 9.0%, reflecting more persistent price pressures than previously anticipated.",
+          "cloze": "ADB projects inflation will remain elevated at ______ in FY27.",
           "answer": "9.5%"
         },
         {
-          "cloze": "The inflation is forecast at ______.",
+          "cloze": "The IMF has warned inflation may hit ______ in FY27.",
           "answer": "10.9%"
         }
       ],
@@ -80,14 +79,14 @@
         "high",
         "bangladesh"
       ],
-      "detail": "According to its Asian Development Outlook December 2026 released today (9 December), \"Inflation is projected to remain elevated at 9.5% in FY2027, above the September forecast of 9.0%, reflecting more persistent price pressures than previously anticipated. The inflation is forecast at 10.9%. Bangladesh's overall inflation declined in November , falling to 7.97% at the national level, the lowest in 52 months, according to the latest report released by the BBS on Monday (7 December). The current fiscal year is forecast at 4.4%. The inflation is forecast at 9.5%.",
+      "detail": "ADB projects inflation will remain elevated at 9.5% in FY27, above its September forecast of 9.0%, keeping living costs high. The IMF has warned inflation may hit 10.9% in FY27. Bangladesh's overall inflation declined in November, falling to 7.97% at the national level, the lowest in 52 months, according to the BBS. BIDS projects the economy could grow by 4.4% in the current fiscal year even without major policy changes.",
       "learning_module": {
         "hero": {
           "figure": "৯.৫%",
-          "label": "এডিবির পূর্বাভাসে ২০২৭ অর্থবছরে মূল্যস্ফীতি , জীবনযাত্রার ব্যয় বেশি থাকবে"
+          "label": "এডিবির পূর্বাভাসে ২০২৭ অর্থবছরে মূল্যস্ফীতি ৯.৫%, জীবনযাত্রার ব্যয় বেশি থাকবে"
         },
         "news_summary": {
-          "text": "পূর্বাভাস অনুযায়ী, মূল্যস্ফীতি ১০.৯% হবে। পূর্বাভাস অনুযায়ী, চলতি অর্থবছর ৪.৪% হবে। পূর্বাভাস অনুযায়ী, মূল্যস্ফীতি ৯.৫% হবে।",
+          "text": "এডিবির পূর্বাভাস অনুযায়ী ২০২৭ অর্থবছরে মূল্যস্ফীতি ৯.৫ শতাংশে উঁচু থাকবে, যা সংস্থাটির সেপ্টেম্বরের ৯.০ শতাংশ পূর্বাভাসের চেয়ে বেশি, ফলে জীবনযাত্রার ব্যয় বেশি থাকবে। আইএমএফ সতর্ক করেছে যে ২০২৭ অর্থবছরে মূল্যস্ফীতি ১০.৯ শতাংশে পৌঁছাতে পারে, অন্যদিকে বিআইডিএসের পূর্বাভাসে বড় নীতিগত পরিবর্তন ছাড়াই চলতি অর্থবছরে অর্থনীতি ৪.৪ শতাংশ প্রবৃদ্ধি অর্জন করতে পারে।",
           "source": {
             "publication": "The Business Standard",
             "date": "2026-12-10",
@@ -96,13 +95,13 @@
         },
         "verified_facts": [
           {
-            "label": "মূল্যস্ফীতি কত?",
+            "label": "আইএমএফের সতর্কতা অনুযায়ী মূল্যস্ফীতি কত শতাংশে পৌঁছাতে পারে?",
             "value": "১০.৯%",
             "date": "১০ ডিসেম্বর ২০২৬",
             "source": "The Business Standard"
           },
           {
-            "label": "চলতি অর্থবছর কত?",
+            "label": "চলতি অর্থবছরে বিআইডিএস কত প্রবৃদ্ধির পূর্বাভাস দিয়েছে?",
             "value": "৪.৪%",
             "date": "১০ ডিসেম্বর ২০২৬",
             "source": "The Business Standard"
@@ -238,17 +237,16 @@
           "short": {
             "question": "এই খবরের মূল তথ্যগুলো সংক্ষেপে লেখো।",
             "outline": [
-              "পূর্বাভাস অনুযায়ী, মূল্যস্ফীতি ১০.৯% হবে।",
-              "পূর্বাভাস অনুযায়ী, চলতি অর্থবছর ৪.৪% হবে।",
-              "পূর্বাভাস অনুযায়ী, মূল্যস্ফীতি ৯.৫% হবে।"
+              "এডিবির পূর্বাভাস অনুযায়ী ২০২৭ অর্থবছরে মূল্যস্ফীতি ৯.৫ শতাংশে উঁচু থাকবে, যা সংস্থাটির সেপ্টেম্বরের ৯.০ শতাংশ পূর্বাভাসের চেয়ে বেশি, ফলে জীবনযাত্রার ব্যয় বেশি থাকবে।",
+              "আইএমএফ সতর্ক করেছে যে ২০২৭ অর্থবছরে মূল্যস্ফীতি ১০.৯ শতাংশে পৌঁছাতে পারে, অন্যদিকে বিআইডিএসের পূর্বাভাসে বড় নীতিগত পরিবর্তন ছাড়াই চলতি অর্থবছরে অর্থনীতি ৪.৪ শতাংশ প্রবৃদ্ধি অর্জন করতে পারে।"
             ]
           },
           "analytical": {
             "question": "এই পূর্বাভাস অনুযায়ী বাংলাদেশের জন্য কী করা উচিত?",
             "outline": [
-              "According to its Asian Development Outlook December 2026 released today (9 December), \"Inflation is projected to remain elevated at 9.5% in FY2027, above the September forecast of 9.0%, reflecting more persistent price pressures than previously anticipated.",
-              "The International Monetary Fund (IMF), in its World Economic Outlook, released on 13 October, warned that Bangladesh's inflation may hit 10.9% in FY27 .",
-              "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।"
+              "অর্থনীতির এই তথ্য বাজেট, প্রবৃদ্ধি ও বাণিজ্য সংক্রান্ত প্রশ্নের ভিত্তি।",
+              "এডিবির পূর্বাভাস অনুযায়ী ২০২৭ অর্থবছরে মূল্যস্ফীতি ৯.৫ শতাংশে উঁচু থাকবে, যা সংস্থাটির সেপ্টেম্বরের ৯.০ শতাংশ পূর্বাভাসের চেয়ে বেশি, ফলে জীবনযাত্রার ব্যয় বেশি থাকবে।",
+              "আইএমএফ সতর্ক করেছে যে ২০২৭ অর্থবছরে মূল্যস্ফীতি ১০.৯ শতাংশে পৌঁছাতে পারে, অন্যদিকে বিআইডিএসের পূর্বাভাসে বড় নীতিগত পরিবর্তন ছাড়াই চলতি অর্থবছরে অর্থনীতি ৪.৪ শতাংশ প্রবৃদ্ধি অর্জন করতে পারে।"
             ]
           }
         },
@@ -2826,9 +2824,9 @@
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2022/05/21/fertiliser.jpg",
       "event_date": "2026-12-09",
       "article_date": "2026-12-09",
-      "summary": "There are 30,000 metric.",
-      "why_it_matters": "Key fact to remember: The government approved 8,000 for the metric. This is the one to carry into BCS/Bank questions on current affairs.",
-      "exam_facts": "The government approved 8,000 for the metric. The cabinet approved 70,000 for the procurement proposals. The government approved 40,000 for the metric. The government approved 35,000 for the metric.",
+      "summary": "The Cabinet Committee on Government Purchase has approved procurement of 70,000 metric tonnes of urea fertiliser, 35,000 metric tonnes of MOP fertiliser and 8,000 metric tonnes of sugar at a combined cost of around Tk600.10 crore. Of the urea, 30,000 metric tonnes of bagged granular urea will be bought from KAFCO for Tk145.65 crore, and 40,000 metric tonnes of bulk granular urea will be imported from Saudi Arabia's SABIC Agri-nutrients Company for Tk195.91 crore.",
+      "why_it_matters": "Key fact to remember: Govt okays procurement of 105,000 tonnes of fertiliser, 8,000 tonnes of sugar.. This is the one to carry into BCS/Bank questions on current affairs.",
+      "exam_facts": "The Cabinet Committee on Government Purchase has approved procurement of 70,000 metric tonnes of urea fertiliser, 35,000 metric tonnes of MOP fertiliser and 8,000 metric tonnes of sugar at a combined cost of around Tk600.10 crore. Of the urea, 30,000 metric tonnes of bagged granular urea will be bought from KAFCO for Tk145.65 crore, and 40,000 metric tonnes of bulk granular urea will be imported from Saudi Arabia's SABIC Agri-nutrients Company for Tk195.91 crore.",
       "exam_relevance": "Bangladesh affairs -- core BCS/Bank topic.",
       "key_people": "",
       "figures": "8,000 (2026-12-09); 70,000 (2026-12-09); 30,000 (2026-12-09); 40,000 (2026-12-09); 35,000 (2026-12-09)",
@@ -2840,20 +2838,20 @@
           "url": "https://www.tbsnews.net/bangladesh/govt-okays-procurement-105000-tonnes-fertiliser-8000-tonnes-sugar-1628326"
         }
       ],
-      "one_liner": "The government approved 8,000 for the metric.",
+      "one_liner": "Govt okays procurement of 105,000 tonnes of fertiliser, 8,000 tonnes of sugar.",
       "key_facts": [
         {
-          "label": "How many metrics?",
+          "label": "How much bagged granular urea will be bought from KAFCO?",
           "value": "30,000",
           "original": "Of the total procurement, 30,000 metric tonnes of bagged granular urea fertiliser will be purchased from Karnaphuli Fertiliser Company Limited (KAFCO), Bangladesh, at a cost of Tk145.65 crore."
         }
       ],
       "what_happened": [
-        "The government approved 8,000 for the metric.",
-        "The cabinet approved 70,000 for the procurement proposals.",
-        "There are 30,000 metric.",
-        "The government approved 40,000 for the metric.",
-        "The government approved 35,000 for the metric."
+        "The Cabinet Committee on Government Purchase has approved procurement of 70,000 metric tonnes of urea fertiliser, 35,000 metric tonnes of MOP fertiliser and 8,000 metric tonnes of sugar at a combined cost of around Tk600.10 crore.",
+        "Of the urea, 30,000 metric tonnes of bagged granular urea will be bought from KAFCO for Tk145.65 crore.",
+        "40,000 metric tonnes of bulk granular urea will be imported from Saudi Arabia's SABIC Agri-nutrients Company for Tk195.91 crore.",
+        "35,000 metric tonnes of MOP fertiliser will be imported from Russia's JSC Foreign Economic Corporation (Prodintorg) under a government-to-government agreement with BADC.",
+        "8,000 metric tonnes of white cane sugar will be bought from the Bangladesh Sugar and Food Industries Corporation through the e-GP system."
       ],
       "exam_qa": [
         {
@@ -2867,12 +2865,12 @@
       ],
       "recall_cards": [
         {
-          "cloze": "The government approved ______ for the metric.",
-          "answer": "8,000"
+          "cloze": "The committee approved procurement of ______ metric tonnes of urea fertiliser.",
+          "answer": "70,000"
         },
         {
-          "cloze": "The cabinet approved ______ for the procurement proposals.",
-          "answer": "70,000"
+          "cloze": "Of the urea, ______ metric tonnes of bagged granular urea will be bought from KAFCO.",
+          "answer": "30,000"
         }
       ],
       "keywords": [
@@ -2882,14 +2880,14 @@
         "tonnes",
         "fertiliser"
       ],
-      "detail": "The government approved 8,000 for the metric. The cabinet approved 70,000 for the procurement proposals. There are 30,000 metric. The government approved 40,000 for the metric. The government approved 35,000 for the metric.",
+      "detail": "The Cabinet Committee on Government Purchase has approved procurement of 70,000 metric tonnes of urea fertiliser, 35,000 metric tonnes of MOP fertiliser and 8,000 metric tonnes of sugar at a combined cost of around Tk600.10 crore. Of the urea, 30,000 metric tonnes of bagged granular urea will be bought from KAFCO for Tk145.65 crore. 40,000 metric tonnes of bulk granular urea will be imported from Saudi Arabia's SABIC Agri-nutrients Company for Tk195.91 crore. 35,000 metric tonnes of MOP fertiliser will be imported from Russia's JSC Foreign Economic Corporation (Prodintorg) under a government-to-government agreement with BADC. 8,000 metric tonnes of white cane sugar will be bought from the Bangladesh Sugar and Food Industries Corporation through the e-GP system.",
       "learning_module": {
         "hero": {
-          "figure": "৩০,০০০",
-          "label": "মোট"
+          "figure": "১,০৫,০০০",
+          "label": "মেট্রিক টন সার কেনার অনুমোদন"
         },
         "news_summary": {
-          "text": "মোট ৩০,০০০ হয়েছে।",
+          "text": "সরকারি ক্রয়সংক্রান্ত মন্ত্রিসভা কমিটি প্রায় ৬০০.১০ কোটি টাকা ব্যয়ে ৭০,০০০ মেট্রিক টন ইউরিয়া সার, ৩৫,০০০ মেট্রিক টন এমওপি সার ও ৮,০০০ মেট্রিক টন চিনি কেনার প্রস্তাব অনুমোদন করেছে। ইউরিয়ার মধ্যে ৩০,০০০ মেট্রিক টন বস্তাবন্দি দানাদার ইউরিয়া কাফকো থেকে ১৪৫.৬৫ কোটি টাকায় কেনা হবে এবং ৪০,০০০ মেট্রিক টন খোলা দানাদার ইউরিয়া সৌদি আরবের সাবিক অ্যাগ্রি-নিউট্রিয়েন্টস কোম্পানি থেকে ১৯৫.৯১ কোটি টাকায় আমদানি করা হবে।",
           "source": {
             "publication": "The Business Standard",
             "date": "2026-12-09",
@@ -2898,7 +2896,7 @@
         },
         "verified_facts": [
           {
-            "label": "মোট কতটি?",
+            "label": "কাফকো থেকে কত মেট্রিক টন বস্তাবন্দি দানাদার ইউরিয়া কেনা হবে?",
             "value": "৩০,০০০",
             "date": "৯ ডিসেম্বর ২০২৬",
             "source": "The Business Standard"
@@ -2957,15 +2955,16 @@
           "short": {
             "question": "এই খবরের মূল তথ্যগুলো সংক্ষেপে লেখো।",
             "outline": [
-              "মোট ৩০,০০০ হয়েছে।",
-              "There are 30,000 metric."
+              "সরকারি ক্রয়সংক্রান্ত মন্ত্রিসভা কমিটি প্রায় ৬০০.১০ কোটি টাকা ব্যয়ে ৭০,০০০ মেট্রিক টন ইউরিয়া সার, ৩৫,০০০ মেট্রিক টন এমওপি সার ও ৮,০০০ মেট্রিক টন চিনি কেনার প্রস্তাব অনুমোদন করেছে।",
+              "ইউরিয়ার মধ্যে ৩০,০০০ মেট্রিক টন বস্তাবন্দি দানাদার ইউরিয়া কাফকো থেকে ১৪৫.৬৫ কোটি টাকায় কেনা হবে এবং ৪০,০০০ মেট্রিক টন খোলা দানাদার ইউরিয়া সৌদি আরবের সাবিক অ্যাগ্রি-নিউট্রিয়েন্টস কোম্পানি থেকে ১৯৫.৯১ কোটি টাকায় আমদানি করা হবে।"
             ]
           },
           "analytical": {
             "question": "এই খবরের প্রভাব ও তাৎপর্য বিশ্লেষণ করো।",
             "outline": [
               "এই খবরটি পরীক্ষার সাধারণ জ্ঞান ও সাম্প্রতিক ঘটনা অংশের জন্য প্রাসঙ্গিক।",
-              "মোট ৩০,০০০ হয়েছে।"
+              "সরকারি ক্রয়সংক্রান্ত মন্ত্রিসভা কমিটি প্রায় ৬০০.১০ কোটি টাকা ব্যয়ে ৭০,০০০ মেট্রিক টন ইউরিয়া সার, ৩৫,০০০ মেট্রিক টন এমওপি সার ও ৮,০০০ মেট্রিক টন চিনি কেনার প্রস্তাব অনুমোদন করেছে।",
+              "ইউরিয়ার মধ্যে ৩০,০০০ মেট্রিক টন বস্তাবন্দি দানাদার ইউরিয়া কাফকো থেকে ১৪৫.৬৫ কোটি টাকায় কেনা হবে এবং ৪০,০০০ মেট্রিক টন খোলা দানাদার ইউরিয়া সৌদি আরবের সাবিক অ্যাগ্রি-নিউট্রিয়েন্টস কোম্পানি থেকে ১৯৫.৯১ কোটি টাকায় আমদানি করা হবে।"
             ]
           }
         },
@@ -3229,9 +3228,9 @@
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/09/9th_dec_pr_3.jpg",
       "event_date": "2026-12-09",
       "article_date": "2026-12-09",
-      "summary": "There are 21 policy recommendations. There are 21 recommendations presented today.",
-      "why_it_matters": "Key fact to remember: Government receives 21 youth-led recommendations for low-carbon future. This is the one to carry into BCS/Bank questions on Bangladesh affairs.",
-      "exam_facts": "The event was organised by Youth for NDCs, with support from the German Embassy in Dhaka, at Nascent Gardenia in the capital on 8 December, according to a press release. Bangladesh's dependence on imported energy, excluding biomass, reached an estimated 62.5% in FY2024-25, while expenditure on liquefied natural gas (LNG) imports alone amounted to approximately $3.8 billion in 2025. The proposals call for an integrated energy transition pathway towards 2050, faster renewable energy deployment, indu.",
+      "summary": "Young people have submitted 21 policy recommendations to the government for Bangladesh's first Long-Term Low Emission Development Strategy, calling for energy security, economic prosperity, environmental sustainability and social justice to be prioritised. The event was organised by Youth for NDCs, with support from the German Embassy in Dhaka, on 8 December. Bangladesh's dependence on imported energy, excluding biomass, reached an estimated 62.5% in FY2024-25, while LNG import expenditure alone was approximately $3.8 billion in 2025.",
+      "why_it_matters": "Key fact to remember: Government receives 21 youth-led recommendations for low-carbon future.. This is the one to carry into BCS/Bank questions on Bangladesh affairs.",
+      "exam_facts": "Young people have submitted 21 policy recommendations to the government for Bangladesh's first Long-Term Low Emission Development Strategy, calling for energy security, economic prosperity, environmental sustainability and social justice to be prioritised. The event was organised by Youth for NDCs, with support from the German Embassy in Dhaka, on 8 December. Bangladesh's dependence on imported energy, excluding biomass, reached an estimated 62.5% in FY2024-25, while LNG import expenditure alone was approximately $3.8 billion in 2025.",
       "exam_relevance": "Bangladesh affairs -- core BCS/Bank topic.",
       "key_people": "",
       "figures": "21 (2026-12-09); 62.5% (2026-12-09); 2050",
@@ -3246,22 +3245,20 @@
       "one_liner": "Government receives 21 youth-led recommendations for low-carbon future.",
       "key_facts": [
         {
-          "label": "How many policy recommendations?",
+          "label": "How many policy recommendations did young people submit?",
           "value": "21",
           "original": "Young people have submitted 21 policy recommendations to the government, calling for energy security, economic prosperity, environmental sustainability and social justice to be prioritised in Bangladesh's first Long-Term Low Emission Development Strategy (LT-LEDS)."
         }
       ],
       "what_happened": [
-        "There are 21 policy recommendations.",
-        "The event was organised by Youth for NDCs, with support from the German Embassy in Dhaka, at Nascent Gardenia in the capital on 8 December, according to a press release.",
-        "There are 21 recommendations presented today.",
-        "Bangladesh's dependence on imported energy, excluding biomass, reached an estimated 62.5% in FY2024-25, while expenditure on liquefied natural gas (LNG) imports alone amounted to approximately $3.8 billion in 2025.",
-        "The proposals call for an integrated energy transition pathway towards 2050, faster renewable energy deployment, indu."
+        "Young people have submitted 21 policy recommendations to the government for Bangladesh's first Long-Term Low Emission Development Strategy, calling for energy security, economic prosperity, environmental sustainability and social justice to be prioritised.",
+        "The event was organised by Youth for NDCs, with support from the German Embassy in Dhaka, on 8 December.",
+        "Bangladesh's dependence on imported energy, excluding biomass, reached an estimated 62.5% in FY2024-25, while LNG import expenditure alone was approximately $3.8 billion in 2025."
       ],
       "exam_qa": [
         {
-          "q": "event was organised by Youth for NDCs, with support from the German Embassy in কী (2026-12-08 অনুযায়ী)?",
-          "a": "The event was organised by Youth for NDCs, with support from the German Embassy in Dhaka, at Nascent Gardenia in the capital on 8 December, according to a press release."
+          "q": "What did young people submit to the government?",
+          "a": "21 policy recommendations for Bangladesh's first Long-Term Low Emission Development Strategy."
         },
         {
           "q": "Young people have submitted ______ policy recommendations to the government, calling for energy security, economic prosperity, environmental sustainability and social justice to be prioritised in Bangladesh's first Long-Term Low Emission Development Strategy (LT-LEDS). — Which number goes in the blank?",
@@ -3270,11 +3267,11 @@
       ],
       "recall_cards": [
         {
-          "cloze": "There are ______ policy recommendations.",
+          "cloze": "Young people have submitted ______ policy recommendations to the government.",
           "answer": "21"
         },
         {
-          "cloze": "The event was organised by Youth for NDCs, with support from the German Embassy in Dhaka, at Nascent Gardenia in the capital on ______ December, according to a press release.",
+          "cloze": "The event was organised by Youth for NDCs on ______ December.",
           "answer": "8"
         }
       ],
@@ -3285,14 +3282,14 @@
         "recommendations",
         "carbon"
       ],
-      "detail": "There are 21 policy recommendations. The event was organised by Youth for NDCs, with support from the German Embassy in Dhaka, at Nascent Gardenia in the capital on 8 December, according to a press release. There are 21 recommendations presented today. Bangladesh's dependence on imported energy, excluding biomass, reached an estimated 62.5% in FY2024-25, while expenditure on liquefied natural gas (LNG) imports alone amounted to approximately $3.8 billion in 2025. The proposals call for an integrated energy transition pathway towards 2050, faster renewable energy deployment, indu.",
+      "detail": "Young people have submitted 21 policy recommendations to the government for Bangladesh's first Long-Term Low Emission Development Strategy, calling for energy security, economic prosperity, environmental sustainability and social justice to be prioritised. The event was organised by Youth for NDCs, with support from the German Embassy in Dhaka, on 8 December. Bangladesh's dependence on imported energy, excluding biomass, reached an estimated 62.5% in FY2024-25, while LNG import expenditure alone was approximately $3.8 billion in 2025.",
       "learning_module": {
         "hero": {
           "figure": "২১",
-          "label": "সুপারিশ"
+          "label": "নীতিগত সুপারিশ"
         },
         "news_summary": {
-          "text": "২১টি সুপারিশ রয়েছে। ২১টি সুপারিশ রয়েছে।",
+          "text": "বাংলাদেশের প্রথম দীর্ঘমেয়াদি স্বল্প-নিঃসরণ উন্নয়ন কৌশলে জ্বালানি নিরাপত্তা, অর্থনৈতিক সমৃদ্ধি, পরিবেশগত টেকসইতা ও সামাজিক ন্যায়বিচারকে অগ্রাধিকার দেওয়ার আহ্বান জানিয়ে তরুণরা সরকারের কাছে ২১টি নীতিগত সুপারিশ জমা দিয়েছেন। ৮ ডিসেম্বর ঢাকায় জার্মান দূতাবাসের সহায়তায় ইয়ুথ ফর এনডিসিস অনুষ্ঠানটি আয়োজন করে। বায়োমাস বাদে আমদানি করা জ্বালানির ওপর বাংলাদেশের নির্ভরতা ২০২৪-২৫ অর্থবছরে আনুমানিক ৬২.৫ শতাংশে পৌঁছেছে, আর শুধু এলএনজি আমদানিতেই ২০২৫ সালে ব্যয় হয়েছে প্রায় ৩.৮ বিলিয়ন ডলার।",
           "source": {
             "publication": "The Business Standard",
             "date": "2026-12-09",
@@ -3301,7 +3298,7 @@
         },
         "verified_facts": [
           {
-            "label": "কতজন সুপারিশ?",
+            "label": "তরুণরা কতটি নীতিগত সুপারিশ জমা দিয়েছেন?",
             "value": "২১",
             "date": "৯ ডিসেম্বর ২০২৬",
             "source": "The Business Standard"
@@ -3360,16 +3357,17 @@
           "short": {
             "question": "এই খবরের মূল তথ্যগুলো সংক্ষেপে লেখো।",
             "outline": [
-              "২১টি সুপারিশ রয়েছে।",
-              "২১টি সুপারিশ রয়েছে।"
+              "বাংলাদেশের প্রথম দীর্ঘমেয়াদি স্বল্প-নিঃসরণ উন্নয়ন কৌশলে জ্বালানি নিরাপত্তা, অর্থনৈতিক সমৃদ্ধি, পরিবেশগত টেকসইতা ও সামাজিক ন্যায়বিচারকে অগ্রাধিকার দেওয়ার আহ্বান জানিয়ে তরুণরা সরকারের কাছে ২১টি নীতিগত সুপারিশ জমা দিয়েছেন।",
+              "৮ ডিসেম্বর ঢাকায় জার্মান দূতাবাসের সহায়তায় ইয়ুথ ফর এনডিসিস অনুষ্ঠানটি আয়োজন করে।",
+              "বায়োমাস বাদে আমদানি করা জ্বালানির ওপর বাংলাদেশের নির্ভরতা ২০২৪-২৫ অর্থবছরে আনুমানিক ৬২.৫ শতাংশে পৌঁছেছে, আর শুধু এলএনজি আমদানিতেই ২০২৫ সালে ব্যয় হয়েছে প্রায় ৩.৮ বিলিয়ন ডলার।"
             ]
           },
           "analytical": {
             "question": "এই খবরের প্রভাব ও তাৎপর্য বিশ্লেষণ করো।",
             "outline": [
-              "জাতীয় পুরস্কার ও প্রতিষ্ঠান সংক্রান্ত তথ্য সাধারণ জ্ঞান অংশে আসে।",
-              "২১টি সুপারিশ রয়েছে।",
-              "২১টি সুপারিশ রয়েছে।"
+              "জলবায়ু ও দুর্যোগ সংক্রান্ত তথ্য পরিবেশ ও ভূগোল অংশে জিজ্ঞাসা করা হয়।",
+              "বাংলাদেশের প্রথম দীর্ঘমেয়াদি স্বল্প-নিঃসরণ উন্নয়ন কৌশলে জ্বালানি নিরাপত্তা, অর্থনৈতিক সমৃদ্ধি, পরিবেশগত টেকসইতা ও সামাজিক ন্যায়বিচারকে অগ্রাধিকার দেওয়ার আহ্বান জানিয়ে তরুণরা সরকারের কাছে ২১টি নীতিগত সুপারিশ জমা দিয়েছেন।",
+              "৮ ডিসেম্বর ঢাকায় জার্মান দূতাবাসের সহায়তায় ইয়ুথ ফর এনডিসিস অনুষ্ঠানটি আয়োজন করে।"
             ]
           }
         },
@@ -3377,8 +3375,8 @@
         "revision": {
           "flashcards": [
             {
-              "q": "event was organised by Youth for NDCs, with support from the German Embassy in কী (2026-12-08 অনুযায়ী)?",
-              "a": "৮"
+              "q": "What did young people submit to the government?",
+              "a": "21 policy recommendations for Bangladesh's first Long-Term Low Emission Development Strategy."
             },
             {
               "q": "Young people have submitted ______ policy recommendations to the government, calling for energy security, economic prosperity, environmental sustainability and social justice to be prioritised in Bangladesh's first Long-Term Low Emission Development Strategy (LT-LEDS). — Which number goes in the blank?",
