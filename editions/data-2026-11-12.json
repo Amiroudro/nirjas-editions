@@ -32,7 +32,7 @@
     }
    ],
    "one_liner": "Experts call scrapping Dhaka–Gazipur BRT lanes 'illogical and suicidal' after Tk2,800 crore and 14 years.",
-   "detail": "Urban planners and transport experts have called the government's decision to scrap the dedicated lanes of the Dhaka-Gazipur BRT project 'illogical and suicidal', demanding an investigation and a white paper. They opposed the cabinet's 18 October decision to turn the corridor into a six-lane highway, after about Tk2,800 crore was spent and nearly 97% of the infrastructure was built over 14 years without a single bus service running. Bangladesh Institute of Planners president Muhammad Ariful Islam sought an independent assessment of losses and a third-party investigation before any final decision, while scrapping the lanes would affect crossing facilities at 25 stations and cost another Tk45 crore to demolish.",
+   "detail": "Urban planners and transport experts have called the government's decision to scrap the dedicated lanes of the Dhaka-Gazipur BRT project 'illogical and suicidal', demanding an investigation and a white paper. They opposed the cabinet's 18 October decision to turn the corridor into a six-lane highway after about Tk2,800 crore was spent and nearly 97% of the infrastructure was built over 14 years without a single bus service running.",
    "key_facts": [
     {
      "label": "spent on the BRT project",
@@ -97,7 +97,7 @@
      "figure": "প্রায় ২,৮০০ কোটি টাকা"
     },
     "news_summary": {
-     "text": "ঢাকা–গাজীপুর বিআরটি (Bus Rapid Transit) প্রকল্পের আলাদা লেন বাতিলের সরকারি সিদ্ধান্তকে নগর পরিকল্পনাবিদ ও পরিবহন বিশেষজ্ঞরা ‘অযৌক্তিক ও আত্মঘাতী’ বলেছেন। প্রায় ২,৮০০ কোটি টাকা ব্যয়ে ও ১৪ বছরে প্রায় ৯৭% অবকাঠামো তৈরি হওয়ার পরও একটিও বাস চলেনি, আর এখন লেন ভাঙতে আরও ৪৫ কোটি টাকা লাগবে বলে জানানো হয়েছে। বিশেষজ্ঞরা তদন্ত ও শ্বেতপত্র দাবি করেছেন।",
+     "text": "নগর পরিকল্পনাবিদ ও পরিবহন বিশেষজ্ঞরা ঢাকা-গাজীপুর বিআরটি প্রকল্পের জন্য সংরক্ষিত লেন বাতিলের সরকারি সিদ্ধান্তকে 'অযৌক্তিক ও আত্মঘাতী' বলে তদন্ত ও শ্বেতপত্র দাবি করেছেন। প্রায় ২,৮০০ কোটি টাকা খরচ এবং ১৪ বছরে প্রায় ৯৭ শতাংশ অবকাঠামো তৈরি হওয়ার পরও একটিও বাস না চলায় তাঁরা মন্ত্রিসভার ১৮ অক্টোবরের সিদ্ধান্তের বিরোধিতা করেন—সিদ্ধান্ত অনুযায়ী করিডরটি ছয় লেনের মহাসড়কে রূপান্তরিত হবে।",
      "source": {
       "publication": "The Business Standard",
       "date": "2026-11-11",
@@ -108,42 +108,42 @@
      {
       "label": "প্রকল্পে ব্যয়",
       "value": "প্রায় ২,৮০০ কোটি টাকা",
-      "source": "সংবাদ: summary / figures — TBS, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "অবকাঠামো সম্পূর্ণ",
       "value": "প্রায় ৯৭%",
-      "source": "সংবাদ: summary / figures — TBS, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "প্রকল্পের বয়স",
       "value": "২০১২ সালে শুরু, ১৪ বছর",
-      "source": "সংবাদ: figures — TBS, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "ক্যাবিনেট সিদ্ধান্ত",
       "value": "১৮ অক্টোবর — করিডর ছয় লেনের মহাসড়কে রূপান্তর",
-      "source": "সংবাদ: summary — TBS, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "লেন ভাঙার ব্যয়",
       "value": "আরও ৪৫ কোটি টাকা",
-      "source": "সংবাদ: exam_facts — TBS, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "ক্ষতিগ্রস্ত স্টেশন",
       "value": "২৫টি স্টেশনের পারাপার সুবিধা",
-      "source": "সংবাদ: exam_facts — TBS, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "সংবাদ সম্মেলন",
       "value": "১১ নভেম্বর, জাতীয় প্রেস ক্লাব — বাংলাদেশ ইনস্টিটিউট অব প্ল্যানার্স, ইনস্টিটিউট অব আর্কিটেক্টস বাংলাদেশ, ওয়ার্ক ফর আ বেটার বাংলাদেশ ট্রাস্ট ও গাজীপুর হেরিটেজ অ্যান্ড ডেভেলপমেন্ট",
-      "source": "সংবাদ: exam_facts — TBS, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "তুলনা",
       "value": "পাকিস্তানের পেশোয়ারে ২৮ কিলোমিটার বিআরটি তৈরি হয়েছে ২ বছরে",
-      "source": "সংবাদ: exam_facts — TBS, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১১ নভেম্বর ২০২৬"
      }
     ],
     "topic_gk": {
@@ -407,7 +407,7 @@
     }
    ],
    "one_liner": "Sheikh Hasina, 79, vows a December return from exile despite her death sentence.",
-   "detail": "Ousted prime minister Sheikh Hasina, 79, has vowed to return to Bangladesh in December from self-imposed exile in India, telling AFP that 'fear cannot decide' her 'duty to the people'. She faces a death sentence from the International Crimes Tribunal for crimes against humanity over the deadly crackdown on the 2024 protests that ended her 15-year rule, and the government has challenged her to seek extradition from India if she is genuinely determined to return. She told AFP she is 'fully aware' she faces hanging, and prosecutor Md Aminul Islam said she missed the deadline to appeal and will 'face the execution of the verdict' if she returns.",
+   "detail": "Ousted prime minister Sheikh Hasina, 79, has vowed to return to Bangladesh in December from self-imposed exile in India, telling AFP that 'fear cannot decide' her 'duty to the people'. She faces a death sentence from the International Crimes Tribunal for crimes against humanity over the deadly crackdown on the 2024 protests that ended her 15-year rule, and the government has challenged her to seek extradition from India if she is genuinely determined to return.",
    "key_facts": [
     {
      "label": "Hasina's age",
@@ -472,7 +472,7 @@
      "figure": "ডিসেম্বর ২০২৬"
     },
     "news_summary": {
-     "text": "ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা (৭৯) ভারতে স্বেচ্ছা নির্বাসন থেকে ডিসেম্বরে বাংলাদেশে ফেরার প্রতিশ্রুতি দিয়েছেন। ২০২৪ সালের বিক্ষোভ দমনে মানবতাবিরোধী অপরাধের অভিযোগে আন্তর্জাতিক অপরাধ ট্রাইব্যুনালের মৃত্যুদণ্ড তাঁর বিরুদ্ধে রয়েছে, আর সরকার তাঁকে ভারতের কাছে প্রত্যর্পণ চাইতে চ্যালেঞ্জ জানিয়েছে।",
+     "text": "ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা (৭৯) ভারতে স্বেচ্ছা-নির্বাসন থেকে ডিসেম্বরে বাংলাদেশে ফেরার প্রত্যয় ব্যক্ত করেছেন; এএফপিকে তিনি বলেন, 'ভয় আমার জনগণের প্রতি দায়িত্ব নির্ধারণ করতে পারে না'। ২০২৪ সালের বিক্ষোভ দমনে মানবতাবিরোধী অপরাধের অভিযোগে আন্তর্জাতিক অপরাধ ট্রাইব্যুনাল তাঁকে মৃত্যুদণ্ড দিয়েছে—ওই বিক্ষোভেই তাঁর ১৫ বছরের শাসনের অবসান হয়। সরকার তাঁকে চ্যালেঞ্জ জানিয়েছে, সত্যিই ফিরতে চাইলে ভারত থেকে প্রত্যর্পণ চাইতে হবে।",
      "source": {
       "publication": "Yahoo News / AFP",
       "date": "2026-11-11",
@@ -773,7 +773,7 @@
     }
    ],
    "one_liner": "Bangladesh Bank eases import terms for 10 Ramadan essentials on 90-day deferred payment.",
-   "detail": "Bangladesh Bank has told banks to allow imports of 10 essential commodities for Ramadan under a 90-day deferred payment facility, so importers need not pay the full cost on arrival. The circular from the Foreign Exchange Policy Department covers rice, wheat and flour, onions, lentils, edible oil, sugar, chickpeas, peas, spices and dates, and the facility stays in force until 15 March 2027 to keep supplies steady and prices affordable. The facility works through 'supplier's credit' or 'buyer's credit' arrangements, and on 8 November the central bank had already directed banks to keep cash margins for opening letters of credit for these commodities to a minimum.",
+   "detail": "Bangladesh Bank has told banks to allow imports of 10 essential commodities for Ramadan under a 90-day deferred payment facility, so importers need not pay the full cost on arrival. The circular from the Foreign Exchange Policy Department covers rice, wheat and flour, onions, lentils, edible oil, sugar, chickpeas, peas, spices and dates, and the facility stays in force until 15 March 2027 to keep supplies steady and prices affordable.",
    "key_facts": [
     {
      "label": "essential commodities covered",
@@ -837,7 +837,7 @@
      "figure": "৯০ দিন"
     },
     "news_summary": {
-     "text": "বাংলাদেশ ব্যাংক রমজানের ১০টি নিত্যপণ্য আমদানিতে ৯০ দিনের বিলম্বিত পরিশোধ সুবিধা দিয়েছে, যাতে আমদানিকারকদের পণ্য পৌঁছেই পুরো দাম দিতে না হয়। চাল, গম ও আটা, পেঁয়াজ, ডাল, ভোজ্যতেল, চিনি, ছোলা, মটর, মসলা ও খেজুর এই সুবিধার আওতায় থাকবে ১৫ মার্চ ২০২৭ পর্যন্ত, যাতে সরবরাহ স্বাভাবিক থাকে ও দাম সহনীয় হয়।",
+     "text": "বাংলাদেশ ব্যাংক ব্যাংকগুলোকে রমজানের জন্য ১০টি নিত্যপণ্য ৯০ দিনের বিলম্বিত পরিশোধ সুবিধায় আমদানির অনুমতি দিতে বলেছে, ফলে আমদানিকারকদের পণ্য পৌঁছানোর সঙ্গে সঙ্গে পুরো মূল্য দিতে হবে না। ফরেন এক্সচেঞ্জ পলিসি ডিপার্টমেন্টের পরিপত্রে চাল, গম, পেঁয়াজ, ডাল, সয়াবিন ও পাম তেল, চিনি, ছোলা, মটর, মসলা ও খেজুর রয়েছে এবং সরবরাহ স্থিতিশীল ও দাম সাশ্রয়ী রাখতে সুবিধাটি ২০২৭ সালের ১৫ মার্চ পর্যন্ত চালু থাকবে।",
      "source": {
       "publication": "bdnews24.com",
       "date": "2026-11-11",
@@ -848,37 +848,37 @@
      {
       "label": "পণ্যের সংখ্যা",
       "value": "১০টি নিত্যপণ্য",
-      "source": "সংবাদ: summary — bdnews24.com, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — বিডিনিউজ২৪, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "পণ্যের তালিকা",
       "value": "চাল, গম ও আটা, পেঁয়াজ, ডাল, ভোজ্যতেল, চিনি, ছোলা, মটর, মসলা, খেজুর",
-      "source": "সংবাদ: summary — bdnews24.com, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — বিডিনিউজ২৪, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "বিলম্বিত পরিশোধ",
       "value": "৯০ দিন",
-      "source": "সংবাদ: summary — bdnews24.com, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — বিডিনিউজ২৪, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "সুবিধার মেয়াদ",
       "value": "১৫ মার্চ ২০২৭ পর্যন্ত",
-      "source": "সংবাদ: summary — bdnews24.com, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — বিডিনিউজ২৪, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "ব্যবস্থা",
       "value": "সাপ্লায়ার্স ক্রেডিট বা বায়ার্স ক্রেডিট",
-      "source": "সংবাদ: exam_facts — bdnews24.com, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — বিডিনিউজ২৪, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "পরিপত্র",
       "value": "বৈদেশিক মুদ্রা নীতি বিভাগ (FEPD-1), সব অথরাইজড ডিলার ব্যাংকের প্রধান নির্বাহীদের কাছে",
-      "source": "সংবাদ: exam_facts — bdnews24.com, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — বিডিনিউজ২৪, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "আগের নির্দেশনা",
       "value": "৮ নভেম্বর — এসব পণ্যের এলসি খুলতে নগদ মার্জিন সর্বনিম্ন রাখা ও এলসি খোলায় অগ্রাধিকার",
-      "source": "সংবাদ: exam_facts — bdnews24.com, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — বিডিনিউজ২৪, ১১ নভেম্বর ২০২৬"
      }
     ],
     "topic_gk": {
@@ -1145,7 +1145,7 @@
     }
    ],
    "one_liner": "Ishraque calls Hasina return claims 'political propaganda', citing the Interpol Red Notice route.",
-   "detail": "Dhaka-6 lawmaker Ishraque Hossain has dismissed claims that Sheikh Hasina will return to Bangladesh in December as 'political propaganda', saying the government wants her back through legal and diplomatic channels. He said the process of bringing her back through an Interpol Red Notice has begun, alongside a prisoner exchange agreement, and that 'we want a convicted mass murderer and killer returned to Bangladesh as an accused person'. He said anything beyond the legal route is 'nothing but a political manoeuvre and propaganda'.",
+   "detail": "Dhaka-6 lawmaker Ishraque Hossain has dismissed claims that Sheikh Hasina will return to Bangladesh in December as 'political propaganda', saying the government wants her back through legal and diplomatic channels. He said the process of bringing her back through an Interpol Red Notice has begun, alongside a prisoner exchange agreement, and that 'we want a convicted mass murderer and killer returned to Bangladesh as an accused person'.",
    "key_facts": [
     {
      "label": "Ishraque's constituency",
@@ -1209,7 +1209,7 @@
      "figure": "ঢাকা-৬"
     },
     "news_summary": {
-     "text": "ঢাকা-৬ আসনের সংসদ সদস্য ইশরাক হোসেন শেখ হাসিনার ডিসেম্বরে ফেরার দাবিকে ‘রাজনৈতিক প্রচারণা’ বলে উড়িয়ে দিয়েছেন। তিনি জানান, আইনি ও কূটনৈতিক পথে তাঁকে ফেরানোর চেষ্টা চলছে — ইন্টারপোল রেড নোটিশের প্রক্রিয়া শুরু হয়েছে এবং বন্দি বিনিময় চুক্তিও রয়েছে। আইনি পথের বাইরে বাকি সবই তাঁর ভাষায় ‘রাজনৈতিক কৌশল ও প্রচারণা’।",
+     "text": "ঢাকা-৬ আসনের সংসদ সদস্য ইশরাক হোসেন শেখ হাসিনা ডিসেম্বরে বাংলাদেশে ফিরবেন—এমন দাবি 'রাজনৈতিক অপপ্রচার' বলে উড়িয়ে দিয়েছেন; তিনি বলেন, সরকার আইনি ও কূটনৈতিক পথে তাঁকে ফেরত চায়। তিনি জানান, ইন্টারপোল রেড নোটিসের মাধ্যমে তাঁকে ফেরানোর প্রক্রিয়া শুরু হয়েছে, পাশাপাশি বন্দি বিনিময় চুক্তির কাজ চলছে এবং 'আমরা একজন দণ্ডিত গণহত্যাকারী ও খুনিকে আসামি হিসেবে বাংলাদেশে ফেরত চাই'।",
      "source": {
       "publication": "The Business Standard",
       "date": "2026-11-10",
@@ -1225,22 +1225,22 @@
      {
       "label": "মন্তব্যের তারিখ",
       "value": "১০ নভেম্বর ২০২৬, রাজধানীর আইনশৃঙ্খলা পরিস্থিতি নিয়ে মাসিক সভার পর",
-      "source": "সংবাদ: exam_facts — TBS, ১০ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১০ নভেম্বর ২০২৬"
      },
      {
       "label": "মন্তব্য",
       "value": "হাসিনার ডিসেম্বরে ফেরার দাবি ‘রাজনৈতিক প্রচারণা’",
-      "source": "সংবাদ: summary — TBS, ১০ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১০ নভেম্বর ২০২৬"
      },
      {
       "label": "আইনি পথ",
       "value": "ইন্টারপোল রেড নোটিশের প্রক্রিয়া শুরু হয়েছে; বন্দি বিনিময় চুক্তি রয়েছে",
-      "source": "সংবাদ: summary — TBS, ১০ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১০ নভেম্বর ২০২৬"
      },
      {
       "label": "সরকারের অবস্থান",
       "value": "দণ্ডপ্রাপ্ত ব্যক্তিকে আসামি হিসেবে দেশে ফেরাতে চায় সরকার",
-      "source": "সংবাদ: summary — TBS, ১০ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১০ নভেম্বর ২০২৬"
      }
     ],
     "topic_gk": {
@@ -1496,7 +1496,7 @@
     }
    ],
    "one_liner": "DU admission applications open 11–25 November; fees up Tk150 for four units.",
-   "detail": "Applications for Dhaka University undergraduate admission for 2026-27 opened at 12:00pm on 11 November and close at 11:59pm on 25 November. Fees for the Arts, Law and Social Sciences, Science, Business Studies and Fine Arts units each rose by Tk150 — to Tk1,200 for the first three and Tk1,400 for Fine Arts — while the IBA fee stays at Tk1,500, and minimum marks required in some subjects have been relaxed. Admission tests run from 5 December (IBA) to 26 December 2026, and tests for three units are held in eight divisional cities including Dhaka.",
+   "detail": "Applications for Dhaka University undergraduate admission for 2026-27 opened at 12:00pm on 11 November and close at 11:59pm on 25 November. Fees for the Arts, Law and Social Sciences, Science, Business Studies and Fine Arts units each rose by Tk150 — to Tk1,200 for the first three and Tk1,400 for Fine Arts — while the IBA fee stays at Tk1,500, and minimum marks required in some subjects have been relaxed.",
    "key_facts": [
     {
      "label": "application window",
@@ -1562,7 +1562,7 @@
      "figure": "১৫০ টাকা"
     },
     "news_summary": {
-     "text": "ঢাকা বিশ্ববিদ্যালয়ের ২০২৬-২৭ শিক্ষাবর্ষের স্নাতক ভর্তির আবেদন শুরু হয়েছে ১১ নভেম্বর দুপুর ১২টায়, চলবে ২৫ নভেম্বর রাত ১১টা ৫৯ মিনিট পর্যন্ত। কলা, আইন ও সামাজিক বিজ্ঞান, বিজ্ঞান, ব্যবসায় শিক্ষা ও চারুকলা ইউনিটের ফি ১৫০ টাকা করে বেড়েছে — প্রথম তিনটিতে ১,২০০ টাকা, চারুকলায় ১,৪০০ টাকা। আইবিএর ফি ১,৫০০ টাকাই আছে, আর কিছু বিষয়ে ন্যূনতম নম্বরের শর্ত শিথিল করা হয়েছে।",
+     "text": "২০২৬-২৭ শিক্ষাবর্ষে ঢাকা বিশ্ববিদ্যালয়ের স্নাতক ভর্তির আবেদন ১১ নভেম্বর দুপুর ১২:০০টায় শুরু হয়ে ২৫ নভেম্বর রাত ১১:৫৯ মিনিটে শেষ হবে। কলা, আইন ও সামাজিক বিজ্ঞান, বিজ্ঞান, ব্যবসায় শিক্ষা ও চারুকলা ইউনিটের ফি প্রতিটিতে ১৫০ টাকা বেড়েছে—প্রথম তিনটিতে ১,২০০ টাকা ও চারুকলায় ১,৪০০ টাকা—আর আইবিএর ফি ১,৫০০ টাকাই থাকছে; কিছু বিষয়ে প্রয়োজনীয় ন্যূনতম নম্বর শিথিল করা হয়েছে।",
      "source": {
       "publication": "Prothom Alo English",
       "date": "2026-11-11",
@@ -1860,7 +1860,7 @@
     }
    ],
    "one_liner": "Home Minister tells Parliament Awami forces 'will never be able to return'.",
-   "detail": "Home Minister Salahuddin Ahmed told Parliament on 11 November that, just as the Nazis could never return to Germany, the 'fascist Awami League forces' who fled during the mass uprising will never return to Bangladesh. In a statement under Rule 300 he said law and order improved between February-October 2026 compared with the same nine months of 2025, and that the government would take strict legal action against sabotage while never turning law enforcement into a force of political repression. He also cited secret meetings in Dhaka and recalled the 2004 bus arson in front of Hotel Sheraton.",
+   "detail": "Home Minister Salahuddin Ahmed told Parliament on 11 November that, just as the Nazis could never return to Germany, the 'fascist Awami League forces' who fled during the mass uprising will never return to Bangladesh. In a statement under Rule 300 he said law and order improved between February-October 2026 compared with the same nine months of 2025, and that the government would take strict legal action against sabotage while never turning law enforcement into a force of political repression.",
    "key_facts": [
     {
      "label": "statement made under",
@@ -1921,7 +1921,7 @@
      "figure": "ফেব্রুয়ারি–অক্টোবর ২০২৬"
     },
     "news_summary": {
-     "text": "স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমেদ ১১ নভেম্বর সংসদে ৩০০ বিধিতে বিবৃতি দিয়ে বলেন, নাৎসিরা যেমন জার্মানিতে আর ফিরতে পারেনি, তেমনি গণঅভ্যুত্থানে পালিয়ে যাওয়া ‘ফ্যাসিস্ট আওয়ামী লীগ শক্তি’ও বাংলাদেশে আর ফিরতে পারবে না। তিনি জানান, ২০২৫ সালের একই নয় মাসের তুলনায় ২০২৬ সালের ফেব্রুয়ারি–অক্টোবরে আইনশৃঙ্খলা পরিস্থিতির উন্নতি হয়েছে, আর নাশকতার বিরুদ্ধে কঠোর আইনি ব্যবস্থা নেওয়া হবে।",
+     "text": "স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমেদ ১১ নভেম্বর সংসদে বলেন, নাৎসিরা যেমন জার্মানিতে আর ফিরতে পারেনি, তেমনি গণঅভ্যুত্থানের সময় পালিয়ে যাওয়া 'ফ্যাসিবাদী আওয়ামী লীগের শক্তি' বাংলাদেশে আর কখনো ফিরতে পারবে না। ৩০০ বিধির আওতায় বিবৃতিতে তিনি বলেন, ২০২৫ সালের একই নয় মাসের তুলনায় ২০২৬ সালের ফেব্রুয়ারি-অক্টোবরে আইনশৃঙ্খলা পরিস্থিতির উন্নতি হয়েছে এবং নাশকতার বিরুদ্ধে কঠোর আইনি ব্যবস্থা নেওয়া হবে, তবে আইনশৃঙ্খলা বাহিনীকে কখনো রাজনৈতিক দমনের হাতিয়ারে পরিণত করা হবে না।",
      "source": {
       "publication": "Prothom Alo English",
       "date": "2026-11-11",
@@ -1966,7 +1966,7 @@
      }
     ],
     "topic_gk": {
-     "intro": "জাতীয় সংসদ (Jatiya Sangsad) বাংলাদেশের এককক্ষবিশিষ্ট আইনসভা। সংবিধানে এর ইংরেজি নাম ‘House of the Nation’। সংসদে মন্ত্রীরা বিবৃতি দিয়ে সরকারের অবস্থান জানান।",
+     "intro": "জাতীয় সংসদ (Jatiya Sangsad) বাংলাদেশের এককক্ষবিশিষ্ট আইনসভা। সংবিধানে এর ইংরেজি নাম (House of the Nation) দেওয়া হয়েছে। সংসদে মন্ত্রীরা বিবৃতি দিয়ে সরকারের অবস্থান জানান।",
      "facts": [
       {
        "label": "ধরন",
@@ -2218,7 +2218,7 @@
     }
    ],
    "one_liner": "After 22 vehicles torched and blasts at 28 places, police get tough sabotage orders.",
-   "detail": "The government has given police strict instructions to prevent sabotage it blames on the banned Awami League's activities, after 22 vehicles were set on fire and cocktail explosions hit at least 28 places — 19 of them in Dhaka — in the 24 hours from Monday morning to Tuesday morning. The BNP will stay active on the streets through December to tackle the situation politically, while police chief Ali Hossain Fakir ordered 'quality arrests' and warned against indiscriminate arrests. Inspector General of Police Ali Hossain Fakir held an online meeting with officers across all 64 districts, and extra police were deployed in Gopalganj, Shariatpur, Madaripur and Faridpur.",
+   "detail": "The government has given police strict instructions to prevent sabotage it blames on the banned Awami League's activities, after 22 vehicles were set on fire and cocktail explosions hit at least 28 places — 19 of them in Dhaka — in the 24 hours from Monday morning to Tuesday morning. The BNP will stay active on the streets through December to tackle the situation politically, while police chief Ali Hossain Fakir ordered 'quality arrests' and warned against indiscriminate arrests.",
    "key_facts": [
     {
      "label": "vehicles set on fire in 24 hours",
@@ -2285,7 +2285,7 @@
      "figure": "২২টি"
     },
     "news_summary": {
-     "text": "নিষিদ্ধ আওয়ামী লীগের কর্মকাণ্ডের জন্য দায়ী করে সরকার নাশকতা ঠেকাতে পুলিশকে কঠোর নির্দেশ দিয়েছে। সোমবার সকাল থেকে মঙ্গলবার সকাল পর্যন্ত ২৪ ঘণ্টায় ২২টি যানবাহনে আগুন দেওয়া হয় ও অন্তত ২৮ জায়গায় ককটেল বিস্ফোরণ ঘটে, যার ১৯টি ঢাকায়। বিএনপি ডিসেম্বরজুড়ে রাস্তায় সক্রিয় থাকবে বলে জানিয়েছে, আর পুলিশপ্রধান ‘মানের গ্রেপ্তার’ চেয়ে নির্বিচার গ্রেপ্তার থেকে সতর্ক করেছেন।",
+     "text": "সোমবার সকাল থেকে মঙ্গলবার সকাল পর্যন্ত ২৪ ঘণ্টায় ২২টি গাড়িতে আগুন দেওয়া হয় এবং অন্তত ২৮টি স্থানে ককটেল বিস্ফোরণ ঘটে—এর মধ্যে ১৯টি ঢাকায়—এর পর নিষিদ্ধ আওয়ামী লীগের তৎপরতার ওপর দোষ চাপিয়ে সরকার নাশকতা ঠেকাতে পুলিশকে কঠোর নির্দেশ দিয়েছে। পরিস্থিতি রাজনৈতিকভাবে মোকাবিলায় বিএনপি ডিসেম্বরজুড়ে রাজপথে সক্রিয় থাকবে, আর পুলিশপ্রধান আলী হোসেন ফকির ‘মানসম্মত গ্রেপ্তার’-এর নির্দেশ দিয়ে নির্বিচার গ্রেপ্তারের বিরুদ্ধে সতর্ক করেছেন।",
      "source": {
       "publication": "Prothom Alo English",
       "date": "2026-11-10",
@@ -2602,7 +2602,7 @@
     }
    ],
    "one_liner": "PM Tarique Rahman meets China's Han Zheng at COP31 on investment and climate.",
-   "detail": "Prime Minister Tarique Rahman met Chinese Vice-President Han Zheng at 4:30pm on 11 November on the sidelines of COP31 in Antalya, Turkiye, to discuss expanding Chinese investment in Bangladesh and joint work on climate change. Earlier he met Uzbek President Shavkat Mirziyoyev on bilateral ties and climate, and exchanged greetings with world leaders — including the OIC secretary-general, the London mayor and the presidents of Pakistan, Iran and Syria — at the Leaders' Lounge. State Minister for Foreign Affairs Humaiun Kobir was present at the Chinese meeting, and the prime minister reached the venue at 10:10am as the World Leaders' Summit formally began.",
+   "detail": "Prime Minister Tarique Rahman met Chinese Vice-President Han Zheng at 4:30pm on 11 November on the sidelines of COP31 in Antalya, Turkiye, to discuss expanding Chinese investment in Bangladesh and joint work on climate change. Earlier he met Uzbek President Shavkat Mirziyoyev on bilateral ties and climate, and exchanged greetings with world leaders — including the OIC secretary-general, the London mayor and the presidents of Pakistan, Iran and Syria — at the Leaders' Lounge.",
    "key_facts": [
     {
      "label": "meeting with Han Zheng",
@@ -2663,7 +2663,7 @@
      "figure": "৩১তম"
     },
     "news_summary": {
-     "text": "প্রধানমন্ত্রী তারিক রহমান ১১ নভেম্বর বিকেল ৪টা ৩০ মিনিটে তুরস্কের আন্তালিয়ায় কপ৩১-এর ফাঁকে চীনের ভাইস-প্রেসিডেন্ট হান ঝেংয়ের সঙ্গে বৈঠক করেন। আলোচনায় ছিল বাংলাদেশে চীনা বিনিয়োগ বাড়ানো ও জলবায়ু পরিবর্তনে যৌথ কাজ। এর আগে তিনি উজবেকিস্তানের প্রেসিডেন্ট শাভকাত মির্জিয়োয়েভের সঙ্গে বৈঠক করেন ও লিডার্স লাউঞ্জে বিশ্বনেতাদের সঙ্গে শুভেচ্ছা বিনিময় করেন।",
+     "text": "প্রধানমন্ত্রী তারেক রহমান ১১ নভেম্বর বিকেল ৪:৩০-এ তুরস্কের আন্তালিয়ায় সিওপি৩১-এর ফাঁকে চীনের ভাইস প্রেসিডেন্ট হান ঝেংয়ের সঙ্গে বৈঠক করেছেন, যেখানে বাংলাদেশে চীনা বিনিয়োগ বাড়ানো ও জলবায়ু পরিবর্তন নিয়ে যৌথ কাজের বিষয়ে আলোচনা হয়। এর আগে তিনি দ্বিপক্ষীয় সম্পর্ক ও জলবায়ু নিয়ে উজবেকিস্তানের প্রেসিডেন্ট শাভকাত মিরজিয়োয়েভের সঙ্গে বৈঠক করেন এবং লিডার্স লাউঞ্জে বিশ্বনেতাদের সঙ্গে শুভেচ্ছা বিনিময় করেন—তাঁদের মধ্যে ছিলেন ওআইসি মহাসচিব, লন্ডনের মেয়র এবং পাকিস্তান, ইরান ও সিরিয়ার প্রেসিডেন্টরা।",
      "source": {
       "publication": "The Business Standard",
       "date": "2026-11-11",
@@ -2674,27 +2674,27 @@
      {
       "label": "চীনা বৈঠক",
       "value": "১১ নভেম্বর ২০২৬, বিকেল ৪টা ৩০ মিনিটে; হান ঝেং, চীনের ভাইস-প্রেসিডেন্ট",
-      "source": "সংবাদ: summary — TBS, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "আলোচ্য বিষয়",
       "value": "বাংলাদেশে চীনা বিনিয়োগ বাড়ানো ও জলবায়ু পরিবর্তনে যৌথ কাজ",
-      "source": "সংবাদ: summary — TBS, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "স্থান",
       "value": "আন্তালিয়া, তুরস্ক; কপ৩১ সম্মেলনের ফাঁকে",
-      "source": "সংবাদ: summary — TBS, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "উপস্থিত",
       "value": "পররাষ্ট্র প্রতিমন্ত্রী হুমাইয়ুন কবির",
-      "source": "সংবাদ: exam_facts — TBS, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "আগের বৈঠক",
       "value": "উজবেকিস্তানের প্রেসিডেন্ট শাভকাত মির্জিয়োয়েভ — দ্বিপক্ষীয় সম্পর্ক ও জলবায়ু",
-      "source": "সংবাদ: summary — TBS, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "লিডার্স লাউঞ্জ",
@@ -2704,7 +2704,7 @@
      {
       "label": "পৌঁছানো",
       "value": "সকাল ১০টা ১০ মিনিটে সম্মেলনস্থলে; বিশ্বনেতাদের শীর্ষ সম্মেলন আনুষ্ঠানিকভাবে শুরু",
-      "source": "সংবাদ: exam_facts — TBS, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১১ নভেম্বর ২০২৬"
      }
     ],
     "topic_gk": {
@@ -2967,7 +2967,7 @@
     }
    ],
    "one_liner": "Hasina seeks a new passport and NID on 9 November as Dhaka presses extradition.",
-   "detail": "Sheikh Hasina sought a new passport and a national identity card from the Government of Bangladesh on Monday, 9 November, as she presses her plan to return. Acting Foreign Minister Humayun Kabir said Bangladesh seeks her extradition under an 'acceptable prisoner transfer process', while The Hindu's explainer notes she wants to return as a political leader and reclaim her party despite the death sentence for the July-August 2024 crackdown. The Hindu's explainer was published on 11 November 2026 and frames the return around extradition hurdles, political turmoil and security risks.",
+   "detail": "Sheikh Hasina sought a new passport and a national identity card from the Government of Bangladesh on Monday, 9 November, as she presses her plan to return. Acting Foreign Minister Humayun Kabir said Bangladesh seeks her extradition under an 'acceptable prisoner transfer process', while The Hindu's explainer notes she wants to return as a political leader and reclaim her party despite the death sentence for the July-August 2024 crackdown.",
    "key_facts": [
     {
      "label": "passport and NID sought",
@@ -3027,7 +3027,7 @@
      "figure": "৯ নভেম্বর ২০২৬"
     },
     "news_summary": {
-     "text": "শেখ হাসিনা ৯ নভেম্বর সোমবার বাংলাদেশ সরকারের কাছে নতুন পাসপোর্ট ও জাতীয় পরিচয়পত্রের (এনআইডি) আবেদন করেছেন, ফেরার পরিকল্পনা এগিয়ে নিতে। ভারপ্রাপ্ত পররাষ্ট্রমন্ত্রী হুমায়ুন কবির জানিয়েছেন, বাংলাদেশ ‘গ্রহণযোগ্য বন্দি হস্তান্তর প্রক্রিয়ায়’ তাঁর প্রত্যর্পণ চায়। দ্য হিন্দুর ব্যাখ্যামূলক প্রতিবেদনে বলা হয়েছে, মৃত্যুদণ্ড সত্ত্বেও তিনি রাজনৈতিক নেতা হিসেবে ফিরে দল পুনরুদ্ধার করতে চান।",
+     "text": "শেখ হাসিনা ফেরার পরিকল্পনা এগিয়ে নিতে সোমবার, ৯ নভেম্বর বাংলাদেশ সরকারের কাছে নতুন পাসপোর্ট ও জাতীয় পরিচয়পত্র চেয়েছেন। ভারপ্রাপ্ত পররাষ্ট্রমন্ত্রী হুমায়ুন কবির বলেছেন, বাংলাদেশ ‘গ্রহণযোগ্য বন্দি হস্তান্তর প্রক্রিয়া’র আওতায় তাঁর প্রত্যর্পণ চায়, আর দ্য হিন্দু পত্রিকার ব্যাখ্যায় বলা হয়েছে, জুলাই-আগস্ট ২০২৪-এর দমন-পীড়নের জন্য মৃত্যুদণ্ড সত্ত্বেও তিনি রাজনৈতিক নেতা হিসেবে ফিরে দল পুনরুদ্ধার করতে চান।",
      "source": {
       "publication": "The Hindu",
       "date": "2026-11-10",
@@ -3038,27 +3038,27 @@
      {
       "label": "আবেদন",
       "value": "নতুন পাসপোর্ট ও এনআইডি — ৯ নভেম্বর ২০২৬, সোমবার",
-      "source": "সংবাদ: summary — The Hindu, ১০ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য হিন্দু, ১০ নভেম্বর ২০২৬"
      },
      {
       "label": "সরকারের দাবি",
       "value": "‘গ্রহণযোগ্য বন্দি হস্তান্তর প্রক্রিয়ায়’ প্রত্যর্পণ — ভারপ্রাপ্ত পররাষ্ট্রমন্ত্রী হুমায়ুন কবির",
-      "source": "সংবাদ: summary — The Hindu, ১০ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য হিন্দু, ১০ নভেম্বর ২০২৬"
      },
      {
       "label": "দণ্ডের কারণ",
       "value": "জুলাই-আগস্ট ২০২৪ সালের পুলিশি দমন অভিযানের নির্দেশ দেওয়ার অভিযোগে আন্তর্জাতিক অপরাধ ট্রাইব্যুনালের মৃত্যুদণ্ড",
-      "source": "সংবাদ: exam_facts — The Hindu, ১০ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য হিন্দু, ১০ নভেম্বর ২০২৬"
      },
      {
       "label": "দ্য হিন্দুর ব্যাখ্যা",
       "value": "১১ নভেম্বর ২০২৬ প্রকাশিত; প্রত্যর্পণের বাধা, রাজনৈতিক অস্থিরতা ও নিরাপত্তা ঝুঁকি নিয়ে আলোচনা",
-      "source": "সংবাদ: exam_facts — The Hindu, ১০ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য হিন্দু, ১০ নভেম্বর ২০২৬"
      },
      {
       "label": "হাসিনার লক্ষ্য",
       "value": "রাজনৈতিক নেতা হিসেবে ফিরে দল পুনরুদ্ধার করা",
-      "source": "সংবাদ: summary — The Hindu, ১০ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য হিন্দু, ১০ নভেম্বর ২০২৬"
      }
     ],
     "topic_gk": {
@@ -3324,7 +3324,7 @@
     }
    ],
    "one_liner": "Bangladesh and Kuwait eye joint investment in ceramics, plastics and leather.",
-   "detail": "Businesspeople from Bangladesh and Kuwait have expressed interest in joint investment in ceramics, plastics and leather goods, aiming to expand bilateral trade and economic cooperation. The interest was expressed at an online meeting on 11 November 2026, where both sides discussed opportunities to deepen economic ties between the two countries. The FBCCI administrator highlighted the longstanding friendly relations between the two countries and invited Kuwaiti entrepreneurs to invest in Bangladesh.",
+   "detail": "Businesspeople from Bangladesh and Kuwait have expressed interest in joint investment in ceramics, plastics and leather goods, aiming to expand bilateral trade and economic cooperation. The interest was expressed at an online meeting on 11 November 2026, where both sides discussed opportunities to deepen economic ties between the two countries.",
    "key_facts": [
     {
      "label": "sectors named",
@@ -3380,7 +3380,7 @@
      "figure": "৩টি খাত"
     },
     "news_summary": {
-     "text": "বাংলাদেশ ও কুয়েতের ব্যবসায়ীরা সিরামিক, প্লাস্টিক ও চামড়াজাত পণ্যে যৌথ বিনিয়োগের আগ্রহ প্রকাশ করেছেন। ১১ নভেম্বর ২০২৬-এর অনলাইন বৈঠকে দুই পক্ষ দ্বিপক্ষীয় বাণিজ্য ও অর্থনৈতিক সহযোগিতা বাড়ানোর উপায় নিয়ে আলোচনা করে। এফবিসিসিআইয়ের প্রশাসক দুই দেশের দীর্ঘদিনের বন্ধুত্বপূর্ণ সম্পর্কের কথা তুলে ধরে কুয়েতি উদ্যোক্তাদের বাংলাদেশে বিনিয়োগের আমন্ত্রণ জানান।",
+     "text": "বাংলাদেশ ও কুয়েতের ব্যবসায়ীরা দ্বিপক্ষীয় বাণিজ্য ও অর্থনৈতিক সহযোগিতা বাড়ানোর লক্ষ্যে সিরামিক, প্লাস্টিক ও চামড়াজাত পণ্যে যৌথ বিনিয়োগে আগ্রহ প্রকাশ করেছেন। ১১ নভেম্বর ২০২৬ অনলাইন বৈঠকে এই আগ্রহ প্রকাশ করা হয়, যেখানে দুই দেশের মধ্যে অর্থনৈতিক সম্পর্ক আরও গভীর করার সুযোগ নিয়ে আলোচনা হয়।",
      "source": {
       "publication": "The Business Standard",
       "date": "2026-11-11",
@@ -3391,27 +3391,27 @@
      {
       "label": "বৈঠক",
       "value": "অনলাইন বৈঠক, ১১ নভেম্বর ২০২৬",
-      "source": "সংবাদ: summary — TBS, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "খাত",
       "value": "সিরামিক, প্লাস্টিক ও চামড়াজাত পণ্য — ৩টি খাত",
-      "source": "সংবাদ: summary / figures — TBS, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "লক্ষ্য",
       "value": "দ্বিপক্ষীয় বাণিজ্য ও অর্থনৈতিক সহযোগিতা বাড়ানো",
-      "source": "সংবাদ: summary — TBS, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "আমন্ত্রণ",
       "value": "এফবিসিসিআইয়ের প্রশাসক কুয়েতি উদ্যোক্তাদের বাংলাদেশে বিনিয়োগের আমন্ত্রণ জানান",
-      "source": "সংবাদ: exam_facts — TBS, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১১ নভেম্বর ২০২৬"
      },
      {
       "label": "সম্পর্ক",
       "value": "দুই দেশের দীর্ঘদিনের বন্ধুত্বপূর্ণ সম্পর্কের কথা তুলে ধরা হয়",
-      "source": "সংবাদ: exam_facts — TBS, ১১ নভেম্বর ২০২৬"
+      "source": "সংবাদ (মূল প্রতিবেদন) — দ্য বিজনেস স্ট্যান্ডার্ড, ১১ নভেম্বর ২০২৬"
      }
     ],
     "topic_gk": {
@@ -3673,7 +3673,7 @@
     }
    ],
    "one_liner": "External debt of $113.44 billion demands a sustainable debt policy, Khatun argues.",
-   "detail": "Columnist Fahmida Khatun argues Bangladesh's external debt — $113.44 billion at the end of 2025, or about $646 per person — demands a sustainable debt policy before LDC graduation changes borrowing terms. She writes that debt stood at 23.6% of gross national income and 210.5% of exports in 2025, with debt service absorbing 15.7% of export earnings, and urges a credible medium-term revenue plan, whole-public-sector debt management and stronger public investment review. The World Bank's International Debt Report 2026 shows external debt up 8.6% on the previous year and nearly triple the 2015 total of $38.77 billion.",
+   "detail": "Columnist Fahmida Khatun argues Bangladesh's external debt — $113.44 billion at the end of 2025, or about $646 per person — demands a sustainable debt policy before LDC graduation changes borrowing terms. She writes that debt stood at 23.6% of gross national income and 210.5% of exports in 2025, with debt service absorbing 15.7% of export earnings, and urges a credible medium-term revenue plan, whole-public-sector debt management and stronger public investment review.",
    "key_facts": [
     {
      "label": "external debt at end-2025",
@@ -3737,7 +3737,7 @@
      "figure": "১১৩.৪৪ বিলিয়ন ডলার"
     },
     "news_summary": {
-     "text": "অর্থনীতিবিদ ফাহমিদা খাতুন লিখেছেন, ২০২৫ সালের শেষে বাংলাদেশের বৈদেশিক ঋণ ১১৩.৪৪ বিলিয়ন ডলার — মাথাপিছু প্রায় ৬৪৬ ডলার — তাই এলডিসি থেকে উত্তরণের আগে টেকসই ঋণ ব্যবস্থাপনা নীতি দরকার। ঋণ ছিল মোট জাতীয় আয়ের ২৩.৬% ও রপ্তানির ২১০.৫%, আর ঋণ পরিশোধে গেছে রপ্তানি আয়ের ১৫.৭%। তিনি নির্ভরযোগ্য মধ্যমেয়াদি রাজস্ব পরিকল্পনা, পুরো সরকারি খাতের ঋণ ব্যবস্থাপনা ও সরকারি বিনিয়োগের কঠোর পর্যালোচনা চেয়েছেন।",
+     "text": "কলামনিস্ট ফাহমিদা খাতুনের যুক্তি, বাংলাদেশের বৈদেশিক ঋণ—২০২৫ সালের শেষে ১১৩.৪৪ বিলিয়ন ডলার, অর্থাৎ মাথাপিছু প্রায় ৬৪৬ ডলার—এলডিসি উত্তরণ ঋণের শর্ত বদলে দেওয়ার আগেই একটি টেকসই ঋণনীতি দাবি করে। তিনি লিখেছেন, ২০২৫ সালে ঋণ ছিল মোট জাতীয় আয়ের ২৩.৬% ও রপ্তানির ২১০.৫%, আর ঋণ পরিশোধে রপ্তানি আয়ের ১৫.৭% খরচ হয়েছে; তিনি বিশ্বাসযোগ্য মধ্যমেয়াদি রাজস্ব পরিকল্পনা, পুরো সরকারি খাতের ঋণ ব্যবস্থাপনা ও সরকারি বিনিয়োগের শক্তিশালী পর্যালোচনার আহ্বান জানিয়েছেন।",
      "source": {
       "publication": "The Daily Star",
       "date": "2026-11-10",
@@ -4060,7 +4060,7 @@
     }
    ],
    "one_liner": "Bangladesh Bank questions bKash over 7,000-plus fake accounts.",
-   "detail": "Bangladesh Bank has sought an explanation from bKash, the country's leading mobile financial service provider, after more than 7,000 suspected fake accounts were detected on its platform. Some account holders had listed ages of 100 to 150 years and many accounts showed excessive transactions; the central bank asked on 3 November why bKash should not be fined for violating the Bangladesh Financial Intelligence Unit's Know Your Customer guidelines. The explanation was sought under Section 37 of the Payment and Settlement Act, 2024, and no fine has been imposed yet.",
+   "detail": "Bangladesh Bank has sought an explanation from bKash, the country's leading mobile financial service provider, after more than 7,000 suspected fake accounts were detected on its platform. Some account holders had listed ages of 100 to 150 years and many accounts showed excessive transactions; the central bank asked on 3 November why bKash should not be fined for violating the Bangladesh Financial Intelligence Unit's Know Your Customer guidelines.",
    "key_facts": [
     {
      "label": "suspected fake accounts",
@@ -4123,7 +4123,7 @@
      "figure": "৭,০০০+"
     },
     "news_summary": {
-     "text": "৭,০০০-এর বেশি সন্দেহজনক ভুয়া অ্যাকাউন্ট ধরা পড়ার পর বাংলাদেশ ব্যাংক দেশের শীর্ষ মোবাইল আর্থিক সেবা বিকাশের কাছে ব্যাখ্যা চেয়েছে। কিছু অ্যাকাউন্টে বয়স ১০০ থেকে ১৫০ বছর লেখা ছিল, আর অনেক অ্যাকাউন্টে অতিরিক্ত লেনদেন দেখা গেছে। ৩ নভেম্বর কেন্দ্রীয় ব্যাংক জানতে চেয়েছে, বাংলাদেশ ফাইন্যান্সিয়াল ইন্টেলিজেন্স ইউনিটের (বিএফআইইউ) গ্রাহক-পরিচয় যাচাই (কেওয়াইসি) নির্দেশনা ভঙ্গের জন্য বিকাশকে কেন জরিমানা করা হবে না।",
+     "text": "দেশের শীর্ষ মোবাইল আর্থিক সেবা প্রদানকারী বিকাশের প্ল্যাটফর্মে ৭,০০০-এর বেশি সন্দেহভাজন ভুয়া অ্যাকাউন্ট ধরা পড়ার পর বাংলাদেশ ব্যাংক প্রতিষ্ঠানটির কাছে ব্যাখ্যা চেয়েছে। কিছু অ্যাকাউন্টধারী বয়স লিখেছেন ১০০ থেকে ১৫০ বছর এবং অনেক অ্যাকাউন্টে অতিরিক্ত লেনদেন দেখা গেছে; বাংলাদেশ ফাইন্যান্সিয়াল ইন্টেলিজেন্স ইউনিটের গ্রাহক-পরিচিতি (কেওয়াইসি) নির্দেশনা লঙ্ঘনের জন্য বিকাশকে কেন জরিমানা করা হবে না, তা কেন্দ্রীয় ব্যাংক ৩ নভেম্বর জানতে চেয়েছে।",
      "source": {
       "publication": "The Daily Star",
       "date": "2026-11-10",
