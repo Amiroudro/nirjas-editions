@@ -660,13 +660,13 @@
       "edition_date": "2026-12-19",
       "file": "data-2026-12-19.json",
       "status": "published",
-      "review": "v2 gate 16/16 passed; published after approval by auto-15/15 (Rudro's rule 2026-11-15). 13 stories, 20 words, 10 phrases, 25 MCQs. Correct v2 edition 25 in a row (v2 run 25/7).",
-      "stories": 13,
+      "review": "v2 gate 16/16 passed; expanded republication 2026-12-19 (story-count repair: maybe-pool promotion + Bengali composer headline fallbacks, hand-repaired BN/EN headlines+summaries eye-read). 30 stories, 20 words, 10 phrases, 25 MCQs. Correct v2 edition 25 in a row (v2 run 25/7).",
+      "stories": 30,
       "words": 20,
       "phrases": 10,
       "mcqs": 25,
       "revision_words": 5,
-      "sources": 13,
+      "sources": 30,
       "coverage": "18 Dec 2026, 7:47 AM to 2026-12-19, 7:47 AM (Asia/Dhaka)"
     }
   ],
