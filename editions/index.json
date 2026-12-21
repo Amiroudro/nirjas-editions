@@ -688,16 +688,16 @@
       "edition_date": "2026-12-21",
       "file": "data-2026-12-21.json",
       "status": "published",
-      "review": "v2 gate 18/18 passed; published after approval by auto-15/15. 28 stories, 20 words, 10 phrases, 25 MCQs. Correct v2 edition 27 in a row (v2 run 27/7).",
-      "stories": 28,
+      "review": "v2 gate 18/18 passed; published after approval by auto-15/15. 27 unique stories (28 published, CA07/CA12 Madaripur duplicate merged on verification repair 2026-12-21; CA10 BN one-liner restored), 20 words, 10 phrases, 25 MCQs. Correct v2 edition 27 in a row (v2 run 27/7).",
+      "stories": 27,
       "words": 20,
       "phrases": 10,
       "mcqs": 25,
       "revision_words": 5,
-      "sources": 28,
+      "sources": 27,
       "coverage": "20 Dec 2026, 7:47 AM to 2026-12-21, 7:47 AM (Asia/Dhaka)",
-      "sha256": "85506b5843cc2bfd909763a0526b57058d9ba6156e4924a583a13fa28d0fcc0d",
-      "bn_sha256": "ee7919019e252a4ae1373cc579fe30571348962d4e372713049bc049aac0be25"
+      "sha256": "49a9e6e4f533121b444e5899dde470a30ddbc4eef5a7cb78d93279a8f212f2f3",
+      "bn_sha256": "07dff38235be8fdc077efcec753ef10f433307c0380c0d481025ab064dee42cd"
     }
   ],
   "correct_consecutive_editions": 27,

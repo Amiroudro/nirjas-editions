@@ -5,7 +5,7 @@
   "coverage": "20 Dec 2026, 7:47 AM to 2026-12-21, 7:47 AM (Asia/Dhaka)",
   "status": "published",
   "counts": {
-    "stories": 28,
+    "stories": 27,
     "words": 20,
     "phrases": 10,
     "mcqs": 25,
@@ -1502,6 +1502,12 @@
           "headline": "Police, BGB clash with activities-banned Awami League in Madaripur; five shot, highway traffic halted",
           "date": "2026-12-19",
           "url": "https://www.prothomalo.com/bangladesh/district/zqqv18r546"
+        },
+        {
+          "publication": "Prothom Alo English",
+          "headline": "Police, BGB clash with activities-banned Awami League in Madaripur; five shot, highway traffic halted",
+          "date": "2026-12-19",
+          "url": "https://en.prothomalo.com/bangladesh/local-news/gn0yi0ey1k"
         }
       ],
       "one_liner": "In Madaripur, 5 people were shot in clashes between police and BGB and the activities-banned Awami League, and highway traffic remained halted.",
@@ -2510,219 +2516,6 @@
     },
     {
       "id": "CA12",
-      "headline": "Police, BGB clash with activities-banned Awami League in Madaripur; five shot, highway traffic halted",
-      "category": "Bangladesh",
-      "image_url": "",
-      "event_date": "2026-12-19",
-      "article_date": "2026-12-19",
-      "summary": "Clashes took place in Rajair, Madaripur between law enforcement agencies and leaders and activists of the activities-banned Awami League and its affiliated organisations, leaving 5 people shot and highway traffic halted. Anwar Hossain claimed that at least 100 of their members were injured in the incident, many of them by gunshots.",
-      "why_it_matters": "Key fact to remember: Members Anwar Hossain claimed were injured? At least 100.",
-      "exam_facts": "Anwar Hossain claimed that at least 100 of their members were injured in the incident, many of them by gunshots.",
-      "exam_relevance": "Bangladesh affairs -- core BCS/Bank topic.",
-      "key_people": "",
-      "figures": "At least 100; 5",
-      "sources": [
-        {
-          "publication": "Prothom Alo English",
-          "headline": "Police, BGB clash with activities-banned Awami League in Madaripur; five shot, highway traffic halted",
-          "date": "2026-12-19",
-          "url": "https://en.prothomalo.com/bangladesh/local-news/gn0yi0ey1k"
-        }
-      ],
-      "one_liner": "Clashes took place in Rajair, Madaripur between law enforcement agencies and leaders and activists of the activities-banned Awami League and its affiliated organisations, leaving 5 people shot and highway traffic halted.",
-      "key_facts": [
-        {
-          "label": "Members Anwar Hossain claimed were injured?",
-          "value": "At least 100",
-          "original": "Clashes took place in Rajair, Madaripur between law enforcement agencies and leaders and activists of the activities-banned Awami League and its affiliated organisations, leaving 5 people shot and highway traffic halted. Anwar Hossain claimed that at least 100 of their members were injured in the incident, many of them by gunshots."
-        },
-        {
-          "label": "People shot in the clash?",
-          "value": "5",
-          "original": "Clashes took place in Rajair, Madaripur between law enforcement agencies and leaders and activists of the activities-banned Awami League and its affiliated organisations, leaving 5 people shot and highway traffic halted. Anwar Hossain claimed that at least 100 of their members were injured in the incident, many of them by gunshots."
-        }
-      ],
-      "what_happened": [
-        "Clashes took place in Rajair, Madaripur between law enforcement agencies and leaders and activists of the activities-banned Awami League and its affiliated organisations, leaving 5 people shot and highway traffic halted.",
-        "Anwar Hossain claimed that at least 100 of their members were injured in the incident, many of them by gunshots."
-      ],
-      "exam_qa": [
-        {
-          "q": "Members Anwar Hossain claimed were injured?",
-          "a": "At least 100"
-        },
-        {
-          "q": "People shot in the clash?",
-          "a": "5"
-        }
-      ],
-      "recall_cards": [
-        {
-          "cloze": "Members Anwar Hossain claimed were injured: ______",
-          "answer": "At least 100"
-        },
-        {
-          "cloze": "People shot in the clash: ______",
-          "answer": "5"
-        }
-      ],
-      "keywords": [
-        "police",
-        "clash",
-        "activities",
-        "banned",
-        "awami"
-      ],
-      "detail": "Clashes took place in Rajair, Madaripur between law enforcement agencies and leaders and activists of the activities-banned Awami League and its affiliated organisations, leaving 5 people shot and highway traffic halted. Anwar Hossain claimed that at least 100 of their members were injured in the incident, many of them by gunshots.",
-      "learning_module": {
-        "hero": {
-          "figure": "অন্তত ১০০",
-          "label": "আনোয়ার হোসেনের দাবি অনুযায়ী কতজন সদস্য আহত হয়েছেন"
-        },
-        "news_summary": {
-          "text": "মাদারীপুরের রাজৈরে আইনশৃঙ্খলা বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও এর সহযোগী সংগঠনের নেতা-কর্মীদের সংঘর্ষে ৫ জন গুলিবিদ্ধ হয়েছেন এবং মহাসড়কে যান চলাচল বন্ধ রয়েছে। আনোয়ার হোসেন দাবি করেন, এ ঘটনায় তাঁদের অন্তত ১০০ জন সদস্য আহত হয়েছেন, যাঁদের অনেকেই গুলিবিদ্ধ।",
-          "source": {
-            "publication": "Prothom Alo English",
-            "date": "2026-12-19",
-            "url": "https://en.prothomalo.com/bangladesh/local-news/gn0yi0ey1k"
-          }
-        },
-        "verified_facts": [
-          {
-            "label": "আনোয়ার হোসেনের দাবি অনুযায়ী কতজন সদস্য আহত হয়েছেন?",
-            "value": "অন্তত ১০০",
-            "date": "১৯ ডিসেম্বর ২০২৬",
-            "source": "Prothom Alo English"
-          },
-          {
-            "label": "সংঘর্ষে কতজন গুলিবিদ্ধ হয়েছেন?",
-            "value": "৫",
-            "date": "১৯ ডিসেম্বর ২০২৬",
-            "source": "Prothom Alo English"
-          }
-        ],
-        "topic_gk": "যাচাই করা যায়নি — ফাঁকা রাখা হয়েছে",
-        "institutions": "যাচাই করা যায়নি — ফাঁকা রাখা হয়েছে",
-        "extra_knowledge": "যাচাই করা যায়নি — ফাঁকা রাখা হয়েছে",
-        "mcq_practice": [
-          {
-            "question": "আনোয়ার হোসেনের দাবি অনুযায়ী কতজন সদস্য আহত হয়েছেন?",
-            "options": [
-              "অন্তত ১০০",
-              "১৭",
-              "১,৪৯৭ কোটি টাকা",
-              "৭৩"
-            ],
-            "correct": 0,
-            "explanation": "সঠিক উত্তর: অন্তত ১০০।"
-          },
-          {
-            "question": "সংঘর্ষে কতজন গুলিবিদ্ধ হয়েছেন?",
-            "options": [
-              "৩৬৪",
-              "৫",
-              "১৪টির মধ্যে ১৩টি",
-              "৪৯ বিজিবি (যশোর ব্যাটালিয়ন)"
-            ],
-            "correct": 1,
-            "explanation": "সঠিক উত্তর: ৫।"
-          },
-          {
-            "question": "এই খবরটি কোন প্রকাশনায় ছাপা হয়েছে?",
-            "options": [
-              "The Business Standard",
-              "Prothom Alo Bangla",
-              "Prothom Alo English",
-              "Amar Desh"
-            ],
-            "correct": 2,
-            "explanation": "সঠিক উত্তর: Prothom Alo English।"
-          },
-          {
-            "question": "এই খবরটি কোন বিভাগের?",
-            "options": [
-              "World",
-              "Economy & Banking",
-              "Editorial & Opinion",
-              "Bangladesh"
-            ],
-            "correct": 3,
-            "explanation": "সঠিক উত্তর: Bangladesh।"
-          }
-        ],
-        "written_prep": {
-          "short": {
-            "question": "এই খবরের মূল তথ্যগুলো সংক্ষেপে লেখো।",
-            "outline": [
-              "মাদারীপুরের রাজৈরে আইনশৃঙ্খলা বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও এর সহযোগী সংগঠনের নেতা-কর্মীদের সংঘর্ষে ৫ জন গুলিবিদ্ধ হয়েছেন এবং মহাসড়কে যান চলাচল বন্ধ রয়েছে।",
-              "আনোয়ার হোসেন দাবি করেন, এ ঘটনায় তাঁদের অন্তত ১০০ জন সদস্য আহত হয়েছেন, যাঁদের অনেকেই গুলিবিদ্ধ।"
-            ]
-          },
-          "analytical": {
-            "question": "এই খবরের প্রভাব ও তাৎপর্য বিশ্লেষণ করো।",
-            "outline": [
-              "মাদারীপুরের রাজৈরে আইনশৃঙ্খলা বাহিনীর সঙ্গে কার্যক্রম নিষিদ্ধ আওয়ামী লীগ ও এর সহযোগী সংগঠনের নেতা-কর্মীদের সংঘর্ষে ৫ জন গুলিবিদ্ধ হয়েছেন এবং মহাসড়কে যান চলাচল বন্ধ রয়েছে।",
-              "আনোয়ার হোসেন দাবি করেন, এ ঘটনায় তাঁদের অন্তত ১০০ জন সদস্য আহত হয়েছেন, যাঁদের অনেকেই গুলিবিদ্ধ।"
-            ]
-          }
-        },
-        "vocabulary": [],
-        "revision": {
-          "flashcards": [
-            {
-              "q": "আনোয়ার হোসেনের দাবি অনুযায়ী কতজন সদস্য আহত হয়েছেন?",
-              "a": "অন্তত ১০০"
-            },
-            {
-              "q": "সংঘর্ষে কতজন গুলিবিদ্ধ হয়েছেন?",
-              "a": "৫"
-            },
-            {
-              "q": "এই খবরটি কোন প্রকাশনায় ছাপা হয়েছে?",
-              "a": "Prothom Alo English"
-            },
-            {
-              "q": "এই খবরের শিরোনাম কী?",
-              "a": "মাদারীপুরে কার্যক্রম নিষিদ্ধ আ.লীগের সঙ্গে পুলিশ–বিজিবির সংঘর্ষ, পাঁচজন গুলিবিদ্ধ, মহাসড়কে যান চলাচল বন্ধ"
-            }
-          ],
-          "next_revision": [
-            "Clashes took place between law enforcement agencies and leaders and activists of Awami League কী (2026-12-19 অনুযায়ী)?",
-            "এই খবরের মূল তথ্যগুলো সংক্ষেপে লেখো।"
-          ]
-        },
-        "deep_prep": [
-          "বাংলাদেশের সংবিধান ও রাষ্ট্রব্যবস্থা",
-          "বাংলাদেশের ভূগোল ও নদ-নদী",
-          "বাংলাদেশের অর্থনীতি এক নজরে",
-          "বাংলাদেশের ইতিহাস: মুক্তিযুদ্ধ",
-          "স্থানীয় সরকার ব্যবস্থা"
-        ]
-      },
-      "study_brief": {
-        "version": 1,
-        "status": "corroborated",
-        "reports": [
-          {
-            "url": "https://en.dailyinqilab.com/clashes-in-gopalganj-and-madaripur/",
-            "reason": "wording",
-            "anchor": "lead"
-          },
-          {
-            "url": "https://en.ittefaq.com.bd/19280/5-killed-in-gopalganj-as-al-supporters-clash-with",
-            "reason": "wording",
-            "anchor": "headline"
-          },
-          {
-            "url": "https://www.jagonews24.com/en/national/news/99768",
-            "reason": "wording",
-            "anchor": "headline"
-          }
-        ]
-      }
-    },
-    {
-      "id": "CA13",
       "headline": "National University to give ICT support to 1,000 backward colleges",
       "category": "Bangladesh",
       "image_url": "",
@@ -2919,7 +2712,7 @@
       }
     },
     {
-      "id": "CA14",
+      "id": "CA13",
       "headline": "Government wants to build a new university to produce agricultural scientists",
       "category": "Bangladesh",
       "image_url": "",
@@ -3122,7 +2915,7 @@
       }
     },
     {
-      "id": "CA15",
+      "id": "CA14",
       "headline": "350,000 vehicles use Chattogram Elevated Expressway without paying toll",
       "category": "Bangladesh",
       "image_url": "",
@@ -3468,7 +3261,7 @@
       }
     },
     {
-      "id": "CA16",
+      "id": "CA15",
       "headline": "Government will take all legal steps to suppress violence: Law minister",
       "category": "Politics",
       "image_url": "",
@@ -3681,7 +3474,7 @@
       }
     },
     {
-      "id": "CA17",
+      "id": "CA16",
       "headline": "Foreign students coming to Chattogram University after two decades",
       "category": "Bangladesh",
       "image_url": "",
@@ -3878,7 +3671,7 @@
       }
     },
     {
-      "id": "CA18",
+      "id": "CA17",
       "headline": "Medical costs could fall 50% if safe food production is ensured: Agriculture minister",
       "category": "Bangladesh",
       "image_url": "",
@@ -4086,7 +3879,7 @@
       }
     },
     {
-      "id": "CA19",
+      "id": "CA18",
       "headline": "Israel secretly giving money, arms and drones to five Palestinian groups in Gaza",
       "category": "World",
       "image_url": "",
@@ -4283,7 +4076,7 @@
       }
     },
     {
-      "id": "CA20",
+      "id": "CA19",
       "headline": "Inflation eases, but rising health costs deepen household burden",
       "category": "Economy & Banking",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/19/inflation.jpg",
@@ -4668,7 +4461,7 @@
       }
     },
     {
-      "id": "CA21",
+      "id": "CA20",
       "headline": "India-Pakistan tension over border firing, diplomats summoned",
       "category": "World",
       "image_url": "",
@@ -4876,7 +4669,7 @@
       }
     },
     {
-      "id": "CA22",
+      "id": "CA21",
       "headline": "US sanctions on 47 entities and persons in 12 countries including Pakistan",
       "category": "World",
       "image_url": "",
@@ -5073,7 +4866,7 @@
       }
     },
     {
-      "id": "CA23",
+      "id": "CA22",
       "headline": "UN Security Council considers caretaker leader after failing to agree on Guterres successor",
       "category": "World",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2025/09/14/un_sg_guterres.png",
@@ -5502,7 +5295,7 @@
       }
     },
     {
-      "id": "CA24",
+      "id": "CA23",
       "headline": "Govt to tap global markets for high-value jute products: Commerce minister",
       "category": "Bangladesh",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_gpi_bKash_cash_apr26/public/images/2024/05/13/jute-spinners.jpg",
@@ -5848,7 +5641,7 @@
       }
     },
     {
-      "id": "CA25",
+      "id": "CA24",
       "headline": "Digital services of 5 banks suspended amid cyber security risk",
       "category": "Economy & Banking",
       "image_url": "",
@@ -6061,7 +5854,7 @@
       }
     },
     {
-      "id": "CA26",
+      "id": "CA25",
       "headline": "Over 200 businesses under NBR scanner over bonded warehouse misuse",
       "category": "Economy & Banking",
       "image_url": "https://www.tbsnews.net/sites/default/files/styles/social_share/public/images/2026/12/20/nbr.png",
@@ -6387,7 +6180,7 @@
       }
     },
     {
-      "id": "CA27",
+      "id": "CA26",
       "headline": "Bangladesh Bank to recruit assistant directors, applications open Monday",
       "category": "Economy & Banking",
       "image_url": "",
@@ -6676,7 +6469,7 @@
       }
     },
     {
-      "id": "CA28",
+      "id": "CA27",
       "headline": "In the age of AI, we need philosophy more than ever",
       "category": "Editorial & Opinion",
       "image_url": "",
@@ -7560,7 +7353,7 @@
       },
       "correct": "D",
       "explanation": "'congestion' means: Overcrowding that blocks movement E.g. The Jamuna Bridge roadway is being widened by 11 feet to ease traffic congestion, with each of its two carriageways set to gain about 5.5 feet to improve the movement of vehicles in both directions.",
-      "source": "CA12"
+      "source": "CA07"
     },
     {
       "no": 2,
@@ -7574,7 +7367,7 @@
       },
       "correct": "B",
       "explanation": "'anonymity' means: The state of not being named or known E.g. \"We hope we will be able to uncover significant misuse of bonded warehouse facilities and the associated revenue losses,\" a senior NBR official told TBS, requesting anonymity.",
-      "source": "CA26"
+      "source": "CA25"
     },
     {
       "no": 3,
@@ -7588,7 +7381,7 @@
       },
       "correct": "A",
       "explanation": "'arson' means: Deliberately setting fire to property as a crime E.g. He also claimed that attacks on police stations, arson and attempts to loot firearms had taken place in Rajoir and other areas over the past few days, alongside attempts to create similar unrest in Tungipara.",
-      "source": "CA12"
+      "source": "CA07"
     },
     {
       "no": 4,
@@ -7602,7 +7395,7 @@
       },
       "correct": "C",
       "explanation": "'disbursement' means: Payment of money from a fund E.g. The ERD delegation is currently in Jeddah for a week-long familiarisation programme with senior IsDB officials, focusing on project selection, appraisal, sectoral priorities, funding, disbursement, risk management, implementation procedures and related technical matters.",
-      "source": "CA26"
+      "source": "CA25"
     },
     {
       "no": 5,
@@ -7658,7 +7451,7 @@
       },
       "correct": "C",
       "explanation": "'subsequent' means: Coming after something in time E.g. A magnitude 9.0 earthquake off Japan's north-eastern coast and the subsequent tsunami caused extensive damage to the area in 2011, killing nearly 20,000 people and triggering the Fukushima nuclear disaster.",
-      "source": "CA20"
+      "source": "CA19"
     },
     {
       "no": 9,
@@ -7686,7 +7479,7 @@
       },
       "correct": "B",
       "explanation": "'applicable' means: Relevant or able to be applied to a situation E.g. Its operations will continue to be governed by the applicable provisions of the Bank Resolution Act, 2026, the statement added.",
-      "source": "CA27"
+      "source": "CA26"
     },
     {
       "no": 11,
@@ -7700,7 +7493,7 @@
       },
       "correct": "B",
       "explanation": "'admission test' means: An exam that decides whether a student can join a school, college or university. E.g. Health and Family Welfare Minister Sardar Md Sakhawat Husain on Friday said the results of the MBBS-BDS admission tests for the 2026-2027 academic session would be published within the next two days.",
-      "source": "CA24"
+      "source": "CA23"
     },
     {
       "no": 12,
@@ -7882,7 +7675,7 @@
       },
       "correct": "D",
       "explanation": "Correct answer: 100. Source: Anwar Hossain claimed that at least 100 of their members were injured in the incident, many of them by gunshots.",
-      "source": "CA12"
+      "source": "CA07"
     },
     {
       "no": 25,
@@ -7896,7 +7689,7 @@
       },
       "correct": "A",
       "explanation": "Correct answer: ৪২. Source: এইচ এম রুহুল কুদ্দুস, কাউন্সিলের সদস্যসচিব ও বিশ্ববিদ্যালয়ের রেজিস্ট্রার মোল্লা মাহফুজ আল-হোসেন, বিভিন্ন সরকারি-বেসরকারি কলেজের অধ্যক্ষসহ একাডেমিক কাউন্সিলের ৪২ জন সদস্য এবং বিশ্ববিদ্যালয়ের বিভিন্ন দপ্তরের বিভাগীয় প্রধান ও কর্মকর্তারা সভায় উপস্থিত ছিলেন।",
-      "source": "CA13"
+      "source": "CA12"
     }
   ],
   "sources": [
@@ -7979,118 +7772,111 @@
     },
     {
       "Source ID": "S12",
-      "Publication / organisation": "Prothom Alo English",
-      "Headline / report": "Police, BGB clash with activities-banned Awami League in Madaripur; five shot, highway traffic halted",
-      "Publication date": "2026-12-19",
-      "Direct URL": "https://en.prothomalo.com/bangladesh/local-news/gn0yi0ey1k"
-    },
-    {
-      "Source ID": "S13",
       "Publication / organisation": "Amar Desh",
       "Headline / report": "There are 42 members",
       "Publication date": "2026-12-20",
       "Direct URL": "https://www.dailyamardesh.com/education/campus/amdlhr67xo6wa"
     },
     {
-      "Source ID": "S14",
+      "Source ID": "S13",
       "Publication / organisation": "Sangbad.Net",
       "Headline / report": "There are 6 seats",
       "Publication date": "2026-12-20",
       "Direct URL": "https://sangbad.net/news/25924//"
     },
     {
-      "Source ID": "S15",
+      "Source ID": "S14",
       "Publication / organisation": "Prothom Alo English",
       "Headline / report": "350,000 vehicles use Chattogram Elevated Expressway without paying toll",
       "Publication date": "2026-12-19",
       "Direct URL": "https://en.prothomalo.com/bangladesh/huhpwmpvci"
     },
     {
-      "Source ID": "S16",
+      "Source ID": "S15",
       "Publication / organisation": "Amar Desh",
       "Headline / report": "There are 1400 people",
       "Publication date": "2026-12-20",
       "Direct URL": "https://www.dailyamardesh.com/national/amdlwabpnag19"
     },
     {
-      "Source ID": "S17",
+      "Source ID": "S16",
       "Publication / organisation": "Amar Desh",
       "Headline / report": "There are 64 students",
       "Publication date": "2026-12-21",
       "Direct URL": "https://www.dailyamardesh.com/education/campus/amd1of4id7jjt"
     },
     {
-      "Source ID": "S18",
+      "Source ID": "S17",
       "Publication / organisation": "Amar Desh",
       "Headline / report": "There are 6 seats",
       "Publication date": "2026-12-20",
       "Direct URL": "https://www.dailyamardesh.com/education/campus/amdpjo1o6mg26"
     },
     {
-      "Source ID": "S19",
+      "Source ID": "S18",
       "Publication / organisation": "Prothom Alo Bangla",
       "Headline / report": "There are 70 people",
       "Publication date": "2026-12-20",
       "Direct URL": "https://www.prothomalo.com/world/middle-east/jc7kcs77at"
     },
     {
-      "Source ID": "S20",
+      "Source ID": "S19",
       "Publication / organisation": "The Business Standard",
       "Headline / report": "Inflation eases, but rising health costs deepen household burden",
       "Publication date": "2026-12-19",
       "Direct URL": "https://www.tbsnews.net/economy/inflation-eases-rising-health-costs-deepen-household-burden-1636976"
     },
     {
-      "Source ID": "S21",
+      "Source ID": "S20",
       "Publication / organisation": "Ajker Patrika",
       "Headline / report": "There are 26 killeds",
       "Publication date": "2026-12-20",
       "Direct URL": "https://www.ajkerpatrika.com/international/asia/ajpiisa7zwmn9"
     },
     {
-      "Source ID": "S22",
+      "Source ID": "S21",
       "Publication / organisation": "Dainikpurbokone.Net",
       "Headline / report": "There are 13 institutions",
       "Publication date": "2026-12-20",
       "Direct URL": "https://dainikpurbokone.net/national/603515/"
     },
     {
-      "Source ID": "S23",
+      "Source ID": "S22",
       "Publication / organisation": "The Business Standard",
       "Headline / report": "UN Security Council considers caretaker leader after failing to agree on Guterres successor",
       "Publication date": "2026-12-19",
       "Direct URL": "https://www.tbsnews.net/world/un-security-council-considers-caretaker-leader-after-failing-agree-guterres-successor-1637161"
     },
     {
-      "Source ID": "S24",
+      "Source ID": "S23",
       "Publication / organisation": "The Business Standard",
       "Headline / report": "Govt to tap global markets for high-value jute products: Commerce minister",
       "Publication date": "2026-12-20",
       "Direct URL": "https://www.tbsnews.net/bangladesh/govt-tap-global-markets-high-value-jute-products-commerce-minister-1638251"
     },
     {
-      "Source ID": "S25",
+      "Source ID": "S24",
       "Publication / organisation": "Daily Bangladesh",
       "Headline / report": "There are 5 banks",
       "Publication date": "2026-12-21",
       "Direct URL": "https://www.daily-bangladesh.com/economy/545767"
     },
     {
-      "Source ID": "S26",
+      "Source ID": "S25",
       "Publication / organisation": "The Business Standard",
       "Headline / report": "Over 200 businesses under NBR scanner over bonded warehouse misuse",
       "Publication date": "2026-12-20",
       "Direct URL": "https://www.tbsnews.net/economy/rmg/over-200-businesses-under-nbr-scanner-over-bonded-warehouse-misuse-1637851"
     },
     {
-      "Source ID": "S27",
+      "Source ID": "S26",
       "Publication / organisation": "Prothom Alo English",
       "Headline / report": "Bangladesh Bank to recruit assistant directors, applications open Monday",
       "Publication date": "2026-12-20",
       "Direct URL": "https://en.prothomalo.com/youth/education/h0bvlgc2v9"
     },
     {
-      "Source ID": "S28",
+      "Source ID": "S27",
       "Publication / organisation": "Dhaka Tribune",
       "Headline / report": "In the age of AI, we need philosophy more than ever",
       "Publication date": "2026-12-19",
@@ -8157,7 +7943,7 @@
     ]
   },
   "approved_by": "auto-15/15",
-  "approval_notes": "Auto-publish on 18/18 under Rudro's rule 2026-11-15 (reviewer 'auto-15/15' is the historical name of the grant; the gate is now 18 checks). Checks 1-15 verify form, check 16 verifies content against quoted sources -- spot-check before relying on it. Operator repair 2026-12-21: 08:00 run killed during body fetch (TBS 10s robots crawl-delay x 272 mains, grouped ordering parked workers, no cache checkpoint); fixed host-interleaved submission + periodic bodies-cache checkpoint in step1_collect.py, resumed in chunks from collected articles (3023 collected). Convert self-check failed on bn_sense-repaired 56-word one_liner; fixed repair to respect 45-word cap (story drop-and-replaced, 28 stories). Eye-read found template EN/BN headlines garbled both directions; hand-repaired all 28 stories from good-language side (repair_dec21.py, Dec 19/20 pattern), gate re-run 18/18.",
+  "approval_notes": "Auto-publish on 18/18 under Rudro's rule 2026-11-15 (reviewer 'auto-15/15' is the historical name of the grant; the gate is now 18 checks). Checks 1-15 verify form, check 16 verifies content against quoted sources -- spot-check before relying on it. Operator repair 2026-12-21: 08:00 run killed during body fetch (TBS 10s robots crawl-delay x 272 mains, grouped ordering parked workers, no cache checkpoint); fixed host-interleaved submission + periodic bodies-cache checkpoint in step1_collect.py, resumed in chunks from collected articles (3023 collected). Convert self-check failed on bn_sense-repaired 56-word one_liner; fixed repair to respect 45-word cap (story drop-and-replaced, 28 stories). Eye-read found template EN/BN headlines garbled both directions; hand-repaired all 28 stories from good-language side (repair_dec21.py, Dec 19/20 pattern), gate re-run 18/18. Verification repair staged 2026-12-21: CA07/CA12 were the same Madaripur clash (BN+EN sources, figures agree 5 shot/100 injured claim) - merged into CA07 with both sources, duplicate dropped, stories renumbered to 27 unique; CA10 BN one_liner was truncated to 'ড.' - restored to the full first summary sentence, eye-read.",
   "renovation_format": "learning-module-v2",
   "renovation_date": "2026-12-21"
 }
