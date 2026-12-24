@@ -1,6 +1,6 @@
 {
-  "apk_url": "https://github.com/Amiroudro/nirjas-editions/releases/download/v1.7.5-nirjas-arm64-2026/nirjas-v1.7.5-arm64.apk",
-  "latest_version_code": 2026,
-  "latest_version_name": "1.7.5",
-  "notes": "Nirjas v1.7.5: tiers back, সহজ/Parallel popups, top-bar, customization hub, left-align, Word Tree, FSRS shadow, session runner."
+  "apk_url": "https://github.com/Amiroudro/nirjas-editions/releases/download/v1.7.6-nirjas-arm64-2027/nirjas-v1.7.6-arm64.apk",
+  "latest_version_code": 2027,
+  "latest_version_name": "1.7.6",
+  "notes": "Nirjas v1.7.6: freeze fix tier tap, real botanical Word Tree, view-in-tree button, full pre-release check."
 }
