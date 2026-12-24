@@ -1,6 +1,6 @@
 {
-  "apk_url": "https://github.com/Amiroudro/nirjas-editions/releases/download/v1.7.8-nirjas-arm64-2029/nirjas-v1.7.8-arm64.apk",
-  "latest_version_code": 2029,
-  "latest_version_name": "1.7.8",
-  "notes": "Nirjas v1.7.8: onboarding Continue fix, returning user safeguard."
+  "apk_url": "https://github.com/Amiroudro/nirjas-editions/releases/download/v1.7.9-nirjas-arm64-2030/nirjas-v1.7.9-arm64.apk",
+  "latest_version_code": 2030,
+  "latest_version_name": "1.7.9",
+  "notes": "Nirjas v1.7.9: rollback root mechanism, boot saturation fix, direct navigation."
 }
