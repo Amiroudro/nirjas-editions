@@ -1,6 +1,6 @@
 {
-  "apk_url": "https://github.com/Amiroudro/nirjas-editions/releases/download/v1.9.8-nirjas-arm64-2049/nirjas-v1.9.8-2049-arm64.apk",
-  "latest_version_code": 2049,
-  "latest_version_name": "1.9.8",
-  "notes": "Nirjas v1.9.8. SHA256 3403be95e6fb47a0197c5332c6b2aec52c3a6b76c48297f31922f8e2773631e3"
+  "apk_url": "https://github.com/Amiroudro/nirjas-editions/releases/download/v1.9.9-nirjas-arm64-2050/nirjas-v1.9.9-2050-arm64.apk",
+  "latest_version_code": 2050,
+  "latest_version_name": "1.9.9",
+  "notes": "Nirjas v1.9.9. SHA256 36d7c51fcc8d77abff1257077b4331ffc018d9ee65ec149fc950e50e48b23651"
 }
