@@ -778,16 +778,16 @@
       "edition_date": "2026-12-27",
       "file": "data-2026-12-27.json",
       "status": "published",
-      "review": "v2 gate 18/18 passed; published after approval by auto-15/15. 27 stories, 20 words, 10 phrases, 25 MCQs. Correct v2 edition 33 in a row (v2 run 33/7).",
-      "stories": 27,
+      "review": "v2 gate 19/19 passed; expanded republication 2026-12-27 under Rudro order (repaired 27 + 3 hand-written from qualified Dec 27 pool, EN/BN eye-read). 30 stories, 20 words, 10 phrases, 25 MCQs. Correct v2 edition 33 in a row (v2 run 33/7).",
+      "stories": 30,
       "words": 20,
       "phrases": 10,
       "mcqs": 25,
       "revision_words": 5,
-      "sources": 27,
+      "sources": 30,
       "coverage": "26 Dec 2026, 7:47 AM to 2026-12-27, 7:47 AM (Asia/Dhaka)",
-      "sha256": "ee2f11a3059364d363cd78d490f3c13d79df95b789096dbb9842e66262540c5a",
-      "bn_sha256": "5df14ae4c7f1012abe7fbd960472ca2719efabcedb9fb04feeddeba89fe35a4c"
+      "sha256": "2574b201164b36b2c359f805992b62a7a603261d40f39f90c423a1b14f119207",
+      "bn_sha256": "c7f4d5d1a71a0e7df338022f9330a9a91ea529edabb137ab058a4a2fe3210f2d"
     }
   ],
   "correct_consecutive_editions": 33,
