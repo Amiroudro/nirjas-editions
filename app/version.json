@@ -1,6 +1,1 @@
-{
-  "apk_url": "https://github.com/Amiroudro/nirjas-editions/releases/download/v1.9.9-nirjas-arm64-2050/nirjas-v1.9.9-2050-arm64.apk",
-  "latest_version_code": 2050,
-  "latest_version_name": "1.9.9",
-  "notes": "Nirjas v1.9.9. SHA256 36d7c51fcc8d77abff1257077b4331ffc018d9ee65ec149fc950e50e48b23651"
-}
+{"latest_version_code":2051,"latest_version_name":"1.10.0","apk_url":"https://github.com/Amiroudro/nirjas-editions/releases/download/v1.10.0-nirjas-arm64-2051/nirjas-v1.10.0-2051-arm64.apk","notes":"Sync repair: delta sync, remote notices/taxonomy/config, tree buttons, one-click Home, Me far right, sticky headers"}
