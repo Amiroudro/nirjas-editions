@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "min_app": 2051,
+  "files": {
+    "notices": {
+      "url": "https://amiroudro.github.io/nirjas-editions/remote/notices.json",
+      "sha256": "c7d82a0ac054bc2642366e24c877729eebe5fdcb83a4bc6a90105aafacd86456",
+      "max_bytes": 65536
+    },
+    "taxonomy": {
+      "url": "https://amiroudro.github.io/nirjas-editions/remote/taxonomy.json",
+      "sha256": "2260ac15f1cfe4a11ca80f1ff82dadfa157825eae71c8f302048aa573a7bdc49",
+      "max_bytes": 846490
+    },
+    "ui-config": {
+      "url": "https://amiroudro.github.io/nirjas-editions/remote/ui-config.json",
+      "sha256": "d18e6acf4a03a88cb2015baefc6faf6877bd35a0c5e876ddc63b014924034670",
+      "max_bytes": 65536
+    }
+  }
+}
